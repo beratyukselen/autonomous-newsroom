@@ -1,0 +1,141 @@
+# ============================================================================
+# Autonomous Newsroom — Tenant Profile Configuration
+# Profile: @sahinbeysondakika (Gaziantep / Şahinbey)
+# ============================================================================
+
+profile_id: "sahinbey"
+display_name: "Şahinbey Son Dakika"
+instagram_handle: "@sahinbeysondakika"
+language: "tr-TR"
+timezone: "Europe/Istanbul"
+
+region:
+  country: "Türkiye"
+  city: "Gaziantep"
+  primary_district: "Şahinbey"
+  secondary_districts:
+    - "Şehitkamil"
+    - "Oğuzeli"
+    - "Nizip"
+    - "İslahiye"
+    - "Nurdağı"
+  center_coordinates:
+    latitude: 37.0469
+    longitude: 37.3685
+  neighborhoods:
+    - name: "Karataş"
+      latitude: 37.0185
+      longitude: 37.3381
+    - name: "Güneykent"
+      latitude: 37.0247
+      longitude: 37.3264
+    - name: "Akkent"
+      latitude: 37.0102
+      longitude: 37.3190
+    - name: "Yeditepe"
+      latitude: 37.0289
+      longitude: 37.3442
+    - name: "Beştepe"
+      latitude: 37.0120
+      longitude: 37.3520
+    - name: "Bülbülzade"
+      latitude: 37.0315
+      longitude: 37.3590
+    - name: "Ertuğrulgazi"
+      latitude: 37.0205
+      longitude: 37.3510
+    - name: "Mavikent"
+      latitude: 36.9950
+      longitude: 37.3120
+    - name: "İbni Sina"
+      latitude: 37.0295
+      longitude: 37.3150
+    - name: "Şahintepe"
+      latitude: 37.0365
+      longitude: 37.3490
+    - name: "Türktepe"
+      latitude: 37.0580
+      longitude: 37.3920
+    - name: "Konak"
+      latitude: 37.0490
+      longitude: 37.3670
+    - name: "Cumhuriyet"
+      latitude: 37.0510
+      longitude: 37.3810
+    - name: "Vatan"
+      latitude: 37.0440
+      longitude: 37.3950
+    - name: "Hoşgör"
+      latitude: 37.0525
+      longitude: 37.3650
+    - name: "Kolejtepe"
+      latitude: 37.0560
+      longitude: 37.3720
+    - name: "Yamaçtepe"
+      latitude: 37.0150
+      longitude: 37.2980
+    - name: "Kılınçoğlu"
+      latitude: 37.0480
+      longitude: 37.3860
+    - name: "23 Nisan"
+      latitude: 37.0385
+      longitude: 37.3540
+    - name: "60. Yıl"
+      latitude: 37.0430
+      longitude: 37.3580
+
+branding:
+  canvas:
+    width: 1080
+    height: 1350
+    aspect_ratio: "4:5"
+  colors:
+    primary_red: "#E50914"
+    highlight_yellow: "#FFD600"
+    dark_bg: "#0B0F17"
+    card_bg: "#151C28"
+    text_white: "#FFFFFF"
+    text_muted: "#94A3B8"
+  typography:
+    heading_font: "Montserrat"
+    body_font: "Inter"
+    badge_font: "Anton"
+  default_hashtags:
+    - "#şahinbey"
+    - "#gaziantep"
+    - "#şahinbeysondakika"
+    - "#gaziantepsondakika"
+    - "#karataş"
+    - "#güneykent"
+    - "#akkent"
+
+deduplication:
+  similarity_threshold: 0.82
+  lookback_hours: 24
+
+schedules:
+  pharmacy_duty_cron: "30 17 * * *"
+  power_outage_cron: "0 8 * * *"
+  breaking_news_interval_minutes: 5
+
+sources:
+  - name: "Gaziantep Eczacı Odası"
+    source_type: "SCRAPER"
+    base_url: "https://www.gaziantepeo.org.tr/nobetci-eczaneler"
+    trust_score: 100
+    is_active: true
+  - name: "Toroslar EDAŞ Planlı Kesintiler"
+    source_type: "SCRAPER"
+    base_url: "https://www.toroslaredas.com.tr/elektrik-kesintisi-sorgulama"
+    trust_score: 100
+    is_active: true
+  - name: "GASKİ Su Kesintileri"
+    source_type: "SCRAPER"
+    base_url: "https://www.gaski.gov.tr/"
+    trust_score: 98
+    is_active: true
+  - name: "Google News RSS — Şahinbey & Gaziantep"
+    source_type: "RSS"
+    base_url: "https://news.google.com/rss/search?q=%C5%9Eahinbey+OR+Gaziantep&hl=tr&gl=TR&ceid=TR:tr"
+    trust_score: 85
+    is_active: true

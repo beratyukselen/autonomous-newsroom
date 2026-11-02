@@ -1,0 +1,44 @@
+.PHONY: install lint format typecheck check test up down logs migrate revision api worker clean
+
+install:
+	uv sync --all-groups
+
+lint:
+	uv run ruff check .
+	uv run ruff format --check .
+
+format:
+	uv run ruff check --fix .
+	uv run ruff format .
+
+typecheck:
+	uv run mypy src
+
+check: lint typecheck test
+
+test:
+	uv run pytest
+
+up:
+	docker compose up -d
+
+down:
+	docker compose down
+
+logs:
+	docker compose logs -f
+
+migrate:
+	uv run alembic upgrade head
+
+revision:
+	uv run alembic revision --autogenerate -m "$(msg)"
+
+api:
+	uv run uvicorn newsroom.api.main:app --reload --host 0.0.0.0 --port 8000
+
+worker:
+	uv run celery -A newsroom.workers.celery_app worker --loglevel=info
+
+clean:
+	rm -rf .venv .mypy_cache .pytest_cache .ruff_cache dist build
