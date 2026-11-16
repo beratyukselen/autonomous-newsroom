@@ -1,0 +1,96 @@
+"""Playwright Headless Chromium adapter for rendering 1080x1350 PNG cards."""
+
+from pathlib import Path
+
+import structlog
+from playwright.async_api import async_playwright
+
+from newsroom.application.dto.visual_cards import BaseCardPayload
+from newsroom.infrastructure.renderer.jinja_compiler import JinjaSlideCompiler
+
+logger = structlog.get_logger(__name__)
+
+CANVAS_WIDTH = 1080
+CANVAS_HEIGHT = 1350
+
+
+class PlaywrightCardRenderer:
+    """Renders compiled Jinja2 HTML slides into crisp 1080x1350 PNG images."""
+
+    def __init__(
+        self,
+        compiler: JinjaSlideCompiler | None = None,
+        width: int = CANVAS_WIDTH,
+        height: int = CANVAS_HEIGHT,
+        device_scale_factor: int = 1,
+    ) -> None:
+        self.compiler = compiler or JinjaSlideCompiler()
+        self.width = width
+        self.height = height
+        self.device_scale_factor = device_scale_factor
+
+    async def render_card(
+        self,
+        payload: BaseCardPayload,
+        output_dir: Path,
+        filename_prefix: str,
+    ) -> list[Path]:
+        """Compile HTML slides and capture PNG screenshots using headless Chromium."""
+        html_slides = self.compiler.compile_slides(payload)
+        return await self.render_html_slides(
+            html_slides=html_slides,
+            output_dir=output_dir,
+            filename_prefix=filename_prefix,
+        )
+
+    async def render_html_slides(
+        self,
+        html_slides: list[str],
+        output_dir: Path,
+        filename_prefix: str,
+    ) -> list[Path]:
+        """Render raw HTML slide strings into 1080x1350 PNG files."""
+        output_dir.mkdir(parents=True, exist_ok=True)
+        total = len(html_slides)
+        rendered_paths: list[Path] = []
+
+        async with async_playwright() as pw:
+            browser = await pw.chromium.launch(headless=True)
+            try:
+                context = await browser.new_context(
+                    viewport={"width": self.width, "height": self.height},
+                    device_scale_factor=self.device_scale_factor,
+                )
+                page = await context.new_page()
+
+                for idx, html in enumerate(html_slides, start=1):
+                    filename = (
+                        f"{filename_prefix}.png"
+                        if total == 1
+                        else f"{filename_prefix}_{idx:02d}.png"
+                    )
+                    target_path = output_dir / filename
+
+                    await page.set_content(html, wait_until="networkidle")
+                    await page.evaluate("() => document.fonts.ready")
+                    await page.screenshot(
+                        path=str(target_path),
+                        type="png",
+                        clip={
+                            "x": 0,
+                            "y": 0,
+                            "width": self.width,
+                            "height": self.height,
+                        },
+                    )
+                    rendered_paths.append(target_path)
+                    logger.info(
+                        "renderer.slide_rendered",
+                        slide=idx,
+                        total=total,
+                        path=str(target_path),
+                    )
+            finally:
+                await browser.close()
+
+        return rendered_paths

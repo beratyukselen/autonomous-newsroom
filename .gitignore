@@ -30,6 +30,7 @@ output/
 rendered/
 data/
 logs/
+docs/reference_screenshots/
 
 # OS / IDE
 .DS_Store

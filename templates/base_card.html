@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1080, initial-scale=1.0" />
+  <title>{{ card.brand_name }}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@700&family=Inter:wght@400;500;600;700;800&family=Montserrat:ital,wght@0,600;0,700;0,800;0,900;1,800&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --primary: {{ palette.primary }};
+      --accent: {{ palette.accent }};
+      --dark-bg: {{ palette.dark_bg }};
+      --surface-bg: {{ palette.surface_bg }};
+      --badge-text: {{ palette.badge_text }};
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      width: 1080px;
+      height: 1350px;
+      overflow: hidden;
+      background: var(--dark-bg);
+      color: #FFFFFF;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .canvas {
+      position: relative;
+      width: 1080px;
+      height: 1350px;
+      overflow: hidden;
+      background: var(--dark-bg);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .font-display {
+      font-family: 'Montserrat', 'Anton', Impact, sans-serif;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      text-transform: uppercase;
+    }
+
+    .font-condensed {
+      font-family: 'Anton', 'Montserrat', Impact, sans-serif;
+      letter-spacing: 0.01em;
+      text-transform: uppercase;
+    }
+
+    .font-script {
+      font-family: 'Caveat', cursive;
+      font-weight: 700;
+    }
+
+    .brand-box-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: #08090C;
+      border: 2px solid rgba(255, 255, 255, 0.2);
+      border-radius: 14px;
+      padding: 2px 10px;
+      overflow: hidden;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.65);
+    }
+
+    .brand-box-badge img {
+      height: 100%;
+      width: auto;
+      object-fit: cover;
+      transform: scale(1.32);
+    }
+
+    .brand-circle-badge {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #07080B;
+      border: 3px solid rgba(255, 255, 255, 0.85);
+      border-radius: 50%;
+      padding: 14px;
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.65);
+      overflow: hidden;
+    }
+
+    .brand-circle-badge img {
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+    }
+
+    .location-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--primary);
+      color: #FFFFFF;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 21px;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      padding: 10px 20px;
+      border-radius: 12px;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45);
+    }
+
+    .slide-counter-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(15, 23, 42, 0.78);
+      border: 1.5px solid rgba(255, 255, 255, 0.25);
+      backdrop-filter: blur(8px);
+      color: #FFFFFF;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 20px;
+      padding: 8px 18px;
+      border-radius: 999px;
+    }
+
+    .brush-banner {
+      display: inline-block;
+      background: var(--primary);
+      color: #FFFFFF;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      text-transform: uppercase;
+      padding: 8px 26px;
+      transform: skewX(-6deg) rotate(-1.2deg);
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.48);
+      border-left: 6px solid rgba(255, 255, 255, 0.28);
+    }
+
+    .brush-banner span {
+      display: inline-block;
+      transform: skewX(6deg);
+    }
+
+    .text-shadow-heavy {
+      text-shadow: 0 6px 24px rgba(0, 0, 0, 0.85), 0 2px 6px rgba(0, 0, 0, 0.9);
+    }
+
+    {% block extra_styles %}{% endblock %}
+  </style>
+</head>
+<body>
+  <main class="canvas">
+    {% block content %}{% endblock %}
+  </main>
+</body>
+</html>

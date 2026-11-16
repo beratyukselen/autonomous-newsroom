@@ -312,13 +312,14 @@ adımlarını koşacak. Yeşil tik almayan hiçbir kod `main` dalına girmeyecek
 * [x] **GitHub Actions CI** (`ci.yml`) hattının devreye alınması.
 
 ### 🎨 Faz 1: Hibrit Görsel Üretim Motoru (`@sahinbeysondakika` Tasarım Sistemi)
-* [ ] Ekran görüntülerindeki 4 ana tasarımın piksel hassasiyetinde **HTML5 + TailwindCSS + Jinja2** şablonlarının kodlanması (`1080x1350` 4:5 Instagram portre oranı):
-  1. **Şahinbey Nöbetçi Eczaneler Kartı** (Eczane adı, mahalle/adres, telefon, tarih bandı).
-  2. **Şahinbey Planlı Elektrik Kesintileri Kartı** (Saat aralığı kutuları, etkilenen mahalleler, arıza/bakım nedeni).
-  3. **Son Dakika Olay Kartı** (Arka plan fotoğrafı, sağda dairesel `inset` detay fotoğrafı, sarı/kırmızı/beyaz vurgulu dev başlık, en altta ikonlu 2-3 özet kutusu, sol üst logo ve sağ üst konum rozeti).
-  4. **Karşılaştırma / Bilgilendirme Kartı** (Toplu taşıma zammı, sigara yasağı vb. maddeli kartlar).
-* [ ] **Playwright Render Servisi:** JSON verisini alıp şablonu dolduran ve yüksek kaliteli PNG üreten servisin yazılması.
-* [ ] **OpenCV / YOLO Smart Auto-Crop:** Haberdeki yatay fotoğrafları dikey (`4:5`) veya dairesel (`1:1 inset`) şablona oturturken insan yüzünü veya odak noktasını kesmeden ortalayan görüntü işleme modülü.
+* [x] Ekran görüntülerindeki tasarım DNA'sının piksel hassasiyetinde **HTML5 + CSS/Tailwind + Jinja2** modüler şablonlarının kodlanması (`1080x1350` 4:5 Instagram portre oranı + 5 dinamik renk teması):
+  1. **Şahinbey Nöbetçi Eczaneler Kartı (`pharmacy_duty.html`)** (7 ve 8 eczaneye göre esneyen akıllı ızgara, 3D E-Eczane tabelası, Gaziantep silüeti).
+  2. **Planlı Elektrik & GASKİ Su Kesintileri Kartı (`power_outage.html`)** (Toroslar EDAŞ kehribar & GASKİ mavi tema desteği, otomatik çoklu slayt `1/2`, `DEVAM 2/2` sayfalama).
+  3. **Son Dakika Olay Kartı (`breaking_news.html`)** (Arka plan fotoğrafı, dairesel `inset` detay fotoğrafı, sarı/kırmızı/beyaz vurgulu dev başlık, ikonlu özet kutuları).
+  4. **Karşılaştırma / Bilgilendirme Kartı (`comparison_card.html`)** (Toplu taşıma zammı vb. öncesi/sonrası kutuları ve günlük maliyet cam paneli).
+  5. **Viral 2'li Carousel (`viral_carousel.html`), Vatandaş İhbarı (`quote_voice.html`) & Siyah-Gümüş Taziye (`memorial_card.html`)** şablonları.
+* [x] **Playwright Render Servisi:** JSON/Pydantic DTO verisini alıp şablonu dolduran, Base64 yerel medya çözümleyen ve yüksek kaliteli PNG listesi üreten servisin yazılması.
+* [x] **OpenCV Smart Auto-Crop:** Haberdeki yatay fotoğrafları dikey (`4:5`) veya dairesel (`1:1 inset`) şablona oturturken yüz öncelikli ve Sobel görsel yoğunluk (saliency) yedekli akıllı kadrajlama modülü.
 
 ### 🕷️ Faz 2: Multi-Source Veri Toplama (Ingestion Pipeline)
 * [ ] **Rutin Veri Scraper'ları:**
