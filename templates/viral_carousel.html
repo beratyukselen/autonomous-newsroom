@@ -1,0 +1,213 @@
+{% extends "base_card.html" %}
+{% from "_macros.html" import brand_box_badge, slide_counter_pill %}
+
+{% block extra_styles %}
+  /* -------- SLIDE 1: HOOK COVER -------- */
+  .vc-cover-wrap {
+    position: relative;
+    width: 1080px;
+    height: 1350px;
+    background: #040507;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .vc-cover-photo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 1080px;
+    height: 860px;
+    z-index: 1;
+  }
+
+  .vc-cover-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 25%;
+  }
+
+  .vc-cover-fade {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    background:
+      radial-gradient(circle at 96% 96%, rgba(220, 20, 30, 0.42) 0%, transparent 42%),
+      linear-gradient(
+        180deg,
+        rgba(4, 5, 7, 0.52) 0%,
+        rgba(4, 5, 7, 0.06) 24%,
+        rgba(4, 5, 7, 0.45) 48%,
+        #040507 63%,
+        #040507 100%
+      );
+  }
+
+  .vc-cover-header {
+    position: relative;
+    z-index: 5;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 44px 48px 0 48px;
+  }
+
+  .vc-counter-pos {
+    position: absolute;
+    top: 48px;
+    right: 48px;
+    z-index: 6;
+  }
+
+  .vc-cover-bottom {
+    position: relative;
+    z-index: 5;
+    padding: 0 54px 74px 54px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 36px;
+  }
+
+  .vc-hook-headline {
+    font-family: 'Anton', 'Montserrat', Impact, sans-serif;
+    font-size: 84px;
+    line-height: 1.14;
+    letter-spacing: 0.015em;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    text-shadow: 0 10px 30px rgba(0, 0, 0, 0.95);
+  }
+
+  .vc-subhook-box {
+    width: 100%;
+    padding: 20px 12px;
+    border-top: 3px solid var(--primary);
+    border-bottom: 3px solid var(--primary);
+    background: linear-gradient(90deg, transparent 0%, rgba(220, 20, 30, 0.12) 50%, transparent 100%);
+  }
+
+  .vc-hook-sub {
+    font-family: 'Anton', 'Montserrat', sans-serif;
+    font-size: 46px;
+    line-height: 1.12;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    color: #FFFFFF;
+  }
+
+  .vc-swipe-hint {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 19px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.65);
+  }
+
+  /* -------- SLIDE 2: PURE BLACK DETAIL STORY -------- */
+  .vc-detail-wrap {
+    position: relative;
+    width: 1080px;
+    height: 1350px;
+    background: #030406;
+    padding: 88px 82px 68px 82px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .vc-detail-logo {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 72px;
+  }
+
+  .vc-detail-story {
+    display: flex;
+    flex-direction: column;
+    gap: 38px;
+    margin-top: 8px;
+  }
+
+  .vc-detail-lead {
+    font-family: 'Inter', sans-serif;
+    font-size: 35px;
+    font-weight: 600;
+    line-height: 1.42;
+    color: #FFFFFF;
+  }
+
+  .vc-detail-p {
+    font-family: 'Inter', sans-serif;
+    font-size: 33px;
+    font-weight: 400;
+    line-height: 1.48;
+    color: #E5E7EB;
+  }
+
+  .vc-detail-footer {
+    margin-top: auto;
+    padding-top: 32px;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: rgba(255, 255, 255, 0.52);
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+  }
+{% endblock %}
+
+{% block content %}
+  {% if slide_mode == "cover" %}
+  <div class="vc-cover-wrap">
+    <div class="vc-cover-photo">
+      <img src="{{ card.cover_image | media_src }}" alt="Olay Görseli" />
+    </div>
+    <div class="vc-cover-fade"></div>
+
+    <div class="vc-counter-pos">
+      {{ slide_counter_pill(slide_number, total_slides) }}
+    </div>
+
+    <header class="vc-cover-header">
+      {{ brand_box_badge(card, height=108) }}
+    </header>
+
+    <section class="vc-cover-bottom">
+      <h1 class="vc-hook-headline">{{ card.hook_headline }}</h1>
+      <div class="vc-subhook-box">
+        <h2 class="vc-hook-sub">{{ card.hook_subheadline }}</h2>
+      </div>
+      <div class="vc-swipe-hint">Detaylar için yana kaydırın &rarr;</div>
+    </section>
+  </div>
+  {% else %}
+  <div class="vc-detail-wrap">
+    <div class="vc-counter-pos">
+      {{ slide_counter_pill(slide_number, total_slides) }}
+    </div>
+
+    <div class="vc-detail-logo">
+      {{ brand_box_badge(card, height=132) }}
+    </div>
+
+    <article class="vc-detail-story">
+      <p class="vc-detail-lead">{{ card.detail_lead }}</p>
+      {% for paragraph in card.detail_paragraphs %}
+      <p class="vc-detail-p">{{ paragraph }}</p>
+      {% endfor %}
+    </article>
+
+    <footer class="vc-detail-footer">
+      <span>{{ card.instagram_handle }}</span>
+      <span>{{ card.location_badge or "GAZİANTEP / ŞAHİNBEY" }}</span>
+    </footer>
+  </div>
+  {% endif %}
+{% endblock %}

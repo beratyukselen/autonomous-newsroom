@@ -6,6 +6,7 @@ from newsroom.domain.enums.news import (
     EventCategory,
     SourceType,
     TemplateType,
+    VisualTheme,
 )
 
 __all__ = [
@@ -14,4 +15,5 @@ __all__ = [
     "EventCategory",
     "SourceType",
     "TemplateType",
+    "VisualTheme",
 ]

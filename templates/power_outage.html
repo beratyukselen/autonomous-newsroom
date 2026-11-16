@@ -1,0 +1,463 @@
+{% extends "base_card.html" %}
+{% from "_macros.html" import svg_icon, brand_circle_badge, slide_counter_pill, gaziantep_skyline_svg %}
+
+{% block extra_styles %}
+  .po-canvas {
+    position: relative;
+    width: 1080px;
+    height: 1350px;
+    background: var(--dark-bg);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+
+  .po-backdrop {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    {% if card.utility_kind == "SU" %}
+    background:
+      radial-gradient(circle at 78% 14%, rgba(56, 189, 248, 0.26) 0%, transparent 42%),
+      radial-gradient(circle at 20% 18%, rgba(2, 132, 199, 0.28) 0%, transparent 44%),
+      linear-gradient(180deg, #0C233C 0%, #091829 36%, #060E18 100%);
+    {% else %}
+    background:
+      radial-gradient(circle at 75% 14%, rgba(250, 204, 21, 0.24) 0%, transparent 38%),
+      radial-gradient(circle at 22% 18%, rgba(220, 20, 30, 0.28) 0%, transparent 40%),
+      linear-gradient(180deg, #23192D 0%, #111827 36%, #090D16 100%);
+    {% endif %}
+  }
+
+  .po-backdrop img {
+    width: 100%;
+    height: 440px;
+    object-fit: cover;
+    opacity: 0.42;
+  }
+
+  .po-pylon-svg {
+    position: absolute;
+    top: 16px;
+    right: 46px;
+    z-index: 2;
+    opacity: 0.16;
+    pointer-events: none;
+  }
+
+  /* ---- HEADER ---- */
+  .po-header {
+    position: relative;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 34px 38px 18px 38px;
+    gap: 18px;
+  }
+
+  .po-title-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transform: rotate(-2.4deg);
+    flex: 1;
+  }
+
+  .po-kicker-red {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--primary);
+    color: #FFFFFF;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: 34px;
+    padding: 6px 28px;
+    border-radius: 8px;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.5);
+  }
+
+  .po-district-white {
+    background: #090D16;
+    color: #FFFFFF;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: 52px;
+    line-height: 1.05;
+    padding: 6px 26px;
+    border-radius: 8px;
+    margin-top: -4px;
+    box-shadow: 0 12px 26px rgba(0, 0, 0, 0.6);
+  }
+
+  .po-kind-accent {
+    background: var(--accent);
+    color: #090D16;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: 38px;
+    line-height: 1.08;
+    padding: 6px 26px;
+    border-radius: 8px;
+    margin-top: -4px;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.5);
+  }
+
+  .po-cont-badge {
+    background: #FFFFFF;
+    color: #090D16;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: 24px;
+    padding: 5px 22px;
+    border-radius: 6px;
+    margin-top: 8px;
+    letter-spacing: 0.05em;
+  }
+
+  .po-right-stack {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px;
+    flex-shrink: 0;
+  }
+
+  .po-date-card {
+    width: 248px;
+    background: #FFFFFF;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.55);
+  }
+
+  .po-date-head {
+    background: var(--primary);
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 9px 12px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 21px;
+    letter-spacing: 0.04em;
+  }
+
+  .po-date-body {
+    padding: 14px 12px;
+    text-align: center;
+    color: #0F172A;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+  }
+
+  .po-date-main {
+    font-size: 23px;
+    line-height: 1.15;
+  }
+
+  .po-date-day {
+    font-size: 21px;
+    color: #334155;
+    margin-top: 3px;
+  }
+
+  /* ---- OUTAGE BLOCKS ---- */
+  .po-body {
+    position: relative;
+    z-index: 10;
+    flex: 1;
+    padding: 14px 38px 18px 38px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .po-list-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+  }
+
+  .po-grid-2x2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+  }
+
+  .po-card {
+    background: #F8FAFC;
+    color: #0F172A;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.48);
+    display: flex;
+    flex-direction: column;
+  }
+
+  .po-card-top {
+    display: flex;
+    align-items: stretch;
+    background: var(--accent);
+  }
+
+  .po-time-box {
+    background: var(--primary);
+    color: #FFFFFF;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px 28px 13px 20px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: 32px;
+    clip-path: polygon(0 0, 100% 0, 93% 100%, 0% 100%);
+    flex-shrink: 0;
+  }
+
+  .po-grid-2x2 .po-time-box {
+    font-size: 25px;
+    padding: 11px 22px 11px 16px;
+  }
+
+  .po-reason-strip {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 18px 10px 10px;
+    color: #0F172A;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 20px;
+    text-transform: uppercase;
+  }
+
+  .po-grid-2x2 .po-reason-strip {
+    font-size: 14.5px;
+  }
+
+  .po-card-content {
+    padding: 22px 24px 24px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    min-height: 148px;
+  }
+
+  .po-grid-2x2 .po-card-content {
+    padding: 18px 20px 20px 20px;
+    min-height: 196px;
+    align-items: flex-start;
+  }
+
+  .po-streets-col {
+    flex: 1;
+  }
+
+  .po-streets-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 18.5px;
+    color: #0F172A;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+  }
+
+  .po-grid-2x2 .po-streets-title {
+    font-size: 16.5px;
+  }
+
+  .po-streets-text {
+    font-size: 20.5px;
+    line-height: 1.42;
+    color: #1E293B;
+    font-weight: 600;
+  }
+
+  .po-grid-2x2 .po-streets-text {
+    font-size: 16.5px;
+    line-height: 1.38;
+  }
+
+  .po-emblem {
+    width: 84px;
+    height: 84px;
+    border-left: 2px solid #CBD5E1;
+    padding-left: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  /* ---- FOOTER ---- */
+  .po-footer {
+    position: relative;
+    z-index: 10;
+    margin-top: auto;
+  }
+
+  .po-skyline {
+    opacity: 0.35;
+    margin-bottom: -8px;
+    pointer-events: none;
+  }
+
+  .po-disclaimer-bar {
+    position: relative;
+    background: rgba(6, 9, 15, 0.86);
+    padding: 14px 38px 16px 38px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  .po-disclaimer-left {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: #E2E8F0;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.32;
+  }
+
+  .po-source-pill {
+    background: var(--primary);
+    color: #FFFFFF;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 20px;
+    border-radius: 10px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 17px;
+    white-space: nowrap;
+  }
+
+  .po-hazard-strip {
+    height: 18px;
+    width: 1080px;
+    background: repeating-linear-gradient(
+      -45deg,
+      var(--accent),
+      var(--accent) 22px,
+      #090D16 22px,
+      #090D16 44px
+    );
+  }
+{% endblock %}
+
+{% block content %}
+  {% set icon_name = "droplet" if card.utility_kind == "SU" else "bolt" %}
+  {% set count = page_outages | length %}
+
+  <div class="po-canvas">
+    <div class="po-backdrop">
+      {% if card.background_image %}
+      <img src="{{ card.background_image | media_src }}" alt="Arka Plan" />
+      {% endif %}
+    </div>
+
+    {% if card.utility_kind == "ELEKTRİK" %}
+    <svg class="po-pylon-svg" width="220" height="290" viewBox="0 0 200 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M100 10 L60 250 M100 10 L140 250 M40 70 L160 70 M30 130 L170 130 M72 70 L128 130 M128 70 L72 130 M66 130 L134 200 M134 130 L66 200" stroke="#FFFFFF" stroke-width="5"/>
+    </svg>
+    {% endif %}
+
+    <header class="po-header">
+      {{ brand_circle_badge(card, diameter=148) }}
+
+      <div class="po-title-group">
+        {% if not is_continuation %}
+          <div class="po-kicker-red">
+            {{ svg_icon(icon_name, size=28, color=palette.accent) }}
+            <span>BUGÜN</span>
+          </div>
+          <h1 class="po-district-white">{{ card.district_header }}</h1>
+          <h2 class="po-kind-accent">{{ card.utility_kind }} KESİNTİLERİ</h2>
+        {% else %}
+          <div class="po-kicker-red">{{ card.district_header }}</div>
+          <h2 class="po-kind-accent">{{ card.utility_kind }} KESİNTİLERİ</h2>
+          <div class="po-cont-badge">DEVAM ({{ slide_number }}/{{ total_slides }})</div>
+        {% endif %}
+      </div>
+
+      <div class="po-right-stack">
+        {{ slide_counter_pill(slide_number, total_slides) }}
+        <div class="po-date-card">
+          <div class="po-date-head">
+            {{ svg_icon("calendar", size=22, color="#FFFFFF") }}
+            <span>TARİH</span>
+          </div>
+          <div class="po-date-body">
+            <div class="po-date-main">{{ card.date_label }}</div>
+            <div class="po-date-day">{{ card.day_label }}</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="po-body">
+      <div class="{{ 'po-grid-2x2' if count >= 4 else 'po-list-stack' }}">
+        {% for item in page_outages %}
+        <article class="po-card">
+          <div class="po-card-top">
+            <div class="po-time-box">
+              {{ svg_icon("clock", size=26, color="#FFFFFF") }}
+              <span>{{ item.time_range }}</span>
+            </div>
+            <div class="po-reason-strip">
+              {{ svg_icon(icon_name, size=22, color="#0F172A") }}
+              <span>{{ item.reason }}</span>
+            </div>
+          </div>
+
+          <div class="po-card-content">
+            <div class="po-streets-col">
+              <div class="po-streets-title">
+                {{ svg_icon("pin", size=20, color=palette.primary) }}
+                <span>{{ item.district }} — ETKİLENECEK CADDE / SOKAKLAR</span>
+              </div>
+              <p class="po-streets-text">{{ item.affected_streets }}</p>
+            </div>
+            {% if count < 4 %}
+            <div class="po-emblem">
+              {{ svg_icon(icon_name, size=50, color=palette.primary) }}
+            </div>
+            {% endif %}
+          </div>
+        </article>
+        {% endfor %}
+      </div>
+    </section>
+
+    <footer class="po-footer">
+      <div class="po-skyline">
+        {{ gaziantep_skyline_svg(fill="#FFFFFF", opacity=0.4) }}
+      </div>
+      <div class="po-disclaimer-bar">
+        <div class="po-disclaimer-left">
+          {{ svg_icon("info", size=34, color=palette.accent) }}
+          <span>{{ card.disclaimer }}</span>
+        </div>
+        <div class="po-source-pill">
+          {{ svg_icon(icon_name, size=20, color="#FFFFFF") }}
+          <span>Kaynak: {{ card.source_name }}</span>
+        </div>
+      </div>
+      <div class="po-hazard-strip"></div>
+    </footer>
+  </div>
+{% endblock %}
