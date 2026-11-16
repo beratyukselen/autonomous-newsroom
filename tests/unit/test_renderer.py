@@ -11,10 +11,12 @@ from newsroom.application.dto.visual_cards import (
     IconSummaryItem,
     InsetMedia,
     OutageBlockItem,
+    PharmacyDutyPayload,
+    PharmacyItem,
     UtilityOutagePayload,
     ViralCarouselPayload,
 )
-from newsroom.domain.enums import TemplateType
+from newsroom.domain.enums import TemplateType, VisualTheme
 from newsroom.infrastructure.renderer import (
     CANVAS_HEIGHT,
     CANVAS_WIDTH,
@@ -130,6 +132,47 @@ def test_real_breaking_news_and_viral_carousel_templates_compile() -> None:
     assert "1/2" in vc_slides[0]
     assert "2/2" in vc_slides[1]
     assert "güvenlik önlemi" in vc_slides[1]
+
+
+def test_real_pharmacy_and_outage_templates_compile() -> None:
+    compiler = JinjaSlideCompiler(templates_dir=Path("templates"))
+
+    pharmacies_7 = [
+        PharmacyItem(
+            name=f"ECZANE {i}",
+            address="Karataş Mah. 103406 Nolu Cad.",
+            phone="0 (342) 231-72-72",
+        )
+        for i in range(7)
+    ]
+    duty_7 = PharmacyDutyPayload(
+        duty_start_label="18 KASIM AKŞAMINDAN",
+        duty_end_label="19 KASIM SABAHINA KADAR",
+        pharmacies=pharmacies_7,
+    )
+    duty_slides = compiler.compile_slides(duty_7)
+    assert len(duty_slides) == 1
+    assert "Sağlıklı Günler" in duty_slides[0]
+    assert "ECZANE 6" in duty_slides[0]
+
+    gaski = UtilityOutagePayload(
+        theme=VisualTheme.OCEAN_CIVIC,
+        utility_kind="SU",
+        date_label="17 KASIM 2026",
+        day_label="SALI",
+        source_name="GASKİ",
+        outages=[
+            OutageBlockItem(
+                time_range="08:30 - 15:00",
+                reason="ANA İSALE ARIZASI",
+                affected_streets="KARATAŞ VE GÜNEYKENT MAHALLELERİ",
+            )
+        ],
+    )
+    gaski_slides = compiler.compile_slides(gaski)
+    assert len(gaski_slides) == 1
+    assert "SU KESİNTİLERİ" in gaski_slides[0]
+    assert "Kaynak: GASKİ" in gaski_slides[0]
 
 
 async def test_playwright_renders_exact_1080x1350_png(tmp_path: Path) -> None:

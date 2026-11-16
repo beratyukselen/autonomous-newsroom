@@ -1,0 +1,421 @@
+{% extends "base_card.html" %}
+{% from "_macros.html" import svg_icon, brand_circle_badge, gaziantep_skyline_svg %}
+
+{% block extra_styles %}
+  .pd-canvas {
+    position: relative;
+    width: 1080px;
+    height: 1350px;
+    background: #F1F5F9;
+    color: #0F172A;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+
+  /* ---- HEADER HERO ---- */
+  .pd-hero {
+    position: relative;
+    height: 312px;
+    width: 1080px;
+    overflow: hidden;
+    background:
+      radial-gradient(circle at 82% 38%, rgba(220, 20, 30, 0.48) 0%, transparent 45%),
+      linear-gradient(125deg, #0F172A 0%, #1E293B 48%, #450A0A 100%);
+    flex-shrink: 0;
+  }
+
+  .pd-hero-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.42;
+    filter: blur(2px) contrast(1.08);
+  }
+
+  .pd-hero-fade {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      180deg,
+      rgba(15, 23, 42, 0.35) 0%,
+      rgba(15, 23, 42, 0.18) 62%,
+      #F1F5F9 100%
+    );
+  }
+
+  /* Iconic glowing Turkish E-Pharmacy sign on the right */
+  .pd-esign-wrap {
+    position: absolute;
+    top: 34px;
+    right: 46px;
+    z-index: 4;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    transform: perspective(520px) rotateY(-14deg) rotateZ(-2deg);
+  }
+
+  .pd-esign-box {
+    width: 148px;
+    height: 168px;
+    background: #FFFFFF;
+    border-radius: 16px;
+    padding: 12px;
+    box-shadow: 0 20px 44px rgba(220, 20, 30, 0.48), 0 8px 20px rgba(0, 0, 0, 0.55);
+    border: 4px solid #E2E8F0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .pd-esign-inner {
+    width: 100%;
+    height: 100%;
+    background: #DC141E;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: 106px;
+    color: #FFFFFF;
+    line-height: 1;
+  }
+
+  .pd-hero-content {
+    position: relative;
+    z-index: 5;
+    height: 100%;
+    display: flex;
+    align-items: flex-start;
+    padding: 28px 42px 0 38px;
+    gap: 24px;
+  }
+
+  .pd-title-stack {
+    margin-top: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    transform: rotate(-3.2deg);
+  }
+
+  .pd-city-pill {
+    background: #DC141E;
+    color: #FFFFFF;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: 30px;
+    letter-spacing: 0.06em;
+    padding: 6px 26px;
+    border-radius: 8px;
+    margin-left: 84px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+  }
+
+  .pd-district-banner {
+    background: #0B0F17;
+    color: #FFFFFF;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: 70px;
+    line-height: 1.02;
+    letter-spacing: -0.01em;
+    padding: 8px 32px;
+    border-radius: 10px;
+    margin-top: -4px;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.55);
+  }
+
+  .pd-sub-banner {
+    background: #DC141E;
+    color: #FFFFFF;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: 40px;
+    line-height: 1.08;
+    letter-spacing: 0.01em;
+    padding: 8px 28px;
+    border-radius: 8px;
+    margin-top: -6px;
+    box-shadow: 0 10px 24px rgba(220, 20, 30, 0.45);
+  }
+
+  .pd-slogan-ribbon {
+    background: #0B0F17;
+    color: #FFFFFF;
+    font-family: 'Caveat', cursive;
+    font-size: 33px;
+    padding: 3px 26px 5px 26px;
+    border-radius: 8px;
+    margin-top: 6px;
+    margin-left: 34px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
+  }
+
+  /* ---- PHARMACY CARDS GRID ---- */
+  .pd-grid-section {
+    position: relative;
+    z-index: 6;
+    flex: 1;
+    padding: 4px 36px 12px 36px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .pd-grid {
+    display: grid;
+    gap: 16px;
+  }
+
+  .pd-grid-2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .pd-grid-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* Special 7-item bottom row: 7th card spans 1.5fr next to wish card */
+  .pd-bottom-pair {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 16px;
+    margin-top: 16px;
+  }
+
+  .pd-card {
+    background: #FFFFFF;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1.5px solid #E2E8F0;
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+    display: flex;
+    flex-direction: column;
+  }
+
+  .pd-card-header {
+    background: linear-gradient(90deg, #C81018 0%, #E11D27 100%);
+    color: #FFFFFF;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 21px;
+    letter-spacing: 0.01em;
+    text-transform: uppercase;
+    padding: 9px 16px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .pd-grid-3 .pd-card-header {
+    font-size: 18.5px;
+    padding: 8px 13px;
+  }
+
+  .pd-card-body {
+    padding: 15px 18px 16px 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 12px;
+    flex: 1;
+  }
+
+  .pd-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .pd-row-phone {
+    align-items: center;
+  }
+
+  .pd-pin-wrap {
+    margin-top: 2px;
+    flex-shrink: 0;
+  }
+
+  .pd-phone-badge {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #DC141E;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .pd-address {
+    font-size: 16.5px;
+    line-height: 1.28;
+    color: #334155;
+    font-weight: 500;
+  }
+
+  .pd-grid-3 .pd-address {
+    font-size: 15px;
+  }
+
+  .pd-phone {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 22px;
+    color: #0F172A;
+    letter-spacing: 0.01em;
+  }
+
+  .pd-grid-3 .pd-phone {
+    font-size: 19px;
+  }
+
+  /* Wish filler card when 7 pharmacies are present */
+  .pd-wish-card {
+    border-radius: 14px;
+    background:
+      radial-gradient(circle at 50% 35%, rgba(239, 68, 68, 0.35), transparent 65%),
+      linear-gradient(135deg, #450A0A 0%, #7F1D1D 50%, #1E0507 100%);
+    color: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+    text-align: center;
+    box-shadow: 0 10px 24px rgba(127, 29, 29, 0.28);
+  }
+
+  .pd-wish-text {
+    font-family: 'Caveat', cursive;
+    font-size: 46px;
+    line-height: 0.98;
+    color: #FFFFFF;
+    text-shadow: 0 4px 12px rgba(0, 0, 0, 0.55);
+  }
+
+  /* ---- FOOTER SKYLINE & DUTY HOURS ---- */
+  .pd-footer {
+    position: relative;
+    margin-top: auto;
+    flex-shrink: 0;
+  }
+
+  .pd-duty-bar {
+    background: linear-gradient(90deg, #991B1B 0%, #090C12 18%, #090C12 82%, #991B1B 100%);
+    height: 78px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 34px;
+    padding: 0 40px;
+    color: #FFFFFF;
+  }
+
+  .pd-duty-slot {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .pd-duty-divider {
+    width: 2px;
+    height: 40px;
+    background: #DC141E;
+  }
+
+  .pd-duty-label {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 19.5px;
+    line-height: 1.2;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+  }
+{% endblock %}
+
+{% macro render_pharmacy_card(item) -%}
+  <article class="pd-card">
+    <div class="pd-card-header">{{ item.name }}</div>
+    <div class="pd-card-body">
+      <div class="pd-row">
+        <span class="pd-pin-wrap">{{ svg_icon("pin", size=24, color="#DC141E") }}</span>
+        <span class="pd-address">{{ item.address }}</span>
+      </div>
+      <div class="pd-row pd-row-phone">
+        <span class="pd-phone-badge">{{ svg_icon("phone", size=17, color="#FFFFFF") }}</span>
+        <span class="pd-phone">{{ item.phone }}</span>
+      </div>
+    </div>
+  </article>
+{%- endmacro %}
+
+{% block content %}
+  <div class="pd-canvas">
+    <header class="pd-hero">
+      {% if card.background_image %}
+      <img class="pd-hero-bg" src="{{ card.background_image | media_src }}" alt="Eczane" />
+      {% endif %}
+      <div class="pd-hero-fade"></div>
+
+      <div class="pd-esign-wrap">
+        <div class="pd-esign-box">
+          <div class="pd-esign-inner">E</div>
+        </div>
+      </div>
+
+      <div class="pd-hero-content">
+        {{ brand_circle_badge(card, diameter=148) }}
+        <div class="pd-title-stack">
+          <div class="pd-city-pill">{{ card.city_badge }}</div>
+          <h1 class="pd-district-banner">{{ card.district_title }}</h1>
+          <h2 class="pd-sub-banner">NÖBETÇİ ECZANELER</h2>
+          <div class="pd-slogan-ribbon">{{ card.slogan }}</div>
+        </div>
+      </div>
+    </header>
+
+    <section class="pd-grid-section">
+      {% if card.show_filler_wish_card %}
+        <div class="pd-grid pd-grid-3">
+          {% for item in card.pharmacies[:6] %}
+            {{ render_pharmacy_card(item) }}
+          {% endfor %}
+        </div>
+        <div class="pd-bottom-pair">
+          {{ render_pharmacy_card(card.pharmacies[6]) }}
+          <div class="pd-wish-card">
+            <div class="pd-wish-text">Sağlıklı Günler<br/>Dileriz...</div>
+          </div>
+        </div>
+      {% else %}
+        <div class="pd-grid pd-grid-{{ card.grid_columns }}">
+          {% for item in card.pharmacies[:9] %}
+            {{ render_pharmacy_card(item) }}
+          {% endfor %}
+        </div>
+      {% endif %}
+    </section>
+
+    <footer class="pd-footer">
+      {{ gaziantep_skyline_svg(fill="#090C12", opacity=1.0) }}
+      <div class="pd-duty-bar">
+        <div class="pd-duty-slot">
+          {{ svg_icon("calendar", size=34, color="#EF4444") }}
+          <span class="pd-duty-label">{{ card.duty_start_label }}</span>
+        </div>
+        <div class="pd-duty-divider"></div>
+        <div class="pd-duty-slot">
+          {{ svg_icon("clock", size=34, color="#EF4444") }}
+          <span class="pd-duty-label">{{ card.duty_end_label }}</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+{% endblock %}
