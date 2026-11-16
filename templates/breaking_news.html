@@ -1,0 +1,348 @@
+{% extends "base_card.html" %}
+{% from "_macros.html" import svg_icon, brand_box_badge, location_pill, gaziantep_skyline_svg %}
+
+{% block extra_styles %}
+  .bn-photo-layer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 1080px;
+    height: 900px;
+    z-index: 1;
+    overflow: hidden;
+  }
+
+  .bn-photo-layer img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 25%;
+    filter: contrast(1.06) saturate(1.08);
+  }
+
+  .bn-gradient-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    background: linear-gradient(
+      180deg,
+      rgba(8, 10, 15, 0.62) 0%,
+      rgba(8, 10, 15, 0.12) 22%,
+      rgba(8, 10, 15, 0.35) 44%,
+      rgba(8, 10, 15, 0.92) 61%,
+      var(--dark-bg) 73%,
+      var(--dark-bg) 100%
+    );
+  }
+
+  .bn-topbar {
+    position: relative;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 38px 46px 0 46px;
+  }
+
+  .bn-inset-wrap {
+    position: absolute;
+    top: 158px;
+    z-index: 9;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 276px;
+  }
+
+  .bn-inset-left {
+    left: 46px;
+  }
+
+  .bn-inset-right {
+    right: 46px;
+  }
+
+  .bn-inset-circle {
+    width: 244px;
+    height: 244px;
+    border-radius: 50%;
+    border: 5px solid #FFFFFF;
+    outline: 4px solid var(--primary);
+    overflow: hidden;
+    box-shadow: 0 20px 44px rgba(0, 0, 0, 0.78);
+    background: #111827;
+  }
+
+  .bn-inset-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .bn-inset-tag {
+    margin-top: -22px;
+    background: var(--primary);
+    color: #FFFFFF;
+    padding: 8px 18px;
+    border-radius: 10px;
+    text-align: center;
+    transform: rotate(-1.5deg);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.65);
+    border: 1.5px solid rgba(255, 255, 255, 0.28);
+    max-width: 272px;
+  }
+
+  .bn-inset-tag-title {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 20px;
+    line-height: 1.15;
+  }
+
+  .bn-inset-tag-sub {
+    font-size: 15px;
+    font-weight: 500;
+    opacity: 0.92;
+    margin-top: 2px;
+  }
+
+  .bn-body {
+    position: relative;
+    z-index: 10;
+    margin-top: auto;
+    padding: 0 48px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .bn-kicker {
+    align-self: flex-start;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--primary);
+    color: #FFFFFF;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: 31px;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    padding: 10px 26px;
+    transform: skewX(-6deg) rotate(-1deg);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.55);
+    border-left: 6px solid var(--accent);
+  }
+
+  .bn-kicker > * {
+    transform: skewX(6deg);
+  }
+
+  .bn-headlines {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-top: 4px;
+  }
+
+  .bn-hl-white {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: 56px;
+    line-height: 1.09;
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    text-shadow: 0 6px 22px rgba(0, 0, 0, 0.9);
+  }
+
+  .bn-hl-accent {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: 60px;
+    line-height: 1.09;
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+    color: var(--accent);
+    text-shadow: 0 6px 24px rgba(0, 0, 0, 0.92);
+  }
+
+  .bn-subheadline {
+    margin-top: 4px;
+    border-left: 6px solid var(--primary);
+    padding-left: 18px;
+    font-size: 25px;
+    font-weight: 700;
+    line-height: 1.32;
+    color: #F1F5F9;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.8);
+  }
+
+  .bn-summary-grid {
+    margin-top: 12px;
+    padding-top: 20px;
+    border-top: 1.5px solid rgba(255, 255, 255, 0.16);
+    display: grid;
+    gap: 20px;
+  }
+
+  .bn-cols-1 { grid-template-columns: 1fr; }
+  .bn-cols-2 { grid-template-columns: repeat(2, 1fr); }
+  .bn-cols-3 { grid-template-columns: repeat(3, 1fr); }
+  .bn-cols-4 { grid-template-columns: repeat(2, 1fr); row-gap: 18px; }
+
+  .bn-summary-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding-right: 14px;
+    border-right: 1px solid rgba(255, 255, 255, 0.14);
+  }
+
+  .bn-cols-1 .bn-summary-item,
+  .bn-cols-2 .bn-summary-item:nth-child(2n),
+  .bn-cols-3 .bn-summary-item:nth-child(3n),
+  .bn-cols-4 .bn-summary-item:nth-child(2n) {
+    border-right: none;
+    padding-right: 0;
+  }
+
+  .bn-icon-circle {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background: var(--primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.45);
+  }
+
+  .bn-summary-text {
+    font-size: 18.5px;
+    line-height: 1.32;
+    color: #E2E8F0;
+  }
+
+  .bn-summary-title {
+    display: block;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 19.5px;
+    color: var(--accent);
+    margin-bottom: 3px;
+  }
+
+  .bn-footer {
+    position: relative;
+    z-index: 10;
+    margin-top: 18px;
+  }
+
+  .bn-skyline-wrap {
+    position: absolute;
+    bottom: 54px;
+    left: 0;
+    width: 1080px;
+    pointer-events: none;
+    opacity: 0.26;
+  }
+
+  .bn-bottom-bar {
+    position: relative;
+    height: 62px;
+    background: linear-gradient(90deg, #3B070B 0%, var(--primary) 50%, #3B070B 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+    border-top: 2px solid rgba(255, 255, 255, 0.2);
+  }
+
+  .bn-bottom-line {
+    width: 180px;
+    height: 2px;
+    background: rgba(255, 255, 255, 0.55);
+  }
+
+  .bn-bottom-brand {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: 22px;
+    letter-spacing: 0.08em;
+    color: #FFFFFF;
+  }
+{% endblock %}
+
+{% block content %}
+  <div class="bn-photo-layer">
+    <img src="{{ card.background_image | media_src }}" alt="Haber Görseli" />
+  </div>
+  <div class="bn-gradient-overlay"></div>
+
+  <header class="bn-topbar">
+    {{ brand_box_badge(card, height=96) }}
+    {{ location_pill(card.location_badge) }}
+  </header>
+
+  {% if card.inset %}
+  <aside class="bn-inset-wrap bn-inset-{{ card.inset.position }}">
+    <div class="bn-inset-circle">
+      <img src="{{ card.inset.image_url | media_src }}" alt="Detay" />
+    </div>
+    {% if card.inset.caption_title %}
+    <div class="bn-inset-tag">
+      <div class="bn-inset-tag-title">{{ card.inset.caption_title }}</div>
+      {% if card.inset.caption_subtitle %}
+      <div class="bn-inset-tag-sub">{{ card.inset.caption_subtitle }}</div>
+      {% endif %}
+    </div>
+    {% endif %}
+  </aside>
+  {% endif %}
+
+  <section class="bn-body">
+    <div class="bn-kicker">
+      {{ svg_icon("bell", size=28, color="#FFFFFF") }}
+      <span>{{ card.kicker }}</span>
+    </div>
+
+    <div class="bn-headlines">
+      <h1 class="bn-hl-white">{{ card.headline_white }}</h1>
+      <h2 class="bn-hl-accent">{{ card.headline_accent }}</h2>
+    </div>
+
+    {% if card.subheadline %}
+    <p class="bn-subheadline">{{ card.subheadline }}</p>
+    {% endif %}
+
+    {% set item_count = card.summary_items | length %}
+    {% if item_count > 0 %}
+    <div class="bn-summary-grid bn-cols-{{ item_count }}">
+      {% for item in card.summary_items %}
+      <div class="bn-summary-item">
+        <div class="bn-icon-circle">
+          {{ svg_icon(item.icon, size=26, color="#FFFFFF") }}
+        </div>
+        <div class="bn-summary-text">
+          <span class="bn-summary-title">{{ item.highlight_title }}</span>
+          {{ item.body_text }}
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+    {% endif %}
+  </section>
+
+  <footer class="bn-footer">
+    <div class="bn-skyline-wrap">
+      {{ gaziantep_skyline_svg(fill="#FFFFFF", opacity=0.35) }}
+    </div>
+    <div class="bn-bottom-bar">
+      <span class="bn-bottom-line"></span>
+      <span class="bn-bottom-brand">{{ card.brand_name }}</span>
+      <span class="bn-bottom-line"></span>
+    </div>
+  </footer>
+{% endblock %}

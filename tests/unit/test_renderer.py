@@ -7,6 +7,9 @@ import pytest
 from playwright.async_api import Error as PlaywrightError
 
 from newsroom.application.dto.visual_cards import (
+    BreakingNewsCardPayload,
+    IconSummaryItem,
+    InsetMedia,
     OutageBlockItem,
     UtilityOutagePayload,
     ViralCarouselPayload,
@@ -86,6 +89,47 @@ def test_register_template_overrides_mapping(tmp_path: Path) -> None:
     compiler = JinjaSlideCompiler(templates_dir=tmp_path)
     compiler.register_template(TemplateType.INFOGRAPHIC, "custom.html")
     assert compiler._registry[TemplateType.INFOGRAPHIC] == "custom.html"
+
+
+def test_real_breaking_news_and_viral_carousel_templates_compile() -> None:
+    compiler = JinjaSlideCompiler(templates_dir=Path("templates"))
+    bn_card = BreakingNewsCardPayload(
+        location_badge="ŞAHİNBEY / TÜRKTEPE",
+        kicker="SON DAKİKA",
+        headline_white="GECE YARISI SOKAKTA",
+        headline_accent="SİLAH SESLERİ!",
+        subheadline="Çok sayıda ekip sevk edildi.",
+        background_image="https://example.com/scene.jpg",
+        inset=InsetMedia(
+            image_url="https://example.com/inset.jpg",
+            caption_title="112 Acil",
+            caption_subtitle="Müdahale edildi",
+        ),
+        summary_items=[
+            IconSummaryItem(
+                icon="pin",
+                highlight_title="Türktepe Mah.",
+                body_text="Olay yerinde inceleme başlatıldı.",
+            )
+        ],
+    )
+    bn_slides = compiler.compile_slides(bn_card)
+    assert len(bn_slides) == 1
+    assert "SİLAH SESLERİ!" in bn_slides[0]
+    assert "Türktepe Mah." in bn_slides[0]
+
+    vc_card = ViralCarouselPayload(
+        cover_image="https://example.com/park.jpg",
+        hook_headline="ŞAHİNTEPE PARKI'NDA HAREKETLİLİK!",
+        hook_subheadline="EKİPLER BÖLGEDE!",
+        detail_lead="Şahintepe Mahallesi'nde hareketli dakikalar yaşandı.",
+        detail_paragraphs=["Polis ekipleri çevrede güvenlik önlemi aldı."],
+    )
+    vc_slides = compiler.compile_slides(vc_card)
+    assert len(vc_slides) == 2
+    assert "1/2" in vc_slides[0]
+    assert "2/2" in vc_slides[1]
+    assert "güvenlik önlemi" in vc_slides[1]
 
 
 async def test_playwright_renders_exact_1080x1350_png(tmp_path: Path) -> None:
