@@ -8,11 +8,16 @@ from playwright.async_api import Error as PlaywrightError
 
 from newsroom.application.dto.visual_cards import (
     BreakingNewsCardPayload,
+    ComparisonCardPayload,
     IconSummaryItem,
+    ImpactSummaryItem,
     InsetMedia,
+    MemorialCardPayload,
     OutageBlockItem,
     PharmacyDutyPayload,
     PharmacyItem,
+    PriceTierComparison,
+    QuoteVoicePayload,
     UtilityOutagePayload,
     ViralCarouselPayload,
 )
@@ -173,6 +178,55 @@ def test_real_pharmacy_and_outage_templates_compile() -> None:
     assert len(gaski_slides) == 1
     assert "SU KESİNTİLERİ" in gaski_slides[0]
     assert "Kaynak: GASKİ" in gaski_slides[0]
+
+
+def test_real_comparison_quote_and_memorial_templates_compile() -> None:
+    compiler = JinjaSlideCompiler(templates_dir=Path("templates"))
+
+    comp = ComparisonCardPayload(
+        headline_white="TOPLU TAŞIMA ÜCRETLERİNE",
+        headline_accent="ZAM GELDİ!",
+        background_image="https://example.com/bus.jpg",
+        tiers=[
+            PriceTierComparison(
+                tier_title="TAM BİLET",
+                old_value="39,90 TL",
+                new_value="45 TL",
+                diff_badge="5,10 TL ZAM",
+            )
+        ],
+        impact_items=[
+            ImpactSummaryItem(
+                icon="user",
+                description="Günlük maliyet:",
+                highlighted_value="90 TL",
+            )
+        ],
+    )
+    comp_slides = compiler.compile_slides(comp)
+    assert len(comp_slides) == 1
+    assert "TAM BİLET" in comp_slides[0]
+    assert "90 TL" in comp_slides[0]
+
+    quote = QuoteVoicePayload(
+        theme=VisualTheme.EMERALD_GOOD,
+        quote_text="Sokak aydınlatmaları 3 gündür yanmıyor.",
+        speaker_name="Mahalle Sakinleri",
+        speaker_role="Güneş Mahallesi",
+    )
+    quote_slides = compiler.compile_slides(quote)
+    assert len(quote_slides) == 1
+    assert "Mahalle Sakinleri" in quote_slides[0]
+
+    memorial = MemorialCardPayload(
+        person_name="Hacı Mehmet Özdemir",
+        message_body="Merhuma Allah'tan rahmet dileriz.",
+        funeral_info="Öğle namazına müteakip Nakıboğlu Camii",
+    )
+    mem_slides = compiler.compile_slides(memorial)
+    assert len(mem_slides) == 1
+    assert "BAŞIMIZ SAĞ OLSUN" in mem_slides[0]
+    assert "Nakıboğlu Camii" in mem_slides[0]
 
 
 async def test_playwright_renders_exact_1080x1350_png(tmp_path: Path) -> None:
