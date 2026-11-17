@@ -83,6 +83,36 @@ region:
     - name: "60. Yıl"
       latitude: 37.0430
       longitude: 37.3580
+    - name: "Güneş"
+      latitude: 37.0340
+      longitude: 37.3760
+    - name: "İnönü"
+      latitude: 37.0575
+      longitude: 37.3785
+    - name: "Zeytinli"
+      latitude: 37.0545
+      longitude: 37.3740
+    - name: "Kurtuluş"
+      latitude: 37.0610
+      longitude: 37.3820
+    - name: "Beyazlar"
+      latitude: 37.0265
+      longitude: 37.3635
+    - name: "Dülük"
+      latitude: 37.0415
+      longitude: 37.3420
+    - name: "Eyüpoğlu"
+      latitude: 37.0595
+      longitude: 37.3795
+    - name: "Güzelvadi"
+      latitude: 37.0445
+      longitude: 37.3910
+    - name: "Ünaldı"
+      latitude: 37.0535
+      longitude: 37.3985
+    - name: "Nuripazarbaşı"
+      latitude: 37.0550
+      longitude: 37.3845
 
 branding:
   canvas:
@@ -131,11 +161,42 @@ sources:
     is_active: true
   - name: "GASKİ Su Kesintileri"
     source_type: "SCRAPER"
-    base_url: "https://www.gaski.gov.tr/"
+    base_url: "https://gaski.gov.tr/"
     trust_score: 98
     is_active: true
-  - name: "Google News RSS — Şahinbey & Gaziantep"
+  - name: "Şahinbey Belediyesi Resmi Duyurular"
+    source_type: "SCRAPER"
+    base_url: "https://www.sahinbey.bel.tr/Default"
+    encoding: "iso-8859-9"
+    trust_score: 96
+    is_active: true
+  - name: "Gaziantep 27 Gazetesi"
     source_type: "RSS"
-    base_url: "https://news.google.com/rss/search?q=%C5%9Eahinbey+OR+Gaziantep&hl=tr&gl=TR&ceid=TR:tr"
+    base_url: "https://www.gaziantep27.net/rss"
+    trust_score: 90
+    is_active: true
+  - name: "Gaziantep Pusula Gazetesi"
+    source_type: "RSS"
+    base_url: "https://www.gazianteppusula.com/rss"
+    trust_score: 90
+    is_active: true
+  - name: "Olay Medya Gaziantep"
+    source_type: "RSS"
+    base_url: "https://www.olaymedya.com/service/rss.php"
+    trust_score: 88
+    is_active: true
+  - name: "Telgraf Gazetesi"
+    source_type: "RSS"
+    base_url: "https://telgraf.net/rss"
+    trust_score: 88
+    is_active: true
+  - name: "Google News RSS — Şahinbey Odaklı"
+    source_type: "RSS"
+    base_url: "https://news.google.com/rss/search?q=%C5%9Eahinbey+Gaziantep+when:1d&hl=tr&gl=TR&ceid=TR:tr"
     trust_score: 85
+    is_active: true
+  - name: "Google News RSS — Gaziantep Son Dakika"
+    source_type: "RSS"
+    base_url: "https://news.google.com/rss/search?q=Gaziantep+son+dakika+when:1d&hl=tr&gl=TR&ceid=TR:tr"
+    trust_score: 84
     is_active: true
