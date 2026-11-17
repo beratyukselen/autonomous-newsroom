@@ -154,15 +154,15 @@ sources:
     base_url: "https://www.gaziantepeo.org.tr/nobetci-eczaneler"
     trust_score: 100
     is_active: true
-  - name: "Toroslar EDAŞ Planlı Kesintiler"
-    source_type: "SCRAPER"
-    base_url: "https://www.toroslaredas.com.tr/elektrik-kesintisi-sorgulama"
-    trust_score: 100
+  - name: "Toroslar EDAŞ Basın Bülteni Akışı"
+    source_type: "RSS"
+    base_url: "https://news.google.com/rss/search?q=Gaziantep+%C5%9Eahinbey+elektrik+kesintisi+Toroslar+EDA%C5%9E+when:1d&hl=tr&gl=TR&ceid=TR:tr"
+    trust_score: 95
     is_active: true
-  - name: "GASKİ Su Kesintileri"
-    source_type: "SCRAPER"
-    base_url: "https://gaski.gov.tr/"
-    trust_score: 98
+  - name: "GASKİ Su Kesintileri Resmi API"
+    source_type: "API"
+    base_url: "https://gaski.gov.tr/api/kesinti_list.php"
+    trust_score: 100
     is_active: true
   - name: "Şahinbey Belediyesi Resmi Duyurular"
     source_type: "SCRAPER"
