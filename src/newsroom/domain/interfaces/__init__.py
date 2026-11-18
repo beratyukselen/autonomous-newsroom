@@ -4,6 +4,7 @@ from newsroom.domain.interfaces.renderer import CardRendererPort
 from newsroom.domain.interfaces.repositories import (
     EventClusterRepositoryPort,
     NewsSourceRepositoryPort,
+    RawArticleIngestionRepositoryPort,
 )
 from newsroom.domain.interfaces.scrapers import (
     ArticleFeedScraperPort,
@@ -21,6 +22,7 @@ __all__ = [
     "FocusStrategy",
     "NewsSourceRepositoryPort",
     "PharmacyDutyScraperPort",
+    "RawArticleIngestionRepositoryPort",
     "ScrapedArticleData",
     "SmartCropperPort",
     "UtilityOutageScraperPort",
