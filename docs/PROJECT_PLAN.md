@@ -332,11 +332,11 @@ adımlarını koşacak. Yeşil tik almayan hiçbir kod `main` dalına girmeyecek
 * [x] **Idempotent DB Repository & Celery Beat Zamanlayıcı:** PostgreSQL `ON CONFLICT DO NOTHING` tabanlı `SqlAlchemyIngestionRepository`, `IngestNewsUseCase` ve `sahinbey.yaml` profilinden `17:30` eczane, `08:00` kesinti ve `5 dk` haber taraması zamanlayan Celery Beat hattı.
 
 ### 🧠 Faz 3: Vektör Veritabanı & Semantic Deduplication (Mükerrer Eleme)
-* [ ] **Embedding Pipeline:** Çekilen her haberin başlık + ilk paragrafının `BGE-M3` veya `text-embedding-3-small` ile vektörleştirilmesi.
-* [ ] **Semantic Deduplication & Clustering:**
-  * Son 24 saat içindeki `event_clusters` kayıtlarıyla `pgvector` üzerinden **Cosine Similarity** sorgusu.
-  * Benzerlik `> 0.82` ise mükerrer olarak işaretlenmesi ve yeni kaynaktaki ek detayların mevcut olaya eklenmesi.
-  * Şahinbey / Gaziantep dışı alakasız haberleri filtreleyen **Coğrafi Uygunluk Filtresi**.
+* [x] **Embedding Pipeline:** Çekilen her haberin başlık + ilk paragrafının **Gemini (`gemini-embedding-001`)** / **OpenAI (`text-embedding-3-small`)** (ve çevrimdışı testler için Türkçe karakter n-gram `LocalHashEmbeddingProvider`) ile `1536` boyutlu L2-normalize vektöre dönüştürülmesi (`embeddings.py`).
+* [x] **Semantic Deduplication & Clustering:**
+  * Son 24 saat içindeki `event_clusters` kayıtlarıyla PostgreSQL `pgvector` HNSW (`<=>` Cosine Distance) üzerinden **Cosine Similarity** sorgusu (`SqlAlchemyVectorClusterRepository`).
+  * Benzerlik `>= 0.82` ise mükerrer olarak işaretlenip yeni kaynağın mevcut olaya bağlanması (`SemanticDeduplicationUseCase` & `newsroom.deduplicate_articles` Celery görevi).
+  * Çift anlamlı Türkçe mahalle adlarında (*Vatan/Vatandaş, Güneş/Güneş Enerjisi, Cumhuriyet/Başsavcılık*) yanlış eşleşmeleri engelleyen **Coğrafi Uygunluk Filtresi & Mahalle Koordinat Çıkarıcı (`GeoRelevanceFilter`)**.
 
 ### 🤖 Faz 4: LangGraph Multi-Agent Newsroom & AI Görsel Üretimi
 * [ ] **LangGraph İş Akışı:**
