@@ -1,5 +1,10 @@
 """Domain port interfaces."""
 
+from newsroom.domain.interfaces.ai import (
+    EmbeddingProviderPort,
+    SimilarityMatch,
+    VectorClusterRepositoryPort,
+)
 from newsroom.domain.interfaces.renderer import CardRendererPort
 from newsroom.domain.interfaces.repositories import (
     EventClusterRepositoryPort,
@@ -18,12 +23,15 @@ __all__ = [
     "ArticleFeedScraperPort",
     "CardRendererPort",
     "CropResult",
+    "EmbeddingProviderPort",
     "EventClusterRepositoryPort",
     "FocusStrategy",
     "NewsSourceRepositoryPort",
     "PharmacyDutyScraperPort",
     "RawArticleIngestionRepositoryPort",
     "ScrapedArticleData",
+    "SimilarityMatch",
     "SmartCropperPort",
     "UtilityOutageScraperPort",
+    "VectorClusterRepositoryPort",
 ]
