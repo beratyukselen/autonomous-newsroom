@@ -1,0 +1,109 @@
+"""End-to-end Editorial Production Use Case bridging LangGraph Agents to Playwright Renderer."""
+
+from dataclasses import dataclass, field
+from pathlib import Path
+
+from newsroom.application.dto.agent_outputs import (
+    EditorialClassification,
+    FactCheckSynthesis,
+)
+from newsroom.application.dto.visual_cards import BaseCardPayload
+from newsroom.core.config import TenantProfile
+from newsroom.domain.entities import EventClusterEntity, RawArticleEntity
+from newsroom.domain.interfaces import CardRendererPort
+from newsroom.infrastructure.ai.newsroom_graph import NewsroomMultiAgentGraph
+
+
+@dataclass(frozen=True, slots=True)
+class ProducedPostPackage:
+    """Complete editorial package ready for Phase 5 Telegram HITL review & Instagram publishing."""
+
+    cluster_id: str
+    trace_id: str
+    should_publish: bool
+    executed_nodes: list[str]
+    skip_reason: str | None = None
+    fact_check: FactCheckSynthesis | None = None
+    classification: EditorialClassification | None = None
+    card_payload: BaseCardPayload | None = None
+    rendered_paths: list[Path] = field(default_factory=list)
+    caption: str = ""
+
+
+class ProducePostFromClusterUseCase:
+    """Runs LangGraph 3-Agent pipeline on an EventCluster and renders 1080x1350 PNG card(s)."""
+
+    def __init__(
+        self,
+        graph: NewsroomMultiAgentGraph,
+        renderer: CardRendererPort,
+    ) -> None:
+        self.graph = graph
+        self.renderer = renderer
+
+    async def execute(
+        self,
+        profile: TenantProfile,
+        cluster: EventClusterEntity,
+        source_articles: list[RawArticleEntity],
+        output_dir: Path = Path("output/generated"),
+    ) -> ProducedPostPackage:
+        """Synthesize multi-source cluster via LangGraph and render ready-to-approve visual(s)."""
+        source_texts = [f"{a.title}. {a.content}".strip() for a in source_articles] or [
+            cluster.canonical_title
+        ]
+
+        media_urls: list[str] = []
+        for article in source_articles:
+            for url in article.media_urls:
+                if url and url not in media_urls:
+                    media_urls.append(url)
+
+        state = await self.graph.run(
+            cluster_id=str(cluster.id),
+            canonical_title=cluster.canonical_title,
+            source_texts=source_texts,
+            district=cluster.district,
+            neighborhood=cluster.neighborhood,
+            source_media_urls=media_urls,
+            output_dir=output_dir / "backgrounds",
+        )
+
+        if not state.get("should_publish", False):
+            return ProducedPostPackage(
+                cluster_id=str(cluster.id),
+                trace_id=state["trace_id"],
+                should_publish=False,
+                executed_nodes=list(state.get("executed_nodes", [])),
+                skip_reason=state.get("skip_reason"),
+                fact_check=state.get("fact_check"),
+                classification=state.get("classification"),
+            )
+
+        classification = state["classification"]
+        art_direction = state["art_direction"]
+        card_payload = art_direction.to_card_payload(
+            classification=classification,
+            background_image=state.get("selected_background", ""),
+            brand_name=profile.display_name.upper(),
+            instagram_handle=profile.instagram_handle,
+        )
+
+        prefix = f"{profile.profile_id}_{str(cluster.id)[:8]}"
+        rendered_paths = await self.renderer.render_card(
+            payload=card_payload,
+            output_dir=output_dir,
+            filename_prefix=prefix,
+        )
+
+        return ProducedPostPackage(
+            cluster_id=str(cluster.id),
+            trace_id=state["trace_id"],
+            should_publish=True,
+            executed_nodes=list(state.get("executed_nodes", [])),
+            fact_check=state.get("fact_check"),
+            classification=classification,
+            card_payload=card_payload,
+            rendered_paths=rendered_paths,
+            caption=art_direction.full_caption_with_hashtags(),
+        )
