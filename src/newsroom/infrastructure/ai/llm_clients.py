@@ -14,10 +14,10 @@ from newsroom.application.dto.agent_outputs import (
     FactCheckSynthesis,
 )
 from newsroom.application.dto.visual_cards import IconSummaryItem
-from newsroom.application.use_cases.deduplication import infer_initial_category
 from newsroom.core.config import Settings
 from newsroom.domain.enums import EventCategory, TemplateType, VisualTheme
 from newsroom.domain.interfaces.ai import LLMCallResult, StructuredLLMClientPort
+from newsroom.domain.rules import infer_initial_category
 from newsroom.infrastructure.ai.geo_filter import tr_lower
 from newsroom.infrastructure.scrapers.http_client import tr_upper
 
