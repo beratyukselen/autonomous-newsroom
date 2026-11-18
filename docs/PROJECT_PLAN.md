@@ -339,12 +339,12 @@ adımlarını koşacak. Yeşil tik almayan hiçbir kod `main` dalına girmeyecek
   * Çift anlamlı Türkçe mahalle adlarında (*Vatan/Vatandaş, Güneş/Güneş Enerjisi, Cumhuriyet/Başsavcılık*) yanlış eşleşmeleri engelleyen **Coğrafi Uygunluk Filtresi & Mahalle Koordinat Çıkarıcı (`GeoRelevanceFilter`)**.
 
 ### 🤖 Faz 4: LangGraph Multi-Agent Newsroom & AI Görsel Üretimi
-* [ ] **LangGraph İş Akışı:**
-  1. **Fact-Checker & Synthesizer Agent:** Aynı olayı anlatan 1-3 farklı kaynağı birleştirip doğrulanmış özeti çıkarır.
-  2. **Geo-NLP & Classifier Agent:** Haberden **mahalle adını** (*Karataş, Güneykent, Akkent, Türktepe vb.*), **olay kategorisini** ve **1-10 arası aciliyet/keşfet potansiyeli puanını** çıkarır.
-  3. **Editorial & Art Director Agent:** Pydantic şemasıyla (`BreakingNewsCardPayload`) başlığı, hangi kelimelerin `<hl-yellow>` veya `<hl-red>` olacağını, alttaki 3 özet kutusunu, ikon isimlerini ve Instagram açıklamasını (caption + hashtag) üretir.
-* [ ] **GenAI Fallback Görsel Üretimi:** Haberde gerçek olay fotoğrafı yoksa veya çözünürlüğü çok düşükse **Flux.1 / Imagen 3** ile haberin konusuna uygun, yazısız, sinematik haber arka planı üretilmesi.
-* [ ] **Langfuse Entegrasyonu:** Tüm ajan çağrılarının izlenmesi ve maliyet/performans kaydı.
+* [x] **LangGraph İş Akışı (`NewsroomMultiAgentGraph`):**
+  1. **Fact-Checker & Synthesizer Agent:** Aynı olayı anlatan 1-5 farklı yerel kaynağı birleştirip doğrulanmış, halüsinasyonsuz özeti ve güven skorunu çıkarır (`FactCheckSynthesis`).
+  2. **Geo-NLP & Classifier Agent:** Mahalle, kategori, 1-10 aciliyet puanı, şablon ve renk temasını belirler (`EditorialClassification`); düşük öncelikli/reklam içerikleri erken çıkışla (`skip_post`) eler ve vefat haberlerinde zorunlu `NOIR_MEMORIAL` güvenliğini uygular.
+  3. **Editorial & Art Director Agent:** Pydantic şemasıyla (`ArtDirectionPackage`) beyaz/sarı başlık, 3 ikonlu özet kutusu, Instagram açıklaması ve hashtag'leri üretir (`ProducePostFromClusterUseCase`).
+* [x] **GenAI Fallback Görsel Üretimi:** Haberde gerçek fotoğraf yoksa **Google Imagen 3 (`ImagenBackgroundGenerator`)** veya çevrimdışı modda atmosferik stüdyo arka planı (`LocalAtmosphericBackgroundGenerator`) üretilmesi.
+* [x] **Langfuse LLMOps Entegrasyonu:** Tüm ajan çağrılarının token, gecikme ve girdi/çıktı izlerinin fail-open `LangfuseHttpTracer` ile kayıt altına alınması (`Gemini`, `OpenAI` ve çevrimdışı `DeterministicMockLLMClient` otomatik fabrika seçimi).
 
 ### 📲 Faz 5: Telegram Editör Botu (Human-in-the-Loop) & Resmi Instagram API
 * [ ] **Telegram Editör Botu (`aiogram`):**

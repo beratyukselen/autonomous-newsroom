@@ -2,7 +2,11 @@
 
 from newsroom.domain.interfaces.ai import (
     EmbeddingProviderPort,
+    ImageGeneratorPort,
+    LLMCallResult,
+    LLMOpsTracerPort,
     SimilarityMatch,
+    StructuredLLMClientPort,
     VectorClusterRepositoryPort,
 )
 from newsroom.domain.interfaces.renderer import CardRendererPort
@@ -26,12 +30,16 @@ __all__ = [
     "EmbeddingProviderPort",
     "EventClusterRepositoryPort",
     "FocusStrategy",
+    "ImageGeneratorPort",
+    "LLMCallResult",
+    "LLMOpsTracerPort",
     "NewsSourceRepositoryPort",
     "PharmacyDutyScraperPort",
     "RawArticleIngestionRepositoryPort",
     "ScrapedArticleData",
     "SimilarityMatch",
     "SmartCropperPort",
+    "StructuredLLMClientPort",
     "UtilityOutageScraperPort",
     "VectorClusterRepositoryPort",
 ]

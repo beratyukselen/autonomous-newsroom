@@ -27,6 +27,7 @@ dependencies = [
     "opencv-python-headless>=5.0.0.93",
     "numpy>=2.5.5",
     "beautifulsoup4>=4.15.0",
+    "langgraph>=1.2.22",
 ]
 
 [dependency-groups]

@@ -1,8 +1,11 @@
-"""Hexagonal port interfaces for embeddings and pgvector similarity clustering."""
+"""Hexagonal port interfaces for embeddings, pgvector clustering, LLMs, and LLMOps."""
 
 from dataclasses import dataclass
-from typing import Protocol
+from pathlib import Path
+from typing import Any, Protocol
 from uuid import UUID
+
+from pydantic import BaseModel
 
 from newsroom.domain.entities import EventClusterEntity, RawArticleEntity
 
@@ -65,4 +68,58 @@ class VectorClusterRepositoryPort(Protocol):
         cluster: EventClusterEntity,
     ) -> EventClusterEntity:
         """Create a brand new event cluster and bind the initiating raw article to it."""
+        ...
+
+
+@dataclass(frozen=True, slots=True)
+class LLMCallResult[T: BaseModel]:
+    """Typed LLM response bundled with latency and token telemetry for LLMOps."""
+
+    parsed: T
+    model_name: str
+    prompt_tokens: int = 0
+    completion_tokens: int = 0
+    latency_ms: float = 0.0
+
+
+class StructuredLLMClientPort(Protocol):
+    """Port for invoking an LLM with strict Pydantic JSON schema enforcement."""
+
+    async def generate_structured[T: BaseModel](
+        self,
+        system_prompt: str,
+        user_prompt: str,
+        response_model: type[T],
+    ) -> LLMCallResult[T]:
+        """Call the configured LLM and validate the output into `response_model`."""
+        ...
+
+
+class ImageGeneratorPort(Protocol):
+    """Port for generating text-free cinematic fallback news backgrounds."""
+
+    async def generate_background(self, prompt: str, output_path: Path) -> Path:
+        """Generate or synthesize a clean 1080x900 background image at `output_path`."""
+        ...
+
+
+class LLMOpsTracerPort(Protocol):
+    """Port for recording multi-agent traces, token counts, and latencies (e.g. Langfuse)."""
+
+    def start_trace(self, name: str, metadata: dict[str, Any] | None = None) -> str:
+        """Initialize a new workflow trace and return its trace identifier."""
+        ...
+
+    async def record_generation(
+        self,
+        trace_id: str,
+        agent_name: str,
+        model_name: str,
+        input_preview: str,
+        output_preview: str,
+        prompt_tokens: int,
+        completion_tokens: int,
+        latency_ms: float,
+    ) -> None:
+        """Log a single agent generation span under `trace_id`."""
         ...
