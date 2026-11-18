@@ -10,6 +10,7 @@ from newsroom.infrastructure.db.models import (
 )
 from newsroom.infrastructure.db.repositories import SqlAlchemyIngestionRepository
 from newsroom.infrastructure.db.session import AsyncSessionLocal, engine, get_db_session
+from newsroom.infrastructure.db.vector_repository import SqlAlchemyVectorClusterRepository
 
 __all__ = [
     "AsyncSessionLocal",
@@ -20,6 +21,7 @@ __all__ = [
     "PostMetricModel",
     "RawArticleModel",
     "SqlAlchemyIngestionRepository",
+    "SqlAlchemyVectorClusterRepository",
     "engine",
     "get_db_session",
 ]
