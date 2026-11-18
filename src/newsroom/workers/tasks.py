@@ -9,9 +9,15 @@ from newsroom.application.use_cases import (
     GenerateDailyPharmacyCardUseCase,
     GenerateUtilityOutageCardUseCase,
     IngestNewsUseCase,
+    SemanticDeduplicationUseCase,
 )
 from newsroom.core.config import get_settings
-from newsroom.infrastructure.db import AsyncSessionLocal, SqlAlchemyIngestionRepository
+from newsroom.infrastructure.ai import create_embedding_provider
+from newsroom.infrastructure.db import (
+    AsyncSessionLocal,
+    SqlAlchemyIngestionRepository,
+    SqlAlchemyVectorClusterRepository,
+)
 from newsroom.infrastructure.renderer import PlaywrightCardRenderer
 from newsroom.infrastructure.scrapers import (
     GaskiWaterOutageScraper,
@@ -58,10 +64,33 @@ async def _run_utility_outage_check(
     return [str(p) for p in paths]
 
 
+async def _run_semantic_deduplication(
+    profile_id: str | None = None,
+    batch_limit: int = 50,
+) -> dict[str, Any]:
+    settings = get_settings()
+    profile = settings.load_tenant_profile(profile_id)
+    embedder = create_embedding_provider(settings)
+    async with AsyncSessionLocal() as session:
+        repo = SqlAlchemyVectorClusterRepository(session)
+        use_case = SemanticDeduplicationUseCase(repository=repo, embedder=embedder)
+        report = await use_case.execute(profile, batch_limit=batch_limit)
+        return asdict(report)
+
+
 @celery_app.task(name="newsroom.ingest_news_feeds")  # type: ignore[untyped-decorator]
 def ingest_news_feeds_task(profile_id: str | None = None) -> dict[str, Any]:
     """Celery task: scrape all active tenant feeds and persist new articles."""
     return asyncio.run(_run_news_ingestion(profile_id=profile_id))
+
+
+@celery_app.task(name="newsroom.deduplicate_articles")  # type: ignore[untyped-decorator]
+def deduplicate_articles_task(
+    profile_id: str | None = None,
+    batch_limit: int = 50,
+) -> dict[str, Any]:
+    """Celery task: embed unclustered articles and cluster duplicates via pgvector."""
+    return asyncio.run(_run_semantic_deduplication(profile_id=profile_id, batch_limit=batch_limit))
 
 
 @celery_app.task(name="newsroom.generate_daily_pharmacy_card")  # type: ignore[untyped-decorator]

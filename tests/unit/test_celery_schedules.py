@@ -6,6 +6,7 @@ from newsroom.core.config import Settings
 from newsroom.workers import build_beat_schedule, celery_app, parse_cron_expression
 from newsroom.workers.tasks import (
     check_utility_outages_task,
+    deduplicate_articles_task,
     generate_daily_pharmacy_card_task,
     ingest_news_feeds_task,
 )
@@ -43,5 +44,6 @@ def test_beat_schedule_matches_sahinbey_profile() -> None:
 
 def test_celery_tasks_registered() -> None:
     assert ingest_news_feeds_task.name == "newsroom.ingest_news_feeds"
+    assert deduplicate_articles_task.name == "newsroom.deduplicate_articles"
     assert generate_daily_pharmacy_card_task.name == "newsroom.generate_daily_pharmacy_card"
     assert check_utility_outages_task.name == "newsroom.check_utility_outages"
