@@ -322,14 +322,14 @@ adımlarını koşacak. Yeşil tik almayan hiçbir kod `main` dalına girmeyecek
 * [x] **OpenCV Smart Auto-Crop:** Haberdeki yatay fotoğrafları dikey (`4:5`) veya dairesel (`1:1 inset`) şablona oturturken yüz öncelikli ve Sobel görsel yoğunluk (saliency) yedekli akıllı kadrajlama modülü.
 
 ### 🕷️ Faz 2: Multi-Source Veri Toplama (Ingestion Pipeline)
-* [ ] **Rutin Veri Scraper'ları:**
-  * Gaziantep Eczacı Odası -> Şahinbey nöbetçi eczanelerini çeken modül.
-  * Toroslar EDAŞ -> Şahinbey planlı elektrik kesintilerini çeken modül.
-  * Meteoroloji (MGM) & GASKİ -> Gaziantep/Şahinbey hava durumu uyarıları ve su kesintileri.
-* [ ] **Haber & Sosyal Medya Scraper'ları:**
-  * Google News RSS (`"Şahinbey"`, `"Gaziantep son dakika"`) ve yerel Gaziantep haber siteleri (Gaziantep27, Olay Medya, Sabah/İHA/DHA yerel akışları) için **Crawl4AI + BeautifulSoup/Playwright** adaptörleri.
-  * Telegram yerel haber/ihbar kanalları ve X (Twitter) kaynakları için dinleyici adaptör.
-* [ ] **Celery Beat Zamanlayıcı:** Nöbetçi eczaneleri her gün `17:30`'da, elektrik kesintilerini `08:00`'de, son dakika tarayıcılarını ise her `5 dakikada bir` çalıştıran kuyruk yapısı.
+* [x] **Rutin Veri Scraper'ları:**
+  * Gaziantep Eczacı Odası (`gaziantepeo.org.tr/nobetci-eczaneler`) → Şahinbey nöbetçi eczanelerini çeken, Türkçe `tr_upper` ve telefon numarası normalizasyonu yapan canlı modül (`GaziantepPharmacyScraper`).
+  * GASKİ Resmi API (`gaski.gov.tr/api/kesinti_list.php`) → Şahinbey su kesintilerini anlık çeken `GaskiWaterOutageScraper` (`OCEAN_CIVIC` tema).
+  * Toroslar EDAŞ Basın Bülteni Akışı → Açık RSS + `PowerOutageBulletinParser` (CAPTCHA atlatmadan etik bülten işleme).
+* [x] **Haber & Belediye Scraper'ları:**
+  * `Gaziantep 27`, `Gaziantep Pusula`, `Olay Medya`, `Telgraf` ve `Google News RSS` (`Şahinbey`, `Gaziantep son dakika`) akışlarını hata izolasyonlu `asyncio.gather` ile paralel çeken `RssFeedScraper` & `MultiSourceIngestionOrchestrator`.
+  * Şahinbey Belediyesi (`sahinbey.bel.tr`, `iso-8859-9` karakter setli) resmi haber & duyuru çekicisi (`SahinbeyMunicipalityScraper`).
+* [x] **Idempotent DB Repository & Celery Beat Zamanlayıcı:** PostgreSQL `ON CONFLICT DO NOTHING` tabanlı `SqlAlchemyIngestionRepository`, `IngestNewsUseCase` ve `sahinbey.yaml` profilinden `17:30` eczane, `08:00` kesinti ve `5 dk` haber taraması zamanlayan Celery Beat hattı.
 
 ### 🧠 Faz 3: Vektör Veritabanı & Semantic Deduplication (Mükerrer Eleme)
 * [ ] **Embedding Pipeline:** Çekilen her haberin başlık + ilk paragrafının `BGE-M3` veya `text-embedding-3-small` ile vektörleştirilmesi.

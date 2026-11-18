@@ -1,9 +1,10 @@
 """Repository port interfaces (Hexagonal Architecture ports)."""
 
-from typing import Protocol
+from typing import Any, Protocol
 from uuid import UUID
 
 from newsroom.domain.entities import EventClusterEntity, NewsSourceEntity, RawArticleEntity
+from newsroom.domain.interfaces.scrapers import ScrapedArticleData
 
 
 class NewsSourceRepositoryPort(Protocol):
@@ -31,4 +32,20 @@ class EventClusterRepositoryPort(Protocol):
 
     async def save_raw_article(self, article: RawArticleEntity) -> RawArticleEntity:
         """Persist a raw article with its vector embedding."""
+        ...
+
+
+class RawArticleIngestionRepositoryPort(Protocol):
+    """Port interface for idempotent bulk ingestion of sources and raw articles."""
+
+    async def sync_sources(self, source_configs: list[dict[str, Any]]) -> dict[str, UUID]:
+        """Ensure all configured sources exist in storage and return `{name: id}`."""
+        ...
+
+    async def insert_new_articles(
+        self,
+        source_ids: dict[str, UUID],
+        articles: list[ScrapedArticleData],
+    ) -> int:
+        """Insert only unseen articles (idempotent by external_id) and return inserted count."""
         ...

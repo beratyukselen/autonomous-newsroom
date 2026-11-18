@@ -8,6 +8,7 @@ from newsroom.infrastructure.db.models import (
     PostMetricModel,
     RawArticleModel,
 )
+from newsroom.infrastructure.db.repositories import SqlAlchemyIngestionRepository
 from newsroom.infrastructure.db.session import AsyncSessionLocal, engine, get_db_session
 
 __all__ = [
@@ -18,6 +19,7 @@ __all__ = [
     "NewsSourceModel",
     "PostMetricModel",
     "RawArticleModel",
+    "SqlAlchemyIngestionRepository",
     "engine",
     "get_db_session",
 ]
