@@ -64,6 +64,8 @@ class VisualTheme(StrEnum):
 class ApprovalStatus(StrEnum):
     """Human-in-the-loop or routine approval status of a generated post."""
 
+    PENDING = "PENDING"
+    SCHEDULED = "SCHEDULED"
     AUTO_APPROVED = "AUTO_APPROVED"
     APPROVED = "APPROVED"
     REJECTED = "REJECTED"

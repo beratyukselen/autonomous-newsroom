@@ -347,11 +347,14 @@ adımlarını koşacak. Yeşil tik almayan hiçbir kod `main` dalına girmeyecek
 * [x] **Langfuse LLMOps Entegrasyonu:** Tüm ajan çağrılarının token, gecikme ve girdi/çıktı izlerinin fail-open `LangfuseHttpTracer` ile kayıt altına alınması (`Gemini`, `OpenAI` ve çevrimdışı `DeterministicMockLLMClient` otomatik fabrika seçimi).
 
 ### 📲 Faz 5: Telegram Editör Botu (Human-in-the-Loop) & Resmi Instagram API
-* [ ] **Telegram Editör Botu (`aiogram`):**
-  * Üretilen 1080×1350 görseli, açıklamayı, kaynak linklerini ve AI'ın verdiği önem puanını sana Telegram'dan gönderir.
-  * Altındaki interaktif butonlar: `[✅ Hemen Paylaş]`, `[⏰ Sıraya Ekle]`, `[🎨 Görseli Yenile]`, `[✏️ Başlığı Düzenle]`, `[❌ Reddet]`.
-* [ ] **Meta Instagram Graph API Publisher:**
-  * Onaylanan (veya Nöbetçi Eczane gibi tam otomatik tanımlanan) postların resmi API üzerinden Instagram'a yüklenmesi ve yayınlanması.
+* [x] **Günlük Yayın Kotası & Keşfet Sıralama Motoru (`domain/rules.py`, `sahinbey.yaml`):**
+  * **5 AI Seçkin Haber + 1 Sabit Nöbetçi Eczane** politikası (`max_daily_ai_posts=5`, `include_daily_pharmacy=True`), 0–100 arası şeffaf **Explore Priority Score** (aciliyet + çoklu kaynak teyidi + gerçek fotoğraf + mahalle eşleşmesi), 120 dk anti-cannibalization soğuma süresi, kategori başına günde en fazla 2 gönderi çeşitlilik koruması ve `aciliyet >= 9` için otomatik **Breaking Override**.
+* [x] **Telegram Editör Botu (`aiogram 3.x` — `telegram_bot.py`, `scripts/run_telegram_bot.py`):**
+  * Üretilen tekli veya çok slaytlı 1080×1350 görselleri, Keşfet skorunu, kaynak linklerini ve HTML-güvenli açıklamayı yalnızca yetkili editör `chat_id`'sine gönderir.
+  * 64-byte Telegram sınırına uygun kompakt `EditorActionCallback` ile 5 interaktif buton: `[✅ Hemen Paylaş]`, `[⏰ Sıraya Ekle]`, `[🎨 Görseli Yenile]`, `[✏️ Başlığı Düzenle]`, `[❌ Reddet]` + `/status` günlük kota özeti ve session-scoped `make bot` çalıştırıcısı.
+* [x] **Meta Instagram Graph API v21 Publisher & Planlı Yayın Kuyruğu (`instagram.py`, `publishing.py`):**
+  * `Authorization: Bearer` header güvenliğiyle 2 adımlı tekli post ve 3 adımlı çoklu Carousel (`2–10` slayt) container polling (`IN_PROGRESS -> FINISHED`) + token yoksa güvenli `DryRunInstagramPublisher`.
+  * `EditorialPublishingUseCase`, `SqlAlchemyPostRepository`, FastAPI `/media` statik medya sunumu + `/api/v1/publishing/policy` ucu ve 15 dakikada bir onaylı sırayı kotaya göre boşaltan `newsroom.publish_scheduled_posts` Celery görevi.
 
 ### 📊 Faz 6: Veri Analizi Paneli (Streamlit BI) & Portfolyo Vitrinleme
 * [ ] **Instagram Insights Toplayıcı:** Paylaşılan postların 24 saat ve 7 gün sonraki izlenme, erişim, kaydetme ve paylaşım metriklerini çeken görev.

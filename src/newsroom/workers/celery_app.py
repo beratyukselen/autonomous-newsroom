@@ -30,6 +30,7 @@ def build_beat_schedule(profile: TenantProfile) -> dict[str, dict[str, Any]]:
     pharmacy_cron = str(schedules.get("pharmacy_duty_cron", "30 17 * * *"))
     outage_cron = str(schedules.get("power_outage_cron", "0 8 * * *"))
     news_interval_min = int(schedules.get("breaking_news_interval_minutes", 5))
+    publish_interval_min = int(schedules.get("scheduled_publish_interval_minutes", 15))
 
     return {
         "daily-pharmacy-duty": {
@@ -45,6 +46,11 @@ def build_beat_schedule(profile: TenantProfile) -> dict[str, dict[str, Any]]:
         "breaking-news-scan": {
             "task": "newsroom.ingest_news_feeds",
             "schedule": float(news_interval_min * 60),
+            "kwargs": {"profile_id": profile.profile_id},
+        },
+        "publish-scheduled-posts": {
+            "task": "newsroom.publish_scheduled_posts",
+            "schedule": float(publish_interval_min * 60),
             "kwargs": {"profile_id": profile.profile_id},
         },
     }

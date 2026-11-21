@@ -5,6 +5,7 @@ from contextlib import asynccontextmanager
 
 import structlog
 from fastapi import FastAPI
+from fastapi.staticfiles import StaticFiles
 
 from newsroom import __version__
 from newsroom.api.routes.health import router as health_router
@@ -43,6 +44,11 @@ def create_app() -> FastAPI:
         lifespan=lifespan,
     )
     application.include_router(health_router)
+    application.mount(
+        "/media",
+        StaticFiles(directory="output", check_dir=False),
+        name="media",
+    )
     return application
 
 

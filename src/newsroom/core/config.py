@@ -42,6 +42,21 @@ class DeduplicationConfig(BaseModel):
     lookback_hours: int = 24
 
 
+class PublishingPolicyConfig(BaseModel):
+    """Daily Explore-optimized editorial cadence and quota guardrails."""
+
+    max_daily_ai_posts: int = Field(default=5, ge=1, le=20)
+    include_daily_pharmacy: bool = True
+    min_gap_minutes: int = Field(default=120, ge=0, le=720)
+    min_explore_urgency: int = Field(default=5, ge=1, le=10)
+    breaking_override_urgency: int = Field(default=9, ge=1, le=10)
+    max_per_category_per_day: int = Field(default=2, ge=1, le=10)
+    publish_slots: list[str] = Field(
+        default_factory=lambda: ["08:30", "12:30", "15:30", "18:30", "20:30"]
+    )
+    auto_approve_templates: list[str] = Field(default_factory=lambda: ["PHARMACY_DUTY"])
+
+
 class TenantProfile(BaseModel):
     """Tenant configuration loaded from configs/profiles/<profile_id>.yaml."""
 
@@ -54,6 +69,7 @@ class TenantProfile(BaseModel):
     branding: dict[str, Any] = Field(default_factory=dict)
     deduplication: DeduplicationConfig = Field(default_factory=DeduplicationConfig)
     schedules: dict[str, Any] = Field(default_factory=dict)
+    publishing: PublishingPolicyConfig = Field(default_factory=PublishingPolicyConfig)
     sources: list[dict[str, Any]] = Field(default_factory=list)
 
 
@@ -108,6 +124,8 @@ class Settings(BaseSettings):
     telegram_editor_chat_id: str = ""
     instagram_access_token: str = ""
     instagram_business_account_id: str = ""
+    instagram_graph_api_version: str = "v21.0"
+    public_media_base_url: str = ""
 
     def load_tenant_profile(self, profile_id: str | None = None) -> TenantProfile:
         """Load and validate the active YAML tenant profile."""
