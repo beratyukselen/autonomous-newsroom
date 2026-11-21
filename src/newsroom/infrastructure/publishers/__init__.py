@@ -1,1 +1,37 @@
-"""Telegram editor bot (aiogram) and Meta Instagram Graph API publishers."""
+"""Editorial review (Telegram HITL) and social publishing (Meta Instagram Graph) adapters."""
+
+from newsroom.infrastructure.publishers.instagram import (
+    DryRunInstagramPublisher,
+    MetaInstagramGraphPublisher,
+    create_instagram_publisher,
+    resolve_public_media_urls,
+)
+from newsroom.infrastructure.publishers.telegram_bot import (
+    DryRunTelegramNotifier,
+    EditorActionCallback,
+    EditorActionHandlerProtocol,
+    EditorActionName,
+    TelegramEditorNotifier,
+    build_editor_keyboard,
+    build_editor_router,
+    create_telegram_notifier,
+    format_review_message,
+    is_authorized_editor_chat,
+)
+
+__all__ = [
+    "DryRunInstagramPublisher",
+    "DryRunTelegramNotifier",
+    "EditorActionCallback",
+    "EditorActionHandlerProtocol",
+    "EditorActionName",
+    "MetaInstagramGraphPublisher",
+    "TelegramEditorNotifier",
+    "build_editor_keyboard",
+    "build_editor_router",
+    "create_instagram_publisher",
+    "create_telegram_notifier",
+    "format_review_message",
+    "is_authorized_editor_chat",
+    "resolve_public_media_urls",
+]

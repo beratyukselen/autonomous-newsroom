@@ -8,6 +8,10 @@ from newsroom.infrastructure.db.models import (
     PostMetricModel,
     RawArticleModel,
 )
+from newsroom.infrastructure.db.post_repository import (
+    InMemoryPostRepository,
+    SqlAlchemyPostRepository,
+)
 from newsroom.infrastructure.db.repositories import SqlAlchemyIngestionRepository
 from newsroom.infrastructure.db.session import AsyncSessionLocal, engine, get_db_session
 from newsroom.infrastructure.db.vector_repository import SqlAlchemyVectorClusterRepository
@@ -17,10 +21,12 @@ __all__ = [
     "Base",
     "EventClusterModel",
     "GeneratedPostModel",
+    "InMemoryPostRepository",
     "NewsSourceModel",
     "PostMetricModel",
     "RawArticleModel",
     "SqlAlchemyIngestionRepository",
+    "SqlAlchemyPostRepository",
     "SqlAlchemyVectorClusterRepository",
     "engine",
     "get_db_session",
