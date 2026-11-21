@@ -1,4 +1,4 @@
-.PHONY: install lint format typecheck check test up down logs migrate revision api worker beat ingest dedup run-live clean
+.PHONY: install lint format typecheck check test up down logs migrate revision api worker beat bot ingest dedup run-live clean
 
 install:
 	uv sync --all-groups
@@ -42,6 +42,9 @@ worker:
 
 beat:
 	uv run celery -A newsroom.workers.celery_app beat --loglevel=info
+
+bot:
+	uv run python scripts/run_telegram_bot.py
 
 ingest:
 	uv run python -c "import asyncio; from newsroom.workers.tasks import _run_news_ingestion; print(asyncio.run(_run_news_ingestion()))"

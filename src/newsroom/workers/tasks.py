@@ -6,6 +6,7 @@ from pathlib import Path
 from typing import Any
 
 from newsroom.application.use_cases import (
+    EditorialPublishingUseCase,
     GenerateDailyPharmacyCardUseCase,
     GenerateUtilityOutageCardUseCase,
     IngestNewsUseCase,
@@ -16,7 +17,12 @@ from newsroom.infrastructure.ai import create_embedding_provider
 from newsroom.infrastructure.db import (
     AsyncSessionLocal,
     SqlAlchemyIngestionRepository,
+    SqlAlchemyPostRepository,
     SqlAlchemyVectorClusterRepository,
+)
+from newsroom.infrastructure.publishers import (
+    create_instagram_publisher,
+    create_telegram_notifier,
 )
 from newsroom.infrastructure.renderer import PlaywrightCardRenderer
 from newsroom.infrastructure.scrapers import (
@@ -78,6 +84,22 @@ async def _run_semantic_deduplication(
         return asdict(report)
 
 
+async def _run_scheduled_publisher(profile_id: str | None = None) -> dict[str, Any]:
+    settings = get_settings()
+    profile = settings.load_tenant_profile(profile_id)
+    async with AsyncSessionLocal() as session:
+        repo = SqlAlchemyPostRepository(session)
+        use_case = EditorialPublishingUseCase(
+            profile=profile,
+            repository=repo,
+            reviewer=create_telegram_notifier(settings),
+            publisher=create_instagram_publisher(settings),
+            public_media_base_url=settings.public_media_base_url,
+        )
+        report = await use_case.publish_due_scheduled_posts()
+        return asdict(report)
+
+
 @celery_app.task(name="newsroom.ingest_news_feeds")  # type: ignore[untyped-decorator]
 def ingest_news_feeds_task(profile_id: str | None = None) -> dict[str, Any]:
     """Celery task: scrape all active tenant feeds and persist new articles."""
@@ -109,3 +131,9 @@ def check_utility_outages_task(
 ) -> list[str]:
     """Celery task: check active GASKİ outages and render card(s) if present."""
     return asyncio.run(_run_utility_outage_check(profile_id=profile_id, output_dir=output_dir))
+
+
+@celery_app.task(name="newsroom.publish_scheduled_posts")  # type: ignore[untyped-decorator]
+def publish_scheduled_posts_task(profile_id: str | None = None) -> dict[str, Any]:
+    """Celery task: drain approved SCHEDULED posts under daily quota & cooldown rules."""
+    return asyncio.run(_run_scheduled_publisher(profile_id=profile_id))
