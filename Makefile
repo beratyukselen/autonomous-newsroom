@@ -1,4 +1,4 @@
-.PHONY: install lint format typecheck check test up down logs migrate revision api worker beat ingest dedup clean
+.PHONY: install lint format typecheck check test up down logs migrate revision api worker beat ingest dedup run-live clean
 
 install:
 	uv sync --all-groups
@@ -48,6 +48,9 @@ ingest:
 
 dedup:
 	uv run python -c "import asyncio; from newsroom.workers.tasks import _run_semantic_deduplication; print(asyncio.run(_run_semantic_deduplication()))"
+
+run-live:
+	uv run python scripts/run_live_newsroom.py
 
 clean:
 	rm -rf .venv .mypy_cache .pytest_cache .ruff_cache dist build

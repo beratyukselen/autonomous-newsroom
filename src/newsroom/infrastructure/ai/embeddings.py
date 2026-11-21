@@ -171,8 +171,12 @@ class GeminiEmbeddingProvider:
             "content": {"parts": [{"text": text}]},
             "outputDimensionality": self._dimension,
         }
+        headers = {
+            "x-goog-api-key": self.api_key,
+            "Content-Type": "application/json",
+        }
         async with httpx.AsyncClient(timeout=self.timeout_seconds) as client:
-            resp = await client.post(url, params={"key": self.api_key}, json=payload)
+            resp = await client.post(url, headers=headers, json=payload)
             resp.raise_for_status()
             data = resp.json()
         values = [float(x) for x in data["embedding"]["values"]]

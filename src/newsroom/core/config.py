@@ -93,6 +93,8 @@ class Settings(BaseSettings):
 
     # AI & Embeddings
     gemini_api_key: str = ""
+    gemini_model: str = "gemini-3.8-flash"
+    gemini_image_model: str = "gemini-3.1-flash-image"
     openai_api_key: str = ""
     embedding_dimension: int = 1536
 
