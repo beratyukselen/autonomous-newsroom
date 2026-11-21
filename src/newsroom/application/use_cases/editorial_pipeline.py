@@ -6,6 +6,7 @@ from pathlib import Path
 from newsroom.application.dto.agent_outputs import (
     EditorialClassification,
     FactCheckSynthesis,
+    _tr_upper,
 )
 from newsroom.application.dto.visual_cards import BaseCardPayload
 from newsroom.core.config import TenantProfile
@@ -85,7 +86,7 @@ class ProducePostFromClusterUseCase:
         card_payload = art_direction.to_card_payload(
             classification=classification,
             background_image=state.get("selected_background", ""),
-            brand_name=profile.display_name.upper(),
+            brand_name=_tr_upper(profile.display_name),
             instagram_handle=profile.instagram_handle,
         )
 
