@@ -9,6 +9,7 @@ from newsroom.workers.tasks import (
     deduplicate_articles_task,
     generate_daily_pharmacy_card_task,
     ingest_news_feeds_task,
+    publish_scheduled_posts_task,
 )
 
 
@@ -29,6 +30,7 @@ def test_beat_schedule_matches_sahinbey_profile() -> None:
         "daily-pharmacy-duty",
         "daily-utility-outages",
         "breaking-news-scan",
+        "publish-scheduled-posts",
     }
     assert beat["daily-pharmacy-duty"]["task"] == "newsroom.generate_daily_pharmacy_card"
     assert beat["daily-pharmacy-duty"]["schedule"]._orig_hour == "17"
@@ -39,6 +41,8 @@ def test_beat_schedule_matches_sahinbey_profile() -> None:
     assert beat["daily-utility-outages"]["schedule"]._orig_minute == "0"
 
     assert beat["breaking-news-scan"]["schedule"] == 300.0
+    assert beat["publish-scheduled-posts"]["task"] == "newsroom.publish_scheduled_posts"
+    assert beat["publish-scheduled-posts"]["schedule"] == 900.0
     assert celery_app.conf.timezone == "Europe/Istanbul"
 
 
@@ -47,3 +51,4 @@ def test_celery_tasks_registered() -> None:
     assert deduplicate_articles_task.name == "newsroom.deduplicate_articles"
     assert generate_daily_pharmacy_card_task.name == "newsroom.generate_daily_pharmacy_card"
     assert check_utility_outages_task.name == "newsroom.check_utility_outages"
+    assert publish_scheduled_posts_task.name == "newsroom.publish_scheduled_posts"

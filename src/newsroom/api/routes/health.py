@@ -4,7 +4,7 @@ from fastapi import APIRouter
 from pydantic import BaseModel
 
 from newsroom import __version__
-from newsroom.core.config import get_settings
+from newsroom.core.config import PublishingPolicyConfig, get_settings
 
 router = APIRouter(tags=["System"])
 
@@ -58,3 +58,11 @@ async def get_active_profile() -> ProfileSummaryResponse:
         neighborhood_count=len(profile.region.neighborhoods),
         source_count=len(profile.sources),
     )
+
+
+@router.get("/api/v1/publishing/policy", response_model=PublishingPolicyConfig)
+async def get_publishing_policy() -> PublishingPolicyConfig:
+    """Return active daily quota, cooldown, and Explore cadence rules."""
+    settings = get_settings()
+    profile = settings.load_tenant_profile()
+    return profile.publishing

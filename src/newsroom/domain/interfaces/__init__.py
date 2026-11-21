@@ -9,6 +9,14 @@ from newsroom.domain.interfaces.ai import (
     StructuredLLMClientPort,
     VectorClusterRepositoryPort,
 )
+from newsroom.domain.interfaces.publishers import (
+    DailyPublishStats,
+    EditorialReviewPort,
+    EditorialReviewRequest,
+    InstagramPublisherPort,
+    PostRepositoryPort,
+    PublishedMediaResult,
+)
 from newsroom.domain.interfaces.renderer import CardRendererPort
 from newsroom.domain.interfaces.repositories import (
     EventClusterRepositoryPort,
@@ -27,14 +35,20 @@ __all__ = [
     "ArticleFeedScraperPort",
     "CardRendererPort",
     "CropResult",
+    "DailyPublishStats",
+    "EditorialReviewPort",
+    "EditorialReviewRequest",
     "EmbeddingProviderPort",
     "EventClusterRepositoryPort",
     "FocusStrategy",
     "ImageGeneratorPort",
+    "InstagramPublisherPort",
     "LLMCallResult",
     "LLMOpsTracerPort",
     "NewsSourceRepositoryPort",
     "PharmacyDutyScraperPort",
+    "PostRepositoryPort",
+    "PublishedMediaResult",
     "RawArticleIngestionRepositoryPort",
     "ScrapedArticleData",
     "SimilarityMatch",

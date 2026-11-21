@@ -15,17 +15,25 @@ from newsroom.application.use_cases.ingestion import (
     IngestNewsUseCase,
     build_article_scrapers_for_profile,
 )
+from newsroom.application.use_cases.publishing import (
+    EditorialPublishingUseCase,
+    ScheduledDrainReport,
+    SubmissionOutcome,
+)
 from newsroom.domain.rules import infer_initial_category
 
 __all__ = [
     "DeduplicationReport",
+    "EditorialPublishingUseCase",
     "GenerateDailyPharmacyCardUseCase",
     "GenerateUtilityOutageCardUseCase",
     "IngestNewsUseCase",
     "IngestionReport",
     "ProducePostFromClusterUseCase",
     "ProducedPostPackage",
+    "ScheduledDrainReport",
     "SemanticDeduplicationUseCase",
+    "SubmissionOutcome",
     "build_article_scrapers_for_profile",
     "infer_initial_category",
 ]

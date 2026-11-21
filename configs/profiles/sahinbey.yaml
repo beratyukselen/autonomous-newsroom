@@ -147,6 +147,23 @@ schedules:
   pharmacy_duty_cron: "30 17 * * *"
   power_outage_cron: "0 8 * * *"
   breaking_news_interval_minutes: 5
+  scheduled_publish_interval_minutes: 15
+
+publishing:
+  max_daily_ai_posts: 5
+  include_daily_pharmacy: true
+  min_gap_minutes: 120
+  min_explore_urgency: 5
+  breaking_override_urgency: 9
+  max_per_category_per_day: 2
+  publish_slots:
+    - "08:30"
+    - "12:30"
+    - "15:30"
+    - "18:30"
+    - "20:30"
+  auto_approve_templates:
+    - "PHARMACY_DUTY"
 
 sources:
   - name: "Gaziantep Eczacı Odası"
