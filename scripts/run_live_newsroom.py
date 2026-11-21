@@ -35,7 +35,7 @@ logger = structlog.get_logger(__name__)
 
 
 async def run_live_cycle(
-    max_posts: int = 3,
+    max_posts: int = 2,
     output_dir: Path = Path("output/live_ai"),
 ) -> None:
     """Execute a live real-news cycle with active Gemini API credentials."""
@@ -151,12 +151,16 @@ async def run_live_cycle(
                 pass
 
         print(f"\n🤖 LangGraph 3-Ajan Çalışıyor: {cluster.canonical_title}")
-        pkg = await producer.execute(
-            profile=profile,
-            cluster=cluster,
-            source_articles=articles,
-            output_dir=output_dir,
-        )
+        try:
+            pkg = await producer.execute(
+                profile=profile,
+                cluster=cluster,
+                source_articles=articles,
+                output_dir=output_dir,
+            )
+        except RuntimeError as exc:
+            print(f"   ⚠️  LLM geçici hatası (rate-limit/ağ), sonraki habere geçiliyor: {exc}")
+            continue
         if not pkg.should_publish:
             print(f"   ⏭️  Atlandı: {pkg.skip_reason}")
             continue
@@ -181,4 +185,4 @@ async def run_live_cycle(
 
 
 if __name__ == "__main__":
-    asyncio.run(run_live_cycle(max_posts=3))
+    asyncio.run(run_live_cycle(max_posts=2))

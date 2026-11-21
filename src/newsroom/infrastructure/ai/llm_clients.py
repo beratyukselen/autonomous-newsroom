@@ -42,7 +42,7 @@ class GeminiStructuredLLMClient:
         api_key: str,
         model: str = "gemini-3.8-flash",
         timeout_seconds: float = 45.0,
-        max_retries: int = 3,
+        max_retries: int = 4,
     ) -> None:
         self.api_key = api_key
         self.model = model
@@ -83,7 +83,16 @@ class GeminiStructuredLLMClient:
                 try:
                     resp = await client.post(url, headers=headers, json=payload)
                     if resp.status_code in {429, 500, 503} and attempt < self.max_retries:
-                        await asyncio.sleep(1.5 * attempt)
+                        if resp.status_code == 429:
+                            retry_after = resp.headers.get("retry-after")
+                            delay = (
+                                float(retry_after)
+                                if retry_after and retry_after.isdigit()
+                                else 5.0 * attempt
+                            )
+                        else:
+                            delay = 1.5 * attempt
+                        await asyncio.sleep(delay)
                         continue
                     resp.raise_for_status()
                     data = resp.json()
