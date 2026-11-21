@@ -1,5 +1,6 @@
 """Structured LLM adapters (Gemini, OpenAI) and Turkish-aware deterministic mock client."""
 
+import asyncio
 import json
 import re
 import time
@@ -39,12 +40,14 @@ class GeminiStructuredLLMClient:
     def __init__(
         self,
         api_key: str,
-        model: str = "gemini-2.5-flash",
-        timeout_seconds: float = 30.0,
+        model: str = "gemini-3.8-flash",
+        timeout_seconds: float = 45.0,
+        max_retries: int = 4,
     ) -> None:
         self.api_key = api_key
         self.model = model
         self.timeout_seconds = timeout_seconds
+        self.max_retries = max_retries
 
     async def generate_structured[T: BaseModel](
         self,
@@ -59,6 +62,10 @@ class GeminiStructuredLLMClient:
             f"{schema_json}"
         )
         url = f"{self.BASE_URL}/{self.model}:generateContent"
+        headers = {
+            "x-goog-api-key": self.api_key,
+            "Content-Type": "application/json",
+        }
         payload: dict[str, Any] = {
             "systemInstruction": {"parts": [{"text": full_system}]},
             "contents": [{"role": "user", "parts": [{"text": user_prompt}]}],
@@ -69,13 +76,40 @@ class GeminiStructuredLLMClient:
         }
 
         t0 = time.perf_counter()
+        data: dict[str, Any] | None = None
+        last_exc: Exception | None = None
         async with httpx.AsyncClient(timeout=self.timeout_seconds) as client:
-            resp = await client.post(url, params={"key": self.api_key}, json=payload)
-            resp.raise_for_status()
-            data = resp.json()
-        latency_ms = (time.perf_counter() - t0) * 1000.0
+            for attempt in range(1, self.max_retries + 1):
+                try:
+                    resp = await client.post(url, headers=headers, json=payload)
+                    if resp.status_code in {429, 500, 503} and attempt < self.max_retries:
+                        if resp.status_code == 429:
+                            retry_after = resp.headers.get("retry-after")
+                            delay = (
+                                float(retry_after)
+                                if retry_after and retry_after.isdigit()
+                                else 5.0 * attempt
+                            )
+                        else:
+                            delay = 1.5 * attempt
+                        await asyncio.sleep(delay)
+                        continue
+                    resp.raise_for_status()
+                    data = resp.json()
+                    break
+                except httpx.HTTPError as exc:
+                    last_exc = exc
+                    if attempt < self.max_retries:
+                        await asyncio.sleep(1.5 * attempt)
+        if data is None:
+            msg = f"Gemini request failed for {self.model}: {last_exc}"
+            raise RuntimeError(msg) from last_exc
 
-        raw_text = str(data["candidates"][0]["content"]["parts"][0]["text"])
+        latency_ms = (time.perf_counter() - t0) * 1000.0
+        parts = data["candidates"][0]["content"]["parts"]
+        text_parts = [str(p["text"]) for p in parts if "text" in p and not p.get("thought")]
+        raw_text = text_parts[-1] if text_parts else str(parts[0].get("text", ""))
+
         parsed = response_model.model_validate_json(_extract_json_block(raw_text))
         usage = data.get("usageMetadata", {})
         return LLMCallResult(
@@ -335,7 +369,10 @@ def _is_real_key(value: str) -> bool:
 def create_llm_client(settings: Settings) -> StructuredLLMClientPort:
     """Select Gemini, OpenAI, or offline DeterministicMockLLMClient from settings."""
     if _is_real_key(settings.gemini_api_key):
-        return GeminiStructuredLLMClient(api_key=settings.gemini_api_key)
+        return GeminiStructuredLLMClient(
+            api_key=settings.gemini_api_key,
+            model=settings.gemini_model,
+        )
     if _is_real_key(settings.openai_api_key):
         return OpenAIStructuredLLMClient(api_key=settings.openai_api_key)
     return DeterministicMockLLMClient()

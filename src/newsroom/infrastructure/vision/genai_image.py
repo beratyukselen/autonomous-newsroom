@@ -1,4 +1,4 @@
-"""GenAI fallback background synthesis (Google Imagen 3 + offline atmospheric studio backdrop)."""
+"""GenAI fallback background synthesis (Gemini Image + fail-open local studio backdrop)."""
 
 import base64
 from pathlib import Path
@@ -7,9 +7,12 @@ from typing import Any
 import cv2
 import httpx
 import numpy as np
+import structlog
 
 from newsroom.core.config import Settings
 from newsroom.domain.interfaces.ai import ImageGeneratorPort
+
+logger = structlog.get_logger(__name__)
 
 
 class LocalAtmosphericBackgroundGenerator:
@@ -25,7 +28,6 @@ class LocalAtmosphericBackgroundGenerator:
         y_grad = np.linspace(0.0, 1.0, self.height, dtype=np.float32)[:, None]
         x_grad = np.linspace(0.0, 1.0, self.width, dtype=np.float32)[None, :]
 
-        # Deep navy-obsidian studio backdrop with subtle warm crimson newsroom glow
         red_glow = np.exp(-(((x_grad - 0.72) ** 2) / 0.18 + ((y_grad - 0.30) ** 2) / 0.22))
         blue_glow = np.exp(-(((x_grad - 0.22) ** 2) / 0.22 + ((y_grad - 0.45) ** 2) / 0.25))
 
@@ -44,39 +46,62 @@ class LocalAtmosphericBackgroundGenerator:
 
 
 class ImagenBackgroundGenerator:
-    """Google Imagen 3 REST adapter for generating text-free cinematic news backdrops."""
+    """Gemini native image generation REST adapter with fail-open local fallback."""
 
-    ENDPOINT = (
-        "https://generativelanguage.googleapis.com/v1beta/models/imagen-3.0-generate-002:predict"
-    )
+    BASE_URL = "https://generativelanguage.googleapis.com/v1beta/models"
 
-    def __init__(self, api_key: str, timeout_seconds: float = 45.0) -> None:
+    def __init__(
+        self,
+        api_key: str,
+        model: str = "gemini-3.1-flash-image",
+        timeout_seconds: float = 45.0,
+    ) -> None:
         self.api_key = api_key
+        self.model = model
         self.timeout_seconds = timeout_seconds
+        self._fallback = LocalAtmosphericBackgroundGenerator()
 
     async def generate_background(self, prompt: str, output_path: Path) -> Path:
-        payload: dict[str, Any] = {
-            "instances": [{"prompt": prompt}],
-            "parameters": {"sampleCount": 1, "aspectRatio": "4:3"},
+        """Call Gemini image model using header auth; gracefully fall back on quota/tier errors."""
+        url = f"{self.BASE_URL}/{self.model}:generateContent"
+        headers = {
+            "x-goog-api-key": self.api_key,
+            "Content-Type": "application/json",
         }
-        async with httpx.AsyncClient(timeout=self.timeout_seconds) as client:
-            resp = await client.post(
-                self.ENDPOINT,
-                params={"key": self.api_key},
-                json=payload,
-            )
-            resp.raise_for_status()
-            data = resp.json()
+        payload: dict[str, Any] = {
+            "contents": [{"parts": [{"text": prompt}]}],
+            "generationConfig": {"responseModalities": ["IMAGE"]},
+        }
 
-        b64_img = str(data["predictions"][0]["bytesBase64Encoded"])
-        output_path.parent.mkdir(parents=True, exist_ok=True)
-        output_path.write_bytes(base64.b64decode(b64_img))
-        return output_path
+        try:
+            async with httpx.AsyncClient(timeout=self.timeout_seconds) as client:
+                resp = await client.post(url, headers=headers, json=payload)
+                resp.raise_for_status()
+                data = resp.json()
+
+            parts = data["candidates"][0]["content"]["parts"]
+            for part in parts:
+                inline = part.get("inlineData")
+                if inline and inline.get("data"):
+                    output_path.parent.mkdir(parents=True, exist_ok=True)
+                    output_path.write_bytes(base64.b64decode(str(inline["data"])))
+                    return output_path
+        except (httpx.HTTPError, KeyError, IndexError) as exc:
+            logger.warning(
+                "vision.genai_background_fallback",
+                model=self.model,
+                error=str(exc),
+            )
+
+        return await self._fallback.generate_background(prompt, output_path)
 
 
 def create_image_generator(settings: Settings) -> ImageGeneratorPort:
-    """Return Imagen 3 generator if GEMINI_API_KEY is configured, else local studio fallback."""
+    """Return Gemini Image generator if GEMINI_API_KEY is configured, else local studio fallback."""
     key = settings.gemini_api_key.strip()
     if key and not key.startswith("your_"):
-        return ImagenBackgroundGenerator(api_key=key)
+        return ImagenBackgroundGenerator(
+            api_key=key,
+            model=settings.gemini_image_model,
+        )
     return LocalAtmosphericBackgroundGenerator()
