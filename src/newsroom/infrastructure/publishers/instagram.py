@@ -7,7 +7,9 @@ from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
+import cv2
 import httpx
+import numpy as np
 import structlog
 
 from newsroom.core.config import Settings
@@ -29,15 +31,41 @@ def _is_configured_secret(value: str) -> bool:
     return not any(lowered.startswith(prefix) for prefix in _PLACEHOLDER_PREFIXES)
 
 
+def ensure_jpeg_asset(image_path: Path, *, quality: int = 95) -> Path:
+    """Convert a local PNG/WebP card to a high-quality sRGB JPEG required by Meta Graph API.
+
+    Meta's Instagram Content Publishing endpoint rejects PNG files; this helper creates a
+    sibling `.jpg` using UTF-8-safe OpenCV buffers and leaves existing `.jpg`/`.jpeg` untouched.
+    """
+    if image_path.suffix.lower() in {".jpg", ".jpeg"} or not image_path.exists():
+        return image_path
+
+    raw_bytes = np.frombuffer(image_path.read_bytes(), dtype=np.uint8)
+    decoded = cv2.imdecode(raw_bytes, cv2.IMREAD_COLOR)
+    if decoded is None:
+        msg = f"Unable to decode image for JPEG conversion: {image_path}"
+        raise ValueError(msg)
+
+    ok, encoded = cv2.imencode(".jpg", decoded, [int(cv2.IMWRITE_JPEG_QUALITY), quality])
+    if not ok:
+        msg = f"Failed to encode JPEG image: {image_path}"
+        raise RuntimeError(msg)
+
+    jpeg_path = image_path.with_suffix(".jpg")
+    jpeg_path.write_bytes(encoded.tobytes())
+    return jpeg_path
+
+
 def resolve_public_media_urls(
     image_paths: Sequence[str | Path],
     public_media_base_url: str,
     *,
     allow_local_fallback: bool = False,
+    convert_local_png_to_jpeg: bool = False,
 ) -> list[str]:
-    """Map local rendered PNG paths under `output/` to publicly reachable HTTPS URLs.
+    """Map local rendered paths under `output/` to publicly reachable HTTPS URLs.
 
-    Meta's Instagram Graph API crawlers require public HTTPS URLs for `image_url`.
+    Meta's Instagram Graph API crawlers require public HTTPS JPEG URLs for `image_url`.
     """
     base = public_media_base_url.strip().rstrip("/")
     resolved: list[str] = []
@@ -48,7 +76,11 @@ def resolve_public_media_urls(
             resolved.append(text)
             continue
 
-        normalized = Path(text).as_posix().lstrip("./")
+        local_path = Path(text)
+        if convert_local_png_to_jpeg and local_path.exists():
+            local_path = ensure_jpeg_asset(local_path)
+
+        normalized = local_path.as_posix().lstrip("./")
         rel_path = normalized.removeprefix("output/")
 
         if base:

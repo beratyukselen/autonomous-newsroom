@@ -113,6 +113,7 @@ class EditorialPublishingUseCase:
             self._extract_image_paths(post),
             self.public_media_base_url,
             allow_local_fallback=allow_fallback,
+            convert_local_png_to_jpeg=not allow_fallback,
         )
         result = await self.publisher.publish_post(image_urls, post.caption)
         await self.repository.mark_published(
@@ -274,10 +275,20 @@ class EditorialPublishingUseCase:
             return f"⚠️ Gönderi bulunamadı: <code>{post_id}</code>"
 
         if action == "reject":
+            if post.instagram_media_id:
+                return (
+                    f"ℹ️ Bu gönderi zaten yayınlanmış (Media ID: "
+                    f"<code>{post.instagram_media_id}</code>), reddedilemez."
+                )
             await self.repository.update_approval_status(post_id, ApprovalStatus.REJECTED)
             return "❌ Gönderi reddedildi ve arşive kaldırıldı."
 
         if action == "queue":
+            if post.instagram_media_id:
+                return (
+                    f"ℹ️ Bu gönderi zaten yayınlanmış (Media ID: "
+                    f"<code>{post.instagram_media_id}</code>), tekrar sıraya eklenmedi."
+                )
             await self.repository.update_approval_status(post_id, ApprovalStatus.SCHEDULED)
             stats = await self.repository.get_today_publish_stats(since_utc=self._today_start_utc())
             slots = self.profile.publishing.publish_slots

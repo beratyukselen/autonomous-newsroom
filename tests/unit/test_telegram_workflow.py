@@ -223,6 +223,12 @@ async def test_editorial_workflow_hitl_actions_and_scheduled_queue_drain() -> No
     drain2 = await workflow.publish_due_scheduled_posts(now_utc=base_time + timedelta(minutes=130))
     assert drain2.published == 1
 
+    # Already-published post cannot be re-queued or rejected
+    requeue_msg = await workflow.handle_editor_action(out3.post_id, "queue")
+    assert "zaten yayınlanmış" in requeue_msg
+    reject_pub_msg = await workflow.handle_editor_action(out3.post_id, "reject")
+    assert "zaten yayınlanmış" in reject_pub_msg
+
     # Check Telegram /status summary formatting
     status_text = await workflow.format_daily_status_summary(
         now_utc=base_time + timedelta(minutes=135)
