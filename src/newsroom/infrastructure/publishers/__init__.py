@@ -4,6 +4,7 @@ from newsroom.infrastructure.publishers.instagram import (
     DryRunInstagramPublisher,
     MetaInstagramGraphPublisher,
     create_instagram_publisher,
+    ensure_jpeg_asset,
     resolve_public_media_urls,
 )
 from newsroom.infrastructure.publishers.telegram_bot import (
@@ -31,6 +32,7 @@ __all__ = [
     "build_editor_router",
     "create_instagram_publisher",
     "create_telegram_notifier",
+    "ensure_jpeg_asset",
     "format_review_message",
     "is_authorized_editor_chat",
     "resolve_public_media_urls",
