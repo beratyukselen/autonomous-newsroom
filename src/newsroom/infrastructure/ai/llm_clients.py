@@ -24,12 +24,29 @@ from newsroom.infrastructure.scrapers.http_client import tr_upper
 
 
 def _extract_json_block(raw_text: str) -> str:
-    """Strip optional markdown ```json fences from raw LLM responses."""
+    """Extract the final valid JSON object from raw LLM output (handles fences & echoed schemas)."""
     cleaned = raw_text.strip()
     fence_match = re.search(r"```(?:json)?\s*(\{.*\})\s*```", cleaned, re.DOTALL)
-    if fence_match:
-        return fence_match.group(1)
-    return cleaned
+    candidate = fence_match.group(1) if fence_match else cleaned
+
+    decoder = json.JSONDecoder()
+    objects: list[str] = []
+    idx = 0
+    while idx < len(candidate):
+        brace_pos = candidate.find("{", idx)
+        if brace_pos == -1:
+            break
+        try:
+            parsed_obj, end_pos = decoder.raw_decode(candidate, brace_pos)
+            if isinstance(parsed_obj, dict):
+                objects.append(candidate[brace_pos:end_pos])
+            idx = end_pos
+        except json.JSONDecodeError:
+            idx = brace_pos + 1
+
+    if objects:
+        return objects[-1]
+    return candidate
 
 
 class GeminiStructuredLLMClient:
