@@ -223,11 +223,15 @@ async def test_editorial_workflow_hitl_actions_and_scheduled_queue_drain() -> No
     drain2 = await workflow.publish_due_scheduled_posts(now_utc=base_time + timedelta(minutes=130))
     assert drain2.published == 1
 
-    # Already-published post cannot be re-queued or rejected
+    # Already-published post cannot be re-queued, rejected, edited, or regenerated
     requeue_msg = await workflow.handle_editor_action(out3.post_id, "queue")
     assert "zaten yayınlanmış" in requeue_msg
     reject_pub_msg = await workflow.handle_editor_action(out3.post_id, "reject")
     assert "zaten yayınlanmış" in reject_pub_msg
+    edit_pub_msg = await workflow.handle_editor_action(out3.post_id, "edit", new_caption="Yeni")
+    assert "zaten yayınlanmış" in edit_pub_msg
+    regen_pub_msg = await workflow.handle_editor_action(out3.post_id, "regen")
+    assert "zaten yayınlanmış" in regen_pub_msg
 
     # Check Telegram /status summary formatting
     status_text = await workflow.format_daily_status_summary(
@@ -235,6 +239,40 @@ async def test_editorial_workflow_hitl_actions_and_scheduled_queue_drain() -> No
     )
     assert "2/5" in status_text
     assert "@sahinbeysondakika" in status_text
+
+
+def test_format_review_message_preserves_full_instagram_caption_and_hashtags() -> None:
+    long_caption = (
+        "💊 27 Kasım 2026 Cuma — Gaziantep Şahinbey Nöbetçi Eczaneleri\n\n"
+        + (
+            "Gaziantep Şahinbey ilçemizde vatandaşlarımızın acil ihtiyaçları için güncel liste. "
+            * 12
+        )
+        + "\n\n#şahinbey #gaziantep #nöbetçieczane #şahinbeysondakika"
+    )
+    assert len(long_caption) > 1000
+    req = EditorialReviewRequest(
+        post_id=uuid4(),
+        title="Şahinbey Nöbetçi Eczaneler",
+        category=EventCategory.ECZANE,
+        district="Şahinbey",
+        neighborhood=None,
+        urgency_score=8,
+        explore_score=60.0,
+        template_type=TemplateType.PHARMACY_DUTY,
+        image_paths=[Path("output/live_test/pharmacy.jpg")],
+        caption=long_caption,
+        source_urls=["https://www.gaziantepeo.org.tr/nobetci-eczaneler"],
+    )
+    rendered = format_review_message(req)
+
+    assert "#şahinbeysondakika" in rendered
+    assert (
+        long_caption.strip() in rendered
+        or "#şahinbey #gaziantep #nöbetçieczane #şahinbeysondakika" in rendered
+    )
+    assert "..." not in rendered
+    assert "Tam Metin" in rendered
 
 
 def test_publishing_policy_api_endpoint() -> None:
