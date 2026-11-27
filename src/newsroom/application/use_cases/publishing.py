@@ -11,9 +11,22 @@ from zoneinfo import ZoneInfo
 
 import structlog
 
+from newsroom.application.dto.agent_outputs import ArtDirectionPackage, _tr_upper
+from newsroom.application.dto.visual_cards import (
+    BaseCardPayload,
+    BreakingNewsCardPayload,
+    ComparisonCardPayload,
+    IconSummaryItem,
+    MemorialCardPayload,
+    PharmacyDutyPayload,
+    QuoteVoicePayload,
+    UtilityOutagePayload,
+    ViralCarouselPayload,
+)
 from newsroom.core.config import TenantProfile
 from newsroom.domain.entities import GeneratedPostEntity
-from newsroom.domain.enums import ApprovalStatus, EventCategory, TemplateType
+from newsroom.domain.enums import ApprovalStatus, EventCategory, TemplateType, VisualTheme
+from newsroom.domain.interfaces.ai import ImageGeneratorPort, StructuredLLMClientPort
 from newsroom.domain.interfaces.publishers import (
     DailyPublishStats,
     EditorialReviewPort,
@@ -22,6 +35,7 @@ from newsroom.domain.interfaces.publishers import (
     PostRepositoryPort,
     PublishedMediaResult,
 )
+from newsroom.domain.interfaces.renderer import CardRendererPort
 from newsroom.domain.rules import (
     EditorialCandidate,
     QuotaDecision,
@@ -36,6 +50,46 @@ from newsroom.infrastructure.publishers.telegram_bot import EditorActionName
 logger = structlog.get_logger(__name__)
 
 RegenerateHook = Callable[[UUID], Awaitable[str]]
+
+_THEME_CYCLE: tuple[VisualTheme, ...] = (
+    VisualTheme.CRIMSON_ALERT,
+    VisualTheme.OCEAN_CIVIC,
+    VisualTheme.EMERALD_GOOD,
+    VisualTheme.AMBER_UTILITY,
+)
+
+_CARD_MODEL_BY_TEMPLATE: dict[TemplateType, type[BaseCardPayload]] = {
+    TemplateType.BREAKING_NEWS: BreakingNewsCardPayload,
+    TemplateType.VIRAL_CAROUSEL: ViralCarouselPayload,
+    TemplateType.PHARMACY_DUTY: PharmacyDutyPayload,
+    TemplateType.POWER_OUTAGE: UtilityOutagePayload,
+    TemplateType.COMPARISON_CARD: ComparisonCardPayload,
+    TemplateType.QUOTE_VOICE: QuoteVoicePayload,
+    TemplateType.MEMORIAL_CARD: MemorialCardPayload,
+}
+
+_REGEN_ART_DIRECTOR_PROMPT = (
+    "Sen @sahinbeysondakika Instagram sayfasının Baş Editörüsün. "
+    "Aşağıdaki haber için ÖNCEKİNDEN FARKLI, daha vurucu yeni bir manşet, kısa alt başlık "
+    "ve 3 ikonlu özet kutusu üret. summary_boxes içindeki icon alanı yalnızca şu listeden "
+    "olabilir: pin, phone, clock, calendar, bolt, droplet, gavel, flame, hospital, user, "
+    "family, bell, quote, road, info, trophy, check, star."
+)
+
+
+def select_next_visual_theme(
+    current_theme: VisualTheme | None,
+    *,
+    category: EventCategory,
+    template_type: TemplateType,
+) -> VisualTheme:
+    """Select a visually distinct editorial theme while locking NOIR_MEMORIAL for condolences."""
+    if category == EventCategory.VEFAT_TAZIYE or template_type == TemplateType.MEMORIAL_CARD:
+        return VisualTheme.NOIR_MEMORIAL
+    if current_theme in _THEME_CYCLE:
+        idx = _THEME_CYCLE.index(current_theme)
+        return _THEME_CYCLE[(idx + 1) % len(_THEME_CYCLE)]
+    return VisualTheme.OCEAN_CIVIC
 
 
 @dataclass(frozen=True, slots=True)
@@ -73,6 +127,10 @@ class EditorialPublishingUseCase:
         publisher: InstagramPublisherPort,
         public_media_base_url: str = "",
         regenerate_hook: RegenerateHook | None = None,
+        renderer: CardRendererPort | None = None,
+        llm_client: StructuredLLMClientPort | None = None,
+        image_generator: ImageGeneratorPort | None = None,
+        regen_output_dir: Path = Path("output/regenerated"),
     ) -> None:
         self.profile = profile
         self.repository = repository
@@ -80,6 +138,10 @@ class EditorialPublishingUseCase:
         self.publisher = publisher
         self.public_media_base_url = public_media_base_url
         self.regenerate_hook = regenerate_hook
+        self.renderer = renderer
+        self.llm_client = llm_client
+        self.image_generator = image_generator
+        self.regen_output_dir = regen_output_dir
 
     def _today_start_utc(self, now_utc: datetime | None = None) -> datetime:
         """Compute midnight of the tenant's local timezone converted to UTC."""
@@ -329,6 +391,8 @@ class EditorialPublishingUseCase:
                 )
             if self.regenerate_hook is not None:
                 return await self.regenerate_hook(post_id)
+            if self.renderer is not None:
+                return await self._regenerate_visual_variation(post)
             await self.repository.update_approval_status(post_id, ApprovalStatus.PENDING)
             return "🎨 Görsel/metin yenileme isteği sıraya alındı."
 
@@ -347,6 +411,208 @@ class EditorialPublishingUseCase:
             )
 
         return f"⚠️ Bilinmeyen işlem: {action}"
+
+    async def _regenerate_visual_variation(self, post: GeneratedPostEntity) -> str:
+        """Render a fresh theme/layout variation for an existing draft and resend to Telegram."""
+        assert self.renderer is not None
+        meta = dict(post.template_payload)
+        attempt = int(meta.get("regen_attempt", 0)) + 1
+        category = await self.repository.get_post_category(post.id)
+
+        raw_theme = meta.get("theme")
+        current_theme: VisualTheme | None = None
+        if isinstance(raw_theme, str):
+            try:
+                current_theme = VisualTheme(raw_theme)
+            except ValueError:
+                current_theme = None
+
+        next_theme = select_next_visual_theme(
+            current_theme,
+            category=category,
+            template_type=post.template_type,
+        )
+        title = str(meta.get("title", "Şahinbey Son Dakika"))
+        district = str(meta.get("district", self.profile.region.primary_district))
+        neighborhood_raw = meta.get("neighborhood")
+        neighborhood = str(neighborhood_raw) if neighborhood_raw else None
+        location_badge = (
+            f"{_tr_upper(district)} / {_tr_upper(neighborhood)}"
+            if neighborhood
+            else f"GAZİANTEP / {_tr_upper(district)}"
+        )
+
+        # Build refreshed card DTO: prefer stored card_payload, otherwise synthesize variation
+        card_payload: BaseCardPayload | None = None
+        stored_card = meta.get("card_payload")
+        if isinstance(stored_card, dict):
+            model_cls = _CARD_MODEL_BY_TEMPLATE.get(post.template_type)
+            if model_cls is not None:
+                try:
+                    updated_dict = dict(stored_card)
+                    updated_dict["theme"] = next_theme.value
+                    card_payload = model_cls.model_validate(updated_dict)
+                except Exception:
+                    card_payload = None
+
+        background_image = str(meta.get("background_image", "")).strip()
+        if not background_image and isinstance(stored_card, dict):
+            background_image = str(
+                stored_card.get("background_image") or stored_card.get("cover_image") or ""
+            ).strip()
+        if not background_image and self.image_generator is not None:
+            bg_path = (
+                self.regen_output_dir / "backgrounds" / f"bg_{str(post.id)[:8]}_v{attempt}.jpg"
+            )
+            generated_bg = await self.image_generator.generate_background(
+                f"Editorial documentary backdrop in Gaziantep Turkey, no text: {title}",
+                bg_path,
+            )
+            background_image = str(generated_bg)
+
+        # Optionally generate fresh headline variation via LLM for editorial news cards
+        is_editorial_news = post.template_type in {
+            TemplateType.BREAKING_NEWS,
+            TemplateType.VIRAL_CAROUSEL,
+            TemplateType.QUOTE_VOICE,
+        }
+        if is_editorial_news and self.llm_client is not None:
+            try:
+                llm_res = await self.llm_client.generate_structured(
+                    system_prompt=_REGEN_ART_DIRECTOR_PROMPT,
+                    user_prompt=(
+                        f"BASLIK: {title}\n"
+                        f"VARYASYON_NO: {attempt}\n"
+                        f"MEVCUT_ACIKLAMA: {post.caption[:600]}"
+                    ),
+                    response_model=ArtDirectionPackage,
+                )
+                art = llm_res.parsed
+                use_carousel = attempt % 2 == 0 and category != EventCategory.VEFAT_TAZIYE
+                if use_carousel:
+                    card_payload = ViralCarouselPayload(
+                        theme=next_theme,
+                        brand_name=_tr_upper(self.profile.display_name),
+                        instagram_handle=self.profile.instagram_handle,
+                        location_badge=location_badge,
+                        cover_image=background_image or post.rendered_image_path,
+                        hook_headline=f"{art.headline_white} {art.headline_accent}".strip(),
+                        hook_subheadline=art.kicker,
+                        detail_lead=art.subheadline,
+                        detail_paragraphs=art.detail_paragraphs or [art.subheadline],
+                    )
+                else:
+                    card_payload = BreakingNewsCardPayload(
+                        theme=next_theme,
+                        brand_name=_tr_upper(self.profile.display_name),
+                        instagram_handle=self.profile.instagram_handle,
+                        location_badge=location_badge,
+                        kicker=art.kicker,
+                        headline_white=art.headline_white,
+                        headline_accent=art.headline_accent,
+                        subheadline=art.subheadline,
+                        background_image=background_image or post.rendered_image_path,
+                        summary_items=art.summary_boxes,
+                    )
+            except Exception as exc:
+                logger.warning(
+                    "publishing.regen_llm_fallback", post_id=str(post.id), error=str(exc)
+                )
+
+        if card_payload is None:
+            words = title.split()
+            split_at = max(1, len(words) // 2)
+            hl_white = _tr_upper(" ".join(words[:split_at]))[:56]
+            hl_accent = _tr_upper(" ".join(words[split_at:]) or "SON DAKİKA")[:56]
+            first_para = post.caption.split("\n\n")[0].strip()[:200] or title
+            if attempt % 2 == 0 and category != EventCategory.VEFAT_TAZIYE:
+                card_payload = ViralCarouselPayload(
+                    theme=next_theme,
+                    brand_name=_tr_upper(self.profile.display_name),
+                    instagram_handle=self.profile.instagram_handle,
+                    location_badge=location_badge,
+                    cover_image=background_image or post.rendered_image_path,
+                    hook_headline=_tr_upper(title)[:90],
+                    hook_subheadline="ŞAHİNBEY GÜNDEM",
+                    detail_lead=first_para,
+                    detail_paragraphs=[p.strip() for p in post.caption.split("\n\n") if p.strip()][
+                        :4
+                    ]
+                    or [first_para],
+                )
+            else:
+                card_payload = BreakingNewsCardPayload(
+                    theme=next_theme,
+                    brand_name=_tr_upper(self.profile.display_name),
+                    instagram_handle=self.profile.instagram_handle,
+                    location_badge=location_badge,
+                    kicker="SON DAKİKA",
+                    headline_white=hl_white,
+                    headline_accent=hl_accent,
+                    subheadline=first_para,
+                    background_image=background_image or post.rendered_image_path,
+                    summary_items=[
+                        IconSummaryItem(
+                            icon="pin",
+                            highlight_title=neighborhood or district,
+                            body_text="Gaziantep yerel kaynaklarından doğrulandı.",
+                        ),
+                        IconSummaryItem(
+                            icon="star",
+                            highlight_title=f"Tasarım v{attempt}",
+                            body_text="Editör isteğiyle yeni görsel varyasyonu üretildi.",
+                        ),
+                        IconSummaryItem(
+                            icon="info",
+                            highlight_title="Detaylar",
+                            body_text="Gelişmeler anlık olarak takip ediliyor.",
+                        ),
+                    ],
+                )
+
+        prefix = f"{self.profile.profile_id}_{str(post.id)[:8]}_v{attempt}"
+        new_paths = await self.renderer.render_card(
+            payload=card_payload,
+            output_dir=self.regen_output_dir,
+            filename_prefix=prefix,
+        )
+        meta["regen_attempt"] = attempt
+        meta["theme"] = card_payload.theme.value
+        meta["rendered_paths"] = [str(p) for p in new_paths]
+        meta["card_payload"] = card_payload.model_dump(mode="json")
+        if background_image:
+            meta["background_image"] = background_image
+
+        await self.repository.update_rendered_media(
+            post.id,
+            rendered_image_path=str(new_paths[0]),
+            template_type=card_payload.template_type,
+            template_payload=meta,
+        )
+        await self.repository.update_approval_status(post.id, ApprovalStatus.PENDING)
+
+        source_urls_raw = meta.get("source_urls")
+        source_urls = [str(u) for u in source_urls_raw] if isinstance(source_urls_raw, list) else []
+        review_req = EditorialReviewRequest(
+            post_id=post.id,
+            title=f"{title} (v{attempt})",
+            category=category,
+            district=district,
+            neighborhood=neighborhood,
+            urgency_score=int(meta.get("urgency_score", 6)),
+            explore_score=float(meta.get("explore_score", 60.0)),
+            template_type=card_payload.template_type,
+            image_paths=new_paths,
+            caption=post.caption,
+            source_urls=source_urls,
+        )
+        await self.reviewer.send_for_approval(review_req)
+        return (
+            f"🎨 <b>Yeni görsel üretildi (v{attempt})!</b>\n"
+            f"Şablon: <code>{card_payload.template_type.value}</code> | "
+            f"Tema: <code>{card_payload.theme.value}</code>\n"
+            "Yeni taslak yukarıda 5 butonla onaya sunuldu."
+        )
 
     async def publish_due_scheduled_posts(
         self,

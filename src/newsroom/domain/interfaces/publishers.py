@@ -118,6 +118,18 @@ class PostRepositoryPort(Protocol):
         """Update the Instagram caption after an editor edit."""
         ...
 
+    async def update_rendered_media(
+        self,
+        post_id: UUID,
+        *,
+        rendered_image_path: str,
+        template_type: TemplateType,
+        template_payload: dict[str, object],
+        caption: str | None = None,
+    ) -> GeneratedPostEntity | None:
+        """Update rendered PNG path(s), template metadata, and optional caption after regen."""
+        ...
+
     async def mark_published(
         self,
         post_id: UUID,

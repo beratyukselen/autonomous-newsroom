@@ -114,6 +114,28 @@ class SqlAlchemyPostRepository:
         await self.session.refresh(model)
         return _model_to_entity(model)
 
+    async def update_rendered_media(
+        self,
+        post_id: UUID,
+        *,
+        rendered_image_path: str,
+        template_type: TemplateType,
+        template_payload: dict[str, object],
+        caption: str | None = None,
+    ) -> GeneratedPostEntity | None:
+        """Persist freshly regenerated visual asset paths and template metadata."""
+        model = await self.session.get(GeneratedPostModel, post_id)
+        if model is None:
+            return None
+        model.rendered_image_path = rendered_image_path
+        model.template_type = template_type.value
+        model.template_payload = dict(template_payload)
+        if caption is not None:
+            model.caption = caption.strip()
+        await self.session.commit()
+        await self.session.refresh(model)
+        return _model_to_entity(model)
+
     async def mark_published(
         self,
         post_id: UUID,
@@ -238,6 +260,25 @@ class InMemoryPostRepository:
         if post is None:
             return None
         post.caption = new_caption.strip()
+        return post
+
+    async def update_rendered_media(
+        self,
+        post_id: UUID,
+        *,
+        rendered_image_path: str,
+        template_type: TemplateType,
+        template_payload: dict[str, object],
+        caption: str | None = None,
+    ) -> GeneratedPostEntity | None:
+        post = self._posts.get(post_id)
+        if post is None:
+            return None
+        post.rendered_image_path = rendered_image_path
+        post.template_type = template_type
+        post.template_payload = dict(template_payload)
+        if caption is not None:
+            post.caption = caption.strip()
         return post
 
     async def mark_published(
