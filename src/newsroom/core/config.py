@@ -110,9 +110,18 @@ class Settings(BaseSettings):
     # AI & Embeddings
     gemini_api_key: str = ""
     gemini_model: str = "gemini-3.8-flash"
+    gemini_fallback_models: str = "gemini-3.5-flash"
     gemini_image_model: str = "gemini-3.1-flash-image"
     openai_api_key: str = ""
     embedding_dimension: int = 1536
+
+    def gemini_fallback_model_list(self) -> list[str]:
+        """Parse comma-separated Gemini fallback models while preserving order."""
+        return [
+            item.strip()
+            for item in self.gemini_fallback_models.split(",")
+            if item.strip() and item.strip() != self.gemini_model
+        ]
 
     # Langfuse LLMOps
     langfuse_public_key: str = ""

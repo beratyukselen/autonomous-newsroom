@@ -324,13 +324,15 @@ def build_editor_router(
 
         # Acknowledge callback immediately so slow Meta Graph API calls (>10s)
         # never trigger TelegramBadRequest ("query is too old") before replying.
-        ack_label = (
-            "🚀 Instagram'da yayınlanıyor..."
-            if callback_data.action == "publish"
-            else "⏳ İşleniyor..."
-        )
+        ack_labels: dict[EditorActionName, str] = {
+            "publish": "🚀 Instagram'da yayınlanıyor...",
+            "regen": "🎨 Yeni görsel varyasyonu hazırlanıyor...",
+            "queue": "⏰ Sıraya ekleniyor...",
+            "reject": "❌ Reddediliyor...",
+            "edit": "✏️ Düzenleniyor...",
+        }
         with contextlib.suppress(TelegramBadRequest):
-            await query.answer(ack_label)
+            await query.answer(ack_labels.get(callback_data.action, "⏳ İşleniyor..."))
 
         try:
             result_text = await handler.handle_editor_action(post_id, callback_data.action)

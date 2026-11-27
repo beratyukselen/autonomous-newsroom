@@ -10,6 +10,7 @@ from aiogram import Bot, Dispatcher
 from newsroom.application.use_cases import EditorialPublishingUseCase
 from newsroom.core.config import Settings, TenantProfile, get_settings
 from newsroom.core.logging import configure_logging
+from newsroom.infrastructure.ai import create_llm_client
 from newsroom.infrastructure.db import AsyncSessionLocal, SqlAlchemyPostRepository
 from newsroom.infrastructure.publishers import (
     EditorActionName,
@@ -18,6 +19,8 @@ from newsroom.infrastructure.publishers import (
     create_telegram_notifier,
 )
 from newsroom.infrastructure.publishers.instagram import _is_configured_secret
+from newsroom.infrastructure.renderer import PlaywrightCardRenderer
+from newsroom.infrastructure.vision import create_image_generator
 
 logger = structlog.get_logger(__name__)
 
@@ -43,6 +46,9 @@ class SessionScopedEditorHandler:
                 reviewer=create_telegram_notifier(self.settings),
                 publisher=create_instagram_publisher(self.settings),
                 public_media_base_url=self.settings.public_media_base_url,
+                renderer=PlaywrightCardRenderer(),
+                llm_client=create_llm_client(self.settings),
+                image_generator=create_image_generator(self.settings),
             )
             return await use_case.handle_editor_action(
                 post_id,
@@ -58,6 +64,9 @@ class SessionScopedEditorHandler:
                 reviewer=create_telegram_notifier(self.settings),
                 publisher=create_instagram_publisher(self.settings),
                 public_media_base_url=self.settings.public_media_base_url,
+                renderer=PlaywrightCardRenderer(),
+                llm_client=create_llm_client(self.settings),
+                image_generator=create_image_generator(self.settings),
             )
             return await use_case.format_daily_status_summary()
 
