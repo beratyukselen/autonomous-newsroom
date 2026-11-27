@@ -7,10 +7,15 @@ from uuid import uuid4
 from fastapi.testclient import TestClient
 
 from newsroom.api.main import create_app
-from newsroom.application.use_cases.publishing import EditorialPublishingUseCase
+from newsroom.application.dto.visual_cards import BaseCardPayload
+from newsroom.application.use_cases.publishing import (
+    EditorialPublishingUseCase,
+    select_next_visual_theme,
+)
 from newsroom.core.config import Settings
-from newsroom.domain.enums import ApprovalStatus, EventCategory, TemplateType
+from newsroom.domain.enums import ApprovalStatus, EventCategory, TemplateType, VisualTheme
 from newsroom.domain.interfaces.publishers import EditorialReviewRequest
+from newsroom.infrastructure.ai.llm_clients import DeterministicMockLLMClient
 from newsroom.infrastructure.db.post_repository import InMemoryPostRepository
 from newsroom.infrastructure.publishers.instagram import DryRunInstagramPublisher
 from newsroom.infrastructure.publishers.telegram_bot import (
@@ -20,6 +25,7 @@ from newsroom.infrastructure.publishers.telegram_bot import (
     format_review_message,
     is_authorized_editor_chat,
 )
+from newsroom.infrastructure.vision import LocalAtmosphericBackgroundGenerator
 
 
 def test_editor_keyboard_five_buttons_respect_telegram_64_byte_limit() -> None:
@@ -285,3 +291,85 @@ def test_publishing_policy_api_endpoint() -> None:
     assert data["min_gap_minutes"] == 120
     assert data["breaking_override_urgency"] == 9
     assert len(data["publish_slots"]) == 5
+
+
+class _StubCardRenderer:
+    """Fast in-memory stub implementing `CardRendererPort` for regen workflow tests."""
+
+    def __init__(self) -> None:
+        self.rendered_payloads: list[BaseCardPayload] = []
+
+    async def render_card(
+        self,
+        payload: BaseCardPayload,
+        output_dir: Path,
+        filename_prefix: str,
+    ) -> list[Path]:
+        self.rendered_payloads.append(payload)
+        output_dir.mkdir(parents=True, exist_ok=True)
+        out = output_dir / f"{filename_prefix}.png"
+        out.write_bytes(b"PNG_STUB")
+        return [out]
+
+
+async def test_regen_button_builds_fresh_visual_variation_and_resends_to_telegram(
+    tmp_path: Path,
+) -> None:
+    assert (
+        select_next_visual_theme(
+            VisualTheme.CRIMSON_ALERT,
+            category=EventCategory.VEFAT_TAZIYE,
+            template_type=TemplateType.MEMORIAL_CARD,
+        )
+        == VisualTheme.NOIR_MEMORIAL
+    )
+
+    profile = Settings(active_profile="sahinbey").load_tenant_profile()
+    repo = InMemoryPostRepository()
+    reviewer = DryRunTelegramNotifier()
+    publisher = DryRunInstagramPublisher()
+    stub_renderer = _StubCardRenderer()
+
+    workflow = EditorialPublishingUseCase(
+        profile=profile,
+        repository=repo,
+        reviewer=reviewer,
+        publisher=publisher,
+        renderer=stub_renderer,
+        llm_client=DeterministicMockLLMClient(),
+        image_generator=LocalAtmosphericBackgroundGenerator(width=320, height=240),
+        regen_output_dir=tmp_path / "regen",
+    )
+
+    out = await workflow.submit_post(
+        cluster_id=uuid4(),
+        title="Şahinbey'de Yeni Spor Kompleksi Açıldı",
+        category=EventCategory.SPOR,
+        template_type=TemplateType.BREAKING_NEWS,
+        rendered_paths=[tmp_path / "initial.png"],
+        caption="Şahinbey'de gençler için yeni spor kompleksi hizmete girdi. #şahinbey",
+        neighborhood="Karataş",
+        urgency_score=7,
+        template_payload={"theme": VisualTheme.CRIMSON_ALERT.value},
+    )
+    assert len(reviewer.sent_requests) == 1
+
+    # 1st regen -> cycles theme CRIMSON_ALERT -> OCEAN_CIVIC, stays BREAKING_NEWS
+    msg_v1 = await workflow.handle_editor_action(out.post_id, "regen")
+    assert "v1" in msg_v1
+    assert "OCEAN_CIVIC" in msg_v1
+    assert len(stub_renderer.rendered_payloads) == 1
+    assert stub_renderer.rendered_payloads[0].theme == VisualTheme.OCEAN_CIVIC
+    assert len(reviewer.sent_requests) == 2
+
+    # 2nd regen -> cycles OCEAN_CIVIC -> EMERALD_GOOD, switches to VIRAL_CAROUSEL
+    msg_v2 = await workflow.handle_editor_action(out.post_id, "regen")
+    assert "v2" in msg_v2
+    assert "EMERALD_GOOD" in msg_v2
+    assert stub_renderer.rendered_payloads[1].theme == VisualTheme.EMERALD_GOOD
+    assert stub_renderer.rendered_payloads[1].template_type == TemplateType.VIRAL_CAROUSEL
+    assert len(reviewer.sent_requests) == 3
+
+    updated = await repo.get_post(out.post_id)
+    assert updated is not None
+    assert "_v2.png" in updated.rendered_image_path
