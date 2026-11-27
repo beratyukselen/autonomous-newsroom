@@ -1,5 +1,6 @@
 """Telegram Human-in-the-Loop (HITL) Editor Bot built with aiogram 3.x."""
 
+import contextlib
 import html
 from typing import Literal, Protocol
 from uuid import UUID
@@ -7,6 +8,7 @@ from uuid import UUID
 import structlog
 from aiogram import Bot, F, Router
 from aiogram.enums import ParseMode
+from aiogram.exceptions import TelegramBadRequest
 from aiogram.filters import Command
 from aiogram.filters.callback_data import CallbackData
 from aiogram.types import (
@@ -288,8 +290,26 @@ def build_editor_router(
                 )
             return
 
-        result_text = await handler.handle_editor_action(post_id, callback_data.action)
-        await query.answer("İşlem tamamlandı ✅")
+        # Acknowledge callback immediately so slow Meta Graph API calls (>10s)
+        # never trigger TelegramBadRequest ("query is too old") before replying.
+        ack_label = (
+            "🚀 Instagram'da yayınlanıyor..."
+            if callback_data.action == "publish"
+            else "⏳ İşleniyor..."
+        )
+        with contextlib.suppress(TelegramBadRequest):
+            await query.answer(ack_label)
+
+        try:
+            result_text = await handler.handle_editor_action(post_id, callback_data.action)
+        except Exception as exc:
+            logger.exception(
+                "telegram.editor_action_failed", post_id=str(post_id), action=callback_data.action
+            )
+            result_text = (
+                f"⚠️ İşlem sırasında hata oluştu: <code>{html.escape(str(exc)[:300])}</code>"
+            )
+
         if isinstance(query.message, Message):
             await query.message.answer(result_text, parse_mode=ParseMode.HTML)
 
