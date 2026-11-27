@@ -2,6 +2,7 @@
 
 import contextlib
 import html
+import re
 from typing import Literal, Protocol
 from uuid import UUID
 
@@ -81,7 +82,7 @@ def build_editor_keyboard(post_id: UUID) -> InlineKeyboardMarkup:
                     callback_data=EditorActionCallback(action="regen", post_id=pid).pack(),
                 ),
                 InlineKeyboardButton(
-                    text="✏️ Başlığı Düzenle",
+                    text="✏️ Açıklamayı Düzenle",
                     callback_data=EditorActionCallback(action="edit", post_id=pid).pack(),
                 ),
             ],
@@ -95,8 +96,27 @@ def build_editor_keyboard(post_id: UUID) -> InlineKeyboardMarkup:
     )
 
 
-def format_review_message(request: EditorialReviewRequest, *, max_caption_chars: int = 420) -> str:
-    """Render an HTML-safe Telegram preview card with Explore score, metadata, and sources."""
+TELEGRAM_PHOTO_CAPTION_LIMIT = 1024
+TELEGRAM_MESSAGE_TEXT_LIMIT = 4096
+_HTML_TAG_RE = re.compile(r"<[^>]+>")
+
+
+def _visible_text_len(html_text: str) -> int:
+    """Estimate Telegram's visible character count after HTML entity & tag parsing."""
+    return len(html.unescape(_HTML_TAG_RE.sub("", html_text)))
+
+
+def format_review_message(
+    request: EditorialReviewRequest,
+    *,
+    max_caption_chars: int | None = None,
+) -> str:
+    """Render an HTML-safe Telegram preview card showing the full Instagram caption by default.
+
+    Instagram captions are at most 2,200 chars while Telegram text messages support 4,096 chars,
+    so no caption or hashtag truncation occurs unless `max_caption_chars` is explicitly requested
+    or the overall Telegram message would exceed 4,096 visible characters.
+    """
     header = (
         "🚨 <b>ACİL DURUM OVERRIDE — ONAY BEKLİYOR</b>"
         if request.is_breaking_override
@@ -115,32 +135,40 @@ def format_review_message(request: EditorialReviewRequest, *, max_caption_chars:
     )
 
     caption_preview = request.caption.strip()
-    if len(caption_preview) > max_caption_chars:
+    if max_caption_chars is not None and len(caption_preview) > max_caption_chars:
         caption_preview = f"{caption_preview[:max_caption_chars].rstrip()}..."
 
-    lines = [
-        header,
-        "",
-        f"📌 <b>{html.escape(request.title)}</b>",
-        f"📍 {html.escape(location)} | 🏷️ <code>{html.escape(request.category.value)}</code>",
-        (
-            f"🔥 Keşfet Skoru: <b>{request.explore_score:.1f}/100</b> | "
-            f"⚡ Aciliyet: <b>{request.urgency_score}/10</b>{slot_info}"
-        ),
-        f"🎨 Şablon: <code>{html.escape(request.template_type.value)}</code> ({slide_label})",
-        "",
-        "<b>📝 Instagram Açıklaması:</b>",
-        f"<i>{html.escape(caption_preview)}</i>",
-    ]
+    def _build_message(cap_text: str) -> str:
+        lines = [
+            header,
+            "",
+            f"📌 <b>{html.escape(request.title)}</b>",
+            f"📍 {html.escape(location)} | 🏷️ <code>{html.escape(request.category.value)}</code>",
+            (
+                f"🔥 Keşfet Skoru: <b>{request.explore_score:.1f}/100</b> | "
+                f"⚡ Aciliyet: <b>{request.urgency_score}/10</b>{slot_info}"
+            ),
+            f"🎨 Şablon: <code>{html.escape(request.template_type.value)}</code> ({slide_label})",
+            "",
+            "<b>📝 Instagram Açıklaması (Tam Metin):</b>",
+            f"<i>{html.escape(cap_text)}</i>",
+        ]
 
-    if request.source_urls:
-        lines.append("")
-        lines.append("<b>🔗 Kaynaklar:</b>")
-        for idx, url in enumerate(request.source_urls[:3], start=1):
-            safe_url = html.escape(url, quote=True)
-            lines.append(f'{idx}. <a href="{safe_url}">Kaynağı Aç</a>')
+        if request.source_urls:
+            lines.append("")
+            lines.append("<b>🔗 Kaynaklar:</b>")
+            for idx, url in enumerate(request.source_urls[:3], start=1):
+                safe_url = html.escape(url, quote=True)
+                lines.append(f'{idx}. <a href="{safe_url}">Kaynağı Aç</a>')
 
-    return "\n".join(lines)
+        return "\n".join(lines)
+
+    rendered = _build_message(caption_preview)
+    overflow = _visible_text_len(rendered) - (TELEGRAM_MESSAGE_TEXT_LIMIT - 20)
+    if overflow > 0 and len(caption_preview) > overflow + 3:
+        trimmed = f"{caption_preview[: len(caption_preview) - overflow - 3].rstrip()}..."
+        rendered = _build_message(trimmed)
+    return rendered
 
 
 def is_authorized_editor_chat(chat_id: int | str | None, authorized_chat_id: str) -> bool:
@@ -166,7 +194,11 @@ class TelegramEditorNotifier:
         bot = Bot(token=self.bot_token)
         try:
             existing_paths = [path for path in request.image_paths if path.exists()]
-            if len(existing_paths) == 1 and len(text) <= 1000:
+            fits_in_photo_caption = (
+                _visible_text_len(text) <= TELEGRAM_PHOTO_CAPTION_LIMIT - 24
+                and len(text) <= TELEGRAM_PHOTO_CAPTION_LIMIT
+            )
+            if len(existing_paths) == 1 and fits_in_photo_caption:
                 sent = await bot.send_photo(
                     chat_id=self.editor_chat_id,
                     photo=FSInputFile(existing_paths[0]),

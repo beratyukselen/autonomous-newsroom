@@ -1,5 +1,6 @@
 """Application use case orchestrating Daily Quota, Telegram HITL Review & Instagram Publishing."""
 
+import html
 from collections.abc import Awaitable, Callable, Sequence
 from dataclasses import dataclass, field
 from datetime import UTC, datetime
@@ -305,15 +306,27 @@ class EditorialPublishingUseCase:
             )
 
         if action == "edit":
+            if post.instagram_media_id:
+                return (
+                    f"ℹ️ Bu gönderi zaten yayınlanmış (Media ID: "
+                    f"<code>{post.instagram_media_id}</code>), düzenlenemez."
+                )
             if not new_caption or not new_caption.strip():
                 return "⚠️ Yeni açıklama boş olamaz."
-            await self.repository.update_caption(post_id, new_caption)
+            cleaned_caption = new_caption.strip()
+            await self.repository.update_caption(post_id, cleaned_caption)
             return (
-                "✏️ <b>Açıklama güncellendi!</b>\n"
+                "✏️ <b>Açıklama güncellendi (Tam Metin):</b>\n\n"
+                f"<i>{html.escape(cleaned_caption)}</i>\n\n"
                 "Aşağıdaki butonlardan hemen paylaşabilir veya sıraya ekleyebilirsin."
             )
 
         if action == "regen":
+            if post.instagram_media_id:
+                return (
+                    f"ℹ️ Bu gönderi zaten yayınlanmış (Media ID: "
+                    f"<code>{post.instagram_media_id}</code>), yenilenemez."
+                )
             if self.regenerate_hook is not None:
                 return await self.regenerate_hook(post_id)
             await self.repository.update_approval_status(post_id, ApprovalStatus.PENDING)
