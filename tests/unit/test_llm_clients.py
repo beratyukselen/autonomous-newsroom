@@ -3,7 +3,9 @@
 from pathlib import Path
 
 import cv2
+import httpx
 import numpy as np
+import pytest
 
 from newsroom.application.dto import (
     ArtDirectionPackage,
@@ -132,3 +134,78 @@ def test_extract_json_block_picks_final_valid_object_when_schema_echoed() -> Non
 
     multi = '{"echo": 1}\nSome note\n{"final": "answer"}'
     assert _extract_json_block(multi) == '{"final": "answer"}'
+
+
+async def test_gemini_client_auto_failover_from_503_to_fallback_model() -> None:
+    called_models: list[str] = []
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        assert request.headers.get("x-goog-api-key") == "test-gemini-key"
+        assert "test-gemini-key" not in str(request.url)
+        model_segment = request.url.path.split("/models/")[1].split(":")[0]
+        called_models.append(model_segment)
+
+        if model_segment == "gemini-3.8-flash":
+            return httpx.Response(503, json={"error": {"message": "overloaded"}})
+        return httpx.Response(
+            200,
+            json={
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "text": (
+                                        '{"verified_summary": "Şahinbey belediyesi yeni parkı '
+                                        'hizmete açtı.", "key_facts": ["Park açıldı"], '
+                                        '"source_count": 2, "confidence_score": 0.91, '
+                                        '"has_conflict": false, "conflict_notes": null}'
+                                    )
+                                }
+                            ]
+                        }
+                    }
+                ],
+                "usageMetadata": {"promptTokenCount": 50, "candidatesTokenCount": 30},
+            },
+        )
+
+    client = GeminiStructuredLLMClient(
+        api_key="test-gemini-key",
+        model="gemini-3.8-flash",
+        fallback_models=("gemini-3.5-flash",),
+        max_retries=2,
+        retry_base_seconds=0.0,
+        rate_limit_base_seconds=0.0,
+        transport=httpx.MockTransport(handler),
+    )
+    res = await client.generate_structured(
+        system_prompt="Fact checker",
+        user_prompt="Test",
+        response_model=FactCheckSynthesis,
+    )
+
+    assert called_models == ["gemini-3.8-flash", "gemini-3.8-flash", "gemini-3.5-flash"]
+    assert res.model_name == "gemini-3.5-flash"
+    assert res.parsed.source_count == 2
+
+
+async def test_gemini_client_raises_when_primary_and_fallback_both_429() -> None:
+    def handler(_request: httpx.Request) -> httpx.Response:
+        return httpx.Response(429, json={"error": {"message": "rate limited"}})
+
+    client = GeminiStructuredLLMClient(
+        api_key="test-gemini-key",
+        model="gemini-3.8-flash",
+        fallback_models=("gemini-3.5-flash",),
+        max_retries=1,
+        retry_base_seconds=0.0,
+        rate_limit_base_seconds=0.0,
+        transport=httpx.MockTransport(handler),
+    )
+    with pytest.raises(RuntimeError, match=r"gemini-3\.8-flash, gemini-3\.5-flash"):
+        await client.generate_structured(
+            system_prompt="Fact checker",
+            user_prompt="Test",
+            response_model=FactCheckSynthesis,
+        )

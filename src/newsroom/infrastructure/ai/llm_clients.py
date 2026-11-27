@@ -4,9 +4,11 @@ import asyncio
 import json
 import re
 import time
+from collections.abc import Sequence
 from typing import Any
 
 import httpx
+import structlog
 from pydantic import BaseModel
 
 from newsroom.application.dto.agent_outputs import (
@@ -21,6 +23,8 @@ from newsroom.domain.interfaces.ai import LLMCallResult, StructuredLLMClientPort
 from newsroom.domain.rules import infer_initial_category
 from newsroom.infrastructure.ai.geo_filter import tr_lower
 from newsroom.infrastructure.scrapers.http_client import tr_upper
+
+logger = structlog.get_logger(__name__)
 
 
 def _extract_json_block(raw_text: str) -> str:
@@ -50,7 +54,7 @@ def _extract_json_block(raw_text: str) -> str:
 
 
 class GeminiStructuredLLMClient:
-    """Async Google Gemini adapter enforcing JSON output validated via Pydantic v2."""
+    """Async Google Gemini adapter enforcing JSON output with automatic model failover."""
 
     BASE_URL = "https://generativelanguage.googleapis.com/v1beta/models"
 
@@ -58,13 +62,24 @@ class GeminiStructuredLLMClient:
         self,
         api_key: str,
         model: str = "gemini-3.8-flash",
+        *,
+        fallback_models: Sequence[str] = ("gemini-3.5-flash",),
         timeout_seconds: float = 45.0,
-        max_retries: int = 4,
+        max_retries: int = 2,
+        retry_base_seconds: float = 1.5,
+        rate_limit_base_seconds: float = 4.0,
+        transport: httpx.AsyncBaseTransport | None = None,
     ) -> None:
         self.api_key = api_key
         self.model = model
+        self.fallback_models = tuple(
+            m.strip() for m in fallback_models if m.strip() and m.strip() != model
+        )
         self.timeout_seconds = timeout_seconds
         self.max_retries = max_retries
+        self.retry_base_seconds = retry_base_seconds
+        self.rate_limit_base_seconds = rate_limit_base_seconds
+        self._transport = transport
 
     async def generate_structured[T: BaseModel](
         self,
@@ -78,7 +93,6 @@ class GeminiStructuredLLMClient:
             f"Yanıtını SADECE aşağıdaki JSON şemasına %100 uygun geçerli JSON olarak üret:\n"
             f"{schema_json}"
         )
-        url = f"{self.BASE_URL}/{self.model}:generateContent"
         headers = {
             "x-goog-api-key": self.api_key,
             "Content-Type": "application/json",
@@ -92,34 +106,76 @@ class GeminiStructuredLLMClient:
             },
         }
 
+        candidate_models = [self.model, *self.fallback_models]
         t0 = time.perf_counter()
         data: dict[str, Any] | None = None
+        used_model = self.model
         last_exc: Exception | None = None
-        async with httpx.AsyncClient(timeout=self.timeout_seconds) as client:
-            for attempt in range(1, self.max_retries + 1):
-                try:
-                    resp = await client.post(url, headers=headers, json=payload)
-                    if resp.status_code in {429, 500, 503} and attempt < self.max_retries:
-                        if resp.status_code == 429:
-                            retry_after = resp.headers.get("retry-after")
-                            delay = (
-                                float(retry_after)
-                                if retry_after and retry_after.isdigit()
-                                else 5.0 * attempt
+
+        async with httpx.AsyncClient(
+            timeout=self.timeout_seconds,
+            transport=self._transport,
+        ) as client:
+            for model_idx, active_model in enumerate(candidate_models):
+                url = f"{self.BASE_URL}/{active_model}:generateContent"
+                for attempt in range(1, self.max_retries + 1):
+                    try:
+                        resp = await client.post(url, headers=headers, json=payload)
+                        if resp.status_code in {429, 500, 503}:
+                            last_exc = httpx.HTTPStatusError(
+                                f"Transient {resp.status_code} on {active_model}",
+                                request=resp.request,
+                                response=resp,
                             )
-                        else:
-                            delay = 1.5 * attempt
-                        await asyncio.sleep(delay)
-                        continue
-                    resp.raise_for_status()
-                    data = resp.json()
+                            if attempt < self.max_retries:
+                                if resp.status_code == 429:
+                                    retry_after = resp.headers.get("retry-after")
+                                    delay = (
+                                        float(retry_after)
+                                        if retry_after and retry_after.isdigit()
+                                        else self.rate_limit_base_seconds * attempt
+                                    )
+                                else:
+                                    delay = self.retry_base_seconds * attempt
+                                if delay > 0:
+                                    await asyncio.sleep(delay)
+                                continue
+                            # Exhausted retries on current model -> failover to next model if any
+                            if model_idx + 1 < len(candidate_models):
+                                logger.warning(
+                                    "llm.gemini_model_failover",
+                                    failed_model=active_model,
+                                    next_model=candidate_models[model_idx + 1],
+                                    status_code=resp.status_code,
+                                )
+                            break
+                        if resp.status_code == 404 and model_idx + 1 < len(candidate_models):
+                            last_exc = httpx.HTTPStatusError(
+                                f"Model not found (404) on {active_model}",
+                                request=resp.request,
+                                response=resp,
+                            )
+                            logger.warning(
+                                "llm.gemini_model_failover",
+                                failed_model=active_model,
+                                next_model=candidate_models[model_idx + 1],
+                                status_code=404,
+                            )
+                            break
+                        resp.raise_for_status()
+                        data = resp.json()
+                        used_model = active_model
+                        break
+                    except httpx.HTTPError as exc:
+                        last_exc = exc
+                        if attempt < self.max_retries and self.retry_base_seconds > 0:
+                            await asyncio.sleep(self.retry_base_seconds * attempt)
+                if data is not None:
                     break
-                except httpx.HTTPError as exc:
-                    last_exc = exc
-                    if attempt < self.max_retries:
-                        await asyncio.sleep(1.5 * attempt)
+
         if data is None:
-            msg = f"Gemini request failed for {self.model}: {last_exc}"
+            tried = ", ".join(candidate_models)
+            msg = f"Gemini request failed across models [{tried}]: {last_exc}"
             raise RuntimeError(msg) from last_exc
 
         latency_ms = (time.perf_counter() - t0) * 1000.0
@@ -131,7 +187,7 @@ class GeminiStructuredLLMClient:
         usage = data.get("usageMetadata", {})
         return LLMCallResult(
             parsed=parsed,
-            model_name=self.model,
+            model_name=used_model,
             prompt_tokens=int(usage.get("promptTokenCount", 0)),
             completion_tokens=int(usage.get("candidatesTokenCount", 0)),
             latency_ms=latency_ms,
@@ -389,6 +445,7 @@ def create_llm_client(settings: Settings) -> StructuredLLMClientPort:
         return GeminiStructuredLLMClient(
             api_key=settings.gemini_api_key,
             model=settings.gemini_model,
+            fallback_models=settings.gemini_fallback_model_list(),
         )
     if _is_real_key(settings.openai_api_key):
         return OpenAIStructuredLLMClient(api_key=settings.openai_api_key)
