@@ -1,9 +1,12 @@
 """Unit tests for Meta Instagram Graph API v21 publisher and safe DryRun adapter."""
 
 import json
+from pathlib import Path
 from typing import Any
 
+import cv2
 import httpx
+import numpy as np
 import pytest
 
 from newsroom.core.config import Settings
@@ -11,6 +14,7 @@ from newsroom.infrastructure.publishers.instagram import (
     DryRunInstagramPublisher,
     MetaInstagramGraphPublisher,
     create_instagram_publisher,
+    ensure_jpeg_asset,
     resolve_public_media_urls,
 )
 
@@ -176,3 +180,23 @@ def test_create_instagram_publisher_factory() -> None:
         )
     )
     assert isinstance(live, MetaInstagramGraphPublisher)
+
+
+def test_ensure_jpeg_asset_converts_png_for_meta_graph_api(tmp_path: Path) -> None:
+    png_path = tmp_path / "card.png"
+    sample = np.full((135, 108, 3), 42, dtype=np.uint8)
+    ok, buf = cv2.imencode(".png", sample)
+    assert ok
+    png_path.write_bytes(buf.tobytes())
+
+    jpg_path = ensure_jpeg_asset(png_path)
+    assert jpg_path.suffix == ".jpg"
+    assert jpg_path.exists()
+    assert jpg_path.read_bytes()[:2] == b"\xff\xd8"  # Valid JPEG SOI header
+
+    urls = resolve_public_media_urls(
+        [png_path],
+        public_media_base_url="https://media.sahinbey.dev/media",
+        convert_local_png_to_jpeg=True,
+    )
+    assert urls[0].endswith("/card.jpg")

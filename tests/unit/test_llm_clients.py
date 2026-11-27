@@ -17,6 +17,7 @@ from newsroom.infrastructure.ai.llm_clients import (
     DeterministicMockLLMClient,
     GeminiStructuredLLMClient,
     OpenAIStructuredLLMClient,
+    _extract_json_block,
     create_llm_client,
 )
 from newsroom.infrastructure.vision import (
@@ -123,3 +124,11 @@ async def test_mock_classifier_protects_condolence_news_with_noir_theme() -> Non
     assert cls_res.parsed.is_sensitive_memorial is True
     assert cls_res.parsed.recommended_theme == VisualTheme.NOIR_MEMORIAL
     assert cls_res.parsed.recommended_template == TemplateType.MEMORIAL_CARD
+
+
+def test_extract_json_block_picks_final_valid_object_when_schema_echoed() -> None:
+    raw = 'Schema: {"type": "object"}\nResult:\n```json\n{"ok": true, "count": 2}\n```'
+    assert _extract_json_block(raw) == '{"ok": true, "count": 2}'
+
+    multi = '{"echo": 1}\nSome note\n{"final": "answer"}'
+    assert _extract_json_block(multi) == '{"final": "answer"}'
