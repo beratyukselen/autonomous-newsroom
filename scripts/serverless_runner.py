@@ -1,0 +1,517 @@
+"""$0/month Serverless CLI entrypoint run by GitHub Actions Cron & Telegram Webhook Dispatch."""
+
+import argparse
+import asyncio
+import base64
+from datetime import datetime
+from pathlib import Path
+from typing import cast
+from uuid import UUID, uuid4
+from zoneinfo import ZoneInfo
+
+import structlog
+
+from newsroom.application.use_cases import (
+    EditorialPublishingUseCase,
+    ProducePostFromClusterUseCase,
+    build_article_scrapers_for_profile,
+    build_outage_caption,
+    build_pharmacy_caption,
+)
+from newsroom.core.config import Settings, TenantProfile, get_settings
+from newsroom.core.logging import configure_logging
+from newsroom.domain.entities import EventClusterEntity, RawArticleEntity
+from newsroom.domain.enums import EventCategory, TemplateType
+from newsroom.domain.rules import EditorialCandidate, compute_explore_score, infer_initial_category
+from newsroom.infrastructure.ai import (
+    GeoRelevanceFilter,
+    NewsroomMultiAgentGraph,
+    cosine_similarity,
+    create_embedding_provider,
+    create_llm_client,
+    create_llmops_tracer,
+    prepare_article_embedding_text,
+)
+from newsroom.infrastructure.db import JsonFilePostRepository
+from newsroom.infrastructure.publishers import (
+    EditorActionName,
+    build_editor_keyboard,
+    create_instagram_publisher,
+    create_telegram_notifier,
+    ensure_jpeg_asset,
+)
+from newsroom.infrastructure.renderer import PlaywrightCardRenderer
+from newsroom.infrastructure.scrapers import (
+    GaskiWaterOutageScraper,
+    GaziantepPharmacyScraper,
+    MultiSourceIngestionOrchestrator,
+    ResilientHttpClient,
+    extract_opengraph_and_body,
+)
+from newsroom.infrastructure.vision import create_image_generator
+
+logger = structlog.get_logger(__name__)
+
+
+def _build_workflow(
+    settings: Settings,
+    profile: TenantProfile,
+    repo: JsonFilePostRepository,
+    media_dir: Path,
+    *,
+    force_hitl: bool = False,
+) -> EditorialPublishingUseCase:
+    if force_hitl:
+        profile.publishing.auto_approve_templates = []
+    return EditorialPublishingUseCase(
+        profile=profile,
+        repository=repo,
+        reviewer=create_telegram_notifier(settings),
+        publisher=create_instagram_publisher(settings),
+        public_media_base_url=settings.public_media_base_url,
+        renderer=PlaywrightCardRenderer(),
+        llm_client=create_llm_client(settings),
+        image_generator=create_image_generator(settings),
+        regen_output_dir=media_dir,
+    )
+
+
+def _export_jpegs(paths: list[Path]) -> list[Path]:
+    """Ensure sibling sRGB JPEG files exist for Meta Graph API CDN publishing."""
+    return [ensure_jpeg_asset(p) for p in paths]
+
+
+async def cmd_news_slot(state_dir: Path, max_posts: int) -> None:
+    """Scrape fresh Gaziantep/Şahinbey stories, deduplicate, pick top Explore, send to Telegram."""
+    settings = get_settings()
+    profile = settings.load_tenant_profile()
+    media_dir = state_dir / "media"
+    media_dir.mkdir(parents=True, exist_ok=True)
+    repo = JsonFilePostRepository(state_dir / "newsroom_state.json")
+
+    workflow = _build_workflow(settings, profile, repo, media_dir, force_hitl=True)
+    stats = await repo.get_today_publish_stats(since_utc=workflow._today_start_utc())
+    if stats.published_ai_today >= profile.publishing.max_daily_ai_posts:
+        print(
+            f"ℹ️ Günlük AI haber kotası doldu ({stats.published_ai_today}/"
+            f"{profile.publishing.max_daily_ai_posts}); yeni slot atlandı."
+        )
+        return
+
+    scrapers = build_article_scrapers_for_profile(profile, max_items_per_source=6)
+    raw_items = await MultiSourceIngestionOrchestrator(scrapers).collect_all()
+    unseen_items = [item for item in raw_items if not repo.is_article_seen(item.external_id)]
+    print(f"🕷️ {len(raw_items)} haber çekildi, {len(unseen_items)} yeni (görülmemiş) haber var.")
+    if not unseen_items:
+        return
+
+    geo_filter = GeoRelevanceFilter(profile)
+    candidates = []
+    for item in unseen_items:
+        geo = geo_filter.evaluate(item.title, item.content, source_name=item.source_name)
+        if not geo.is_relevant:
+            continue
+        pre_score = compute_explore_score(
+            EditorialCandidate(
+                cluster_id=item.external_id,
+                category=infer_initial_category(item.title, item.content),
+                urgency_score=6,
+                source_count=1,
+                has_real_media=bool(item.media_urls),
+                is_primary_district=geo.scope == "PRIMARY_DISTRICT",
+                has_neighborhood_match=bool(geo.neighborhood),
+            )
+        )
+        candidates.append((pre_score, geo, item))
+
+    candidates.sort(key=lambda row: row[0], reverse=True)
+    if not candidates:
+        print("ℹ️ Coğrafi filtreyi geçen yeni haber bulunamadı.")
+        repo.mark_articles_seen([it.external_id for it in unseen_items])
+        return
+
+    embedder = create_embedding_provider(settings)
+    threshold = profile.deduplication.similarity_threshold
+    clusters: list[tuple[EventClusterEntity, list[RawArticleEntity], list[float]]] = []
+    for _, geo, item in candidates[:12]:
+        vec = await embedder.embed_text(prepare_article_embedding_text(item.title, item.content))
+        best_idx: int | None = None
+        best_sim = -1.0
+        for idx, (_, _, c_vec) in enumerate(clusters):
+            sim = cosine_similarity(vec, c_vec)
+            if sim > best_sim:
+                best_sim = sim
+                best_idx = idx
+
+        article_ent = RawArticleEntity(
+            source_id=uuid4(),
+            external_id=item.external_id,
+            title=item.title,
+            content=item.content,
+            media_urls=list(item.media_urls),
+            embedding=vec,
+            published_at=item.published_at,
+        )
+        if best_idx is not None and best_sim >= threshold:
+            clusters[best_idx][1].append(article_ent)
+        else:
+            cluster = EventClusterEntity(
+                canonical_title=item.title,
+                category=infer_initial_category(item.title, item.content),
+                district=geo.district or profile.region.primary_district,
+                neighborhood=geo.neighborhood,
+                latitude=geo.latitude,
+                longitude=geo.longitude,
+            )
+            clusters.append((cluster, [article_ent], vec))
+
+    # Prioritize multi-source corroborated & media-rich clusters
+    clusters.sort(
+        key=lambda row: (len(row[1]), any(bool(a.media_urls) for a in row[1])),
+        reverse=True,
+    )
+
+    http = ResilientHttpClient(timeout_seconds=10.0, max_retries=2)
+    graph = NewsroomMultiAgentGraph(
+        llm_client=create_llm_client(settings),
+        image_generator=create_image_generator(settings),
+        tracer=create_llmops_tracer(settings),
+    )
+    producer = ProducePostFromClusterUseCase(graph=graph, renderer=PlaywrightCardRenderer())
+
+    submitted = 0
+    seen_ids: list[str] = []
+    for cluster, articles, _ in clusters:
+        if submitted >= max_posts:
+            break
+        lead = articles[0]
+        seen_ids.extend(a.external_id for a in articles)
+        matched_raw = next(
+            (it for _, _, it in candidates if it.external_id == lead.external_id),
+            None,
+        )
+        if matched_raw and (not lead.media_urls or len(lead.content) < 120):
+            try:
+                enc = "iso-8859-9" if "sahinbey.bel.tr" in matched_raw.url else None
+                detail_html = await http.get_text(matched_raw.url, force_encoding=enc)
+                imgs, body = extract_opengraph_and_body(detail_html, base_url=matched_raw.url)
+                for img in imgs:
+                    if img not in lead.media_urls:
+                        lead.media_urls.append(img)
+                if len(body) > len(lead.content):
+                    lead.content = body[:1800]
+            except RuntimeError:
+                pass
+
+        try:
+            pkg = await producer.execute(
+                profile=profile,
+                cluster=cluster,
+                source_articles=articles,
+                output_dir=media_dir,
+            )
+        except Exception as exc:
+            print(f"⚠️ Küme üretilemedi ({cluster.canonical_title[:50]}): {exc}")
+            continue
+
+        if not pkg.should_publish or pkg.classification is None or not pkg.rendered_paths:
+            print(f"⏭️ Ajan kararıyla atlandı: {pkg.skip_reason}")
+            continue
+
+        jpg_paths = _export_jpegs(pkg.rendered_paths)
+        cls = pkg.classification
+        template_payload: dict[str, object] = {
+            "theme": cls.recommended_theme.value,
+            "trace_id": pkg.trace_id,
+        }
+        if pkg.card_payload is not None:
+            dumped = pkg.card_payload.model_dump(mode="json")
+            template_payload["card_payload"] = dumped
+            bg = dumped.get("background_image") or dumped.get("cover_image")
+            if isinstance(bg, str) and bg:
+                template_payload["background_image"] = bg
+
+        source_urls = [
+            a.external_id for a in articles if a.external_id.startswith(("http://", "https://"))
+        ]
+        outcome = await workflow.submit_post(
+            cluster_id=cluster.id,
+            title=cluster.canonical_title,
+            category=cls.category,
+            template_type=(
+                pkg.card_payload.template_type
+                if pkg.card_payload is not None
+                else TemplateType.BREAKING_NEWS
+            ),
+            rendered_paths=jpg_paths,
+            caption=pkg.caption,
+            district=cls.district,
+            neighborhood=cls.neighborhood,
+            urgency_score=cls.urgency_score,
+            source_count=len(articles),
+            has_real_media=any(bool(a.media_urls) for a in articles),
+            source_urls=source_urls,
+            template_payload=template_payload,
+        )
+        submitted += 1
+        print(
+            f"✅ Telegram'a gönderildi: post_id={outcome.post_id} "
+            f"| explore={outcome.explore_score} | msg={outcome.telegram_message_id}"
+        )
+
+    repo.mark_articles_seen(seen_ids)
+    repo.prune_old_records(keep_days=14, media_dir=media_dir)
+
+
+async def cmd_pharmacy(state_dir: Path) -> None:
+    """Render today's live Şahinbey on-duty pharmacy card and send to Telegram HITL."""
+    settings = get_settings()
+    profile = settings.load_tenant_profile()
+    date_slug = datetime.now(ZoneInfo(profile.timezone)).strftime("%Y%m%d")
+    marker = f"pharmacy:{date_slug}"
+
+    media_dir = state_dir / "media"
+    media_dir.mkdir(parents=True, exist_ok=True)
+    repo = JsonFilePostRepository(state_dir / "newsroom_state.json")
+    if repo.has_daily_marker(marker):
+        print(f"ℹ️ Bugünkü nöbetçi eczane kartı zaten gönderilmiş ({marker}).")
+        return
+
+    district = profile.region.primary_district
+    payload = await GaziantepPharmacyScraper().fetch_duty_card(district=district)
+    png_paths = await PlaywrightCardRenderer().render_card(
+        payload=payload,
+        output_dir=media_dir,
+        filename_prefix=f"{profile.profile_id}_pharmacy_{date_slug}",
+    )
+    jpg_paths = _export_jpegs(png_paths)
+    caption = build_pharmacy_caption(
+        profile,
+        date_label=payload.duty_start_label,
+        pharmacy_count=len(payload.pharmacies),
+    )
+
+    # Always send to Telegram HITL first so GitHub Actions commits & pushes JPEG to CDN
+    # before the editor clicks ✅ Hemen Paylaş (zero CDN race condition!).
+    workflow = _build_workflow(settings, profile, repo, media_dir, force_hitl=True)
+    outcome = await workflow.submit_post(
+        cluster_id=uuid4(),
+        title=f"{payload.duty_start_label} — {district} Nöbetçi Eczaneler",
+        category=EventCategory.ECZANE,
+        template_type=TemplateType.PHARMACY_DUTY,
+        rendered_paths=jpg_paths,
+        caption=caption,
+        district=district,
+        urgency_score=8,
+        source_urls=["https://www.gaziantepeo.org.tr/nobetci-eczaneler"],
+        template_payload={"card_payload": payload.model_dump(mode="json")},
+    )
+    repo.set_daily_marker(marker, str(outcome.post_id))
+    print(f"💊 Nöbetçi eczane kartı Telegram'a gönderildi: post_id={outcome.post_id}")
+
+
+async def cmd_outages(state_dir: Path) -> None:
+    """Check live GASKİ water outages and send alert card to Telegram if active."""
+    settings = get_settings()
+    profile = settings.load_tenant_profile()
+    date_slug = datetime.now(ZoneInfo(profile.timezone)).strftime("%Y%m%d")
+    marker = f"outages:{date_slug}"
+
+    media_dir = state_dir / "media"
+    media_dir.mkdir(parents=True, exist_ok=True)
+    repo = JsonFilePostRepository(state_dir / "newsroom_state.json")
+    if repo.has_daily_marker(marker):
+        print(f"ℹ️ Bugünkü su kesintisi kartı zaten gönderilmiş ({marker}).")
+        return
+
+    district = profile.region.primary_district
+    payload = await GaskiWaterOutageScraper().fetch_outage_card(district=district)
+    if payload is None:
+        print("ℹ️ Bugün Şahinbey'de aktif GASKİ su kesintisi yok.")
+        return
+
+    png_paths = await PlaywrightCardRenderer().render_card(
+        payload=payload,
+        output_dir=media_dir,
+        filename_prefix=f"{profile.profile_id}_outage_{date_slug}",
+    )
+    jpg_paths = _export_jpegs(png_paths)
+    caption = build_outage_caption(
+        profile,
+        utility_kind=payload.utility_kind,
+        date_label=payload.date_label,
+        outage_count=len(payload.outages),
+    )
+
+    workflow = _build_workflow(settings, profile, repo, media_dir, force_hitl=True)
+    outcome = await workflow.submit_post(
+        cluster_id=uuid4(),
+        title=f"{payload.date_label} — {district} GASKİ Su Kesintisi",
+        category=EventCategory.SU_KESINTISI,
+        template_type=TemplateType.POWER_OUTAGE,
+        rendered_paths=jpg_paths,
+        caption=caption,
+        district=district,
+        urgency_score=8,
+        source_urls=["https://gaski.gov.tr/"],
+        template_payload={"card_payload": payload.model_dump(mode="json")},
+    )
+    repo.set_daily_marker(marker, str(outcome.post_id))
+    print(f"💧 Su kesintisi kartı Telegram'a gönderildi: post_id={outcome.post_id}")
+
+
+async def cmd_drain_queue(state_dir: Path) -> None:
+    """Publish at most one scheduled post if daily quota & 120m cooldown allow."""
+    settings = get_settings()
+    profile = settings.load_tenant_profile()
+    media_dir = state_dir / "media"
+    repo = JsonFilePostRepository(state_dir / "newsroom_state.json")
+    workflow = _build_workflow(settings, profile, repo, media_dir)
+    report = await workflow.publish_due_scheduled_posts()
+    print(
+        f"⏰ Sıra tarandı: checked={report.checked} | published={report.published} "
+        f"| deferred={report.deferred} | errors={report.errors}"
+    )
+
+
+async def cmd_handle_action(
+    state_dir: Path,
+    *,
+    action: str,
+    post_id_raw: str,
+    text_b64: str,
+) -> None:
+    """Execute a Telegram button callback or text reply dispatched by Cloudflare Worker."""
+    settings = get_settings()
+    profile = settings.load_tenant_profile()
+    media_dir = state_dir / "media"
+    media_dir.mkdir(parents=True, exist_ok=True)
+    repo = JsonFilePostRepository(state_dir / "newsroom_state.json")
+    workflow = _build_workflow(settings, profile, repo, media_dir, force_hitl=True)
+    notifier = workflow.reviewer
+    chat_id = settings.telegram_editor_chat_id
+
+    decoded_text = ""
+    if text_b64:
+        decoded_text = base64.b64decode(text_b64.encode("ascii")).decode("utf-8").strip()
+
+    if action == "status":
+        summary = await workflow.format_daily_status_summary()
+        await notifier.notify_status(summary)
+        return
+
+    if action == "cancel":
+        popped = repo.pop_pending_edit(chat_id)
+        msg = (
+            "❎ Açıklama düzenleme iptal edildi."
+            if popped is not None
+            else "Aktif bir düzenleme işlemi bulunmuyor."
+        )
+        await notifier.notify_status(msg)
+        return
+
+    if action == "edit":
+        pid = UUID(post_id_raw)
+        repo.set_pending_edit(chat_id, pid)
+        await notifier.notify_status(
+            "✏️ Lütfen bu gönderi için yeni Instagram açıklamasını yazıp gönderin.\n"
+            "<i>İptal etmek için /cancel yazabilirsiniz.</i>"
+        )
+        return
+
+    if action == "text_reply":
+        pending_pid = repo.pop_pending_edit(chat_id)
+        if pending_pid is None or not decoded_text:
+            return
+        reply_html = await workflow.handle_editor_action(
+            pending_pid,
+            "edit",
+            new_caption=decoded_text,
+        )
+        # Re-send confirmation with 5 buttons so editor can immediately publish/queue
+        from aiogram import Bot
+        from aiogram.enums import ParseMode
+
+        if settings.telegram_bot_token and chat_id:
+            bot = Bot(token=settings.telegram_bot_token)
+            try:
+                await bot.send_message(
+                    chat_id=chat_id,
+                    text=reply_html,
+                    parse_mode=ParseMode.HTML,
+                    reply_markup=build_editor_keyboard(pending_pid),
+                )
+            finally:
+                await bot.session.close()
+        return
+
+    if action in {"publish", "queue", "regen", "reject"}:
+        pid = UUID(post_id_raw)
+        typed_action = cast("EditorActionName", action)
+        reply_html = await workflow.handle_editor_action(pid, typed_action)
+        if action == "regen":
+            # Ensure newly regenerated PNG(s) also have sibling JPEGs for GitHub CDN publishing
+            updated = await repo.get_post(pid)
+            if updated is not None:
+                raw_paths = updated.template_payload.get("rendered_paths") or [
+                    updated.rendered_image_path
+                ]
+                jpgs = _export_jpegs([Path(str(p)) for p in raw_paths])
+                updated.template_payload["rendered_paths"] = [str(p) for p in jpgs]
+                await repo.update_rendered_media(
+                    pid,
+                    rendered_image_path=str(jpgs[0]),
+                    template_type=updated.template_type,
+                    template_payload=dict(updated.template_payload),
+                )
+        await notifier.notify_status(reply_html)
+        return
+
+    logger.warning("serverless.unknown_action", action=action)
+
+
+def main() -> None:
+    configure_logging(log_level="INFO", json_logs=False)
+    parser = argparse.ArgumentParser(description="Autonomous Newsroom $0 Serverless Runner")
+    parser.add_argument(
+        "--state-dir",
+        type=Path,
+        default=Path("state"),
+        help="Directory holding newsroom_state.json and media/ JPEGs.",
+    )
+    sub = parser.add_subparsers(dest="command", required=True)
+
+    p_news = sub.add_parser("news-slot")
+    p_news.add_argument("--max-posts", type=int, default=1)
+
+    sub.add_parser("pharmacy")
+    sub.add_parser("outages")
+    sub.add_parser("drain-queue")
+
+    p_act = sub.add_parser("handle-action")
+    p_act.add_argument("--action", required=True)
+    p_act.add_argument("--post-id", default="")
+    p_act.add_argument("--text-b64", default="")
+
+    args = parser.parse_args()
+    if args.command == "news-slot":
+        asyncio.run(cmd_news_slot(args.state_dir, max_posts=args.max_posts))
+    elif args.command == "pharmacy":
+        asyncio.run(cmd_pharmacy(args.state_dir))
+    elif args.command == "outages":
+        asyncio.run(cmd_outages(args.state_dir))
+    elif args.command == "drain-queue":
+        asyncio.run(cmd_drain_queue(args.state_dir))
+    elif args.command == "handle-action":
+        asyncio.run(
+            cmd_handle_action(
+                args.state_dir,
+                action=args.action,
+                post_id_raw=args.post_id,
+                text_b64=args.text_b64,
+            )
+        )
+
+
+if __name__ == "__main__":
+    main()

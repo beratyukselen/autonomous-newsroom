@@ -1,0 +1,119 @@
+name: 24/7 Serverless Newsroom (0 TL Cron)
+
+on:
+  schedule:
+    # All times are UTC (Istanbul = UTC+3)
+    - cron: "0 5 * * *"    # 08:00 Istanbul -> GASKİ water outage check
+    - cron: "30 5 * * *"   # 08:30 Istanbul -> AI News Slot #1 + scheduled queue drain
+    - cron: "30 9 * * *"   # 12:30 Istanbul -> AI News Slot #2 + scheduled queue drain
+    - cron: "30 12 * * *"  # 15:30 Istanbul -> AI News Slot #3 + scheduled queue drain
+    - cron: "30 14 * * *"  # 17:30 Istanbul -> Daily Şahinbey On-Duty Pharmacies
+    - cron: "30 15 * * *"  # 18:30 Istanbul -> AI News Slot #4 + scheduled queue drain
+    - cron: "30 17 * * *"  # 20:30 Istanbul -> AI News Slot #5 + scheduled queue drain
+  workflow_dispatch:
+    inputs:
+      task:
+        description: "Manual task to execute"
+        required: true
+        default: "news-slot"
+        type: choice
+        options:
+          - news-slot
+          - pharmacy
+          - outages
+          - drain-queue
+
+permissions:
+  contents: write
+
+concurrency:
+  group: serverless-state-writer
+  cancel-in-progress: false
+
+jobs:
+  run-newsroom:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_MODEL: ${{ secrets.GEMINI_MODEL || 'gemini-3.8-flash' }}
+      GEMINI_FALLBACK_MODELS: ${{ secrets.GEMINI_FALLBACK_MODELS || 'gemini-3.5-flash' }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_EDITOR_CHAT_ID: ${{ secrets.TELEGRAM_EDITOR_CHAT_ID }}
+      INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+      INSTAGRAM_BUSINESS_ACCOUNT_ID: ${{ secrets.INSTAGRAM_BUSINESS_ACCOUNT_ID }}
+      INSTAGRAM_GRAPH_API_VERSION: "v21.0"
+      PUBLIC_MEDIA_BASE_URL: "https://raw.githubusercontent.com/${{ github.repository }}/serverless-state/media"
+
+    steps:
+      - name: Checkout main repository
+        uses: actions/checkout@v4
+
+      - name: Checkout or initialize orphan serverless-state branch
+        run: |
+          if git ls-remote --exit-code --heads origin serverless-state >/dev/null 2>&1; then
+            git clone --depth 1 --branch serverless-state \
+              "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" state
+          else
+            mkdir -p state/media
+            cd state
+            git init
+            git checkout --orphan serverless-state
+            git config user.name "newsroom-bot[bot]"
+            git config user.email "newsroom-bot@users.noreply.github.com"
+            echo '{"version": 1, "posts": {}, "seen_articles": {}, "daily_markers": {}, "pending_edits": {}}' > newsroom_state.json
+            touch media/.gitkeep
+            git add .
+            git commit -m "chore(state): initialize serverless-state branch"
+            git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+            git push -u origin serverless-state
+          fi
+
+      - name: Install uv & Python 3.12
+        uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+
+      - name: Sync dependencies
+        run: uv sync --frozen --no-dev
+
+      - name: Cache Playwright Chromium browser
+        id: playwright-cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('uv.lock') }}
+
+      - name: Install Playwright Chromium & Turkish fonts
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-core fonts-dejavu-core
+          uv run playwright install --with-deps chromium
+
+      - name: Execute scheduled or manual serverless task
+        run: |
+          TASK="${{ inputs.task }}"
+          if [ -z "$TASK" ]; then
+            case "${{ github.event.schedule }}" in
+              "0 5 * * *")   TASK="outages" ;;
+              "30 14 * * *") TASK="pharmacy" ;;
+              *)             TASK="news-slot" ;;
+            esac
+          fi
+          echo "Running serverless task: $TASK"
+          uv run python scripts/serverless_runner.py --state-dir state "$TASK"
+          if [ "$TASK" = "news-slot" ]; then
+            uv run python scripts/serverless_runner.py --state-dir state drain-queue
+          fi
+
+      - name: Commit & push updated state and JPEG media to serverless-state
+        run: |
+          cd state
+          git config user.name "newsroom-bot[bot]"
+          git config user.email "newsroom-bot@users.noreply.github.com"
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(state): sync serverless newsroom state & media"
+            git push origin serverless-state
+          else
+            echo "No state changes to commit."
+          fi
