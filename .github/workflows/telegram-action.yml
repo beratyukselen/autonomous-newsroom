@@ -1,0 +1,73 @@
+name: Telegram HITL Action Handler (0 TL Webhook)
+
+on:
+  repository_dispatch:
+    types: [telegram_editor_action]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: serverless-state-writer
+  cancel-in-progress: false
+
+jobs:
+  handle-telegram-action:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_MODEL: ${{ secrets.GEMINI_MODEL || 'gemini-3.8-flash' }}
+      GEMINI_FALLBACK_MODELS: ${{ secrets.GEMINI_FALLBACK_MODELS || 'gemini-3.5-flash' }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_EDITOR_CHAT_ID: ${{ secrets.TELEGRAM_EDITOR_CHAT_ID }}
+      INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+      INSTAGRAM_BUSINESS_ACCOUNT_ID: ${{ secrets.INSTAGRAM_BUSINESS_ACCOUNT_ID }}
+      INSTAGRAM_GRAPH_API_VERSION: "v21.0"
+      PUBLIC_MEDIA_BASE_URL: "https://raw.githubusercontent.com/${{ github.repository }}/serverless-state/media"
+      ACTION_NAME: ${{ github.event.client_payload.action }}
+      ACTION_POST_ID: ${{ github.event.client_payload.post_id }}
+      ACTION_TEXT_B64: ${{ github.event.client_payload.text_b64 }}
+
+    steps:
+      - name: Checkout main repository
+        uses: actions/checkout@v4
+
+      - name: Checkout serverless-state branch
+        run: |
+          git clone --depth 1 --branch serverless-state \
+            "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" state
+
+      - name: Install uv & Python 3.12
+        uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+
+      - name: Sync dependencies
+        run: uv sync --frozen --no-dev
+
+      - name: Install Playwright Chromium when regenerating visuals
+        if: env.ACTION_NAME == 'regen'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-core fonts-dejavu-core
+          uv run playwright install --with-deps chromium
+
+      - name: Run Telegram editor action
+        run: |
+          uv run python scripts/serverless_runner.py --state-dir state handle-action \
+            --action "$ACTION_NAME" \
+            --post-id "$ACTION_POST_ID" \
+            --text-b64 "$ACTION_TEXT_B64"
+
+      - name: Persist updated state & regenerated JPEGs to serverless-state
+        run: |
+          cd state
+          git config user.name "newsroom-bot[bot]"
+          git config user.email "newsroom-bot@users.noreply.github.com"
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(state): handle telegram action ($ACTION_NAME)"
+            git push origin serverless-state
+          else
+            echo "No state changes to commit."
+          fi

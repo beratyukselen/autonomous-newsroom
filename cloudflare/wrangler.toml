@@ -1,0 +1,6 @@
+name = "sahinbey-newsroom-webhook"
+main = "telegram_webhook.js"
+compatibility_date = "2026-01-01"
+
+[vars]
+GITHUB_REPO = "beratyukselen/autonomous-newsroom"
