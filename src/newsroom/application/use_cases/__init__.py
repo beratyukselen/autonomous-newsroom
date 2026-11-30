@@ -1,5 +1,12 @@
 """Application use cases."""
 
+from newsroom.application.use_cases.autonomous_cycle import (
+    AutonomousSlotReport,
+    ClusterQueuePort,
+    RunEditorialSlotUseCase,
+    build_outage_caption,
+    build_pharmacy_caption,
+)
 from newsroom.application.use_cases.deduplication import (
     DeduplicationReport,
     SemanticDeduplicationUseCase,
@@ -23,6 +30,8 @@ from newsroom.application.use_cases.publishing import (
 from newsroom.domain.rules import infer_initial_category
 
 __all__ = [
+    "AutonomousSlotReport",
+    "ClusterQueuePort",
     "DeduplicationReport",
     "EditorialPublishingUseCase",
     "GenerateDailyPharmacyCardUseCase",
@@ -31,9 +40,12 @@ __all__ = [
     "IngestionReport",
     "ProducePostFromClusterUseCase",
     "ProducedPostPackage",
+    "RunEditorialSlotUseCase",
     "ScheduledDrainReport",
     "SemanticDeduplicationUseCase",
     "SubmissionOutcome",
     "build_article_scrapers_for_profile",
+    "build_outage_caption",
+    "build_pharmacy_caption",
     "infer_initial_category",
 ]

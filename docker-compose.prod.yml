@@ -1,0 +1,131 @@
+# ============================================================================
+# Autonomous Newsroom — 24/7 Production Docker Compose Stack
+# Runs completely unattended on a Linux VPS, Oracle Cloud Free VM, or Mini PC:
+#   docker compose -f docker-compose.prod.yml up -d --build
+# With permanent Cloudflare HTTPS Tunnel (no open ports needed!):
+#   docker compose -f docker-compose.prod.yml --profile tunnel up -d --build
+# ============================================================================
+
+x-app-common: &app-common
+  build:
+    context: .
+    dockerfile: docker/Dockerfile
+  restart: unless-stopped
+  env_file:
+    - .env
+  environment: &app-env
+    APP_ENV: production
+    APP_DEBUG: "false"
+    TZ: Europe/Istanbul
+    POSTGRES_HOST: postgres
+    POSTGRES_PORT: "5432"
+    DATABASE_URL: postgresql+asyncpg://${POSTGRES_USER:-newsroom}:${POSTGRES_PASSWORD:-newsroom_secret}@postgres:5432/${POSTGRES_DB:-newsroom_db}
+    REDIS_URL: redis://redis:6379/0
+    CELERY_BROKER_URL: redis://redis:6379/0
+    CELERY_RESULT_BACKEND: redis://redis:6379/1
+  volumes:
+    - media_output:/app/output
+  logging: &default-logging
+    driver: json-file
+    options:
+      max-size: "10m"
+      max-file: "3"
+
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: newsroom-prod-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-newsroom}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-newsroom_secret}
+      POSTGRES_DB: ${POSTGRES_DB:-newsroom_db}
+      TZ: Europe/Istanbul
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./docker/init-db.sql:/docker-entrypoint-initdb.d/init-db.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-newsroom} -d ${POSTGRES_DB:-newsroom_db}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    logging: *default-logging
+
+  redis:
+    image: redis:7-alpine
+    container_name: newsroom-prod-redis
+    restart: unless-stopped
+    command: redis-server --appendonly yes --maxmemory 256mb --maxmemory-policy allkeys-lru
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    logging: *default-logging
+
+  api:
+    <<: *app-common
+    container_name: newsroom-prod-api
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    environment:
+      <<: *app-env
+      RUN_MIGRATIONS: "true"
+    ports:
+      - "${API_BIND_HOST:-127.0.0.1}:${API_PORT:-8000}:8000"
+    command: ["uv", "run", "uvicorn", "newsroom.api.main:app", "--host", "0.0.0.0", "--port", "8000"]
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8000/health"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+
+  worker:
+    <<: *app-common
+    container_name: newsroom-prod-worker
+    depends_on:
+      api:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    command: ["uv", "run", "celery", "-A", "newsroom.workers.celery_app", "worker", "--loglevel=info", "--concurrency=2"]
+
+  beat:
+    <<: *app-common
+    container_name: newsroom-prod-beat
+    depends_on:
+      api:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    command: ["uv", "run", "celery", "-A", "newsroom.workers.celery_app", "beat", "--loglevel=info"]
+
+  telegram-bot:
+    <<: *app-common
+    container_name: newsroom-prod-telegram-bot
+    depends_on:
+      api:
+        condition: service_healthy
+    command: ["uv", "run", "python", "scripts/run_telegram_bot.py"]
+
+  cloudflared:
+    image: cloudflare/cloudflared:latest
+    container_name: newsroom-prod-cloudflared
+    profiles: ["tunnel"]
+    restart: unless-stopped
+    depends_on:
+      api:
+        condition: service_healthy
+    command: ["tunnel", "--no-autoupdate", "run", "--token", "${CLOUDFLARE_TUNNEL_TOKEN}"]
+    logging: *default-logging
+
+volumes:
+  postgres_data:
+  redis_data:
+  media_output:
