@@ -1,0 +1,16 @@
+.git
+.gitignore
+.venv
+.env
+.env.*
+!.env.example
+.pytest_cache
+.mypy_cache
+.ruff_cache
+__pycache__
+*.pyc
+output/
+docs/reference_screenshots/
+tests/
+*.log
+.DS_Store

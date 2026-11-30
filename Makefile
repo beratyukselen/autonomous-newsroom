@@ -1,4 +1,4 @@
-.PHONY: install lint format typecheck check test up down logs migrate revision api worker beat bot ingest dedup run-live clean
+.PHONY: install lint format typecheck check test up down logs prod-up prod-tunnel-up prod-down prod-logs migrate revision api worker beat bot ingest dedup editorial-slot run-live clean
 
 install:
 	uv sync --all-groups
@@ -28,6 +28,18 @@ down:
 logs:
 	docker compose logs -f
 
+prod-up:
+	docker compose -f docker-compose.prod.yml up -d --build
+
+prod-tunnel-up:
+	docker compose -f docker-compose.prod.yml --profile tunnel up -d --build
+
+prod-down:
+	docker compose -f docker-compose.prod.yml --profile tunnel down
+
+prod-logs:
+	docker compose -f docker-compose.prod.yml logs -f api worker beat telegram-bot
+
 migrate:
 	uv run alembic upgrade head
 
@@ -51,6 +63,9 @@ ingest:
 
 dedup:
 	uv run python -c "import asyncio; from newsroom.workers.tasks import _run_semantic_deduplication; print(asyncio.run(_run_semantic_deduplication()))"
+
+editorial-slot:
+	uv run python -c "import asyncio; from newsroom.workers.tasks import _run_editorial_slot; print(asyncio.run(_run_editorial_slot()))"
 
 run-live:
 	uv run python scripts/run_live_newsroom.py
