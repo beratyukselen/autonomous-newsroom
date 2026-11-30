@@ -1,6 +1,7 @@
 """Database infrastructure package."""
 
 from newsroom.infrastructure.db.base import Base
+from newsroom.infrastructure.db.json_state_repository import JsonFilePostRepository
 from newsroom.infrastructure.db.models import (
     EventClusterModel,
     GeneratedPostModel,
@@ -22,6 +23,7 @@ __all__ = [
     "EventClusterModel",
     "GeneratedPostModel",
     "InMemoryPostRepository",
+    "JsonFilePostRepository",
     "NewsSourceModel",
     "PostMetricModel",
     "RawArticleModel",

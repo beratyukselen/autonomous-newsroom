@@ -81,7 +81,7 @@ def resolve_public_media_urls(
             local_path = ensure_jpeg_asset(local_path)
 
         normalized = local_path.as_posix().lstrip("./")
-        rel_path = normalized.removeprefix("output/")
+        rel_path = normalized.removeprefix("output/").removeprefix("state/media/")
 
         if base:
             resolved.append(f"{base}/{rel_path}")
