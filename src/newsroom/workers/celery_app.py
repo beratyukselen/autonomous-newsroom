@@ -24,6 +24,19 @@ def parse_cron_expression(expr: str) -> Any:
     )
 
 
+def parse_slot_time(slot_hhmm: str) -> Any:
+    """Convert an Istanbul prime-time slot string ('08:30') into a daily Celery `crontab`."""
+    parts = slot_hhmm.strip().split(":")
+    if len(parts) != 2 or not all(p.isdigit() for p in parts):
+        msg = f"Expected HH:MM slot format, got: {slot_hhmm!r}"
+        raise ValueError(msg)
+    hour_int, minute_int = int(parts[0]), int(parts[1])
+    if not (0 <= hour_int <= 23 and 0 <= minute_int <= 59):
+        msg = f"Slot out of 24h range: {slot_hhmm!r}"
+        raise ValueError(msg)
+    return crontab(minute=str(minute_int), hour=str(hour_int))
+
+
 def build_beat_schedule(profile: TenantProfile) -> dict[str, dict[str, Any]]:
     """Build Celery Beat schedule dynamically from the active tenant profile."""
     schedules = profile.schedules
@@ -32,7 +45,7 @@ def build_beat_schedule(profile: TenantProfile) -> dict[str, dict[str, Any]]:
     news_interval_min = int(schedules.get("breaking_news_interval_minutes", 5))
     publish_interval_min = int(schedules.get("scheduled_publish_interval_minutes", 15))
 
-    return {
+    beat: dict[str, dict[str, Any]] = {
         "daily-pharmacy-duty": {
             "task": "newsroom.generate_daily_pharmacy_card",
             "schedule": parse_cron_expression(pharmacy_cron),
@@ -54,6 +67,16 @@ def build_beat_schedule(profile: TenantProfile) -> dict[str, dict[str, Any]]:
             "kwargs": {"profile_id": profile.profile_id},
         },
     }
+
+    for slot in profile.publishing.publish_slots:
+        slug = slot.replace(":", "")
+        beat[f"editorial-slot-{slug}"] = {
+            "task": "newsroom.run_editorial_slot",
+            "schedule": parse_slot_time(slot),
+            "kwargs": {"profile_id": profile.profile_id, "max_posts": 1},
+        }
+
+    return beat
 
 
 settings = get_settings()
