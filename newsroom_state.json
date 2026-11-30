@@ -1,1 +1,94 @@
-{"version": 1, "posts": {}, "seen_articles": {}, "daily_markers": {}, "pending_edits": {}}
+{
+  "version": 1,
+  "posts": {
+    "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c": {
+      "id": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
+      "cluster_id": "6a50d51a-0e60-4028-a4f3-eff0ca267ee1",
+      "category": "ECZANE",
+      "template_type": "PHARMACY_DUTY",
+      "template_payload": {
+        "card_payload": {
+          "template_type": "PHARMACY_DUTY",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "city_badge": "GAZİANTEP",
+          "district_title": "ŞAHİNBEY",
+          "slogan": "Sağlığınız Her Zaman Önceliğimiz",
+          "duty_start_label": "1 ARALIK 2026 SALI AKŞAMINDAN",
+          "duty_end_label": "2 ARALIK 2026 ÇARŞAMBA SABAHINA KADAR",
+          "background_image": null,
+          "pharmacies": [
+            {
+              "name": "KALKANCI ECZANESI",
+              "address": "İnönü Cad. N:70/A (Eski Garajlar’ da-Murat Otel’i Karşısı)",
+              "phone": "0 (342) 252-42-46"
+            },
+            {
+              "name": "BEGÜL ECZANESİ",
+              "address": "İstiklal Mahallesi 76001 Nolu Sok. (Kafadar Sağlık Ocağı Karşısı , Pazar Pazarının Yanı Taziye Evi Karşısı)",
+              "phone": "0 (342) 336-50-90"
+            },
+            {
+              "name": "DÜZTEPE ECZANESİ",
+              "address": "İnönü Mah. Sadıklar Cad. No:7/A (Yaşam Hastanesi Acil Sağ Çaprazı, Düztepe Büyük Cemevi Karşısı)",
+              "phone": "0 (342) 251-70-70"
+            },
+            {
+              "name": "BİNEVLER RANA ECZANESİ",
+              "address": "Üniversite Bul. N:142/C (Binevler’de Reno Servisi Yanı)",
+              "phone": "0 (342) 339-65-51"
+            },
+            {
+              "name": "DEMİR ECZANESİ",
+              "address": "İbn-i sina mah.190011 nolu cadde Başakevler sitesi no:1DB (Şehir hastanesi acil kapısı karşısı)",
+              "phone": "0 (342) 332-00-32"
+            },
+            {
+              "name": "GÜNEYKENT ECZANESİ",
+              "address": "Güneykent Mahallesi 102208 Nolu Cadde No:9A/B-C (DefaLife hastanesi arkası Acil'in 50 mt yukarısı ışıkların sol köşesi)",
+              "phone": "0 (342) 360-60-16"
+            },
+            {
+              "name": "BAHADIR ECZANESİ",
+              "address": "15 Temmuz Mahallesi 148255 Nolu Cadde No:6/J (Üniversite Hastanesi Poliklinikleri Karşısı)",
+              "phone": "0 (534) 688-66-18"
+            },
+            {
+              "name": "FERYAL ECZANESİ",
+              "address": "Ertuğrulgazi mah. Su yolu cad. No:177/A (Alpet petrol 100 mt. İlerisi)",
+              "phone": "0 (532) 680-88-27"
+            }
+          ]
+        },
+        "title": "1 ARALIK 2026 SALI AKŞAMINDAN — Şahinbey Nöbetçi Eczaneler",
+        "category": "ECZANE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 60.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_pharmacy_20261201.jpg"
+        ],
+        "source_urls": [
+          "https://www.gaziantepeo.org.tr/nobetci-eczaneler"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_pharmacy_20261201.jpg",
+      "caption": "💊 1 ARALIK 2026 SALI AKŞAMINDAN — Gaziantep Şahinbey Nöbetçi Eczaneleri\n\nŞahinbey ilçemizde bugün nöbetçi olan 8 eczanenin güncel adres ve telefon bilgileri görselde yer almaktadır. 🏥\n\nAcil şifalar dileriz. İhtiyacı olabilecek sevdiklerinizle paylaşmayı ve kaydetmeyi unutmayın! 👇\n\n#şahinbey #gaziantep #nöbetçieczane #şahinbeynöbetçieczane #sahinbeysondakika",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-11-30T23:29:42.530493+00:00"
+    }
+  },
+  "seen_articles": {},
+  "daily_markers": {
+    "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c"
+  },
+  "pending_edits": {}
+}
