@@ -26,6 +26,7 @@ class ScrapedArticleData:
     content: str
     media_urls: list[str] = field(default_factory=list)
     published_at: datetime = field(default_factory=_utc_now)
+    has_verified_published_at: bool = False
 
 
 class PharmacyDutyScraperPort(Protocol):

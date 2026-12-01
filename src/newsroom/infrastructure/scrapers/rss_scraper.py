@@ -4,9 +4,11 @@ import asyncio
 import hashlib
 import re
 import xml.etree.ElementTree as ET
+from collections.abc import Sequence
 from datetime import UTC, datetime
 from email.utils import parsedate_to_datetime
 from urllib.parse import urljoin
+from zoneinfo import ZoneInfo
 
 import structlog
 from bs4 import BeautifulSoup
@@ -16,9 +18,53 @@ from newsroom.infrastructure.scrapers.http_client import ResilientHttpClient
 
 logger = structlog.get_logger(__name__)
 
+ISTANBUL_TZ = ZoneInfo("Europe/Istanbul")
+
 CONTENT_NS = "{http://purl.org/rss/1.0/modules/content/}encoded"
 MEDIA_CONTENT_NS = "{http://search.yahoo.com/mrss/}content"
 MEDIA_THUMB_NS = "{http://search.yahoo.com/mrss/}thumbnail"
+
+_TR_MONTHS: dict[str, int] = {
+    "ocak": 1,
+    "şubat": 2,
+    "subat": 2,
+    "mart": 3,
+    "nisan": 4,
+    "mayıs": 5,
+    "mayis": 5,
+    "haziran": 6,
+    "temmuz": 7,
+    "ağustos": 8,
+    "agustos": 8,
+    "eylül": 9,
+    "eylul": 9,
+    "ekim": 10,
+    "kasım": 11,
+    "kasim": 11,
+    "aralık": 12,
+    "aralik": 12,
+}
+
+_URL_DATE_PATH_RE = re.compile(r"/(20\d{2})/(0[1-9]|1[0-2])/(0[1-9]|[12]\d|3[01])/")
+_LD_DATE_PUBLISHED_RE = re.compile(
+    r'"(?:datePublished|dateCreated)"\s*:\s*"([^"]+)"',
+    re.IGNORECASE,
+)
+_TR_LABELED_DATE_RE = re.compile(
+    r"(?:Giriş|Yayınlanma|Yayın|Tarih)\s*:?\s*"
+    r"(\d{1,2})[./](\d{1,2})[./](20\d{2})(?:\s*[-–—,\s]\s*(\d{1,2}):(\d{2}))?",
+    re.IGNORECASE,
+)
+_TR_MONTH_DATE_RE = re.compile(
+    r"\b(\d{1,2})\s+"
+    r"(Ocak|Şubat|Subat|Mart|Nisan|Mayıs|Mayis|Haziran|Temmuz|"
+    r"Ağustos|Agustos|Eylül|Eylul|Ekim|Kasım|Kasim|Aralık|Aralik)"
+    r",?\s+(20\d{2})(?:\s*[-–—,\s]\s*(\d{1,2}):(\d{2}))?\b",
+    re.IGNORECASE,
+)
+_TR_DOTTED_DATE_RE = re.compile(
+    r"\b(\d{1,2})\.(\d{1,2})\.(20\d{2})(?:\s*[-–—]\s*(\d{1,2}):(\d{2}))?\b"
+)
 
 
 def _strip_html_and_collect_images(raw_html: str, base_url: str = "") -> tuple[str, list[str]]:
@@ -37,22 +83,137 @@ def _strip_html_and_collect_images(raw_html: str, base_url: str = "") -> tuple[s
     return text, images
 
 
-def _parse_pub_date(raw_date: str | None) -> datetime:
-    """Parse RFC-2822 or ISO-8601 feed timestamps into timezone-aware UTC datetime."""
+def _parse_pub_date_strict(raw_date: str | None) -> datetime | None:
+    """Parse RFC-2822 or ISO-8601 timestamps into timezone-aware UTC datetime, else None."""
     if not raw_date:
-        return datetime.now(UTC)
+        return None
     cleaned = raw_date.strip()
+    if not cleaned:
+        return None
     try:
         parsed = parsedate_to_datetime(cleaned)
         return parsed.astimezone(UTC) if parsed.tzinfo else parsed.replace(tzinfo=UTC)
     except (TypeError, ValueError):
         pass
 
+    # Normalize compact timezone offsets like +0300 -> +03:00 for Python fromisoformat
+    iso_candidate = cleaned.replace("Z", "+00:00")
+    iso_candidate = re.sub(r"([+-]\d{2})(\d{2})$", r"\1:\2", iso_candidate)
     try:
-        iso = datetime.fromisoformat(cleaned.replace("Z", "+00:00"))
-        return iso.astimezone(UTC) if iso.tzinfo else iso.replace(tzinfo=UTC)
+        iso = datetime.fromisoformat(iso_candidate)
+        if iso.tzinfo is None:
+            return iso.replace(tzinfo=ISTANBUL_TZ).astimezone(UTC)
+        return iso.astimezone(UTC)
     except ValueError:
-        return datetime.now(UTC)
+        return None
+
+
+def _parse_pub_date(raw_date: str | None) -> datetime:
+    """Parse RFC-2822 or ISO-8601 feed timestamps into timezone-aware UTC datetime."""
+    return _parse_pub_date_strict(raw_date) or datetime.now(UTC)
+
+
+def extract_date_from_url(url: str) -> datetime | None:
+    """Extract a `YYYY/MM/DD` publication date embedded in a Turkish news or CDN URL."""
+    match = _URL_DATE_PATH_RE.search(url)
+    if not match:
+        return None
+    year, month, day = int(match.group(1)), int(match.group(2)), int(match.group(3))
+    try:
+        # Assume end-of-day Istanbul (23:59) so same-day URL dates never look artificially stale
+        return datetime(year, month, day, 23, 59, tzinfo=ISTANBUL_TZ).astimezone(UTC)
+    except ValueError:
+        return None
+
+
+def extract_published_at_from_html(
+    html: str,
+    *,
+    media_urls: Sequence[str] = (),
+) -> datetime | None:
+    """Extract real article publication timestamp from Turkish news detail HTML.
+
+    Checks OpenGraph/meta tags, JSON-LD `datePublished`, `<time datetime>`, explicit Turkish
+    date labels (`Giriş: 14.02.2024`), Turkish month names (`01 Aralık, 2026`), and URL dates.
+    """
+    soup = BeautifulSoup(html, "html.parser")
+
+    # 1. Standard HTML meta tags (SonDakika, Haberler, DHA, Olay Medya, etc.)
+    for selector in (
+        'meta[property="article:published_time"]',
+        'meta[name="datePublished"]',
+        'meta[itemprop="datePublished"]',
+        'meta[name="pubdate"]',
+        'meta[name="publish-date"]',
+        'meta[name="DC.date.issued"]',
+        'meta[property="og:published_time"]',
+    ):
+        tag = soup.select_one(selector)
+        if tag is not None:
+            parsed = _parse_pub_date_strict(str(tag.get("content", "")))
+            if parsed is not None:
+                return parsed
+
+    # 2. JSON-LD `"datePublished"` / `"dateCreated"` (Habertürk, DHA, SonDakika, Haberler)
+    for match in _LD_DATE_PUBLISHED_RE.finditer(html):
+        parsed = _parse_pub_date_strict(match.group(1))
+        if parsed is not None:
+            return parsed
+
+    # 3. `<time datetime="...">`
+    for time_tag in soup.find_all("time", datetime=True):
+        parsed = _parse_pub_date_strict(str(time_tag.get("datetime", "")))
+        if parsed is not None:
+            return parsed
+
+    # 4. Explicit Turkish date cues in top article prose (`Giriş: 14.02.2024 - 11:31`)
+    container = soup.select_one("article") or soup.select_one("main") or soup.body or soup
+    visible_text = re.sub(r"\s+", " ", container.get_text(" ", strip=True))[:2500]
+
+    labeled = _TR_LABELED_DATE_RE.search(visible_text)
+    if labeled:
+        day, month, year = int(labeled.group(1)), int(labeled.group(2)), int(labeled.group(3))
+        hour = int(labeled.group(4)) if labeled.group(4) else 12
+        minute = int(labeled.group(5)) if labeled.group(5) else 0
+        try:
+            return datetime(year, month, day, hour, minute, tzinfo=ISTANBUL_TZ).astimezone(UTC)
+        except ValueError:
+            pass
+
+    # 5. Turkish month-name date (`01 Aralık, 2026` — Şahinbey Belediyesi & local portals)
+    month_match = _TR_MONTH_DATE_RE.search(visible_text)
+    if month_match:
+        day = int(month_match.group(1))
+        month_num = _TR_MONTHS.get(month_match.group(2).lower())
+        year = int(month_match.group(3))
+        hour = int(month_match.group(4)) if month_match.group(4) else 23
+        minute = int(month_match.group(5)) if month_match.group(5) else 59
+        if month_num is not None:
+            try:
+                return datetime(year, month_num, day, hour, minute, tzinfo=ISTANBUL_TZ).astimezone(
+                    UTC
+                )
+            except ValueError:
+                pass
+
+    # 6. Dotted Turkish date (`14.02.2024 - 09:32`) near top of page
+    dotted = _TR_DOTTED_DATE_RE.search(visible_text[:1200])
+    if dotted:
+        day, month, year = int(dotted.group(1)), int(dotted.group(2)), int(dotted.group(3))
+        hour = int(dotted.group(4)) if dotted.group(4) else 23
+        minute = int(dotted.group(5)) if dotted.group(5) else 59
+        try:
+            return datetime(year, month, day, hour, minute, tzinfo=ISTANBUL_TZ).astimezone(UTC)
+        except ValueError:
+            pass
+
+    # 7. Fallback to `/YYYY/MM/DD/` inside article media URLs
+    for url in media_urls:
+        parsed_url_dt = extract_date_from_url(url)
+        if parsed_url_dt is not None:
+            return parsed_url_dt
+
+    return None
 
 
 def extract_opengraph_and_body(html: str, base_url: str = "") -> tuple[list[str], str]:
@@ -143,6 +304,7 @@ class RssFeedScraper:
             title_clean = re.sub(r"\s+", " ", raw_title)
             final_content = body_text if len(body_text) > len(summary) else summary
 
+            parsed_pub = _parse_pub_date_strict(item.findtext("pubDate"))
             articles.append(
                 ScrapedArticleData(
                     source_name=self.source_name,
@@ -152,7 +314,8 @@ class RssFeedScraper:
                     summary=summary or title_clean,
                     content=final_content or title_clean,
                     media_urls=media_urls,
-                    published_at=_parse_pub_date(item.findtext("pubDate")),
+                    published_at=parsed_pub or datetime.now(UTC),
+                    has_verified_published_at=parsed_pub is not None,
                 )
             )
 

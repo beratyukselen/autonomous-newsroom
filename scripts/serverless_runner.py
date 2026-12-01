@@ -29,6 +29,7 @@ from newsroom.domain.rules import (
     extract_source_key,
     infer_initial_category,
     infer_initial_urgency,
+    is_article_fresh,
 )
 from newsroom.infrastructure.ai import (
     GeoRelevanceFilter,
@@ -55,6 +56,7 @@ from newsroom.infrastructure.scrapers import (
     MultiSourceIngestionOrchestrator,
     ResilientHttpClient,
     extract_opengraph_and_body,
+    extract_published_at_from_html,
 )
 from newsroom.infrastructure.vision import create_image_generator
 
@@ -114,9 +116,18 @@ async def cmd_news_slot(state_dir: Path, max_posts: int) -> None:
         return
 
     recent_sources, recent_categories = repo.get_recent_editorial_history(limit=5)
+    max_age_hours = float(profile.publishing.max_article_age_hours)
+    local_tz = ZoneInfo(profile.timezone)
     geo_filter = GeoRelevanceFilter(profile)
     candidates = []
+    stale_ids: list[str] = []
     for item in unseen_items:
+        # Stage 1 Freshness Gate: immediately drop stale RSS or URL-dated archive items
+        if item.has_verified_published_at and not is_article_fresh(
+            item.published_at, max_age_hours=max_age_hours
+        ):
+            stale_ids.append(item.external_id)
+            continue
         geo = geo_filter.evaluate(item.title, item.content, source_name=item.source_name)
         if not geo.is_relevant:
             continue
@@ -148,14 +159,18 @@ async def cmd_news_slot(state_dir: Path, max_posts: int) -> None:
         candidates.append((round(pre_score, 1), geo, item))
 
     candidates.sort(key=lambda row: row[0], reverse=True)
+    if stale_ids:
+        print(
+            f"🧹 {len(stale_ids)} eski arşiv haberi (>{int(max_age_hours)} saat) ön elemede elendi."
+        )
     if not candidates:
-        print("ℹ️ Coğrafi filtreyi geçen yeni haber bulunamadı.")
+        print("ℹ️ Coğrafi filtreyi ve güncellik kapısını geçen yeni haber bulunamadı.")
         repo.mark_articles_seen([it.external_id for it in unseen_items])
         return
 
     embedder = create_embedding_provider(settings)
     threshold = profile.deduplication.similarity_threshold
-    top_candidates = candidates[:12]
+    top_candidates = candidates[:20]
     vectors = await asyncio.gather(
         *(
             embedder.embed_text(prepare_article_embedding_text(item.title, item.content))
@@ -232,7 +247,10 @@ async def cmd_news_slot(state_dir: Path, max_posts: int) -> None:
             (it for _, _, it in candidates if it.external_id == lead.external_id),
             None,
         )
-        if matched_raw and (not lead.media_urls or len(lead.content) < 120):
+        # Stage 2 Mandatory Freshness Gate: ALWAYS verify detail-page publication date
+        # for HTML listing articles before spending Gemini tokens or sending to Telegram.
+        needs_date_check = matched_raw is not None and not matched_raw.has_verified_published_at
+        if matched_raw and (needs_date_check or not lead.media_urls or len(lead.content) < 120):
             try:
                 enc = "iso-8859-9" if "sahinbey.bel.tr" in matched_raw.url else None
                 detail_html = await http.get_text(matched_raw.url, force_encoding=enc)
@@ -242,8 +260,32 @@ async def cmd_news_slot(state_dir: Path, max_posts: int) -> None:
                         lead.media_urls.append(img)
                 if len(body) > len(lead.content):
                     lead.content = body[:1800]
+                if needs_date_check:
+                    verified_dt = extract_published_at_from_html(
+                        detail_html,
+                        media_urls=lead.media_urls,
+                    )
+                    if verified_dt is None:
+                        print(
+                            f"⏭️ Yayın tarihi doğrulanamadığı için atlandı: "
+                            f"{cluster.canonical_title[:55]}"
+                        )
+                        continue
+                    if not is_article_fresh(verified_dt, max_age_hours=max_age_hours):
+                        date_str = verified_dt.astimezone(local_tz).strftime("%d.%m.%Y %H:%M")
+                        print(
+                            f"⏭️ Eski haber elendi ({date_str} > {int(max_age_hours)}s): "
+                            f"{cluster.canonical_title[:55]}"
+                        )
+                        continue
+                    lead.published_at = verified_dt
             except RuntimeError:
-                pass
+                if needs_date_check:
+                    print(
+                        f"⏭️ Detay sayfası okunamadığı için tarih doğrulanamadı, atlandı: "
+                        f"{cluster.canonical_title[:55]}"
+                    )
+                    continue
 
         try:
             pkg = await producer.execute(
@@ -311,7 +353,7 @@ async def cmd_news_slot(state_dir: Path, max_posts: int) -> None:
             f"| explore={outcome.explore_score} | msg={outcome.telegram_message_id}"
         )
 
-    repo.mark_articles_seen(seen_ids)
+    repo.mark_articles_seen([*stale_ids, *seen_ids])
     repo.prune_old_records(keep_days=14, media_dir=media_dir)
 
 

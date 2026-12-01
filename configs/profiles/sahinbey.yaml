@@ -156,6 +156,7 @@ publishing:
   min_explore_urgency: 5
   breaking_override_urgency: 9
   max_per_category_per_day: 2
+  max_article_age_hours: 36
   publish_slots:
     - "08:30"
     - "12:30"
