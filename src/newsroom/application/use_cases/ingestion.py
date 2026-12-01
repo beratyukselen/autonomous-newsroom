@@ -16,6 +16,7 @@ from newsroom.domain.interfaces import (
     UtilityOutageScraperPort,
 )
 from newsroom.infrastructure.scrapers import (
+    HtmlListingScraper,
     MultiSourceIngestionOrchestrator,
     RssFeedScraper,
     SahinbeyMunicipalityScraper,
@@ -64,6 +65,18 @@ def build_article_scrapers_for_profile(
                 SahinbeyMunicipalityScraper(
                     listing_url=base_url,
                     source_name=name,
+                    max_items=max_items_per_source,
+                )
+            )
+        elif (
+            source_type == "SCRAPER" and str(src.get("scraper_kind", "")).upper() == "HTML_LISTING"
+        ):
+            scrapers.append(
+                HtmlListingScraper(
+                    source_name=name,
+                    listing_url=base_url,
+                    container_selector=str(src.get("container_selector", "main")),
+                    href_contains=(str(src["href_contains"]) if src.get("href_contains") else None),
                     max_items=max_items_per_source,
                 )
             )

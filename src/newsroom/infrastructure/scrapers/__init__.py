@@ -1,5 +1,6 @@
 """Ingestion scrapers for official utilities, RSS feeds, and municipal portals."""
 
+from newsroom.infrastructure.scrapers.html_listing_scraper import HtmlListingScraper
 from newsroom.infrastructure.scrapers.http_client import (
     ResilientHttpClient,
     decode_turkish_html,
@@ -23,6 +24,7 @@ from newsroom.infrastructure.scrapers.rss_scraper import (
 __all__ = [
     "GaskiWaterOutageScraper",
     "GaziantepPharmacyScraper",
+    "HtmlListingScraper",
     "MultiSourceIngestionOrchestrator",
     "PowerOutageBulletinParser",
     "ResilientHttpClient",
