@@ -3,6 +3,7 @@
 import argparse
 import asyncio
 import base64
+import html
 from datetime import datetime
 from pathlib import Path
 from typing import cast
@@ -39,6 +40,7 @@ from newsroom.infrastructure.publishers import (
     create_instagram_publisher,
     create_telegram_notifier,
     ensure_jpeg_asset,
+    sync_media_to_git_cdn,
 )
 from newsroom.infrastructure.renderer import PlaywrightCardRenderer
 from newsroom.infrastructure.scrapers import (
@@ -264,17 +266,19 @@ async def cmd_news_slot(state_dir: Path, max_posts: int) -> None:
 
 
 async def cmd_pharmacy(state_dir: Path) -> None:
-    """Render today's live Şahinbey on-duty pharmacy card and send to Telegram HITL."""
+    """Render today's live Şahinbey on-duty pharmacy card and auto-publish (or HITL)."""
     settings = get_settings()
     profile = settings.load_tenant_profile()
-    date_slug = datetime.now(ZoneInfo(profile.timezone)).strftime("%Y%m%d")
+    now_local = datetime.now(ZoneInfo(profile.timezone))
+    date_slug = now_local.strftime("%Y%m%d")
+    time_slug = now_local.strftime("%H%M")
     marker = f"pharmacy:{date_slug}"
 
     media_dir = state_dir / "media"
     media_dir.mkdir(parents=True, exist_ok=True)
     repo = JsonFilePostRepository(state_dir / "newsroom_state.json")
-    if repo.has_daily_marker(marker):
-        print(f"ℹ️ Bugünkü nöbetçi eczane kartı zaten gönderilmiş ({marker}).")
+    if repo.is_daily_marker_published(marker):
+        print(f"ℹ️ Bugünkü nöbetçi eczane kartı zaten Instagram'da yayınlanmış ({marker}).")
         return
 
     district = profile.region.primary_district
@@ -282,7 +286,7 @@ async def cmd_pharmacy(state_dir: Path) -> None:
     png_paths = await PlaywrightCardRenderer().render_card(
         payload=payload,
         output_dir=media_dir,
-        filename_prefix=f"{profile.profile_id}_pharmacy_{date_slug}",
+        filename_prefix=f"{profile.profile_id}_pharmacy_{date_slug}_{time_slug}",
     )
     jpg_paths = _export_jpegs(png_paths)
     caption = build_pharmacy_caption(
@@ -291,37 +295,66 @@ async def cmd_pharmacy(state_dir: Path) -> None:
         pharmacy_count=len(payload.pharmacies),
     )
 
-    # Always send to Telegram HITL first so GitHub Actions commits & pushes JPEG to CDN
-    # before the editor clicks ✅ Hemen Paylaş (zero CDN race condition!).
-    workflow = _build_workflow(settings, profile, repo, media_dir, force_hitl=True)
-    outcome = await workflow.submit_post(
-        cluster_id=uuid4(),
-        title=f"{payload.duty_start_label} — {district} Nöbetçi Eczaneler",
-        category=EventCategory.ECZANE,
-        template_type=TemplateType.PHARMACY_DUTY,
-        rendered_paths=jpg_paths,
-        caption=caption,
-        district=district,
-        urgency_score=8,
-        source_urls=["https://www.gaziantepeo.org.tr/nobetci-eczaneler"],
-        template_payload={"card_payload": payload.model_dump(mode="json")},
+    auto_publish = TemplateType.PHARMACY_DUTY.value in set(
+        profile.publishing.auto_approve_templates
     )
+    workflow = _build_workflow(
+        settings,
+        profile,
+        repo,
+        media_dir,
+        force_hitl=not auto_publish,
+    )
+    try:
+        if auto_publish:
+            await sync_media_to_git_cdn(
+                state_dir=state_dir,
+                media_paths=jpg_paths,
+                public_media_base_url=settings.public_media_base_url,
+            )
+        outcome = await workflow.submit_post(
+            cluster_id=uuid4(),
+            title=f"{payload.duty_start_label} — {district} Nöbetçi Eczaneler",
+            category=EventCategory.ECZANE,
+            template_type=TemplateType.PHARMACY_DUTY,
+            rendered_paths=jpg_paths,
+            caption=caption,
+            district=district,
+            urgency_score=8,
+            source_urls=["https://www.gaziantepeo.org.tr/nobetci-eczaneler"],
+            template_payload={"card_payload": payload.model_dump(mode="json")},
+        )
+    except Exception as exc:
+        await workflow.reviewer.notify_status(
+            f"⚠️ <b>Nöbetçi Eczane otomatik yayını başarısız oldu:</b>\n"
+            f"<code>{html.escape(str(exc)[:300])}</code>"
+        )
+        raise
+
     repo.set_daily_marker(marker, str(outcome.post_id))
-    print(f"💊 Nöbetçi eczane kartı Telegram'a gönderildi: post_id={outcome.post_id}")
+    if outcome.published_result is not None:
+        print(
+            f"💊 Nöbetçi eczane kartı otomatik yayınlandı: "
+            f"media_id={outcome.published_result.media_id}"
+        )
+    else:
+        print(f"💊 Nöbetçi eczane kartı Telegram'a gönderildi: post_id={outcome.post_id}")
 
 
 async def cmd_outages(state_dir: Path) -> None:
-    """Check live GASKİ water outages and send alert card to Telegram if active."""
+    """Check live GASKİ water outages and auto-publish alert card if active."""
     settings = get_settings()
     profile = settings.load_tenant_profile()
-    date_slug = datetime.now(ZoneInfo(profile.timezone)).strftime("%Y%m%d")
+    now_local = datetime.now(ZoneInfo(profile.timezone))
+    date_slug = now_local.strftime("%Y%m%d")
+    time_slug = now_local.strftime("%H%M")
     marker = f"outages:{date_slug}"
 
     media_dir = state_dir / "media"
     media_dir.mkdir(parents=True, exist_ok=True)
     repo = JsonFilePostRepository(state_dir / "newsroom_state.json")
-    if repo.has_daily_marker(marker):
-        print(f"ℹ️ Bugünkü su kesintisi kartı zaten gönderilmiş ({marker}).")
+    if repo.is_daily_marker_published(marker):
+        print(f"ℹ️ Bugünkü su kesintisi kartı zaten Instagram'da yayınlanmış ({marker}).")
         return
 
     district = profile.region.primary_district
@@ -333,7 +366,7 @@ async def cmd_outages(state_dir: Path) -> None:
     png_paths = await PlaywrightCardRenderer().render_card(
         payload=payload,
         output_dir=media_dir,
-        filename_prefix=f"{profile.profile_id}_outage_{date_slug}",
+        filename_prefix=f"{profile.profile_id}_outage_{date_slug}_{time_slug}",
     )
     jpg_paths = _export_jpegs(png_paths)
     caption = build_outage_caption(
@@ -343,21 +376,48 @@ async def cmd_outages(state_dir: Path) -> None:
         outage_count=len(payload.outages),
     )
 
-    workflow = _build_workflow(settings, profile, repo, media_dir, force_hitl=True)
-    outcome = await workflow.submit_post(
-        cluster_id=uuid4(),
-        title=f"{payload.date_label} — {district} GASKİ Su Kesintisi",
-        category=EventCategory.SU_KESINTISI,
-        template_type=TemplateType.POWER_OUTAGE,
-        rendered_paths=jpg_paths,
-        caption=caption,
-        district=district,
-        urgency_score=8,
-        source_urls=["https://gaski.gov.tr/"],
-        template_payload={"card_payload": payload.model_dump(mode="json")},
+    auto_publish = TemplateType.POWER_OUTAGE.value in set(profile.publishing.auto_approve_templates)
+    workflow = _build_workflow(
+        settings,
+        profile,
+        repo,
+        media_dir,
+        force_hitl=not auto_publish,
     )
+    try:
+        if auto_publish:
+            await sync_media_to_git_cdn(
+                state_dir=state_dir,
+                media_paths=jpg_paths,
+                public_media_base_url=settings.public_media_base_url,
+            )
+        outcome = await workflow.submit_post(
+            cluster_id=uuid4(),
+            title=f"{payload.date_label} — {district} GASKİ Su Kesintisi",
+            category=EventCategory.SU_KESINTISI,
+            template_type=TemplateType.POWER_OUTAGE,
+            rendered_paths=jpg_paths,
+            caption=caption,
+            district=district,
+            urgency_score=8,
+            source_urls=["https://gaski.gov.tr/"],
+            template_payload={"card_payload": payload.model_dump(mode="json")},
+        )
+    except Exception as exc:
+        await workflow.reviewer.notify_status(
+            f"⚠️ <b>GASKİ Su Kesintisi otomatik yayını başarısız oldu:</b>\n"
+            f"<code>{html.escape(str(exc)[:300])}</code>"
+        )
+        raise
+
     repo.set_daily_marker(marker, str(outcome.post_id))
-    print(f"💧 Su kesintisi kartı Telegram'a gönderildi: post_id={outcome.post_id}")
+    if outcome.published_result is not None:
+        print(
+            f"💧 Su kesintisi kartı otomatik yayınlandı: "
+            f"media_id={outcome.published_result.media_id}"
+        )
+    else:
+        print(f"💧 Su kesintisi kartı Telegram'a gönderildi: post_id={outcome.post_id}")
 
 
 async def cmd_drain_queue(state_dir: Path) -> None:

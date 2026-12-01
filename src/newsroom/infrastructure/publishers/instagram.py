@@ -81,7 +81,17 @@ def resolve_public_media_urls(
             local_path = ensure_jpeg_asset(local_path)
 
         normalized = local_path.as_posix().lstrip("./")
-        rel_path = normalized.removeprefix("output/").removeprefix("state/media/")
+        rel_path = normalized
+        for marker in ("/state/media/", "/output/", "/media/"):
+            if marker in rel_path:
+                rel_path = rel_path.rsplit(marker, maxsplit=1)[1]
+                break
+        else:
+            rel_path = (
+                rel_path.removeprefix("output/").removeprefix("state/media/").removeprefix("media/")
+            )
+            if local_path.is_absolute():
+                rel_path = local_path.name
 
         if base:
             resolved.append(f"{base}/{rel_path}")

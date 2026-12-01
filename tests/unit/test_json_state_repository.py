@@ -4,10 +4,16 @@ from datetime import UTC, datetime, timedelta
 from pathlib import Path
 from uuid import uuid4
 
+import httpx
+
 from newsroom.domain.entities import GeneratedPostEntity
 from newsroom.domain.enums import ApprovalStatus, EventCategory, TemplateType
 from newsroom.infrastructure.db import JsonFilePostRepository
-from newsroom.infrastructure.publishers import resolve_public_media_urls
+from newsroom.infrastructure.publishers import (
+    resolve_public_media_urls,
+    sync_media_to_git_cdn,
+    wait_for_cdn_urls,
+)
 
 
 async def test_json_file_post_repository_persists_across_reloads(tmp_path: Path) -> None:
@@ -78,3 +84,75 @@ def test_resolve_public_media_urls_strips_state_media_prefix_for_github_cdn() ->
         "https://raw.githubusercontent.com/beratyukselen/autonomous-newsroom/"
         "serverless-state/media/sahinbey_pharmacy_20261201.jpg"
     ]
+
+
+async def test_is_daily_marker_published_ignores_unpublished_hitl_drafts(tmp_path: Path) -> None:
+    state_file = tmp_path / "newsroom_state.json"
+    repo = JsonFilePostRepository(state_file)
+
+    draft = GeneratedPostEntity(
+        cluster_id=uuid4(),
+        template_type=TemplateType.PHARMACY_DUTY,
+        template_payload={"title": "Şahinbey Nöbetçi Eczaneler"},
+        rendered_image_path="state/media/pharmacy.jpg",
+        caption="Eczane listesi",
+        approval_status=ApprovalStatus.PENDING,
+    )
+    await repo.create_post(draft, category=EventCategory.ECZANE)
+    repo.set_daily_marker("pharmacy:20261201", str(draft.id))
+
+    assert repo.has_daily_marker("pharmacy:20261201") is True
+    assert repo.is_daily_marker_published("pharmacy:20261201") is False
+
+    now = datetime.now(UTC)
+    await repo.mark_published(draft.id, instagram_media_id="ig_pharm_1", published_at=now)
+    assert repo.is_daily_marker_published("pharmacy:20261201") is True
+
+    # Outage auto-publish also stays exempt from AI quota & cooldown
+    outage = GeneratedPostEntity(
+        cluster_id=uuid4(),
+        template_type=TemplateType.POWER_OUTAGE,
+        template_payload={"title": "GASKİ Su Kesintisi"},
+        rendered_image_path="state/media/outage.jpg",
+        caption="Su kesintisi",
+        approval_status=ApprovalStatus.AUTO_APPROVED,
+    )
+    await repo.create_post(outage, category=EventCategory.SU_KESINTISI)
+    await repo.mark_published(outage.id, instagram_media_id="ig_outage_1", published_at=now)
+
+    stats = await repo.get_today_publish_stats(since_utc=now - timedelta(hours=1))
+    assert stats.published_pharmacy_today == 1
+    assert stats.published_ai_today == 0
+    assert stats.last_published_at is None
+
+
+async def test_wait_for_cdn_urls_retries_until_http_200_and_sync_noop_without_git(
+    tmp_path: Path,
+) -> None:
+    calls = 0
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        nonlocal calls
+        calls += 1
+        if calls == 1:
+            return httpx.Response(404)
+        return httpx.Response(200, headers={"content-type": "image/jpeg"})
+
+    transport = httpx.MockTransport(handler)
+    await wait_for_cdn_urls(
+        ["https://raw.githubusercontent.com/org/repo/serverless-state/media/card.jpg"],
+        poll_attempts=3,
+        poll_interval_seconds=0.01,
+        transport=transport,
+    )
+    assert calls == 2
+
+    media_file = tmp_path / "media" / "card.jpg"
+    media_file.parent.mkdir(parents=True)
+    media_file.write_bytes(b"\xff\xd8\xff")
+    urls = await sync_media_to_git_cdn(
+        state_dir=tmp_path,
+        media_paths=[media_file],
+        public_media_base_url="https://raw.githubusercontent.com/org/repo/serverless-state/media",
+    )
+    assert urls == ["https://raw.githubusercontent.com/org/repo/serverless-state/media/card.jpg"]

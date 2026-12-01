@@ -104,6 +104,30 @@ async def test_editorial_workflow_auto_publishes_pharmacy_and_sends_news_to_hitl
     assert pharm_out.published_result is not None
     assert len(publisher.published_history) == 1
     assert len(reviewer.status_messages) == 1
+    assert "💊" in reviewer.status_messages[0]
+    assert "https://instagram.com/p/" in reviewer.status_messages[0]
+
+    # 1b. Official GASKİ water outage card also auto-publishes without consuming AI quota
+    outage_out = await workflow.submit_post(
+        cluster_id=uuid4(),
+        title="1 Aralık 2026 — Şahinbey GASKİ Su Kesintisi",
+        category=EventCategory.SU_KESINTISI,
+        template_type=TemplateType.POWER_OUTAGE,
+        rendered_paths=["output/daily/outage.png"],
+        caption="Şahinbey Karataş su kesintisi duyurusu #şahinbey",
+        urgency_score=8,
+    )
+    assert outage_out.approval_status == ApprovalStatus.AUTO_APPROVED
+    assert outage_out.published_result is not None
+    assert len(publisher.published_history) == 2
+    assert len(reviewer.status_messages) == 2
+    assert "💧" in reviewer.status_messages[1]
+    assert len(reviewer.sent_requests) == 0
+
+    stats = await repo.get_today_publish_stats(since_utc=workflow._today_start_utc())
+    assert stats.published_pharmacy_today == 1
+    assert stats.published_ai_today == 0
+    assert stats.last_published_at is None
 
     # 2. High-priority AI breaking news routes to Telegram HITL review
     news_out = await workflow.submit_post(

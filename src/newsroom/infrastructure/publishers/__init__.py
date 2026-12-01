@@ -1,5 +1,9 @@
 """Editorial review (Telegram HITL) and social publishing (Meta Instagram Graph) adapters."""
 
+from newsroom.infrastructure.publishers.git_cdn import (
+    sync_media_to_git_cdn,
+    wait_for_cdn_urls,
+)
 from newsroom.infrastructure.publishers.instagram import (
     DryRunInstagramPublisher,
     MetaInstagramGraphPublisher,
@@ -36,4 +40,6 @@ __all__ = [
     "format_review_message",
     "is_authorized_editor_chat",
     "resolve_public_media_urls",
+    "sync_media_to_git_cdn",
+    "wait_for_cdn_urls",
 ]

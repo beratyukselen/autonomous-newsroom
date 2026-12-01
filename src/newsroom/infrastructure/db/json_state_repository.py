@@ -87,6 +87,18 @@ class JsonFilePostRepository:
         markers: dict[str, str] = self._data.setdefault("daily_markers", {})
         return marker_key in markers
 
+    def is_daily_marker_published(self, marker_key: str) -> bool:
+        """Return True only when `marker_key` references a post actually published to Instagram."""
+        markers: dict[str, str] = self._data.setdefault("daily_markers", {})
+        post_id = markers.get(marker_key)
+        if not post_id:
+            return False
+        posts: dict[str, dict[str, Any]] = self._data.get("posts", {})
+        row = posts.get(post_id)
+        if row is None:
+            return False
+        return bool(row.get("instagram_media_id"))
+
     def set_daily_marker(self, marker_key: str, value: str) -> None:
         """Record completion of a daily deterministic task and prune markers older than 30 days."""
         markers: dict[str, str] = self._data.setdefault("daily_markers", {})
@@ -312,8 +324,6 @@ class JsonFilePostRepository:
 
         published_rows.sort(key=lambda pair: pair[0], reverse=True)
         for pub_dt, row in published_rows:
-            if last_published_at is None:
-                last_published_at = pub_dt
             raw_cat = row.get("category") or (row.get("template_payload") or {}).get("category")
             try:
                 cat = EventCategory(str(raw_cat))
@@ -324,7 +334,11 @@ class JsonFilePostRepository:
                 cat == EventCategory.ECZANE
             ):
                 pharmacy_count += 1
+            elif row.get("template_type") == TemplateType.POWER_OUTAGE.value:
+                continue
             else:
+                if last_published_at is None:
+                    last_published_at = pub_dt
                 ai_count += 1
                 categories[cat] += 1
 
