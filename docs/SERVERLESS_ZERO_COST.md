@@ -6,10 +6,10 @@ Bu rehber, **Autonomous Newsroom (`@sahinbeysondakika`)** sistemini **kredi kart
 
 ## ⚙️ Nasıl Çalışır?
 1. **GitHub Actions Cron (`newsroom-cron.yml` — 0 TL, Sınırsız Dakika):**
-   - `08:00` GASKİ Su Kesintisi kontrolü
-   - `08:30`, `12:30`, `15:30`, `18:30`, `20:30` **5 Altın AI Haber Slotu** + onaylı sıra yayını
-   - `17:30` **Şahinbey Nöbetçi Eczaneler**
-   - Üretilen `1080×1350` sRGB JPEG'ler otomatik olarak `serverless-state` dalına yazılır ve kart **tam açıklamasıyla + 5 butonla Telegram'ına** gelir.
+   - `08:00` (+ gün içi haber slotlarında kontrol) **GASKİ Su Kesintisi** — aktif kesinti varsa onaysız direkt Instagram'da otomatik paylaşılır ve linki Telegram'a bildirilir (günde en fazla 1 kez, duplicate korumalı).
+   - `08:30`, `12:30`, `15:30`, `18:30`, `20:30` **5 Altın AI Haber Slotu** + onaylı sıra yayını (AI haberler 5 butonla Telegram onayına düşer).
+   - `17:30` **Şahinbey Nöbetçi Eczaneler** — onaysız direkt Instagram'da otomatik paylaşılır ve canlı linki Telegram'a bildirilir.
+   - Üretilen `1080×1350` sRGB JPEG'ler otomatik olarak `serverless-state` dalına yüklenir, GitHub CDN HTTP 200 doğrulaması yapıldıktan sonra Instagram'a veya Telegram onayına iletilir.
 2. **Cloudflare Worker Webhook (`cloudflare/telegram_webhook.js` — 0 TL, Kartsız):**
    - Telefonundan **`✅ Hemen Paylaş`**, **`🎨 Görseli Yenile`**, **`✏️ Açıklamayı Düzenle`**, **`⏰ Sıraya Ekle`**, **`❌ Reddet`** veya **`/status`** dediğinde 0.1 saniyede yakalayıp `telegram-action.yml` işini tetikler!
 3. **GitHub CDN (`raw.githubusercontent.com` — 0 TL):**

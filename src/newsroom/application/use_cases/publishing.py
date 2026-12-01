@@ -213,7 +213,8 @@ class EditorialPublishingUseCase:
         policy = self.profile.publishing
         resolved_district = district or self.profile.region.primary_district
         is_utility_exempt = (
-            template_type == TemplateType.PHARMACY_DUTY or category == EventCategory.ECZANE
+            template_type in {TemplateType.PHARMACY_DUTY, TemplateType.POWER_OUTAGE}
+            or category == EventCategory.ECZANE
         )
         candidate = EditorialCandidate(
             cluster_id=str(cluster_id),
@@ -268,13 +269,23 @@ class EditorialPublishingUseCase:
         )
         saved = await self.repository.create_post(entity, category=category)
 
-        # Path 1: Deterministic routine templates (e.g. PHARMACY_DUTY) auto-publish immediately
+        # Path 1: Deterministic routine templates (PHARMACY_DUTY, POWER_OUTAGE) auto-publish
         if auto_approve and decision.allowed:
             published_res = await self._publish_entity(saved)
             mode_tag = " [DRY-RUN]" if published_res.dry_run else ""
+            icon = (
+                "💊"
+                if template_type == TemplateType.PHARMACY_DUTY or category == EventCategory.ECZANE
+                else "💧"
+                if category == EventCategory.SU_KESINTISI
+                else "⚡"
+                if template_type == TemplateType.POWER_OUTAGE or category == EventCategory.ELEKTRIK
+                else "🚀"
+            )
+            link_line = f"\n🔗 {published_res.permalink}" if published_res.permalink else ""
             await self.reviewer.notify_status(
-                f"💊 <b>Otomatik Yayınlandı{mode_tag}:</b> {title}\n"
-                f"🆔 Media ID: <code>{published_res.media_id}</code>"
+                f"{icon} <b>Otomatik Yayınlandı{mode_tag}:</b> {html.escape(title)}\n"
+                f"🆔 Media ID: <code>{published_res.media_id}</code>{link_line}"
             )
             return SubmissionOutcome(
                 post_id=saved.id,
@@ -651,7 +662,7 @@ class EditorialPublishingUseCase:
                 is_primary_district=True,
                 has_neighborhood_match=bool(meta.get("neighborhood")),
                 is_utility_exempt=(
-                    post.template_type == TemplateType.PHARMACY_DUTY
+                    post.template_type in {TemplateType.PHARMACY_DUTY, TemplateType.POWER_OUTAGE}
                     or category == EventCategory.ECZANE
                 ),
             )
@@ -677,9 +688,10 @@ class EditorialPublishingUseCase:
                 media_ids.append(result.media_id)
                 title = str(meta.get("title", "Planlı Gönderi"))
                 mode_tag = " [DRY-RUN]" if result.dry_run else ""
+                link_line = f"\n🔗 {result.permalink}" if result.permalink else ""
                 await self.reviewer.notify_status(
-                    f"🚀 <b>Sıradaki Gönderi Yayınlandı{mode_tag}:</b> {title}\n"
-                    f"🆔 Media ID: <code>{result.media_id}</code>"
+                    f"🚀 <b>Sıradaki Gönderi Yayınlandı{mode_tag}:</b> {html.escape(title)}\n"
+                    f"🆔 Media ID: <code>{result.media_id}</code>{link_line}"
                 )
             except Exception as exc:
                 errors.append(f"{post.id}: {exc}")
