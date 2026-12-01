@@ -246,13 +246,60 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-01T23:21:27.743059+00:00"
+    },
+    "216c1273-d9ee-4bbe-8e04-1d24e77da562": {
+      "id": "216c1273-d9ee-4bbe-8e04-1d24e77da562",
+      "cluster_id": "92b68c8e-613e-488c-870f-c31ed019e026",
+      "category": "ASAYIS",
+      "template_type": "MEMORIAL_CARD",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "1891c1d7-c4c0-45fa-9ad3-ecdae0476137",
+        "card_payload": {
+          "template_type": "MEMORIAL_CARD",
+          "theme": "NOIR_MEMORIAL",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "header_badge": "BAŞIMIZ SAĞ OLSUN",
+          "person_name": "PARK KAVGASINDA",
+          "person_subtitle": "MÜEBBET İSTEMİ",
+          "portrait_image": null,
+          "message_body": "Gaziantep'in Şahinbey ilçesinde parkta çıkan bıçaklı kavgada 25 yaşındaki Ferhat Karadağ'ın hayatını kaybetmesiyle ilgili soruşturma tamamlandı. 2 sanık hakkında müebbet hapis cezası istendi.",
+          "funeral_info": "Gaziantep'in Şahinbey ilçesinde 3 Mayıs tarihinde bir parkta iki grup arasında çıkan bıçaklı kavgada 25 yaşındaki Ferhat Karadağ hayatını kaybetmişti. Olayla ilgili yürütülen soruşturma tamamlandı."
+        },
+        "title": "Gaziantep'te park kavgasında 1 kişi yaşamını yitirdi, 2 sanığa müebbet hapis istendi",
+        "category": "ASAYIS",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 9,
+        "explore_score": 77.0,
+        "source_count": 2,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_92b68c8e.jpg"
+        ],
+        "source_urls": [
+          "https://www.sondakika.com/3-sayfa/haber-gaziantep-te-park-kavgasinda-1-kisi-yasamini-20468227/",
+          "https://www.haberler.com/3-sayfa/gaziantep-te-parkta-1-kisinin-oldugu-kavgada-2-20468226-haberi/"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_92b68c8e.jpg",
+      "caption": "Şahinbey'de parkta yaşanan ve Ferhat Karadağ'ın hayatını kaybettiği bıçaklı kavgaya ilişkin soruşturma tamamlandı. 2 sanık hakkında müebbet hapis cezası isteniyor. Sizce bu tür olayların önüne geçmek için parklardaki güvenlik önlemleri nasıl artırılmalı?\n\n📰 Kaynak: SonDakika.com, Haberler.com\n\n#Şahinbey #Gaziantep #SonDakika #Asayiş #Adalet #Haber #Güneykent",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-01T23:39:01.399592+00:00"
     }
   },
   "seen_articles": {
     "1bbb4264f62101da947f736d0353978a": "2026-12-01T22:42:27.477983+00:00",
     "0404c29c70b3a9dda45c5fab26bed7f0": "2026-12-01T23:18:17.741328+00:00",
     "c56efe69ba62c75864c545b053ae538d": "2026-12-01T23:21:29.207023+00:00",
-    "76a4919c907a9b0acf7decf42f3f7dc3": "2026-12-01T23:21:29.207023+00:00"
+    "76a4919c907a9b0acf7decf42f3f7dc3": "2026-12-01T23:21:29.207023+00:00",
+    "8d9624bd42aff2967285e3f94190e02a": "2026-12-01T23:39:02.333298+00:00",
+    "620c967b6111b9e3df872b4e5a7f07ae": "2026-12-01T23:39:02.333298+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c"
