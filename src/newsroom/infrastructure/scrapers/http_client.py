@@ -77,7 +77,7 @@ class ResilientHttpClient:
         "Accept-Language": "tr-TR,tr;q=0.9,en-US;q=0.7",
     }
 
-    def __init__(self, timeout_seconds: float = 12.0, max_retries: int = 3) -> None:
+    def __init__(self, timeout_seconds: float = 8.0, max_retries: int = 2) -> None:
         self.timeout_seconds = timeout_seconds
         self.max_retries = max_retries
 
@@ -102,10 +102,17 @@ class ResilientHttpClient:
                         return response.content.decode(encoding, errors="replace")
                     content_type = response.headers.get("content-type", "")
                     return decode_turkish_html(response.content, content_type)
+                except httpx.HTTPStatusError as exc:
+                    last_exc = exc
+                    # Never waste time retrying permanent 4xx errors (e.g. 403/404)
+                    if 400 <= exc.response.status_code < 500 and exc.response.status_code != 429:
+                        break
+                    if attempt < self.max_retries:
+                        await asyncio.sleep(0.5 * (2 ** (attempt - 1)))
                 except httpx.HTTPError as exc:
                     last_exc = exc
                     if attempt < self.max_retries:
-                        await asyncio.sleep(0.6 * (2 ** (attempt - 1)))
+                        await asyncio.sleep(0.5 * (2 ** (attempt - 1)))
 
         msg = f"Failed to fetch {url} after {self.max_retries} attempts: {last_exc}"
         raise RuntimeError(msg) from last_exc

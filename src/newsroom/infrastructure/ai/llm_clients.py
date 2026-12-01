@@ -61,11 +61,15 @@ class GeminiStructuredLLMClient:
     def __init__(
         self,
         api_key: str,
-        model: str = "gemini-3.8-flash",
+        model: str = "gemini-3.5-flash-lite",
         *,
-        fallback_models: Sequence[str] = ("gemini-3.5-flash",),
-        timeout_seconds: float = 45.0,
-        max_retries: int = 2,
+        fallback_models: Sequence[str] = (
+            "gemini-3.7-flash",
+            "gemini-3.8-flash",
+            "gemini-3.5-flash",
+        ),
+        timeout_seconds: float = 25.0,
+        max_retries: int = 1,
         retry_base_seconds: float = 1.5,
         rate_limit_base_seconds: float = 4.0,
         transport: httpx.AsyncBaseTransport | None = None,
@@ -75,6 +79,7 @@ class GeminiStructuredLLMClient:
         self.fallback_models = tuple(
             m.strip() for m in fallback_models if m.strip() and m.strip() != model
         )
+        self._model_order: list[str] = [self.model, *self.fallback_models]
         self.timeout_seconds = timeout_seconds
         self.max_retries = max_retries
         self.retry_base_seconds = retry_base_seconds
@@ -106,10 +111,10 @@ class GeminiStructuredLLMClient:
             },
         }
 
-        candidate_models = [self.model, *self.fallback_models]
+        candidate_models = list(self._model_order)
         t0 = time.perf_counter()
         data: dict[str, Any] | None = None
-        used_model = self.model
+        used_model = candidate_models[0]
         last_exc: Exception | None = None
 
         async with httpx.AsyncClient(
@@ -165,6 +170,12 @@ class GeminiStructuredLLMClient:
                         resp.raise_for_status()
                         data = resp.json()
                         used_model = active_model
+                        # Sticky promotion: keep healthy fallback first for subsequent agents
+                        if used_model != self._model_order[0]:
+                            self._model_order = [
+                                used_model,
+                                *[m for m in self._model_order if m != used_model],
+                            ]
                         break
                     except httpx.HTTPError as exc:
                         last_exc = exc
