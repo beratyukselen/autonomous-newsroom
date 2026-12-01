@@ -1,5 +1,6 @@
 """Unit tests for copyright safeguards, HTML listing scrapers, and National Critical radar."""
 
+from datetime import UTC, datetime
 from pathlib import Path
 from uuid import uuid4
 
@@ -17,6 +18,7 @@ from newsroom.domain.rules import (
     append_source_attribution,
     extract_source_labels,
     is_agency_protected_media,
+    is_article_fresh,
 )
 from newsroom.infrastructure.ai import (
     DeterministicMockLLMClient,
@@ -26,7 +28,11 @@ from newsroom.infrastructure.ai import (
 )
 from newsroom.infrastructure.db.post_repository import InMemoryPostRepository
 from newsroom.infrastructure.publishers import DryRunInstagramPublisher, DryRunTelegramNotifier
-from newsroom.infrastructure.scrapers import HtmlListingScraper
+from newsroom.infrastructure.scrapers import (
+    HtmlListingScraper,
+    extract_date_from_url,
+    extract_published_at_from_html,
+)
 from newsroom.infrastructure.vision import LocalAtmosphericBackgroundGenerator
 
 
@@ -296,3 +302,65 @@ async def test_regen_replaces_external_news_photo_with_fresh_ai_backdrop(tmp_pat
     new_bg = str(updated.template_payload.get("background_image", ""))
     assert not new_bg.startswith("http")
     assert Path(new_bg).exists()
+
+
+def test_strict_freshness_gate_blocks_2024_archives_and_allows_today_articles() -> None:
+    now_utc = datetime(2026, 12, 2, 0, 0, tzinfo=UTC)
+
+    # 1. Habertürk 2024 archive article (Giriş: 14.02.2024) MUST be rejected!
+    haberturk_old = """
+    <html><body><article>
+      <h1>Gaziantep'te dini nikahlı eşi ve üvey oğlunu öldüren şüpheli tutuklandı</h1>
+      <div>Anadolu Ajansı Giriş: 14.02.2024 - 09:32</div>
+    </article></body></html>
+    """
+    dt_old = extract_published_at_from_html(haberturk_old)
+    assert dt_old is not None
+    assert dt_old.year == 2024 and dt_old.month == 2 and dt_old.day == 14
+    assert is_article_fresh(dt_old, now_utc=now_utc, max_age_hours=36) is False
+
+    # 2. SonDakika fresh article with compact +0300 meta tag MUST pass!
+    sondakika_fresh = """
+    <html><head>
+      <meta property="article:published_time" content="2026-12-01T16:31:27+0300" />
+    </head><body></body></html>
+    """
+    dt_fresh = extract_published_at_from_html(sondakika_fresh)
+    assert dt_fresh is not None
+    assert is_article_fresh(dt_fresh, now_utc=now_utc, max_age_hours=36) is True
+
+    # 3. Şahinbey Belediyesi Turkish month-name date (`01 Aralık, 2026` vs `24 Kasım, 2026`)
+    muni_fresh = "<html><body><main><h1>Haber</h1><span>01 Aralık, 2026</span></main></body></html>"
+    dt_muni_fresh = extract_published_at_from_html(muni_fresh)
+    assert dt_muni_fresh is not None
+    assert is_article_fresh(dt_muni_fresh, now_utc=now_utc, max_age_hours=36) is True
+
+    muni_stale = "<html><body><main><h1>Eski</h1><span>24 Kasım, 2026</span></main></body></html>"
+    dt_muni_stale = extract_published_at_from_html(muni_stale)
+    assert dt_muni_stale is not None
+    assert is_article_fresh(dt_muni_stale, now_utc=now_utc, max_age_hours=36) is False
+
+    # 4. Thumbnail URL date extraction in HtmlListingScraper catches 2024 archive immediately
+    url_dt = extract_date_from_url("https://im.haberturk.com/yerel_haber/2024/02/14/ver123.jpg")
+    assert url_dt is not None and url_dt.year == 2024
+    assert is_article_fresh(url_dt, now_utc=now_utc, max_age_hours=36) is False
+
+    listing_html = """
+    <html><body><main>
+      <a href="/gaziantep-haberleri/eski-olay-123"
+         title="Gaziantep Şahinbey'de 2024 arşiv haberi">
+        <img data-src="https://im.haberturk.com/yerel_haber/2024/02/14/ver123.jpg" />
+      </a>
+    </main></body></html>
+    """
+    sc = HtmlListingScraper(
+        source_name="Habertürk Yerel Şahinbey",
+        listing_url="https://yerel-haberler.haberturk.com/gaziantep-haberleri/sahinbey",
+        container_selector="main",
+    )
+    parsed_items = sc.parse_listing_html(listing_html)
+    assert len(parsed_items) == 1
+    assert parsed_items[0].has_verified_published_at is True
+    assert (
+        is_article_fresh(parsed_items[0].published_at, now_utc=now_utc, max_age_hours=36) is False
+    )

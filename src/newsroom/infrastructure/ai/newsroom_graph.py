@@ -1,7 +1,9 @@
 """LangGraph stateful Multi-Agent Newsroom workflow with conditional routing and LLMOps."""
 
+from datetime import datetime
 from pathlib import Path
 from typing import Any, Literal, TypedDict
+from zoneinfo import ZoneInfo
 
 from langgraph.graph import END, START, StateGraph
 
@@ -135,7 +137,9 @@ class NewsroomMultiAgentGraph:
     async def _fact_checker_node(self, state: NewsroomGraphState) -> dict[str, Any]:
         sources = state.get("source_texts") or [state["canonical_title"]]
         joined_sources = "\n---\n".join(sources[:5])
+        today_tr = datetime.now(ZoneInfo("Europe/Istanbul")).strftime("%d.%m.%Y")
         user_prompt = (
+            f"BUGUNUN_TARIHI: {today_tr}\n"
             f"ANA_BASLIK: {state['canonical_title']}\n"
             f"KAYNAK_SAYISI: {len(sources)}\n"
             f"HABER_METINLERI:\n{joined_sources}"

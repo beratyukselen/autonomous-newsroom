@@ -2,12 +2,14 @@
 
 import hashlib
 import re
+from datetime import UTC, datetime
 from urllib.parse import urljoin, urlparse
 
 from bs4 import BeautifulSoup
 
 from newsroom.domain.interfaces.scrapers import ScrapedArticleData
 from newsroom.infrastructure.scrapers.http_client import ResilientHttpClient
+from newsroom.infrastructure.scrapers.rss_scraper import extract_date_from_url
 
 _IGNORED_LINK_HOST_TOKENS: tuple[str, ...] = (
     "youtube.com",
@@ -119,6 +121,9 @@ class HtmlListingScraper:
                 media_urls = _extract_anchor_thumbnail(anchor, self.listing_url)
                 ext_id = hashlib.sha256(f"{self.source_name}:{full_url}".encode()).hexdigest()[:32]
                 rich_summary = text_body if len(text_body) > len(headline) else headline
+                detected_dt = extract_date_from_url(full_url)
+                if detected_dt is None and media_urls:
+                    detected_dt = extract_date_from_url(media_urls[0])
                 results.append(
                     ScrapedArticleData(
                         source_name=self.source_name,
@@ -128,6 +133,8 @@ class HtmlListingScraper:
                         summary=rich_summary,
                         content=rich_summary,
                         media_urls=media_urls,
+                        published_at=detected_dt or datetime.now(UTC),
+                        has_verified_published_at=detected_dt is not None,
                     )
                 )
                 if len(results) >= self.max_items:

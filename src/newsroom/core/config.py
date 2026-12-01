@@ -51,6 +51,7 @@ class PublishingPolicyConfig(BaseModel):
     min_explore_urgency: int = Field(default=5, ge=1, le=10)
     breaking_override_urgency: int = Field(default=9, ge=1, le=10)
     max_per_category_per_day: int = Field(default=2, ge=1, le=10)
+    max_article_age_hours: int = Field(default=36, ge=1, le=168)
     publish_slots: list[str] = Field(
         default_factory=lambda: ["08:30", "12:30", "15:30", "18:30", "20:30"]
     )

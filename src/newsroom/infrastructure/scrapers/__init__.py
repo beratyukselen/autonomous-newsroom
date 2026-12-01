@@ -18,7 +18,9 @@ from newsroom.infrastructure.scrapers.pharmacy_scraper import GaziantepPharmacyS
 from newsroom.infrastructure.scrapers.rss_scraper import (
     MultiSourceIngestionOrchestrator,
     RssFeedScraper,
+    extract_date_from_url,
     extract_opengraph_and_body,
+    extract_published_at_from_html,
 )
 
 __all__ = [
@@ -31,7 +33,9 @@ __all__ = [
     "RssFeedScraper",
     "SahinbeyMunicipalityScraper",
     "decode_turkish_html",
+    "extract_date_from_url",
     "extract_opengraph_and_body",
+    "extract_published_at_from_html",
     "normalize_gaziantep_phone",
     "tr_upper",
 ]
