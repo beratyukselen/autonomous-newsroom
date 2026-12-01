@@ -156,3 +156,41 @@ async def test_wait_for_cdn_urls_retries_until_http_200_and_sync_noop_without_gi
         public_media_base_url="https://raw.githubusercontent.com/org/repo/serverless-state/media",
     )
     assert urls == ["https://raw.githubusercontent.com/org/repo/serverless-state/media/card.jpg"]
+
+
+async def test_recent_editorial_history_tracks_ai_sources_and_skips_pharmacy(
+    tmp_path: Path,
+) -> None:
+    repo = JsonFilePostRepository(tmp_path / "newsroom_state.json")
+
+    p1 = GeneratedPostEntity(
+        cluster_id=uuid4(),
+        template_type=TemplateType.PHARMACY_DUTY,
+        template_payload={"source_urls": ["https://www.gaziantepeo.org.tr/nobetci-eczaneler"]},
+        rendered_image_path="state/media/p1.jpg",
+        caption="Eczane",
+        approval_status=ApprovalStatus.AUTO_APPROVED,
+    )
+    p2 = GeneratedPostEntity(
+        cluster_id=uuid4(),
+        template_type=TemplateType.BREAKING_NEWS,
+        template_payload={"source_urls": ["https://www.olaymedya.com/haber/1"]},
+        rendered_image_path="state/media/p2.jpg",
+        caption="Olay Medya haberi",
+        approval_status=ApprovalStatus.PENDING,
+    )
+    p3 = GeneratedPostEntity(
+        cluster_id=uuid4(),
+        template_type=TemplateType.BREAKING_NEWS,
+        template_payload={"source_urls": ["https://www.sahinbey.bel.tr/haber/1/2/x.aspx"]},
+        rendered_image_path="state/media/p3.jpg",
+        caption="Belediye haberi",
+        approval_status=ApprovalStatus.PENDING,
+    )
+    await repo.create_post(p1, category=EventCategory.ECZANE)
+    await repo.create_post(p2, category=EventCategory.ELEKTRIK)
+    await repo.create_post(p3, category=EventCategory.BELEDIYE)
+
+    sources, categories = repo.get_recent_editorial_history(limit=5)
+    assert sources == ["sahinbey.bel.tr", "olaymedya.com"]
+    assert categories == [EventCategory.BELEDIYE, EventCategory.ELEKTRIK]

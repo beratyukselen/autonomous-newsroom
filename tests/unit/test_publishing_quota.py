@@ -6,6 +6,9 @@ from newsroom.domain.rules import (
     EditorialCandidate,
     compute_explore_score,
     evaluate_daily_quota,
+    extract_source_key,
+    infer_initial_category,
+    infer_initial_urgency,
     rank_top_explore_candidates,
 )
 
@@ -153,3 +156,40 @@ def test_rank_top_explore_candidates_enforces_diversity_and_min_urgency() -> Non
     assert ids.count("b3") == 0  # 3rd BELEDIYE dropped by diversity cap
     assert "low" not in ids  # urgency < 5 filtered out
     assert "t1" in ids and "s1" in ids
+
+
+def test_viral_explore_urgency_beats_routine_protocol_pr_and_normalizes_sources() -> None:
+    fire_title = "Gaziantep Şahinbey'de restoranda yangın çıktı"
+    fire_cat = infer_initial_category(fire_title)
+    assert fire_cat == EventCategory.ASAYIS
+    assert infer_initial_urgency(fire_cat, fire_title) == 9
+
+    market_title = "Şahinbey'de tarihi geçmiş ürün satan zincir markete kapatma cezası"
+    market_cat = infer_initial_category(market_title)
+    assert market_cat == EventCategory.ASAYIS
+    assert infer_initial_urgency(market_cat, market_title) == 9
+
+    visit_title = "Dünya Üçüncüsü Ampute Milli Takımı'ndan Vali Çeber'e Ziyaret"
+    visit_cat = infer_initial_category(visit_title)
+    assert infer_initial_urgency(visit_cat, visit_title) == 3
+
+    contest_title = "Umre Ödüllü Kitap Okuma Yarışmasında Yeni Heyecan"
+    contest_cat = infer_initial_category(contest_title)
+    assert infer_initial_urgency(contest_cat, contest_title) == 3
+
+    impact_title = "Karataş'ta yeni alt geçit ve öğrencilere burs desteği açılıyor"
+    impact_cat = infer_initial_category(impact_title)
+    assert impact_cat == EventCategory.BELEDIYE
+    assert infer_initial_urgency(impact_cat, impact_title) == 6
+
+    assert (
+        extract_source_key(url="https://www.sahinbey.bel.tr/haber/1/11072/x.aspx")
+        == "sahinbey.bel.tr"
+    )
+    assert (
+        extract_source_key(url="https://yerel-haberler.haberturk.com/gaziantep-haberleri/x")
+        == "haberturk.com"
+    )
+    assert (
+        extract_source_key(url="https://www.dha.com.tr/yerel-haberler/gaziantep/x") == "dha.com.tr"
+    )
