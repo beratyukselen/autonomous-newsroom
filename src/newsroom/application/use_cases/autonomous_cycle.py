@@ -69,6 +69,7 @@ def build_pharmacy_caption(
         "telefon bilgileri görselde yer almaktadır. 🏥\n\n"
         "Acil şifalar dileriz. İhtiyacı olabilecek sevdiklerinizle paylaşmayı ve kaydetmeyi "
         "unutmayın! 👇\n\n"
+        "📰 Kaynak: Gaziantep Eczacı Odası\n\n"
         f"#{district.lower()} #{city.lower()} #nöbetçieczane "
         f"#{district.lower()}nöbetçieczane {profile.instagram_handle.replace('@', '#')}"
     )
@@ -87,12 +88,14 @@ def build_outage_caption(
     is_water = utility_kind.upper() == "SU"
     emoji = "💧" if is_water else "⚡"
     kind_title = "Su Kesintisi (GASKİ)" if is_water else "Planlı Elektrik Kesintisi (Toroslar EDAŞ)"
+    kind_source = "GASKİ" if is_water else "Toroslar EDAŞ"
     kind_tag = "#sukesintisi #gaski" if is_water else "#elektrikkesintisi #toroslaredaş"
     return (
         f"{emoji} {date_label} — {district} {kind_title} Uyarısı\n\n"
         f"{district} bölgesinde bugün {outage_count} farklı noktada kesinti bildirildi. "
         "Etkilenen mahalleler ve tahmini saatler görselde yer almaktadır.\n\n"
         "Etkilenen mahallelerdeki yakınlarınızı haberdar etmeyi unutmayın! 👇\n\n"
+        f"📰 Kaynak: {kind_source}\n\n"
         f"#{district.lower()} #{city.lower()} {kind_tag} "
         f"{profile.instagram_handle.replace('@', '#')}"
     )
@@ -192,7 +195,10 @@ class RunEditorialSlotUseCase:
 
             cls = pkg.classification
             source_urls = [
-                a.external_id for a in articles if a.external_id.startswith(("http://", "https://"))
+                candidate_url
+                for a in articles
+                for candidate_url in (a.url or a.external_id,)
+                if candidate_url and candidate_url.startswith(("http://", "https://"))
             ]
             has_real_media = any(bool(a.media_urls) for a in articles)
             template_payload: dict[str, object] = {

@@ -117,7 +117,7 @@ async def cmd_news_slot(state_dir: Path, max_posts: int) -> None:
             EditorialCandidate(
                 cluster_id=item.external_id,
                 category=infer_initial_category(item.title, item.content),
-                urgency_score=6,
+                urgency_score=9 if geo.scope == "NATIONAL_CRITICAL" else 6,
                 source_count=1,
                 has_real_media=bool(item.media_urls),
                 is_primary_district=geo.scope == "PRIMARY_DISTRICT",
@@ -151,6 +151,8 @@ async def cmd_news_slot(state_dir: Path, max_posts: int) -> None:
             title=item.title,
             content=item.content,
             media_urls=list(item.media_urls),
+            source_name=item.source_name,
+            url=item.url,
             embedding=vec,
             published_at=item.published_at,
         )
@@ -234,7 +236,10 @@ async def cmd_news_slot(state_dir: Path, max_posts: int) -> None:
                 template_payload["background_image"] = bg
 
         source_urls = [
-            a.external_id for a in articles if a.external_id.startswith(("http://", "https://"))
+            candidate_url
+            for a in articles
+            for candidate_url in (a.url or a.external_id,)
+            if candidate_url and candidate_url.startswith(("http://", "https://"))
         ]
         outcome = await workflow.submit_post(
             cluster_id=cluster.id,
