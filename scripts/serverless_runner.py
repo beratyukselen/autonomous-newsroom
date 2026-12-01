@@ -22,8 +22,14 @@ from newsroom.application.use_cases import (
 from newsroom.core.config import Settings, TenantProfile, get_settings
 from newsroom.core.logging import configure_logging
 from newsroom.domain.entities import EventClusterEntity, RawArticleEntity
-from newsroom.domain.enums import EventCategory, TemplateType
-from newsroom.domain.rules import EditorialCandidate, compute_explore_score, infer_initial_category
+from newsroom.domain.enums import ApprovalStatus, EventCategory, TemplateType
+from newsroom.domain.rules import (
+    EditorialCandidate,
+    compute_explore_score,
+    extract_source_key,
+    infer_initial_category,
+    infer_initial_urgency,
+)
 from newsroom.infrastructure.ai import (
     GeoRelevanceFilter,
     NewsroomMultiAgentGraph,
@@ -107,24 +113,39 @@ async def cmd_news_slot(state_dir: Path, max_posts: int) -> None:
     if not unseen_items:
         return
 
+    recent_sources, recent_categories = repo.get_recent_editorial_history(limit=5)
     geo_filter = GeoRelevanceFilter(profile)
     candidates = []
     for item in unseen_items:
         geo = geo_filter.evaluate(item.title, item.content, source_name=item.source_name)
         if not geo.is_relevant:
             continue
+        inferred_cat = infer_initial_category(item.title, item.content)
+        inferred_urgency = (
+            9
+            if geo.scope == "NATIONAL_CRITICAL"
+            else infer_initial_urgency(inferred_cat, item.title, item.content)
+        )
         pre_score = compute_explore_score(
             EditorialCandidate(
                 cluster_id=item.external_id,
-                category=infer_initial_category(item.title, item.content),
-                urgency_score=9 if geo.scope == "NATIONAL_CRITICAL" else 6,
+                category=inferred_cat,
+                urgency_score=inferred_urgency,
                 source_count=1,
                 has_real_media=bool(item.media_urls),
                 is_primary_district=geo.scope == "PRIMARY_DISTRICT",
                 has_neighborhood_match=bool(geo.neighborhood),
             )
         )
-        candidates.append((pre_score, geo, item))
+        # Anti-monotony source & category diversity penalty so consecutive runs rotate outlets
+        src_key = extract_source_key(url=item.url, source_name=item.source_name)
+        if recent_sources and src_key == recent_sources[0]:
+            pre_score -= 18.0
+        elif src_key in recent_sources[:3]:
+            pre_score -= 10.0
+        if recent_categories and inferred_cat == recent_categories[0] and inferred_urgency < 9:
+            pre_score -= 6.0
+        candidates.append((round(pre_score, 1), geo, item))
 
     candidates.sort(key=lambda row: row[0], reverse=True)
     if not candidates:
@@ -141,11 +162,11 @@ async def cmd_news_slot(state_dir: Path, max_posts: int) -> None:
             for _, _, item in top_candidates
         )
     )
-    clusters: list[tuple[EventClusterEntity, list[RawArticleEntity], list[float]]] = []
-    for (_, geo, item), vec in zip(top_candidates, vectors, strict=True):
+    clusters: list[tuple[EventClusterEntity, list[RawArticleEntity], list[float], float]] = []
+    for (cand_score, geo, item), vec in zip(top_candidates, vectors, strict=True):
         best_idx: int | None = None
         best_sim = -1.0
-        for idx, (_, _, c_vec) in enumerate(clusters):
+        for idx, (_, _, c_vec, _) in enumerate(clusters):
             sim = cosine_similarity(vec, c_vec)
             if sim > best_sim:
                 best_sim = sim
@@ -163,7 +184,14 @@ async def cmd_news_slot(state_dir: Path, max_posts: int) -> None:
             published_at=item.published_at,
         )
         if best_idx is not None and best_sim >= threshold:
-            clusters[best_idx][1].append(article_ent)
+            existing_cluster, existing_articles, existing_vec, existing_score = clusters[best_idx]
+            existing_articles.append(article_ent)
+            clusters[best_idx] = (
+                existing_cluster,
+                existing_articles,
+                existing_vec,
+                max(existing_score, cand_score),
+            )
         else:
             cluster = EventClusterEntity(
                 canonical_title=item.title,
@@ -173,11 +201,15 @@ async def cmd_news_slot(state_dir: Path, max_posts: int) -> None:
                 latitude=geo.latitude,
                 longitude=geo.longitude,
             )
-            clusters.append((cluster, [article_ent], vec))
+            clusters.append((cluster, [article_ent], vec, cand_score))
 
-    # Prioritize multi-source corroborated & media-rich clusters
+    # Rank by viral Explore score + multi-source corroboration bonus (+14 per extra outlet)
     clusters.sort(
-        key=lambda row: (len(row[1]), any(bool(a.media_urls) for a in row[1])),
+        key=lambda row: (
+            row[3] + min(len(row[1]) - 1, 3) * 14.0,
+            len(row[1]),
+            any(bool(a.media_urls) for a in row[1]),
+        ),
         reverse=True,
     )
 
@@ -191,7 +223,7 @@ async def cmd_news_slot(state_dir: Path, max_posts: int) -> None:
 
     submitted = 0
     seen_ids: list[str] = []
-    for cluster, articles, _ in clusters:
+    for cluster, articles, _, _ in clusters:
         if submitted >= max_posts:
             break
         lead = articles[0]
@@ -266,6 +298,13 @@ async def cmd_news_slot(state_dir: Path, max_posts: int) -> None:
             source_urls=source_urls,
             template_payload=template_payload,
         )
+        if outcome.approval_status == ApprovalStatus.REJECTED:
+            print(
+                f"⏭️ Keşfet eşiğinin altında kaldı (urgency={cls.urgency_score}): "
+                f"{cluster.canonical_title[:55]}"
+            )
+            continue
+
         submitted += 1
         print(
             f"✅ Telegram'a gönderildi: post_id={outcome.post_id} "

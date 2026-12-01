@@ -12,7 +12,11 @@ from newsroom.application.use_cases.publishing import EditorialPublishingUseCase
 from newsroom.core.config import TenantProfile
 from newsroom.domain.entities import EventClusterEntity, RawArticleEntity
 from newsroom.domain.enums import ApprovalStatus, ClusterStatus, EventCategory, TemplateType
-from newsroom.domain.rules import EditorialCandidate, compute_explore_score
+from newsroom.domain.rules import (
+    EditorialCandidate,
+    compute_explore_score,
+    infer_initial_urgency,
+)
 
 logger = structlog.get_logger(__name__)
 
@@ -122,10 +126,15 @@ class RunEditorialSlotUseCase:
         articles: list[RawArticleEntity],
     ) -> float:
         has_media = any(bool(a.media_urls) for a in articles)
+        body_sample = articles[0].content if articles else ""
+        inferred_urgency = max(
+            cluster.urgency_score,
+            infer_initial_urgency(cluster.category, cluster.canonical_title, body_sample),
+        )
         candidate = EditorialCandidate(
             cluster_id=str(cluster.id),
             category=cluster.category,
-            urgency_score=cluster.urgency_score,
+            urgency_score=inferred_urgency,
             source_count=max(1, len(articles)),
             has_real_media=has_media,
             is_primary_district=(
