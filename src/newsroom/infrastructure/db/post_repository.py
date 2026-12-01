@@ -190,9 +190,6 @@ class SqlAlchemyPostRepository:
         last_published_at: datetime | None = None
 
         for post_model, cluster_cat in rows:
-            if last_published_at is None and post_model.published_at is not None:
-                last_published_at = post_model.published_at
-
             raw_cat = (post_model.template_payload or {}).get("category") or cluster_cat
             try:
                 cat = EventCategory(str(raw_cat))
@@ -204,7 +201,11 @@ class SqlAlchemyPostRepository:
                 or cat == EventCategory.ECZANE
             ):
                 pharmacy_count += 1
+            elif post_model.template_type == TemplateType.POWER_OUTAGE.value:
+                continue
             else:
+                if last_published_at is None and post_model.published_at is not None:
+                    last_published_at = post_model.published_at
                 ai_count += 1
                 categories[cat] += 1
 
@@ -329,12 +330,14 @@ class InMemoryPostRepository:
         published.sort(key=lambda p: p.published_at or since_utc, reverse=True)
 
         for post in published:
-            if last_published_at is None:
-                last_published_at = post.published_at
             cat = self._categories.get(post.id, EventCategory.BELEDIYE)
             if post.template_type == TemplateType.PHARMACY_DUTY or cat == EventCategory.ECZANE:
                 pharmacy_count += 1
+            elif post.template_type == TemplateType.POWER_OUTAGE:
+                continue
             else:
+                if last_published_at is None:
+                    last_published_at = post.published_at
                 ai_count += 1
                 categories[cat] += 1
 

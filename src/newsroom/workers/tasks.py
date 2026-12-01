@@ -200,6 +200,10 @@ async def _run_utility_outage_check(
             "active_outages": len(payload.outages),
             "paths": [str(p) for p in paths],
             "post_id": str(outcome.post_id),
+            "approval_status": outcome.approval_status.value,
+            "published_media_id": (
+                outcome.published_result.media_id if outcome.published_result else None
+            ),
             "telegram_message_id": outcome.telegram_message_id,
         }
 

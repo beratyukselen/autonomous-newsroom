@@ -164,6 +164,7 @@ publishing:
     - "20:30"
   auto_approve_templates:
     - "PHARMACY_DUTY"
+    - "POWER_OUTAGE"
 
 sources:
   - name: "Gaziantep Eczacı Odası"

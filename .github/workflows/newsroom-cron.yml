@@ -103,6 +103,7 @@ jobs:
           uv run python scripts/serverless_runner.py --state-dir state "$TASK"
           if [ "$TASK" = "news-slot" ]; then
             uv run python scripts/serverless_runner.py --state-dir state drain-queue
+            uv run python scripts/serverless_runner.py --state-dir state outages || true
           fi
 
       - name: Commit & push updated state and JPEG media to serverless-state
