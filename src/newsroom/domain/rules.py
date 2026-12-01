@@ -4,6 +4,7 @@ import re
 from collections import Counter
 from collections.abc import Mapping, Sequence
 from dataclasses import dataclass
+from datetime import UTC, datetime, timedelta
 from typing import Protocol
 from urllib.parse import urlparse
 
@@ -176,6 +177,22 @@ def infer_initial_urgency(category: EventCategory, title: str, content: str = ""
             return 6
         return 5
     return 7 if has_viral_cue else 6
+
+
+def is_article_fresh(
+    published_at: datetime,
+    *,
+    now_utc: datetime | None = None,
+    max_age_hours: float = 36.0,
+) -> bool:
+    """Return True only if `published_at` is within `max_age_hours` of current UTC time."""
+    current = now_utc or datetime.now(UTC)
+    if current.tzinfo is None:
+        current = current.replace(tzinfo=UTC)
+    pub = published_at if published_at.tzinfo is not None else published_at.replace(tzinfo=UTC)
+    age = current - pub
+    # Allow minor future timezone skew (+6h) while rejecting anything older than `max_age_hours`
+    return timedelta(hours=-6) <= age <= timedelta(hours=max_age_hours)
 
 
 def extract_source_key(*, url: str | None = None, source_name: str | None = None) -> str:
