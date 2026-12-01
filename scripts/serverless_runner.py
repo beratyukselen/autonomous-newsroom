@@ -134,9 +134,15 @@ async def cmd_news_slot(state_dir: Path, max_posts: int) -> None:
 
     embedder = create_embedding_provider(settings)
     threshold = profile.deduplication.similarity_threshold
+    top_candidates = candidates[:12]
+    vectors = await asyncio.gather(
+        *(
+            embedder.embed_text(prepare_article_embedding_text(item.title, item.content))
+            for _, _, item in top_candidates
+        )
+    )
     clusters: list[tuple[EventClusterEntity, list[RawArticleEntity], list[float]]] = []
-    for _, geo, item in candidates[:12]:
-        vec = await embedder.embed_text(prepare_article_embedding_text(item.title, item.content))
+    for (_, geo, item), vec in zip(top_candidates, vectors, strict=True):
         best_idx: int | None = None
         best_sim = -1.0
         for idx, (_, _, c_vec) in enumerate(clusters):
