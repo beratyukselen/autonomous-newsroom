@@ -291,6 +291,69 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-01T23:39:01.399592+00:00"
+    },
+    "9d8313d1-a5ef-4a7e-b6e3-131486f1d4a0": {
+      "id": "9d8313d1-a5ef-4a7e-b6e3-131486f1d4a0",
+      "cluster_id": "8df9906a-2221-40a8-bcf0-8b3eba4361bc",
+      "category": "ASAYIS",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "177366e2-615e-4966-9762-c4e865263997",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "ŞAHİNBEY / GEYLANİ",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "ŞAHİNBEY'DE KANLI CİNAYET",
+          "headline_accent": "KATİL ZANLISI TUTUKLANDI",
+          "subheadline": "Geylani Mahallesi'nde dini nikahlı eşini ve üvey oğlunu tabancayla vurarak öldüren Cemal Y. çıkarıldığı hakimlikçe tutuklandı.",
+          "background_image": "state/media/backgrounds/bg_8df9906a-2221-40a8-bcf0-8b3eba4361bc.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "OLAY YERİ",
+              "body_text": "Gaziantep'in Şahinbey ilçesi Geylani Mahallesi'ndeki bir evde meydana geldi."
+            },
+            {
+              "icon": "gavel",
+              "highlight_title": "TUTUKLAMA",
+              "body_text": "Emniyetteki işlemleri tamamlanan şüpheli, çıkarıldığı nöbetçi hakimlikçe cezaevine gönderildi."
+            },
+            {
+              "icon": "info",
+              "highlight_title": "TARTIŞMA KAVGASI",
+              "body_text": "Cemal Yılmaz (58) ile dini nikahlı eşi ve üvey oğlu arasında tartışma çıktı."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_8df9906a-2221-40a8-bcf0-8b3eba4361bc.jpg",
+        "title": "Gaziantep'te dini nikahlı eşi ve üvey oğlunu öldüren şüpheli tutuklandı",
+        "category": "ASAYIS",
+        "district": "Şahinbey",
+        "neighborhood": "Geylani",
+        "urgency_score": 10,
+        "explore_score": 88.0,
+        "source_count": 2,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_8df9906a.jpg"
+        ],
+        "source_urls": [
+          "https://yerel-haberler.haberturk.com/gaziantep-haberleri/gaziantepte-dini-nikahli-esi-ve-uvey-oglunu-olduren-supheli-tutuklandi-33698469",
+          "https://yerel-haberler.haberturk.com/gaziantep-haberleri/gaziantepte-bir-kisi-dini-nikahli-esi-ve-uvey-oglunu-oldurdu-33690348"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_8df9906a.jpg",
+      "caption": "Şahinbey Geylani Mahallesi'nde yaşanan vahşi olayda dini nikahlı eşini ve üvey oğlunu hayattan koparan katil zanlısı adalete teslim edildi. Emniyetteki işlemlerinin ardından mahkemeye sevk edilen zanlı tutuklanarak cezaevine gönderildi.\n\nSizce bu tür şiddet olaylarının önüne geçmek için cezalar yeterli mi? Yorumlarda buluşalım.\n\n📰 Kaynak: Habertürk\n\n#Şahinbey #Gaziantep #SonDakika #Asayiş #Geylani #Adalet #Güncel #Haber #GaziantepHaber #ŞahinbeySonDakika",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-01T23:46:10.527001+00:00"
     }
   },
   "seen_articles": {
@@ -299,7 +362,9 @@
     "c56efe69ba62c75864c545b053ae538d": "2026-12-01T23:21:29.207023+00:00",
     "76a4919c907a9b0acf7decf42f3f7dc3": "2026-12-01T23:21:29.207023+00:00",
     "8d9624bd42aff2967285e3f94190e02a": "2026-12-01T23:39:02.333298+00:00",
-    "620c967b6111b9e3df872b4e5a7f07ae": "2026-12-01T23:39:02.333298+00:00"
+    "620c967b6111b9e3df872b4e5a7f07ae": "2026-12-01T23:39:02.333298+00:00",
+    "de317f2cc3007d24e420fd73c8cba440": "2026-12-01T23:46:11.994479+00:00",
+    "9bd5fe9d852bb4996ac6bbe2751d8875": "2026-12-01T23:46:11.994479+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c"
