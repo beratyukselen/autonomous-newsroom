@@ -354,6 +354,70 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-01T23:46:10.527001+00:00"
+    },
+    "88d563cc-b8a7-48c5-8ac4-ed65e1eed9d5": {
+      "id": "88d563cc-b8a7-48c5-8ac4-ed65e1eed9d5",
+      "cluster_id": "064a231f-734d-4044-aeb2-983f811d32f4",
+      "category": "SPOR",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "EMERALD_GOOD",
+        "trace_id": "1ce8f17f-0d4d-478e-bb7b-c7478ed31514",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "EMERALD_GOOD",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "KUPA'DA GÖVDE GÖSTERİSİ",
+          "headline_white": "VOLKAN DEMİREL'Lİ",
+          "headline_accent": "GAZİANTEP FK YIKTI GEÇTİ!",
+          "subheadline": "Ziraat Türkiye Kupası 4. Tur maçında Aliağa FK'yı konuk eden Gaziantep FK, rakibine gol yağdırdı ve sahadan 6-0 galibiyetle ayrıldı.",
+          "background_image": "https://cdn.olaymedya.com/news/149724.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "trophy",
+              "highlight_title": "Net Skor",
+              "body_text": "Gaziantep FK rakibini 6-0 yenerek üst tura adını yazdırdı."
+            },
+            {
+              "icon": "user",
+              "highlight_title": "Demirel Etkisi",
+              "body_text": "Volkan Demirel'in öğrencileri sahada fırtına gibi esti."
+            },
+            {
+              "icon": "check",
+              "highlight_title": "Kupa Hedefi",
+              "body_text": "Kırmızı-siyahlı ekip kupada yoluna doludizgin devam ediyor."
+            }
+          ]
+        },
+        "background_image": "https://cdn.olaymedya.com/news/149724.jpg",
+        "title": "Volkan Demirel'li Gaziantep FK Yıktı Geçti! 6-0",
+        "category": "SPOR",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 7,
+        "explore_score": 79.0,
+        "source_count": 3,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_064a231f.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/spor/17425150/volkan-demirelli-gaziantep-fk-yikti-gecti-6-0",
+          "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcEI4c19hNkxkV3NKT21nRmJPUnAtYVVoTGFCdXpBbzFtOGV1b3NRUWE1c1FvdDR5cXBTLVFRa2FuQU53U3lTQmZhX0VOWmFkXzl5RGh0MUFYSXcxaGUtZG1sNUF3NVlCUk1obkNlTS1BMG5aSG1SYktod1ZYWEpLUFJLQdIBgwFBVV95cUxQcEI4c19hNkxkV3NKT21nRmJPUnAtYVVoTGFCdXpBbzFtOGV1b3NRUWE1c1FvdDR5cXBTLVFRa2FuQU53U3lTQmZhX0VOWmFkXzl5RGh0MUFYSXcxaGUtZG1sNUF3NVlCUk1obkNlTS1BMG5aSG1SYktod1ZYWEpLUFJLQQ?oc=5",
+          "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdUJZeVRzV041VlR0SnVieVYweEpVZ09WQlIzR3VOQ2hONVdIMHpJTFRVdWtVUWxqeVNZdzVQcEpVdDk1UGJLNUpYSFV0ODQ5d2NPcXlPQm1TWXFKWW1EdDk2TkZYeHk3Z3ZJeFFabW5TMnA4VTd2VGlxeWhrVGFxR1IweWxJYWUzV1dqQ2IyMVFVVmJUTmhFOHVB?oc=5"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_064a231f.jpg",
+      "caption": "Volkan Demirel yönetimindeki Gaziantep FK, Ziraat Türkiye Kupası 4. Tur maçında Aliağa FK karşısında adeta gol şov yaptı ve sahadan 6-0 galip ayrılarak üst tura yükseldi! ⚽🔥\n\nSizce Gaziantep FK'nın bu sezon kupadaki hedefi ne olmalı? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: Olay Medya, Gaziantep Haber, Habertürk\n\n#GaziantepFK #VolkanDemirel #ZiraatTürkiyeKupası #Şahinbey #Gaziantep #Futbol #SonDakika #Spor",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-01T23:59:02.137782+00:00"
     }
   },
   "seen_articles": {
@@ -364,7 +428,19 @@
     "8d9624bd42aff2967285e3f94190e02a": "2026-12-01T23:39:02.333298+00:00",
     "620c967b6111b9e3df872b4e5a7f07ae": "2026-12-01T23:39:02.333298+00:00",
     "de317f2cc3007d24e420fd73c8cba440": "2026-12-01T23:46:11.994479+00:00",
-    "9bd5fe9d852bb4996ac6bbe2751d8875": "2026-12-01T23:46:11.994479+00:00"
+    "9bd5fe9d852bb4996ac6bbe2751d8875": "2026-12-01T23:46:11.994479+00:00",
+    "bdf511d0d341f9b5c83ccf0770371e45": "2026-12-01T23:59:03.858340+00:00",
+    "1c9f8278470843e235310af14881e90e": "2026-12-01T23:59:03.858340+00:00",
+    "c020946ccf016081ac83576b59264f5b": "2026-12-01T23:59:03.858340+00:00",
+    "bf62ad11d87154d533d3e944e6c74963": "2026-12-01T23:59:03.858340+00:00",
+    "b3cb2955d72739a27ffb5b9ec8dbe0f5": "2026-12-01T23:59:03.858340+00:00",
+    "e6a3f7b79a30d8ffab252d93823f71c6": "2026-12-01T23:59:03.858340+00:00",
+    "1f83d53dd2b93c80bac297a83bef9a94": "2026-12-01T23:59:03.858340+00:00",
+    "76c90932e4dbbf373d603b03a6292a3e": "2026-12-01T23:59:03.858340+00:00",
+    "04a81c0049c23fa9d0d8c23f6ba1d0cd": "2026-12-01T23:59:03.858340+00:00",
+    "6030c4c2cdb506ccac94b413c7fa0da5": "2026-12-01T23:59:03.858340+00:00",
+    "d7b3e9a8fd10e4932d1e3407ac73ffcd": "2026-12-01T23:59:03.858340+00:00",
+    "ab033f23a372800c5e4557ed13d9cf51": "2026-12-01T23:59:03.858340+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c"
