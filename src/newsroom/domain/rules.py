@@ -21,7 +21,33 @@ CATEGORY_KEYWORDS: tuple[tuple[EventCategory, tuple[str, ...]], ...] = (
     (EventCategory.TRAFIK, ("trafik kazası", "zincirleme kaza", "çarpıştı", "devrildi", "kavşak")),
     (
         EventCategory.ASAYIS,
-        ("silahlı", "bıçaklı", "gözaltı", "tutuklandı", "yangın", "kundakla", "polis", "cinayet"),
+        (
+            "silahlı",
+            "bıçaklı",
+            "gözaltı",
+            "tutuklandı",
+            "yangın",
+            "kundakla",
+            "polis",
+            "cinayet",
+            "gasp",
+            "uyuşturucu",
+            "kaçakçılık",
+            "operasyon",
+            "baskın",
+            "kavga",
+            "saldırı",
+            "taciz",
+            "cinsel",
+            "fuhuş",
+            "mühürlendi",
+            "kapatma",
+            "tarihi geçmiş",
+            "müebbet",
+            "hırsızlık",
+            "dolandırıcılık",
+            "skandal",
+        ),
     ),
     (EventCategory.HAVA, ("meteoroloji", "dolu", "sağanak", "fırtına", "süper hücre", "kar yağ")),
     (EventCategory.SPOR, ("gaziantep fk", "stadyum", "süper lig", "teknik direktör", "maç")),
@@ -39,6 +65,134 @@ def infer_initial_category(title: str, content: str = "") -> EventCategory:
         if any(kw in text for kw in keywords):
             return category
     return EventCategory.BELEDIYE
+
+
+_HIGH_VIRAL_EXPLORE_CUES: tuple[str, ...] = (
+    "yangın",
+    "cinayet",
+    "öldü",
+    "hayatını kaybetti",
+    "yaralı",
+    "silahlı",
+    "bıçaklı",
+    "patlama",
+    "gözaltı",
+    "tutuklandı",
+    "müebbet",
+    "gasp",
+    "uyuşturucu",
+    "kaçakçılık",
+    "operasyon",
+    "baskın",
+    "saldırı",
+    "cinsel",
+    "taciz",
+    "fuhuş",
+    "skandal",
+    "şok",
+    "sokağa indi",
+    "isyan",
+    "tarihi geçmiş",
+    "mühürlendi",
+    "kapatma",
+    "kavga",
+    "zincirleme",
+    "deprem",
+    "savaş",
+    "seferberlik",
+)
+
+_ROUTINE_PR_CUES: tuple[str, ...] = (
+    "ziyaret",
+    "makamında kabul",
+    "ağırladı",
+    "plaket",
+    "sertifika",
+    "eğitimi verildi",
+    "iletişimi eğitimi",
+    "kitap okuma yarışma",
+    "yarışmasında yeni heyecan",
+    "toplantısı yapıldı",
+    "istişare toplantısı",
+    "sempozyum",
+    "hayırlı olsun",
+    "teşekkür ziyaret",
+)
+
+_CITIZEN_IMPACT_BELEDIYE_CUES: tuple[str, ...] = (
+    "destek",
+    "yardım",
+    "burs",
+    "ücretsiz",
+    "alt geçit",
+    "köprülü kavşak",
+    "tramvay",
+    "kentsel dönüşüm",
+    "sosyal konut",
+    "açılıyor",
+    "hizmete girdi",
+)
+
+
+def infer_initial_urgency(category: EventCategory, title: str, content: str = "") -> int:
+    """Estimate initial 1-10 Instagram Explore urgency before LLM refinement.
+
+    Prioritizes breaking public-safety, viral/shock local events, outages, traffic accidents,
+    and cost-of-living news while demoting low-engagement routine protocol/PR visits.
+    """
+    text = f"{title} {content}".translate(_TR_LOWER_MAP).lower()
+    has_viral_cue = any(cue in text for cue in _HIGH_VIRAL_EXPLORE_CUES)
+    is_routine_pr = (not has_viral_cue) and any(cue in text for cue in _ROUTINE_PR_CUES)
+
+    if is_routine_pr:
+        return 3
+
+    if category == EventCategory.ASAYIS:
+        return 9 if has_viral_cue else 8
+    if category == EventCategory.TRAFIK:
+        return (
+            9
+            if any(k in text for k in ("öldü", "hayatını kaybetti", "zincirleme", "yaralı"))
+            else 8
+        )
+    if category in {EventCategory.ELEKTRIK, EventCategory.SU_KESINTISI, EventCategory.HAVA}:
+        return 8
+    if category == EventCategory.EKONOMI:
+        return (
+            8 if any(k in text for k in ("zam", "fiyat", "bilet", "ekmek", "asgari ücret")) else 7
+        )
+    if category == EventCategory.VEFAT_TAZIYE:
+        return 7
+    if category == EventCategory.SPOR:
+        return (
+            7
+            if any(k in text for k in ("gaziantep fk", "süper lig", "galibiyet", "transfer"))
+            else 6
+        )
+    if category == EventCategory.BELEDIYE:
+        if has_viral_cue:
+            return 8
+        if any(cue in text for cue in _CITIZEN_IMPACT_BELEDIYE_CUES):
+            return 6
+        return 5
+    return 7 if has_viral_cue else 6
+
+
+def extract_source_key(*, url: str | None = None, source_name: str | None = None) -> str:
+    """Normalize an article URL or source name into a canonical outlet key."""
+    if url:
+        host = (urlparse(url).hostname or "").lower().removeprefix("www.")
+        if host and "news.google.com" not in host:
+            # Collapse subdomains like yerel-haberler.haberturk.com -> haberturk.com
+            parts = host.split(".")
+            if len(parts) >= 3 and parts[-2] in {"com", "org", "net", "gov", "bel", "edu"}:
+                return ".".join(parts[-3:])
+            if len(parts) >= 2:
+                return ".".join(parts[-2:])
+            return host
+    if source_name:
+        return source_name.translate(_TR_LOWER_MAP).lower().strip()
+    return "unknown"
 
 
 class PublishingPolicyProtocol(Protocol):

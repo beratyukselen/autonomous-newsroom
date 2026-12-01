@@ -1,5 +1,6 @@
 """Zero-DB JSON file repository implementing `PostRepositoryPort` for $0 serverless mode."""
 
+import contextlib
 import json
 from collections import Counter
 from datetime import UTC, datetime, timedelta
@@ -10,6 +11,7 @@ from uuid import UUID
 from newsroom.domain.entities import GeneratedPostEntity
 from newsroom.domain.enums import ApprovalStatus, EventCategory, TemplateType
 from newsroom.domain.interfaces.publishers import DailyPublishStats
+from newsroom.domain.rules import extract_source_key
 
 
 def _parse_dt(value: str | None) -> datetime | None:
@@ -122,6 +124,41 @@ class JsonFilePostRepository:
             return None
         self._save()
         return UUID(raw)
+
+    def get_recent_editorial_history(
+        self,
+        *,
+        limit: int = 5,
+    ) -> tuple[list[str], list[EventCategory]]:
+        """Return `(recent_source_keys, recent_categories)` newest-first for diversity rotation."""
+        posts: dict[str, dict[str, Any]] = self._data.get("posts", {})
+        rows: list[tuple[datetime, dict[str, Any]]] = []
+        for row in posts.values():
+            if row.get("template_type") in {
+                TemplateType.PHARMACY_DUTY.value,
+                TemplateType.POWER_OUTAGE.value,
+            }:
+                continue
+            if row.get("approval_status") == ApprovalStatus.REJECTED.value:
+                continue
+            ts = _parse_dt(row.get("created_at") or row.get("published_at"))
+            if ts is not None:
+                rows.append((ts, row))
+
+        rows.sort(key=lambda pair: pair[0], reverse=True)
+        source_keys: list[str] = []
+        categories: list[EventCategory] = []
+        for _, row in rows[:limit]:
+            payload = row.get("template_payload") or {}
+            src_urls = payload.get("source_urls") or []
+            first_url = str(src_urls[0]) if isinstance(src_urls, list) and src_urls else None
+            src_key = extract_source_key(url=first_url)
+            if src_key != "unknown":
+                source_keys.append(src_key)
+            raw_cat = row.get("category") or payload.get("category")
+            with contextlib.suppress(ValueError):
+                categories.append(EventCategory(str(raw_cat)))
+        return source_keys, categories
 
     def prune_old_records(
         self,
