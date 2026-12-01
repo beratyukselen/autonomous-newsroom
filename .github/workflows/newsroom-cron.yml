@@ -1,15 +1,9 @@
 name: 24/7 Serverless Newsroom (0 TL Cron)
 
 on:
-  schedule:
-    # All times are UTC (Istanbul = UTC+3)
-    - cron: "0 5 * * *"    # 08:00 Istanbul -> GASKİ water outage check
-    - cron: "30 5 * * *"   # 08:30 Istanbul -> AI News Slot #1 + scheduled queue drain
-    - cron: "30 9 * * *"   # 12:30 Istanbul -> AI News Slot #2 + scheduled queue drain
-    - cron: "30 12 * * *"  # 15:30 Istanbul -> AI News Slot #3 + scheduled queue drain
-    - cron: "30 14 * * *"  # 17:30 Istanbul -> Daily Şahinbey On-Duty Pharmacies
-    - cron: "30 15 * * *"  # 18:30 Istanbul -> AI News Slot #4 + scheduled queue drain
-    - cron: "30 17 * * *"  # 20:30 Istanbul -> AI News Slot #5 + scheduled queue drain
+  repository_dispatch:
+    types:
+      - scheduled_newsroom_slot
   workflow_dispatch:
     inputs:
       task:
@@ -90,16 +84,16 @@ jobs:
           uv run playwright install --with-deps chromium
 
       - name: Execute scheduled or manual serverless task
+        env:
+          INPUT_TASK: ${{ inputs.task }}
+          DISPATCH_TASK: ${{ github.event.client_payload.task }}
         run: |
-          TASK="${{ inputs.task }}"
-          if [ -z "$TASK" ]; then
-            case "${{ github.event.schedule }}" in
-              "0 5 * * *")   TASK="outages" ;;
-              "30 14 * * *") TASK="pharmacy" ;;
-              *)             TASK="news-slot" ;;
-            esac
-          fi
-          echo "Running serverless task: $TASK"
+          RAW_TASK="${INPUT_TASK:-$DISPATCH_TASK}"
+          case "$RAW_TASK" in
+            news-slot|pharmacy|outages|drain-queue) TASK="$RAW_TASK" ;;
+            *)                                      TASK="news-slot" ;;
+          esac
+          echo "Running serverless task: $TASK (event=${{ github.event_name }})"
           uv run python scripts/serverless_runner.py --state-dir state "$TASK"
           if [ "$TASK" = "news-slot" ]; then
             uv run python scripts/serverless_runner.py --state-dir state drain-queue

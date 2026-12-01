@@ -10,8 +10,12 @@ Bu rehber, **Autonomous Newsroom (`@sahinbeysondakika`)** sistemini **kredi kart
    - `08:30`, `12:30`, `15:30`, `18:30`, `20:30` **5 Altın AI Haber Slotu** + onaylı sıra yayını (AI haberler 5 butonla Telegram onayına düşer).
    - `17:30` **Şahinbey Nöbetçi Eczaneler** — onaysız direkt Instagram'da otomatik paylaşılır ve canlı linki Telegram'a bildirilir.
    - Üretilen `1080×1350` sRGB JPEG'ler otomatik olarak `serverless-state` dalına yüklenir, GitHub CDN HTTP 200 doğrulaması yapıldıktan sonra Instagram'a veya Telegram onayına iletilir.
-2. **Cloudflare Worker Webhook (`cloudflare/telegram_webhook.js` — 0 TL, Kartsız):**
-   - Telefonundan **`✅ Hemen Paylaş`**, **`🎨 Görseli Yenile`**, **`✏️ Açıklamayı Düzenle`**, **`⏰ Sıraya Ekle`**, **`❌ Reddet`** veya **`/status`** dediğinde 0.1 saniyede yakalayıp `telegram-action.yml` işini tetikler!
+2. **Cloudflare Worker Webhook & Dakik Cron Tetikleyici (`cloudflare/telegram_webhook.js` — 0 TL, Kartsız):**
+   - Telefonundan **`✅ Hemen Paylaş`**, **`🎨 Görseli Yenile`**, **`✏️ Açıklamayı Düzenle`**, **`⏰ Sıraya Ekle`**, **`❌ Reddet`**, **`/status`** veya anlık haber taraması için **`/haber`** dediğinde 0.1 saniyede yakalayıp GitHub Actions'ı tetikler!
+   - GitHub'ın zaman zaman atlayan yerel `schedule` cron'u yerine Cloudflare'ın **saniyesi saniyesine çalışan ücretsiz Cron Trigger** özelliği kullanılır (`Settings -> Trigger events -> Cron Triggers`):
+     - `0 5 * * *` *(08:00 TR → GASKİ Su Kesintisi)*
+     - `30 5,9,12,15,17 * * *` *(08:30, 12:30, 15:30, 18:30, 20:30 TR → AI Haber Slotu)*
+     - `30 14 * * *` *(17:30 TR → Şahinbey Nöbetçi Eczaneler)*
 3. **GitHub CDN (`raw.githubusercontent.com` — 0 TL):**
    - Meta Instagram Graph API, `serverless-state` dalındaki JPEG'i ücretsiz HTTPS CDN üzerinden çekip **`@sahinbeysondakika`** hesabında yayınlar ve canlı linki Telegram'ına geri gönderir!
 
