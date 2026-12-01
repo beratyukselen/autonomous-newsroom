@@ -189,6 +189,20 @@ async def test_gemini_client_auto_failover_from_503_to_fallback_model() -> None:
     assert res.model_name == "gemini-3.5-flash"
     assert res.parsed.source_count == 2
 
+    # Sticky promotion: 2nd call MUST skip broken primary and hit healthy fallback directly
+    res2 = await client.generate_structured(
+        system_prompt="Fact checker",
+        user_prompt="Test 2",
+        response_model=FactCheckSynthesis,
+    )
+    assert res2.model_name == "gemini-3.5-flash"
+    assert called_models == [
+        "gemini-3.8-flash",
+        "gemini-3.8-flash",
+        "gemini-3.5-flash",
+        "gemini-3.5-flash",
+    ]
+
 
 async def test_gemini_client_raises_when_primary_and_fallback_both_429() -> None:
     def handler(_request: httpx.Request) -> httpx.Response:
