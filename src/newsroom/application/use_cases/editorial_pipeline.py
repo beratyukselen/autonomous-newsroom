@@ -12,6 +12,11 @@ from newsroom.application.dto.visual_cards import BaseCardPayload
 from newsroom.core.config import TenantProfile
 from newsroom.domain.entities import EventClusterEntity, RawArticleEntity
 from newsroom.domain.interfaces import CardRendererPort
+from newsroom.domain.rules import (
+    append_source_attribution,
+    extract_source_labels,
+    is_agency_protected_media,
+)
 from newsroom.infrastructure.ai.newsroom_graph import NewsroomMultiAgentGraph
 
 
@@ -56,9 +61,17 @@ class ProducePostFromClusterUseCase:
 
         media_urls: list[str] = []
         for article in source_articles:
+            article_text = f"{article.title} {article.content}"
             for url in article.media_urls:
-                if url and url not in media_urls:
-                    media_urls.append(url)
+                if not url or url in media_urls:
+                    continue
+                if is_agency_protected_media(
+                    url,
+                    source_name=article.source_name or "",
+                    article_text=article_text,
+                ):
+                    continue
+                media_urls.append(url)
 
         state = await self.graph.run(
             cluster_id=str(cluster.id),
@@ -97,6 +110,24 @@ class ProducePostFromClusterUseCase:
             filename_prefix=prefix,
         )
 
+        source_labels = extract_source_labels(
+            [
+                (
+                    a.source_name,
+                    a.url
+                    or (
+                        a.external_id if a.external_id.startswith(("http://", "https://")) else None
+                    ),
+                    a.title,
+                )
+                for a in source_articles
+            ]
+        )
+        final_caption = append_source_attribution(
+            art_direction.full_caption_with_hashtags(),
+            source_labels,
+        )
+
         return ProducedPostPackage(
             cluster_id=str(cluster.id),
             trace_id=state["trace_id"],
@@ -106,5 +137,5 @@ class ProducePostFromClusterUseCase:
             classification=classification,
             card_payload=card_payload,
             rendered_paths=rendered_paths,
-            caption=art_direction.full_caption_with_hashtags(),
+            caption=final_caption,
         )

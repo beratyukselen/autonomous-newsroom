@@ -74,11 +74,15 @@ class ArtDirectionPackage(BaseModel):
         instagram_handle: str = "@sahinbeysondakika",
     ) -> BaseCardPayload:
         """Convert agent art direction into a concrete 1080x1350 renderer DTO."""
-        location = (
-            f"{_tr_upper(classification.district)} / {_tr_upper(classification.neighborhood)}"
-            if classification.neighborhood
-            else f"GAZİANTEP / {_tr_upper(classification.district)}"
-        )
+        district_upper = _tr_upper(classification.district.strip())
+        if district_upper == "TÜRKİYE":
+            location = "TÜRKİYE / SON DAKİKA"
+        elif classification.neighborhood:
+            location = f"{district_upper} / {_tr_upper(classification.neighborhood)}"
+        elif district_upper == "GAZİANTEP":
+            location = "GAZİANTEP / SON DAKİKA"
+        else:
+            location = f"GAZİANTEP / {district_upper}"
 
         # Safety invariant: sensitive/memorial events ALWAYS use respectful Noir Memorial card
         if (

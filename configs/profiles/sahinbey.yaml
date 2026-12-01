@@ -218,3 +218,45 @@ sources:
     base_url: "https://news.google.com/rss/search?q=Gaziantep+son+dakika+when:1d&hl=tr&gl=TR&ceid=TR:tr"
     trust_score: 84
     is_active: true
+  - name: "SonDakika.com Şahinbey"
+    source_type: "SCRAPER"
+    scraper_kind: "HTML_LISTING"
+    container_selector: "main"
+    base_url: "https://www.sondakika.com/sahinbey/"
+    trust_score: 86
+    is_active: true
+  - name: "Habertürk Yerel Şahinbey"
+    source_type: "SCRAPER"
+    scraper_kind: "HTML_LISTING"
+    container_selector: "body"
+    href_contains: "/gaziantep-haberleri/"
+    base_url: "https://yerel-haberler.haberturk.com/gaziantep-haberleri/sahinbey"
+    trust_score: 88
+    is_active: true
+  - name: "Haberler.com Şahinbey"
+    source_type: "SCRAPER"
+    scraper_kind: "HTML_LISTING"
+    container_selector: "main"
+    base_url: "https://www.haberler.com/sahinbey/"
+    trust_score: 86
+    is_active: true
+  - name: "DHA Şahinbey"
+    source_type: "SCRAPER"
+    scraper_kind: "HTML_LISTING"
+    container_selector: "body"
+    href_contains: "/sahinbey/"
+    base_url: "https://www.dha.com.tr/gaziantep/sahinbey-haberleri/"
+    trust_score: 92
+    is_active: true
+  - name: "Haber Dairesi Şahinbey"
+    source_type: "SCRAPER"
+    scraper_kind: "HTML_LISTING"
+    container_selector: "article"
+    base_url: "https://haberdairesi.com/sahinbey"
+    trust_score: 82
+    is_active: true
+  - name: "Türkiye Kritik Son Dakika Radarı (Google News)"
+    source_type: "RSS"
+    base_url: "https://news.google.com/rss?hl=tr&gl=TR&ceid=TR:tr"
+    trust_score: 90
+    is_active: true

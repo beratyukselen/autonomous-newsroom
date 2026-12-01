@@ -29,7 +29,13 @@ CLASSIFIER_SYSTEM_PROMPT = (
     "is_sensitive_memorial=True ve NOIR_MEMORIAL tema seçmek zorunludur. "
     "QUOTE_VOICE şablonunu yalnızca haberde dikkat çekici doğrudan bir konuşma/açıklama "
     "alıntısı varsa seç; genel etkinlik veya spor haberlerinde BREAKING_NEWS veya "
-    "VIRAL_CAROUSEL tercih et."
+    "VIRAL_CAROUSEL tercih et. "
+    "Eğer haber Gaziantep/Şahinbey dışı olup ILCE=Türkiye olarak geliyorsa: YALNIZCA tüm "
+    "Türkiye'yi derinden ilgilendiren çok kritik ulusal olaylarda (5.0+ büyük deprem, savaş/"
+    "seferberlik/OHAL, büyük terör saldırısı, milli yas, büyük afet veya asgari ücret/TCMB "
+    "faiz kararı gibi ulusal şoklarda) urgency_score=9 veya 10 ve district='Türkiye' ver; "
+    "sıradan İstanbul/Ankara asayiş, trafik, magazin veya günlük siyaset haberlerini ise "
+    "urgency_score=2 vererek ele."
 )
 
 ART_DIRECTOR_SYSTEM_PROMPT = (
@@ -177,8 +183,15 @@ class NewsroomMultiAgentGraph:
     ) -> Literal["skip_post", "art_director"]:
         fc = state["fact_check"]
         cls = state["classification"]
+        is_national = (
+            state.get("district", "").strip().lower() == "türkiye"
+            or cls.district.strip().lower() == "türkiye"
+        )
+        effective_min_urgency = (
+            max(self.min_urgency_score, 9) if is_national else self.min_urgency_score
+        )
         if (
-            cls.urgency_score < self.min_urgency_score
+            cls.urgency_score < effective_min_urgency
             or fc.confidence_score < self.min_confidence_score
         ):
             return "skip_post"

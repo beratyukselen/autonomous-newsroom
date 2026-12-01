@@ -1,9 +1,11 @@
-"""Pure domain heuristics, Explore priority ranking, and daily publishing quota rules."""
+"""Pure domain heuristics, Explore priority ranking, copyright guardrails, and daily quotas."""
 
+import re
 from collections import Counter
 from collections.abc import Mapping, Sequence
 from dataclasses import dataclass
 from typing import Protocol
+from urllib.parse import urlparse
 
 from newsroom.domain.enums import EventCategory
 
@@ -232,3 +234,185 @@ def rank_top_explore_candidates(
         if not cand.is_utility_exempt:
             category_counts[cand.category] += 1
     return selected
+
+
+# ============================================================================
+# Copyright Hygiene: Agency Photo Protection (Option B) & Source Attribution
+# ============================================================================
+
+OFFICIAL_SAFE_MEDIA_SUFFIXES: tuple[str, ...] = (
+    ".bel.tr",
+    ".gov.tr",
+    "gaziantepeo.org.tr",
+)
+
+BLOCKED_AGENCY_MEDIA_DOMAINS: tuple[str, ...] = (
+    "dha.com.tr",
+    "aa.com.tr",
+    "iha.com.tr",
+    "anadoluajansi.com.tr",
+)
+
+BLOCKED_AGENCY_URL_TOKENS: tuple[str, ...] = (
+    "/dha/",
+    "/iha/",
+    "/aa/",
+    "-dha-",
+    "-iha-",
+    "-aa-",
+    "_dha_",
+    "_iha_",
+    "_aa_",
+)
+
+_AGENCY_SOURCE_RE = re.compile(
+    r"(?<![a-zçğıöşü])(dha|iha|aa|demirören|ihlas\s+haber|anadolu\s+ajans[ıi])(?![a-zçğıöşü])",
+    re.IGNORECASE,
+)
+
+_AGENCY_TEXT_CREDIT_RE = re.compile(
+    r"(?:"
+    r"\(\s*(?:AA|İHA|IHA|DHA)\s*\)"
+    r"|\b(?:Anadolu\s+Ajansı|İhlas\s+Haber\s+Ajansı|Demirören\s+Haber\s+Ajansı)\b"
+    r"|(?:Gaziantep|Şahinbey|Türkiye|İstanbul|Ankara)\s*[-–—]\s*(?:AA|İHA|IHA|DHA)\b"
+    r"|Fotoğraf\s*:\s*(?:AA|İHA|IHA|DHA)\b"
+    r"|/\s*(?:AA|İHA|IHA|DHA)\s*(?:$|\n)"
+    r")",
+    re.IGNORECASE,
+)
+
+_KNOWN_OUTLET_LABELS: tuple[tuple[str, str], ...] = (
+    ("sahinbey.bel.tr", "Şahinbey Belediyesi"),
+    ("gaski.gov.tr", "GASKİ"),
+    ("gaziantepeo.org.tr", "Gaziantep Eczacı Odası"),
+    ("gaziantep27.net", "Gaziantep 27"),
+    ("gazianteppusula.com", "Gaziantep Pusula"),
+    ("olaymedya.com", "Olay Medya"),
+    ("telgraf.net", "Telgraf Gazetesi"),
+    ("sondakika.com", "SonDakika.com"),
+    ("haberturk.com", "Habertürk"),
+    ("haberler.com", "Haberler.com"),
+    ("dha.com.tr", "DHA"),
+    ("haberdairesi.com", "Haber Dairesi"),
+    ("aa.com.tr", "Anadolu Ajansı"),
+    ("iha.com.tr", "İHA"),
+)
+
+
+def is_agency_protected_media(
+    url: str,
+    *,
+    source_name: str = "",
+    article_text: str = "",
+) -> bool:
+    """Return True if an external news photo likely belongs to AA, İHA, or DHA wire agencies.
+
+    Official municipal and government domains (`.bel.tr`, `.gov.tr`, `gaziantepeo.org.tr`)
+    are always allowed. When True, callers keep 100% of the news facts and swap only the
+    background visual to our copyright-free AI / studio backdrop.
+    """
+    cleaned_url = url.strip()
+    if not cleaned_url:
+        return True
+
+    parsed = urlparse(cleaned_url)
+    host = (parsed.hostname or "").lower()
+    lower_url = cleaned_url.lower()
+
+    # Official public institutions are always copyright-safe
+    if any(host == sfx.lstrip(".") or host.endswith(sfx) for sfx in OFFICIAL_SAFE_MEDIA_SUFFIXES):
+        return False
+
+    # 1. Explicit wire-agency CDN domains
+    if any(host == dom or host.endswith(f".{dom}") for dom in BLOCKED_AGENCY_MEDIA_DOMAINS):
+        return True
+
+    # 2. Explicit agency folder/slug markers inside CDN URL path
+    if any(token in lower_url for token in BLOCKED_AGENCY_URL_TOKENS):
+        return True
+
+    # 3. Source name itself is a wire agency (e.g. "DHA Şahinbey")
+    src_lower = source_name.translate(_TR_LOWER_MAP).lower()
+    if src_lower and _AGENCY_SOURCE_RE.search(src_lower):
+        return True
+
+    # 4. Article headline/body explicitly credits AA / İHA / DHA (e.g. "Gaziantep - DHA")
+    return bool(article_text and _AGENCY_TEXT_CREDIT_RE.search(article_text))
+
+
+def _normalize_source_label(
+    *,
+    source_name: str | None = None,
+    url: str | None = None,
+    title: str = "",
+) -> str | None:
+    """Resolve a clean, concise Turkish outlet label for Instagram `📰 Kaynak:` attribution."""
+    # Prefer direct domain matching for exact publisher names
+    if url:
+        host = (urlparse(url).hostname or "").lower()
+        for domain, label in _KNOWN_OUTLET_LABELS:
+            if host == domain or host.endswith(f".{domain}"):
+                return label
+
+    # Google News RSS headlines end with " - Outlet Name"
+    if (
+        (url and "news.google.com" in url.lower())
+        or (source_name and "google news" in source_name.lower())
+    ) and " - " in title:
+        candidate = title.rsplit(" - ", maxsplit=1)[1].strip()
+        if 2 <= len(candidate) <= 45:
+            return candidate
+
+    if source_name:
+        cleaned = source_name.strip()
+        cleaned = re.sub(r"\s+Resmi\s+Duyurular$", "", cleaned, flags=re.IGNORECASE)
+        cleaned = re.sub(r"\s+Basın\s+Bülteni\s+Akışı$", "", cleaned, flags=re.IGNORECASE)
+        cleaned = re.sub(r"\s*\(Google\s+News\)$", "", cleaned, flags=re.IGNORECASE)
+        cleaned = re.sub(r"\s+Şahinbey$", "", cleaned, flags=re.IGNORECASE)
+        cleaned = re.sub(r"\s+Yerel$", "", cleaned, flags=re.IGNORECASE)
+        if cleaned and "google news" not in cleaned.lower():
+            return cleaned
+
+    if url:
+        host = (urlparse(url).hostname or "").lower().removeprefix("www.")
+        if host and "news.google.com" not in host:
+            return host
+    return None
+
+
+def extract_source_labels(
+    sources: Sequence[tuple[str | None, str | None, str]],
+    *,
+    max_labels: int = 3,
+) -> list[str]:
+    """Extract deduplicated outlet labels from `(source_name, url, title)` tuples."""
+    labels: list[str] = []
+    seen_lower: set[str] = set()
+    for source_name, url, title in sources:
+        label = _normalize_source_label(source_name=source_name, url=url, title=title)
+        if not label:
+            continue
+        key = label.translate(_TR_LOWER_MAP).lower()
+        if key not in seen_lower:
+            seen_lower.add(key)
+            labels.append(label)
+        if len(labels) >= max_labels:
+            break
+    return labels
+
+
+def append_source_attribution(caption: str, sources: Sequence[str]) -> str:
+    """Append `📰 Kaynak: ...` right before trailing hashtags (idempotent)."""
+    clean_caption = caption.strip()
+    clean_sources = [s.strip() for s in sources if s and s.strip()]
+    if not clean_sources or "kaynak:" in clean_caption.lower():
+        return clean_caption
+
+    credit_line = f"📰 Kaynak: {', '.join(clean_sources)}"
+
+    # Insert cleanly above a trailing hashtag block if one exists
+    parts = clean_caption.rsplit("\n\n", maxsplit=1)
+    if len(parts) == 2 and parts[1].strip().startswith("#"):
+        return f"{parts[0].rstrip()}\n\n{credit_line}\n\n{parts[1].strip()}"
+
+    return f"{clean_caption}\n\n{credit_line}"

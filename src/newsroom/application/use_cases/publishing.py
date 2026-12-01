@@ -471,7 +471,12 @@ class EditorialPublishingUseCase:
             background_image = str(
                 stored_card.get("background_image") or stored_card.get("cover_image") or ""
             ).strip()
-        if not background_image and self.image_generator is not None:
+        # If editor taps 🎨 Görseli Yenile on a draft using an external news photo (e.g. agency
+        # watermark), replace it with a freshly generated copyright-free AI/studio backdrop.
+        needs_fresh_ai_bg = not background_image or background_image.startswith(
+            ("http://", "https://")
+        )
+        if needs_fresh_ai_bg and self.image_generator is not None:
             bg_path = (
                 self.regen_output_dir / "backgrounds" / f"bg_{str(post.id)[:8]}_v{attempt}.jpg"
             )

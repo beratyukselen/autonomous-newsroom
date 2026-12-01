@@ -10,8 +10,39 @@ GeoScope = Literal[
     "PRIMARY_DISTRICT",
     "CITY_WIDE",
     "SECONDARY_DISTRICT",
+    "NATIONAL_CRITICAL",
     "IRRELEVANT",
 ]
+
+# High-impact nationwide emergencies & macro shocks that every Turkish local page covers
+# (major earthquakes >= 5.0, war/mobilization, terror attacks, national mourning, macro shocks).
+# Ordinary Istanbul/Ankara traffic, crime, or politics MUST NOT match here.
+NATIONAL_CRITICAL_PATTERNS: tuple[tuple[str, re.Pattern[str]], ...] = (
+    (
+        "deprem",
+        re.compile(
+            r"(?:(?:\b[5-9](?:[.,]\d)?\b.{0,28}deprem)|(?:deprem.{0,28}\b[5-9](?:[.,]\d)?\b)"
+            r"|büyük\s+deprem|şiddetli\s+deprem|tsunami\s+uyarısı|deprem\s+fırtınası)"
+        ),
+    ),
+    (
+        "savaş/güvenlik",
+        re.compile(
+            r"(?:savaş\s+ilan|savaşa\s+girdi|seferberlik\s+ilan|olağanüstü\s+hal|\bohal\s+ilan"
+            r"|terör\s+saldırısı|bombalı\s+saldırı|füze\s+saldırısı|hava\s+harekatı"
+            r"|milli\s+yas\s+ilan|sokağa\s+çıkma\s+yasağı)"
+        ),
+    ),
+    (
+        "afet/ulusal-karar",
+        re.compile(
+            r"(?:sel\s+felaketi|orman\s+yangını.{0,30}tahliye"
+            r"|asgari\s+ücret\s+(?:açıklandı|belli\s+oldu)"
+            r"|merkez\s+bankası\s+faiz\s+kararı"
+            r"|tüm\s+türkiye.{0,25}okullar\s+tatil)"
+        ),
+    ),
+)
 
 TR_LOWER_MAP = str.maketrans(
     {
@@ -170,7 +201,20 @@ class GeoRelevanceFilter:
                 matched_terms=matched_terms,
             )
 
-        # 5. Off-region national/world noise (e.g. Ankara, İstanbul, foreign news)
+        # 5. National critical emergency radar (major earthquakes, war/security, national shocks)
+        for crisis_label, crisis_pattern in NATIONAL_CRITICAL_PATTERNS:
+            if crisis_pattern.search(combined):
+                return GeoMatchResult(
+                    is_relevant=True,
+                    scope="NATIONAL_CRITICAL",
+                    district="Türkiye",
+                    neighborhood=None,
+                    latitude=None,
+                    longitude=None,
+                    matched_terms=[f"TÜRKİYE:{crisis_label}"],
+                )
+
+        # 6. Off-region routine national/world noise (ordinary Ankara/İstanbul/foreign news)
         return GeoMatchResult(
             is_relevant=False,
             scope="IRRELEVANT",

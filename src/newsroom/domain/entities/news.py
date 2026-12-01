@@ -39,6 +39,8 @@ class RawArticleEntity:
     title: str
     content: str
     media_urls: list[str] = field(default_factory=list)
+    source_name: str | None = None
+    url: str | None = None
     embedding: list[float] | None = None
     cluster_id: UUID | None = None
     published_at: datetime = field(default_factory=_utc_now)
