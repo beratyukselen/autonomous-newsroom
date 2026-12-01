@@ -146,10 +146,61 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-01T22:42:26.366434+00:00"
+    },
+    "ddc71306-1586-4e3a-b48e-e8a084c22312": {
+      "id": "ddc71306-1586-4e3a-b48e-e8a084c22312",
+      "cluster_id": "f985f1c2-f0ba-4eaa-8a0e-816929eb7cd8",
+      "category": "SPOR",
+      "template_type": "VIRAL_CAROUSEL",
+      "template_payload": {
+        "theme": "EMERALD_GOOD",
+        "trace_id": "7843f284-8c26-4bda-8e45-6b1a0a2d6fea",
+        "card_payload": {
+          "template_type": "VIRAL_CAROUSEL",
+          "theme": "EMERALD_GOOD",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "cover_image": "https://www.sahinbey.bel.tr/upload/tr/resim/haberyonetimi/01122026150429_1095_582_id_11072.jpg",
+          "hook_headline": "DÜNYA ÜÇÜNCÜSÜ AMPUTE MİLLİ TAKIMI VALİ ÇEBER'İ ZİYARET ETTİ",
+          "hook_subheadline": "GURURUMuzsunuz",
+          "detail_lead": "Dünya Kupası'nda üçüncülük elde eden Ampute Milli Takımı ve Şahinbey Belediye Başkanı Mehmet Tahmazoğlu, Gaziantep Valisi Kemal Çeber'i makamında ziyaret etti.",
+          "detail_paragraphs": [
+            "Dünya Kupası'nda üçüncülük kupasını kaldıran Ampute Milli Takımı'nın gurur dolu heyeti Gaziantep'te ağırlandı.",
+            "Şahinbey Ampute Futbol Takımı'ndan milli kadroda yer alan 4 başarılı sporcu ve antrenörleri, Şahinbey Belediye Başkanı Mehmet Tahmazoğlu ile birlikte Gaziantep Valisi Kemal Çeber'i ziyaret etti.",
+            "Ziyaret sırasında Vali Çeber'e milli takım forması ve kaleci Mert Yıldız'ın imzalı forması hediye edildi.",
+            "Başkan Mehmet Tahmazoğlu, Şahinbey'in spora ve sporcuya destek vermeye devam edeceğini vurguladı."
+          ]
+        },
+        "background_image": "https://www.sahinbey.bel.tr/upload/tr/resim/haberyonetimi/01122026150429_1095_582_id_11072.jpg",
+        "title": "Dünya Üçüncüsü Ampute Milli Takımı'ndan Vali Çeber'e Ziyaret",
+        "category": "SPOR",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 6,
+        "explore_score": 50.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_f985f1c2_01.jpg",
+          "state/media/sahinbey_f985f1c2_02.jpg"
+        ],
+        "source_urls": [
+          "https://www.sahinbey.bel.tr/haber/1/11072/dunya-ucuncusu-ampute-milli-takimindan-vali-cebere-ziyaret.aspx"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_f985f1c2_01.jpg",
+      "caption": "Dünya üçüncüsü olan Ampute Milli Takımımızın kahramanları ve Şahinbey Belediye Başkanımız Mehmet Tahmazoğlu, Gaziantep Valimiz Kemal Çeber'i makamında ziyaret etti. Şahinbey'in gururu olan sporcularımızı tebrik ediyoruz! 🇹🇷⚽\n\n📰 Kaynak: Şahinbey Belediyesi\n\n#Şahinbey #Gaziantep #AmputeMilliTakımı #MehmetTahmazoğlu #KemalÇeber #DünyaÜçüncüsü #Spor #SonDakika",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-01T23:18:16.217067+00:00"
     }
   },
   "seen_articles": {
-    "1bbb4264f62101da947f736d0353978a": "2026-12-01T22:42:27.477983+00:00"
+    "1bbb4264f62101da947f736d0353978a": "2026-12-01T22:42:27.477983+00:00",
+    "0404c29c70b3a9dda45c5fab26bed7f0": "2026-12-01T23:18:17.741328+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c"
