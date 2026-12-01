@@ -4,3 +4,10 @@ compatibility_date = "2026-01-01"
 
 [vars]
 GITHUB_REPO = "beratyukselen/autonomous-newsroom"
+
+[triggers]
+crons = [
+  "0 5 * * *",
+  "30 5,9,12,15,17 * * *",
+  "30 14 * * *",
+]

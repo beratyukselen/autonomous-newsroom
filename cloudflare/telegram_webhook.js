@@ -1,16 +1,24 @@
 /**
- * Autonomous Newsroom — $0/month Cloudflare Worker Telegram Webhook Bridge
+ * Autonomous Newsroom — $0/month Cloudflare Worker Telegram Webhook & Cron Scheduler
  *
- * Receives Telegram inline button callbacks and editor commands 24/7 (100k req/day free,
- * zero credit card), validates secret header + authorized chat_id, acknowledges button taps
- * in <100ms, and dispatches GitHub Actions `repository_dispatch` (`telegram_editor_action`).
+ * 1. Receives Telegram inline button callbacks and editor commands 24/7 (100k req/day free,
+ *    zero credit card), validates secret header + authorized chat_id, acknowledges button taps
+ *    in <100ms, and dispatches GitHub Actions `repository_dispatch` (`telegram_editor_action`).
+ * 2. Fires exact-to-the-second Cloudflare Cron Triggers (free tier includes up to 5 crons)
+ *    and dispatches `repository_dispatch` (`scheduled_newsroom_slot`) to GitHub Actions,
+ *    eliminating GitHub Actions native `on: schedule` delays and dropped runs.
  *
  * Required Cloudflare Worker Secrets / Environment Variables:
  *   - TELEGRAM_BOT_TOKEN       : Bot token from @BotFather
  *   - TELEGRAM_EDITOR_CHAT_ID  : Numeric Telegram chat ID of the authorized editor
  *   - TELEGRAM_WEBHOOK_SECRET  : Random secret passed to Telegram `setWebhook` secret_token
- *   - GITHUB_PAT               : Fine-grained GitHub token (Contents: R/W + Actions: Write)
+ *   - GITHUB_PAT               : Fine-grained GitHub token (Contents: Read & Write)
  *   - GITHUB_REPO              : e.g. "beratyukselen/autonomous-newsroom"
+ *
+ * Cloudflare Cron Triggers (UTC -> Istanbul = UTC+3):
+ *   - "0 5 * * *"              -> 08:00 Istanbul (outages: GASKİ water outage auto-publish)
+ *   - "30 5,9,12,15,17 * * *"  -> 08:30, 12:30, 15:30, 18:30, 20:30 Istanbul (news-slot)
+ *   - "30 14 * * *"            -> 17:30 Istanbul (pharmacy: Şahinbey on-duty pharmacies)
  */
 
 const ACK_LABELS = {
@@ -19,6 +27,12 @@ const ACK_LABELS = {
   queue: "⏰ Sıraya ekleniyor...",
   edit: "✏️ Yeni açıklamayı metin olarak gönderin.",
   reject: "❌ Reddediliyor...",
+};
+
+const CRON_TASK_MAP = {
+  "0 5 * * *": "outages",
+  "30 14 * * *": "pharmacy",
+  "30 5,9,12,15,17 * * *": "news-slot",
 };
 
 function toBase64Utf8(text) {
@@ -41,7 +55,19 @@ async function answerCallback(botToken, callbackQueryId, text) {
   });
 }
 
-async function dispatchGitHubAction(env, payload) {
+async function sendTelegramMessage(botToken, chatId, text) {
+  if (!botToken || !chatId) return;
+  await fetch(`https://api.telegram.org/bot${botToken}/sendMessage`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      chat_id: chatId,
+      text,
+    }),
+  });
+}
+
+async function dispatchGitHubEvent(env, eventType, payload) {
   const resp = await fetch(
     `https://api.github.com/repos/${env.GITHUB_REPO}/dispatches`,
     {
@@ -53,21 +79,36 @@ async function dispatchGitHubAction(env, payload) {
         "Content-Type": "application/json",
       },
       body: JSON.stringify({
-        event_type: "telegram_editor_action",
+        event_type: eventType,
         client_payload: payload,
       }),
     },
   );
   if (!resp.ok) {
     const errBody = await resp.text();
-    throw new Error(`GitHub dispatch failed (${resp.status}): ${errBody.slice(0, 200)}`);
+    throw new Error(
+      `GitHub dispatch (${eventType}) failed (${resp.status}): ${errBody.slice(0, 200)}`,
+    );
   }
 }
 
 export default {
+  async scheduled(controller, env, ctx) {
+    const cronExpr = String(controller.cron || "").trim();
+    const task = CRON_TASK_MAP[cronExpr] || "news-slot";
+    console.log(`Cloudflare Cron fired: cron="${cronExpr}" -> task="${task}"`);
+    ctx.waitUntil(
+      dispatchGitHubEvent(env, "scheduled_newsroom_slot", {
+        task,
+        cron: cronExpr,
+        triggered_at: new Date().toISOString(),
+      }),
+    );
+  },
+
   async fetch(request, env, ctx) {
     if (request.method === "GET") {
-      return new Response("Autonomous Newsroom Telegram Webhook OK", { status: 200 });
+      return new Response("Autonomous Newsroom Telegram Webhook & Cron OK", { status: 200 });
     }
     if (request.method !== "POST") {
       return new Response("Method Not Allowed", { status: 405 });
@@ -107,7 +148,7 @@ export default {
         const ackText = ACK_LABELS[action] || "⏳ İşleniyor...";
         await answerCallback(env.TELEGRAM_BOT_TOKEN, cb.id, ackText);
         ctx.waitUntil(
-          dispatchGitHubAction(env, {
+          dispatchGitHubEvent(env, "telegram_editor_action", {
             action,
             post_id: postId,
             text_b64: "",
@@ -117,7 +158,7 @@ export default {
       return new Response("OK", { status: 200 });
     }
 
-    // 3. Handle Text Commands (`/start`, `/status`, `/cancel`) and Caption Edit Replies
+    // 3. Handle Text Commands (`/start`, `/status`, `/haber`, `/cancel`) and Caption Edit Replies
     if (update.message && typeof update.message.text === "string") {
       const chatId = String(update.message.chat?.id ?? "").trim();
       if (!authorizedChat || chatId !== authorizedChat) {
@@ -125,6 +166,24 @@ export default {
       }
 
       const text = update.message.text.trim();
+      if (text === "/haber" || text === "/tara") {
+        ctx.waitUntil(
+          dispatchGitHubEvent(env, "scheduled_newsroom_slot", {
+            task: "news-slot",
+            cron: "telegram_manual",
+            triggered_at: new Date().toISOString(),
+          }),
+        );
+        ctx.waitUntil(
+          sendTelegramMessage(
+            env.TELEGRAM_BOT_TOKEN,
+            authorizedChat,
+            "🕷️ Şahinbey 16 kaynaktan taranıyor (~45 sn içinde en iyi haber kartı gelecek)...",
+          ),
+        );
+        return new Response("OK", { status: 200 });
+      }
+
       let payload = null;
       if (text === "/start" || text === "/status") {
         payload = { action: "status", post_id: "", text_b64: "" };
@@ -139,7 +198,7 @@ export default {
       }
 
       if (payload) {
-        ctx.waitUntil(dispatchGitHubAction(env, payload));
+        ctx.waitUntil(dispatchGitHubEvent(env, "telegram_editor_action", payload));
       }
     }
 
