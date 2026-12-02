@@ -418,6 +418,70 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-01T23:59:02.137782+00:00"
+    },
+    "fa4eb50e-d399-4c41-a658-fad03927a158": {
+      "id": "fa4eb50e-d399-4c41-a658-fad03927a158",
+      "cluster_id": "7ba6d700-cf12-4296-b5aa-fad81ca024c7",
+      "category": "ELEKTRIK",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "AMBER_UTILITY",
+        "trace_id": "1c2d2f2c-ef46-45f4-b9ec-7ddcfff6e5ae",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "AMBER_UTILITY",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "PLANLI KESİNTİ",
+          "headline_white": "ŞAHİNBEY'DE 1 SAATLİK",
+          "headline_accent": "ELEKTRIK KESINTISI!",
+          "subheadline": "02 Aralık 2026 tarihinde Gaziantep'in Şahinbey ilçesinde şebeke iyileştirme çalışmaları nedeniyle planlı kesinti yaşanacak.",
+          "background_image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "calendar",
+              "highlight_title": "Tarih",
+              "body_text": "02 Aralık 2026 tarihinde gerçekleşecektir."
+            },
+            {
+              "icon": "clock",
+              "highlight_title": "Süre",
+              "body_text": "Planlanan kesinti yaklaşık 1 saat sürecek."
+            },
+            {
+              "icon": "pin",
+              "highlight_title": "Bölge",
+              "body_text": "Gaziantep Şahinbey genelini etkileyecek."
+            }
+          ]
+        },
+        "background_image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+        "title": "Şahinbey 02/Aralık 2026 Tarihinde 1 Saat Sürecek Elektrik Kesintisi Planlanmaktadır - guncelkesintiler.com",
+        "category": "ELEKTRIK",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 84.0,
+        "source_count": 3,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_7ba6d700.jpg"
+        ],
+        "source_urls": [
+          "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUC04T29ud1F5emdDRk5MTVJTcVI0RV9FTHNKSl96ajlIRHFLdXFBX0syRm1DRFZqWXNfdUZiQU1HdVk3Z1FGaTdSM1Etck1WOWUtVUk4cHFYQ0diWWRyX0NrclFxVWMyT0pJd0J6TnNHWFdmcEVXYVlCYkRzV2Y2ZXRVVGNCSjFYa0Y3cl9tYTBVWGw3TUVXMzl5Nmt5N0tfWFUyME56bW1WbzhmNlN3TDNZVThoSVRFNlRkLXVXUXY0T25QYUNiWk5haTRBWUppQTc0MEo1c2I?oc=5",
+          "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY3NndGZqdS1Md0cwR1k1VGM1dlJsS01fR29pMENMVlVCV1B4NzItdUZ1MnhVNW1ubVZKVWtDdUhjZnRfOEZ3Z2VMV0hONUp3TWE1c1pPZmhod3lyZTc1a0kta05zTWxRR3VTWjRHcUZRWjlTWkJERGg2MFFzcF80SzFlR2M3WVFBZFdTNjJqTGlhdXdYNm5yd201QUtlQmNFMFc1YXJwUHp6eUplczZqVFR4QjBYUQ?oc=5",
+          "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQWRzTGdScnAtSXBxd0hSM043RTUtSjZGWVAwS3ZpdlBNMzRfMUpsQkczM29PS1pIOFNYWXhqME9oZmM2R2JmOThmeEd3MEN6NmNjcWJTWkJyWnptdW5nUklnQUxST1UyZEhiVHlOVVhsSjc1RlRmdnJNU0h2NV83SF9fdEg2YllicVNUNHhDNTYwWEU?oc=5"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_7ba6d700.jpg",
+      "caption": "Şahinbey'de elektrik kesintisi kapıda! ⚠️ 02 Aralık 2026 tarihinde Şahinbey genelinde planlanan 1 saatlik elektrik kesintisi için hazırlıklı olun. Detaylar ve güncel gelişmeler için takipte kalın.\n\nSizce bu tür planlı kesintiler günlük hayatınızı ne kadar etkiliyor? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: guncelkesintiler.com, Gaziantep Postası\n\n#Şahinbey #Gaziantep #ElektrikKesintisi #SonDakika #ŞahinbeySonDakika #GaziantepHaber #Güncel",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-02T00:01:37.150413+00:00"
     }
   },
   "seen_articles": {
@@ -440,7 +504,14 @@
     "04a81c0049c23fa9d0d8c23f6ba1d0cd": "2026-12-01T23:59:03.858340+00:00",
     "6030c4c2cdb506ccac94b413c7fa0da5": "2026-12-01T23:59:03.858340+00:00",
     "d7b3e9a8fd10e4932d1e3407ac73ffcd": "2026-12-01T23:59:03.858340+00:00",
-    "ab033f23a372800c5e4557ed13d9cf51": "2026-12-01T23:59:03.858340+00:00"
+    "ab033f23a372800c5e4557ed13d9cf51": "2026-12-01T23:59:03.858340+00:00",
+    "6f22a6f0599ec05e9f9e1751373a28eb": "2026-12-02T00:01:38.421186+00:00",
+    "10ed9ab32f4a205ee654e076e5d29b40": "2026-12-02T00:01:38.421186+00:00",
+    "6552a217a313f89114438bc81eef9e8c": "2026-12-02T00:01:38.421186+00:00",
+    "0f2b1b04d9521b75c43bc00f1cfc27b1": "2026-12-02T00:01:38.421186+00:00",
+    "68fb3945dec250238103f0c5e70e8fe5": "2026-12-02T00:01:38.421186+00:00",
+    "393c1eebdb35f61dd3dbfd85559cc260": "2026-12-02T00:01:38.421186+00:00",
+    "46d21dbc0500e1fd763d90703b27a52f": "2026-12-02T00:01:38.421186+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c"
