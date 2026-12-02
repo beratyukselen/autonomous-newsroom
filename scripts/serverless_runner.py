@@ -30,6 +30,7 @@ from newsroom.domain.rules import (
     infer_initial_category,
     infer_initial_urgency,
     is_article_fresh,
+    is_placeholder_or_logo_media,
 )
 from newsroom.infrastructure.ai import (
     GeoRelevanceFilter,
@@ -57,6 +58,7 @@ from newsroom.infrastructure.scrapers import (
     ResilientHttpClient,
     extract_opengraph_and_body,
     extract_published_at_from_html,
+    resolve_google_news_article,
 )
 from newsroom.infrastructure.vision import create_image_generator
 
@@ -137,6 +139,7 @@ async def cmd_news_slot(state_dir: Path, max_posts: int) -> None:
             if geo.scope == "NATIONAL_CRITICAL"
             else infer_initial_urgency(inferred_cat, item.title, item.content)
         )
+        item.media_urls = [u for u in item.media_urls if not is_placeholder_or_logo_media(u)]
         pre_score = compute_explore_score(
             EditorialCandidate(
                 cluster_id=item.external_id,
@@ -247,38 +250,58 @@ async def cmd_news_slot(state_dir: Path, max_posts: int) -> None:
             (it for _, _, it in candidates if it.external_id == lead.external_id),
             None,
         )
-        # Stage 2 Mandatory Freshness Gate: ALWAYS verify detail-page publication date
-        # for HTML listing articles before spending Gemini tokens or sending to Telegram.
+        # Stage 2 Mandatory Freshness Gate & Real-Publisher Photo Enrichment
         needs_date_check = matched_raw is not None and not matched_raw.has_verified_published_at
-        if matched_raw and (needs_date_check or not lead.media_urls or len(lead.content) < 120):
+        is_gnews = matched_raw is not None and "news.google.com" in matched_raw.url.lower()
+        if matched_raw and (
+            needs_date_check or is_gnews or not lead.media_urls or len(lead.content) < 120
+        ):
             try:
-                enc = "iso-8859-9" if "sahinbey.bel.tr" in matched_raw.url else None
-                detail_html = await http.get_text(matched_raw.url, force_encoding=enc)
-                imgs, body = extract_opengraph_and_body(detail_html, base_url=matched_raw.url)
-                for img in imgs:
-                    if img not in lead.media_urls:
-                        lead.media_urls.append(img)
-                if len(body) > len(lead.content):
-                    lead.content = body[:1800]
-                if needs_date_check:
-                    verified_dt = extract_published_at_from_html(
-                        detail_html,
-                        media_urls=lead.media_urls,
+                detail_html = ""
+                effective_url = matched_raw.url
+                if is_gnews:
+                    # Resolve Google News JS redirect via Playwright so we get the REAL publisher
+                    # photo & body instead of Google News's giant `G` wrapper icon!
+                    resolved = await resolve_google_news_article(matched_raw.url)
+                    if resolved is not None:
+                        effective_url, detail_html = resolved
+                        lead.url = effective_url
+                else:
+                    enc = "iso-8859-9" if "sahinbey.bel.tr" in matched_raw.url else None
+                    detail_html = await http.get_text(matched_raw.url, force_encoding=enc)
+
+                if detail_html:
+                    imgs, body = extract_opengraph_and_body(detail_html, base_url=effective_url)
+                    for img in imgs:
+                        if img not in lead.media_urls and not is_placeholder_or_logo_media(img):
+                            lead.media_urls.append(img)
+                    if len(body) > len(lead.content):
+                        lead.content = body[:1800]
+                    if needs_date_check:
+                        verified_dt = extract_published_at_from_html(
+                            detail_html,
+                            media_urls=lead.media_urls,
+                        )
+                        if verified_dt is None:
+                            print(
+                                f"⏭️ Yayın tarihi doğrulanamadığı için atlandı: "
+                                f"{cluster.canonical_title[:55]}"
+                            )
+                            continue
+                        if not is_article_fresh(verified_dt, max_age_hours=max_age_hours):
+                            date_str = verified_dt.astimezone(local_tz).strftime("%d.%m.%Y %H:%M")
+                            print(
+                                f"⏭️ Eski haber elendi ({date_str} > {int(max_age_hours)}s): "
+                                f"{cluster.canonical_title[:55]}"
+                            )
+                            continue
+                        lead.published_at = verified_dt
+                elif needs_date_check:
+                    print(
+                        f"⏭️ Yayın tarihi doğrulanamadığı için atlandı: "
+                        f"{cluster.canonical_title[:55]}"
                     )
-                    if verified_dt is None:
-                        print(
-                            f"⏭️ Yayın tarihi doğrulanamadığı için atlandı: "
-                            f"{cluster.canonical_title[:55]}"
-                        )
-                        continue
-                    if not is_article_fresh(verified_dt, max_age_hours=max_age_hours):
-                        date_str = verified_dt.astimezone(local_tz).strftime("%d.%m.%Y %H:%M")
-                        print(
-                            f"⏭️ Eski haber elendi ({date_str} > {int(max_age_hours)}s): "
-                            f"{cluster.canonical_title[:55]}"
-                        )
-                        continue
-                    lead.published_at = verified_dt
+                    continue
             except RuntimeError:
                 if needs_date_check:
                     print(

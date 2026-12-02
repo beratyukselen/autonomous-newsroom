@@ -14,6 +14,7 @@ import structlog
 from bs4 import BeautifulSoup
 
 from newsroom.domain.interfaces.scrapers import ArticleFeedScraperPort, ScrapedArticleData
+from newsroom.domain.rules import is_placeholder_or_logo_media
 from newsroom.infrastructure.scrapers.http_client import ResilientHttpClient
 
 logger = structlog.get_logger(__name__)
@@ -231,7 +232,7 @@ def extract_opengraph_and_body(html: str, base_url: str = "") -> tuple[list[str]
             raw_url = str(tag.get("content") or tag.get("href") or "").strip()
             if raw_url:
                 resolved = urljoin(base_url, raw_url) if base_url else raw_url
-                if resolved not in media_urls:
+                if resolved not in media_urls and not is_placeholder_or_logo_media(resolved):
                     media_urls.append(resolved)
 
     container = soup.select_one("article") or soup.select_one("main") or soup.body
@@ -243,6 +244,43 @@ def extract_opengraph_and_body(html: str, base_url: str = "") -> tuple[list[str]
                 paragraphs.append(txt)
 
     return media_urls, "\n\n".join(paragraphs)
+
+
+async def resolve_google_news_article(
+    url: str,
+    *,
+    timeout_ms: int = 12000,
+) -> tuple[str, str] | None:
+    """Follow a Google News JS redirect with headless Chromium to reach the real publisher page.
+
+    Returns `(final_publisher_url, html_content)` when redirection leaves `news.google.com`,
+    otherwise returns `None` so callers never accidentally parse Google's own wrapper page.
+    """
+    if "news.google.com" not in url.lower():
+        return None
+    try:
+        from playwright.async_api import async_playwright
+
+        async with async_playwright() as pw:
+            browser = await pw.chromium.launch(headless=True)
+            try:
+                page = await browser.new_page()
+                await page.goto(url, wait_until="domcontentloaded", timeout=timeout_ms)
+                for _ in range(15):
+                    if "news.google.com" not in page.url.lower():
+                        break
+                    await page.wait_for_timeout(300)
+                final_url = page.url
+                if "news.google.com" in final_url.lower():
+                    return None
+                # Give publisher meta tags a brief moment to settle after redirect
+                await page.wait_for_timeout(500)
+                return final_url, await page.content()
+            finally:
+                await browser.close()
+    except Exception as exc:
+        logger.warning("scraper.gnews_resolve_failed", url=url[:80], error=str(exc))
+        return None
 
 
 class RssFeedScraper:

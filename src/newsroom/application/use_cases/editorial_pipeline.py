@@ -16,6 +16,7 @@ from newsroom.domain.rules import (
     append_source_attribution,
     extract_source_labels,
     is_agency_protected_media,
+    is_placeholder_or_logo_media,
 )
 from newsroom.infrastructure.ai.newsroom_graph import NewsroomMultiAgentGraph
 
@@ -64,6 +65,8 @@ class ProducePostFromClusterUseCase:
             article_text = f"{article.title} {article.content}"
             for url in article.media_urls:
                 if not url or url in media_urls:
+                    continue
+                if is_placeholder_or_logo_media(url):
                     continue
                 if is_agency_protected_media(
                     url,

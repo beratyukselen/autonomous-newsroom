@@ -278,10 +278,12 @@ class NewsroomMultiAgentGraph:
 
     async def _genai_background_node(self, state: NewsroomGraphState) -> dict[str, Any]:
         art = state["art_direction"]
-        prompt = art.image_generation_prompt or (
+        cls = state["classification"]
+        base_prompt = art.image_generation_prompt or (
             f"Editorial cinematic photojournalism backdrop in Gaziantep Turkey, "
             f"no text: {state['canonical_title']}"
         )
+        prompt = f"[CATEGORY:{cls.category.value}] {base_prompt} | {state['canonical_title']}"
         bg_dir = Path(state.get("output_dir", "output/backgrounds"))
         bg_path = bg_dir / f"bg_{state['cluster_id']}.jpg"
         generated = await self.image_generator.generate_background(prompt, bg_path)

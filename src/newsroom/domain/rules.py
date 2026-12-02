@@ -424,6 +424,53 @@ BLOCKED_AGENCY_MEDIA_DOMAINS: tuple[str, ...] = (
     "anadoluajansi.com.tr",
 )
 
+PLACEHOLDER_LOGO_DOMAINS: tuple[str, ...] = (
+    "news.google.com",
+    "googleusercontent.com",
+    "gstatic.com",
+    "google.com",
+    "ggpht.com",
+    "gravatar.com",
+)
+
+PLACEHOLDER_LOGO_TOKENS: tuple[str, ...] = (
+    "favicon",
+    "/logo",
+    "_logo",
+    "-logo.",
+    "logo.",
+    "default-image",
+    "default_image",
+    "default.jpg",
+    "default.png",
+    "no-image",
+    "noimage",
+    "placeholder",
+    "blank.",
+    "spacer.",
+    "avatar",
+    "google_news",
+    "googlenews",
+)
+
+
+def is_placeholder_or_logo_media(url: str) -> bool:
+    """Return True if an image URL is a Google News icon, favicon, SVG, or generic site logo."""
+    cleaned = url.strip()
+    if not cleaned:
+        return True
+    parsed = urlparse(cleaned)
+    host = (parsed.hostname or "").lower()
+    lower_path = parsed.path.lower()
+    lower_full = cleaned.lower()
+
+    if any(host == dom or host.endswith(f".{dom}") for dom in PLACEHOLDER_LOGO_DOMAINS):
+        return True
+    if lower_path.endswith((".svg", ".ico", ".gif")):
+        return True
+    return any(tok in lower_full for tok in PLACEHOLDER_LOGO_TOKENS)
+
+
 BLOCKED_AGENCY_URL_TOKENS: tuple[str, ...] = (
     "/dha/",
     "/iha/",
