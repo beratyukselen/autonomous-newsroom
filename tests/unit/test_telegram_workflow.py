@@ -1,9 +1,16 @@
 """Unit tests for Telegram HITL editor bot components and EditorialPublishingUseCase."""
 
+import importlib.util
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
+from types import SimpleNamespace
+from typing import Any, cast
 from uuid import uuid4
 
+import pytest
+from aiogram import Bot
+from aiogram.exceptions import TelegramBadRequest, TelegramNetworkError
+from aiogram.methods import SendMessage
 from fastapi.testclient import TestClient
 
 from newsroom.api.main import create_app
@@ -21,10 +28,12 @@ from newsroom.infrastructure.publishers.instagram import DryRunInstagramPublishe
 from newsroom.infrastructure.publishers.telegram_bot import (
     DryRunTelegramNotifier,
     EditorActionCallback,
+    TelegramEditorNotifier,
     build_editor_keyboard,
     format_review_message,
     is_authorized_editor_chat,
 )
+from newsroom.infrastructure.scrapers import GaskiWaterOutageScraper
 from newsroom.infrastructure.vision import LocalAtmosphericBackgroundGenerator
 
 
@@ -397,3 +406,134 @@ async def test_regen_button_builds_fresh_visual_variation_and_resends_to_telegra
     updated = await repo.get_post(out.post_id)
     assert updated is not None
     assert "_v2.png" in updated.rendered_image_path
+
+
+async def test_telegram_notifier_retries_transient_connection_reset_with_fresh_session(
+    tmp_path: Path,
+) -> None:
+    photo = tmp_path / "card.jpg"
+    photo.write_bytes(b"\xff\xd8\xff\xe0FAKEJPEG")
+
+    sessions_closed = 0
+    photo_calls = 0
+    message_calls = 0
+    created_bots = 0
+
+    class _FakeSession:
+        async def close(self) -> None:
+            nonlocal sessions_closed
+            sessions_closed += 1
+
+    class _FakeBot:
+        def __init__(self) -> None:
+            self.session = _FakeSession()
+
+        async def send_photo(self, **kwargs: Any) -> SimpleNamespace:
+            nonlocal photo_calls
+            photo_calls += 1
+            return SimpleNamespace(message_id=101)
+
+        async def send_message(self, **kwargs: Any) -> SimpleNamespace:
+            nonlocal message_calls
+            message_calls += 1
+            if message_calls == 1:
+                raise TelegramNetworkError(
+                    method=SendMessage(chat_id="12345", text="test"),
+                    message="HTTP Client says - ClientConnectorError: [Connection reset by peer]",
+                )
+            return SimpleNamespace(message_id=777)
+
+    def _factory(_token: str) -> Bot:
+        nonlocal created_bots
+        created_bots += 1
+        return cast("Bot", _FakeBot())
+
+    notifier = TelegramEditorNotifier(
+        bot_token="123456:TESTTOKEN",
+        editor_chat_id="12345",
+        max_retries=3,
+        retry_base_seconds=0.0,
+        bot_factory=_factory,
+    )
+    # Long caption forces split photo + control message so we also verify photo is NOT duplicated
+    long_caption = "Şahinbey son dakika haberi. " * 45
+    req = EditorialReviewRequest(
+        post_id=uuid4(),
+        title="Şahinbey'de Kritik Gelişme",
+        category=EventCategory.ASAYIS,
+        district="Şahinbey",
+        neighborhood="Karataş",
+        urgency_score=8,
+        explore_score=88.0,
+        template_type=TemplateType.BREAKING_NEWS,
+        image_paths=[photo],
+        caption=long_caption,
+    )
+
+    msg_id = await notifier.send_for_approval(req)
+
+    assert msg_id == "777"
+    assert photo_calls == 1
+    assert message_calls == 2
+    assert created_bots == 3
+    assert sessions_closed == 3
+
+
+async def test_telegram_notifier_does_not_retry_permanent_bad_request() -> None:
+    attempts = 0
+    sessions_closed = 0
+
+    class _FakeSession:
+        async def close(self) -> None:
+            nonlocal sessions_closed
+            sessions_closed += 1
+
+    class _FailingBot:
+        def __init__(self) -> None:
+            self.session = _FakeSession()
+
+        async def send_message(self, **kwargs: Any) -> SimpleNamespace:
+            nonlocal attempts
+            attempts += 1
+            raise TelegramBadRequest(
+                method=SendMessage(chat_id="12345", text="bad"),
+                message="Bad Request: can't parse entities",
+            )
+
+    notifier = TelegramEditorNotifier(
+        bot_token="123456:TESTTOKEN",
+        editor_chat_id="12345",
+        max_retries=3,
+        retry_base_seconds=0.0,
+        bot_factory=lambda _token: cast("Bot", _FailingBot()),
+    )
+
+    with pytest.raises(TelegramBadRequest):
+        await notifier.notify_status("<b>broken")
+
+    assert attempts == 1
+    assert sessions_closed == 1
+
+
+async def test_serverless_cmd_outages_fails_open_when_gaski_times_out(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+    capsys: pytest.CaptureFixture[str],
+) -> None:
+    runner_path = Path(__file__).resolve().parents[2] / "scripts" / "serverless_runner.py"
+    spec = importlib.util.spec_from_file_location("serverless_runner_testmod", runner_path)
+    assert spec is not None and spec.loader is not None
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+
+    async def _raise_timeout(self: GaskiWaterOutageScraper, district: str = "ŞAHİNBEY") -> None:
+        raise RuntimeError(
+            "Failed to fetch https://gaski.gov.tr/api/kesinti_list.php after 2 attempts:"
+        )
+
+    monkeypatch.setattr(GaskiWaterOutageScraper, "fetch_outage_card", _raise_timeout)
+
+    await module.cmd_outages(tmp_path)
+
+    captured = capsys.readouterr()
+    assert "GASKİ API geçici olarak erişilemedi" in captured.out
