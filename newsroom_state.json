@@ -710,6 +710,68 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-02T09:35:17.267937+00:00"
+    },
+    "9a6d6a56-1ea8-4d35-add6-ab5c002b8df3": {
+      "id": "9a6d6a56-1ea8-4d35-add6-ab5c002b8df3",
+      "cluster_id": "7ef47cdd-aa7f-4900-bfea-87b4c8eceb62",
+      "category": "ASAYIS",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "be5bf4d1-338e-43d0-909e-ea0e738ef88f",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "BALIKÇI HAYRİ TAŞKIN",
+          "headline_accent": "CİNAYETİNDE KARAR ÇIKTI",
+          "subheadline": "Gaziantep'te husumetlisi tarafından pompalı tüfekle katledilen balıkçı Hayri Taşkın davasında mahkeme kararını verdi.",
+          "background_image": "https://cdn.olaymedya.com/news/149740.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "gavel",
+              "highlight_title": "KARAR AÇIKLANDI",
+              "body_text": "Mahkeme heyeti dava dosyasını karara bağladı."
+            },
+            {
+              "icon": "bolt",
+              "highlight_title": "POMPALI TÜFEK",
+              "body_text": "Saldırı husumetli kişi tarafından gerçekleştirildi."
+            },
+            {
+              "icon": "pin",
+              "highlight_title": "GAZİANTEP",
+              "body_text": "Asayiş şokunda adalet yerini buldu."
+            }
+          ]
+        },
+        "background_image": "https://cdn.olaymedya.com/news/149740.jpg",
+        "title": "Gaziantep'te Balıkçı Cinayeti Davasında Karar",
+        "category": "ASAYIS",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 60.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_7ef47cdd.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/gaziantephaberler-gaziantep/17425165/gaziantepte-balikci-cinayeti-davasinda-karar"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_7ef47cdd.jpg",
+      "caption": "Gaziantep'te işlenen ve vicdanları sızlatan balıkçı Hayri Taşkın cinayeti davasında karar çıktı! Husumetlisi tarafından pompalı tüfekle hayattan koparılan Taşkın'ın davasında mahkemenin verdiği bu karar hakkında ne düşünüyorsunuz? Yorumlarda buluşalım.\n\n👇 Sizin bu konudaki görüşünüz nedir?\n\n📰 Kaynak: Olay Medya\n\n#Gaziantep #Şahinbey #HayriTaşkın #SonDakika #Asayiş #Adalet #GaziantepSonDakika #Mahkeme #Haber #GaziantepAdliye",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-02T12:33:02.080045+00:00"
     }
   },
   "seen_articles": {
@@ -752,7 +814,8 @@
     "f1c6d6165b38f4ceba4dcee85a868f18": "2026-12-02T05:31:18.088401+00:00",
     "0d0e2cc97bd67d16e7e6de2ff42e244a": "2026-12-02T05:31:18.088401+00:00",
     "753c76c275eea1855fcfb0275a5198b4": "2026-12-02T09:35:19.038267+00:00",
-    "a07a19bd7f023a7ac17931df5bd33f95": "2026-12-02T09:35:19.038267+00:00"
+    "a07a19bd7f023a7ac17931df5bd33f95": "2026-12-02T09:35:19.038267+00:00",
+    "b8ba37a669356e3d0daf9dfe5471089b": "2026-12-02T12:33:03.641775+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c"
