@@ -982,6 +982,131 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-02T16:48:21.178533+00:00"
+    },
+    "6c84589b-def8-4e62-981a-783b9e140306": {
+      "id": "6c84589b-def8-4e62-981a-783b9e140306",
+      "cluster_id": "72be2f3d-b9b2-4148-b1b2-0320fe6a06b0",
+      "category": "BELEDIYE",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "OCEAN_CIVIC",
+        "trace_id": "409a632a-a1fa-4e8f-a7e0-9c605fc87a95",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "OCEAN_CIVIC",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "ŞAHİNBEY'DE GÜNDEM",
+          "headline_white": "ŞAHİNBEY BELEDİYE MECLİSİ",
+          "headline_accent": "ARALIK AYI İLK OTURUMUNU YAPTI",
+          "subheadline": "Şahinbey Belediyesi Aralık ayı olağan meclis toplantısının ilk oturumu Başkan Mehmet Tahmazoğlu yönetiminde gerçekleştirildi.",
+          "background_image": "https://foto.sondakika.com/crop/550x345/webp/haber/2026/12/01/sahinbey-belediye-meclisi-aralik-ayi-ilk-20480405_sd.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "calendar",
+              "highlight_title": "7 Gündem Maddesi",
+              "body_text": "Meclis toplantısında görüşülen toplam 7 gündem maddesi ilgili komisyonlara havale edildi."
+            },
+            {
+              "icon": "pin",
+              "highlight_title": "İmar Komisyonu",
+              "body_text": "Gündeme alınan maddelerden 4'ü detaylı inceleme için İmar ve Bayındırlık Komisyonu'na gönderildi."
+            },
+            {
+              "icon": "clock",
+              "highlight_title": "Sonraki Oturum",
+              "body_text": "Bir sonraki meclis toplantısının 4 Aralık 2026 Cuma günü saat 16.00'da yapılması kararlaştırıldı."
+            }
+          ]
+        },
+        "background_image": "https://foto.sondakika.com/crop/550x345/webp/haber/2026/12/01/sahinbey-belediye-meclisi-aralik-ayi-ilk-20480405_sd.jpg",
+        "title": "Şahinbey Belediye Meclisi aralık ayı ilk oturumunda 7 gündem maddesini görüştü",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 3,
+        "explore_score": 47.0,
+        "source_count": 2,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_72be2f3d.jpg"
+        ],
+        "source_urls": [
+          "https://www.sondakika.com/yerel/haber-sahinbey-belediye-meclisi-aralik-ayi-ilk-20480405/",
+          "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTjFqOGV1M3hxdVI0R0lTQTNaRl9GX0llMXNUQW1TMUY5VXJQSEYwM3JZcnhlWlYyel9icEttTnNDZTFyYW43QXROZDlobVc5ZnBfZFgtcmlfVUhkUnBJM1BsWWhwX2ttVjg1XzF2a0RqMWdPTFluTWZnVVFOQmY1RUFVY1BoUGVvTWswYmkydDI2cjN6N0ZDT1NVWjBlMm9y?oc=5"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_72be2f3d.jpg",
+      "caption": "Şahinbey Belediye Meclisi aralık ayı ilk oturumu, Başkan Mehmet Tahmazoğlu'nun yönetiminde gerçekleştirildi. Gündemdeki maddeler komisyonlara havale edilirken çalışmalar hız kesmeden devam ediyor. Sizce Şahinbey'de öncelikli olarak hangi projeler hayata geçirilmeli? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: SonDakika.com, Gaziantep Postası\n\n#Şahinbey #Gaziantep #ŞahinbeyBelediyesi #MehmetTahmazoğlu #SonDakika #MeclisToplantısı #Gündem",
+      "approval_status": "REJECTED",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-02T18:13:40.505218+00:00"
+    },
+    "4edf6eb3-9a41-4392-9770-38e5744e2618": {
+      "id": "4edf6eb3-9a41-4392-9770-38e5744e2618",
+      "cluster_id": "95890783-9c6b-4f3b-9380-3cc3d8309728",
+      "category": "BELEDIYE",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "OCEAN_CIVIC",
+        "trace_id": "df0c222b-ebe5-4820-aff9-e9e43de20811",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "OCEAN_CIVIC",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "RİSKLİ YAPILAR YIKILDI",
+          "headline_accent": "YENİ BULVAR YÜKSELDİ",
+          "subheadline": "Gaziantep'te deprem riski taşıyan eski yapılar yıkılarak yerine modern ve güvenli dev bulvar inşa edildi.",
+          "background_image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "bolt",
+              "highlight_title": "Riskli Yapılar",
+              "body_text": "Deprem tehlikesi taşıyan yapılar tespit edilerek hızla yıkıldı."
+            },
+            {
+              "icon": "road",
+              "highlight_title": "Dev Bulvar",
+              "body_text": "Yıkılan alanların yerine bölge trafiğini rahatlatacak yeni bulvar yapıldı."
+            },
+            {
+              "icon": "check",
+              "highlight_title": "Güvenli Ulaşım",
+              "body_text": "Modern altyapıyla Gaziantep ulaşımı daha güvenli hale geldi."
+            }
+          ]
+        },
+        "background_image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+        "title": "Gaziantep'te deprem riski taşıyan yapılar yıkıldı! Yerine dev bulvar inşa edildi - Gazete Vatan",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 7,
+        "explore_score": 55.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_95890783.jpg"
+        ],
+        "source_urls": [
+          "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQ2FaYkl6SEJMSDM2cDJjQkdROTdmOGNlQmgwZWhFMFlpOGpINGZRSk90bUxldkhrSUJPaFFFNVhXc05hVTFsRlFuZFRoVnNRWmN5SVlHaUVweHB2aVFPb09ST2ZMX1ROSE9PNHhzVnd4ZDlxQ1lkeHhJV3RlWGg4UndEbGVSMm53d2VXTFR0RUg1SWJlcmc0SXcwWkNaOEE3OGlfM0VybFM2MkxxbDZWUUtVUGNyTkh4TURWaVM1azhtTVN5a1k1eDBxQ3lNZw?oc=5"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_95890783.jpg",
+      "caption": "Gaziantep'te deprem riski taşıyan yapılar yıkıldı, yerine yepyeni bir dev bulvar inşa edildi! Şehrimizin ulaşımı ve güvenliği için atılan bu dev adımı nasıl buluyorsunuz? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: Gazete Vatan\n\n#Şahinbey #Gaziantep #SonDakika #DepremRiski #KentselDönüşüm #Hizmet #Belediye #GaziantepSonDakika #ŞahinbeySonDakika",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-02T18:13:45.155553+00:00"
     }
   },
   "seen_articles": {
@@ -1027,7 +1152,10 @@
     "a07a19bd7f023a7ac17931df5bd33f95": "2026-12-02T09:35:19.038267+00:00",
     "b8ba37a669356e3d0daf9dfe5471089b": "2026-12-02T12:33:03.641775+00:00",
     "38d0f2f082ab97ee0571d2ab506b8a7b": "2026-12-02T16:48:23.137997+00:00",
-    "9788fba3db6fe4dcaae80ad8843ba61f": "2026-12-02T16:48:23.137997+00:00"
+    "9788fba3db6fe4dcaae80ad8843ba61f": "2026-12-02T16:48:23.137997+00:00",
+    "85d05fd015ef4ee056968b255be50cf9": "2026-12-02T18:13:46.672690+00:00",
+    "d1ef116937cc60b47b10740bb23b290b": "2026-12-02T18:13:46.672690+00:00",
+    "053a8b381cfacdc414ae8a8b57912c4b": "2026-12-02T18:13:46.672690+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
