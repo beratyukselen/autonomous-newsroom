@@ -925,40 +925,40 @@
       "category": "ASAYIS",
       "template_type": "BREAKING_NEWS",
       "template_payload": {
-        "theme": "CRIMSON_ALERT",
+        "theme": "OCEAN_CIVIC",
         "trace_id": "0a9a1199-4459-4bd6-bb84-d8594e238087",
         "card_payload": {
           "template_type": "BREAKING_NEWS",
-          "theme": "CRIMSON_ALERT",
+          "theme": "OCEAN_CIVIC",
           "brand_name": "ŞAHİNBEY SON DAKİKA",
           "instagram_handle": "@sahinbeysondakika",
           "location_badge": "GAZİANTEP / ŞAHİNBEY",
           "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "11 Yıllık Firari",
-          "headline_accent": "Gaziantep'te Yakalandı!",
-          "subheadline": "Kilis'te 11 yıl önce işlenen cinayetin katil zanlısı, Gaziantep'te polisin titiz çalışmasıyla saklandığı delikte ele geçirildi.",
-          "background_image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "kicker": "ŞAHİNBEY'DE YAKALAMA",
+          "headline_white": "11 Yıllık Cinayet",
+          "headline_accent": "Gaziantep'te Bitti",
+          "subheadline": "Kilis'te 11 yıl önce işlenen cinayetin firari zanlısı, Gaziantep'te polisin titiz operasyonuyla yakalandı.",
+          "background_image": "state/media/backgrounds/bg_851ae576_v1.jpg",
           "inset": null,
           "summary_items": [
             {
               "icon": "calendar",
-              "highlight_title": "11 Yıl Sonra",
-              "body_text": "Kilis'teki cinayetin firari zanlısı uzun süredir aranıyordu."
+              "highlight_title": "11 Yıllık Firar",
+              "body_text": "Yıllardır aranan zanlı nihayet adalete teslim edildi."
             },
             {
               "icon": "pin",
-              "highlight_title": "Gaziantep'te Operasyon",
-              "body_text": "Zanlı, Gaziantep'te saklandığı adreste yakalanarak gözaltına alındı."
+              "highlight_title": "Gaziantep Operasyonu",
+              "body_text": "Kilis'teki suçun firarisi Gaziantep'te yakalandı."
             },
             {
-              "icon": "check",
-              "highlight_title": "Adliyeye Sevk",
-              "body_text": "Emniyetteki işlemleri tamamlanan zanlı adli makamlara sevk edildi."
+              "icon": "gavel",
+              "highlight_title": "Adalet Yerini Buldu",
+              "body_text": "Zanlı gözaltına alınarak adli makamlara sevk edildi."
             }
           ]
         },
-        "background_image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+        "background_image": "state/media/backgrounds/bg_851ae576_v1.jpg",
         "title": "Kilis’te 11 yıl önce işlenen cinayetin firari zanlısı Gaziantep’te yakalandı - Medya Gazete",
         "category": "ASAYIS",
         "district": "Şahinbey",
@@ -968,14 +968,15 @@
         "source_count": 2,
         "has_real_media": true,
         "rendered_paths": [
-          "state/media/sahinbey_ea012415.jpg"
+          "state/media/sahinbey_851ae576_v1.jpg"
         ],
         "source_urls": [
           "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR2RTMmZuTjNGdUUtYU5ZRlJ0WG1iXzQwRFdiMGk1aHd5cjRXQzRqUFUxUGJweC00cWtWbVlhaUVOSUFQZmdfUG5PQV85ckNMRE5GQXp5QkV2NTlBdmdhVDg2NkJsdC1BVVh2bTZRVUo5RkJxdFljSnpjSFNCQkRRZVMzTEZmaFRmVnYtVktIdXY4X1JSN1g1V2tJSzEyVGs2b05IZm1OSlN4SnlO?oc=5",
           "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTy1DQjIxb2RmWWpiV0ZvdGJpMU5NNTQ0Qk8zNHdvQ2pYcWc3Y0Jtcl9PX3J6MHNKbUlfY0gyTG9HektoWkNBVm1KY2pPVFc3Q1dYcGhlN01ybldfclNhaGJ6NHVqU2Y5aGthYlljSHk2Q1ZoR3ZqUUxKX21PRnpuUHJiVTE1bTdaZ2YwZzFXWEx1SXo4WnJiaTVWMktaUVBNZlhGNUIwQk5aMmxhWmVvczNfUmRFRGQ0aHJhN0ZuWV94QXhoSnJSeGdFOEIyeE12Q2F2djQ1eWE?oc=5"
-        ]
+        ],
+        "regen_attempt": 1
       },
-      "rendered_image_path": "state/media/sahinbey_ea012415.jpg",
+      "rendered_image_path": "state/media/sahinbey_851ae576_v1.jpg",
       "caption": "Kilis'te 11 yıl önce işlenen cinayetin firari zanlısı, Gaziantep'te gerçekleştirilen başarılı operasyonla yakalandı. Adaletten kaçamayacağını bir kez daha anlayan zanlı gözaltına alındı.\n\nSizce suçlular ne kadar saklanabilir? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: Medya Gazete, Habertürk\n\n#Gaziantep #Şahinbey #Kilis #Asayiş #SonDakika #Operasyon #Emniyet #SahinbeySonDakika",
       "approval_status": "PENDING",
       "instagram_media_id": null,
