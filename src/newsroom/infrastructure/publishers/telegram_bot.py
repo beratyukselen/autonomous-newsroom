@@ -1,15 +1,23 @@
 """Telegram Human-in-the-Loop (HITL) Editor Bot built with aiogram 3.x."""
 
+import asyncio
 import contextlib
 import html
 import re
+from collections.abc import Awaitable, Callable
 from typing import Literal, Protocol
 from uuid import UUID
 
 import structlog
 from aiogram import Bot, F, Router
 from aiogram.enums import ParseMode
-from aiogram.exceptions import TelegramBadRequest
+from aiogram.exceptions import (
+    RestartingTelegram,
+    TelegramBadRequest,
+    TelegramNetworkError,
+    TelegramRetryAfter,
+    TelegramServerError,
+)
 from aiogram.filters import Command
 from aiogram.filters.callback_data import CallbackData
 from aiogram.types import (
@@ -182,66 +190,147 @@ def is_authorized_editor_chat(chat_id: int | str | None, authorized_chat_id: str
 class TelegramEditorNotifier:
     """Sends 1080x1350 visual previews and inline controls to the editor via aiogram Bot."""
 
-    def __init__(self, bot_token: str, editor_chat_id: str) -> None:
+    def __init__(
+        self,
+        bot_token: str,
+        editor_chat_id: str,
+        *,
+        max_retries: int = 3,
+        retry_base_seconds: float = 1.0,
+        bot_factory: Callable[[str], Bot] | None = None,
+    ) -> None:
         self.bot_token = bot_token
         self.editor_chat_id = editor_chat_id
+        self.max_retries = max(1, max_retries)
+        self.retry_base_seconds = max(0.0, retry_base_seconds)
+        self._bot_factory = bot_factory or (lambda token: Bot(token=token))
+
+    async def _execute_with_retry[T](
+        self,
+        operation_name: str,
+        action: Callable[[Bot], Awaitable[T]],
+    ) -> T:
+        """Run a single Telegram Bot API call with fresh-session retries on transient errors."""
+        last_exc: Exception | None = None
+        for attempt in range(1, self.max_retries + 1):
+            retry_delay: float | None = None
+            bot = self._bot_factory(self.bot_token)
+            try:
+                return await action(bot)
+            except TelegramRetryAfter as exc:
+                last_exc = exc
+                if attempt >= self.max_retries:
+                    raise
+                retry_delay = (
+                    min(float(exc.retry_after), 10.0) if self.retry_base_seconds > 0 else 0.0
+                )
+                logger.warning(
+                    "telegram.retry_after",
+                    operation=operation_name,
+                    attempt=attempt,
+                    max_retries=self.max_retries,
+                    delay_seconds=retry_delay,
+                    error=str(exc),
+                )
+            except (
+                TelegramNetworkError,
+                TelegramServerError,
+                RestartingTelegram,
+                TimeoutError,
+                OSError,
+            ) as exc:
+                last_exc = exc
+                if attempt >= self.max_retries:
+                    raise
+                retry_delay = self.retry_base_seconds * (2 ** (attempt - 1))
+                logger.warning(
+                    "telegram.transient_error_retry",
+                    operation=operation_name,
+                    attempt=attempt,
+                    max_retries=self.max_retries,
+                    delay_seconds=retry_delay,
+                    error=str(exc),
+                )
+            finally:
+                with contextlib.suppress(Exception):
+                    await bot.session.close()
+
+            if retry_delay is not None and retry_delay > 0:
+                await asyncio.sleep(retry_delay)
+
+        assert last_exc is not None  # pragma: no cover
+        raise last_exc
 
     async def send_for_approval(self, request: EditorialReviewRequest) -> str:
         """Deliver single photo or multi-slide album with inline approval buttons."""
         text = format_review_message(request)
         keyboard = build_editor_keyboard(request.post_id)
 
-        bot = Bot(token=self.bot_token)
-        try:
-            existing_paths = [path for path in request.image_paths if path.exists()]
-            fits_in_photo_caption = (
-                _visible_text_len(text) <= TELEGRAM_PHOTO_CAPTION_LIMIT - 24
-                and len(text) <= TELEGRAM_PHOTO_CAPTION_LIMIT
-            )
-            if len(existing_paths) == 1 and fits_in_photo_caption:
-                sent = await bot.send_photo(
+        existing_paths = [path for path in request.image_paths if path.exists()]
+        fits_in_photo_caption = (
+            _visible_text_len(text) <= TELEGRAM_PHOTO_CAPTION_LIMIT - 24
+            and len(text) <= TELEGRAM_PHOTO_CAPTION_LIMIT
+        )
+        if len(existing_paths) == 1 and fits_in_photo_caption:
+            sent = await self._execute_with_retry(
+                "send_photo_with_controls",
+                lambda bot: bot.send_photo(
                     chat_id=self.editor_chat_id,
                     photo=FSInputFile(existing_paths[0]),
                     caption=text,
                     parse_mode=ParseMode.HTML,
                     reply_markup=keyboard,
-                )
-                return str(sent.message_id)
+                ),
+            )
+            return str(sent.message_id)
 
-            if len(existing_paths) >= 2:
+        if len(existing_paths) >= 2:
+
+            async def _send_album(bot: Bot) -> list[Message]:
                 album: list[
                     InputMediaAudio | InputMediaDocument | InputMediaPhoto | InputMediaVideo
                 ] = [InputMediaPhoto(media=FSInputFile(path)) for path in existing_paths[:10]]
-                await bot.send_media_group(chat_id=self.editor_chat_id, media=album)
-            elif len(existing_paths) == 1:
-                await bot.send_photo(
+                return await bot.send_media_group(chat_id=self.editor_chat_id, media=album)
+
+            await self._execute_with_retry("send_media_group", _send_album)
+        elif len(existing_paths) == 1:
+            await self._execute_with_retry(
+                "send_photo",
+                lambda bot: bot.send_photo(
                     chat_id=self.editor_chat_id,
                     photo=FSInputFile(existing_paths[0]),
-                )
+                ),
+            )
 
-            control_msg = await bot.send_message(
+        control_msg = await self._execute_with_retry(
+            "send_review_controls",
+            lambda bot: bot.send_message(
                 chat_id=self.editor_chat_id,
                 text=text,
                 parse_mode=ParseMode.HTML,
                 reply_markup=keyboard,
                 disable_web_page_preview=True,
-            )
-            return str(control_msg.message_id)
-        finally:
-            await bot.session.close()
+            ),
+        )
+        return str(control_msg.message_id)
 
-    async def notify_status(self, message: str) -> None:
-        """Send a plain/HTML status update to the editor chat."""
-        bot = Bot(token=self.bot_token)
-        try:
-            await bot.send_message(
+    async def notify_status(
+        self,
+        message: str,
+        *,
+        reply_markup: InlineKeyboardMarkup | None = None,
+    ) -> None:
+        """Send a plain/HTML status update (optionally with inline controls) to the editor chat."""
+        await self._execute_with_retry(
+            "notify_status",
+            lambda bot: bot.send_message(
                 chat_id=self.editor_chat_id,
                 text=message,
                 parse_mode=ParseMode.HTML,
+                reply_markup=reply_markup,
                 disable_web_page_preview=True,
-            )
-        finally:
-            await bot.session.close()
+            ),
+        )
 
 
 class DryRunTelegramNotifier:
