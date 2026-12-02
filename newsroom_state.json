@@ -482,6 +482,58 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-02T00:01:37.150413+00:00"
+    },
+    "76922dd0-93ae-424c-9e89-d89e07a93300": {
+      "id": "76922dd0-93ae-424c-9e89-d89e07a93300",
+      "cluster_id": "965e003f-3da7-4a9a-a81c-d8270cbb8d72",
+      "category": "BELEDIYE",
+      "template_type": "VIRAL_CAROUSEL",
+      "template_payload": {
+        "theme": "EMERALD_GOOD",
+        "trace_id": "d1e28c94-379c-4307-9a68-94a7ed9c85cc",
+        "card_payload": {
+          "template_type": "VIRAL_CAROUSEL",
+          "theme": "EMERALD_GOOD",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "cover_image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "hook_headline": "ŞAHİNBEY'DEN 121 ENGELLİ VATANDAŞA TEKERLEKLİ SANDALYE DESTEĞİ!",
+          "hook_subheadline": "SOSYAL BELEDİYECİLİK",
+          "detail_lead": "Şahinbey Belediyesi'nin sosyal destek projeleri kesintisiz devam ediyor; Gaziantep'te yaşayan 121 engelli vatandaş daha hayata umutla bağlanıyor.",
+          "detail_paragraphs": [
+            "Şahinbey Belediyesi, sosyal belediyecilik alanındaki öncü çalışmalarına bir yenisini daha ekleyerek bölgedeki engelli vatandaşların hayatını kolaylaştırmaya devam ediyor.",
+            "Gerçekleştirilen son sosyal destek çalışması kapsamında, ihtiyaç sahibi 121 engelli vatandaşa tekerlekli sandalyeleri titizlikle teslim edildi.",
+            "Ulusal ve yerel ajansların da geniş yer verdiği bu anlamlı proje, vatandaşların günlük yaşamda yaşadığı ulaşım engellerini ortadan kaldırmayı hedefliyor.",
+            "Şahinbey Belediyesi yetkilileri, ilçede kimsenin yalnız olmadığını belirterek bu tür sosyal sorumluluk projelerinin artarak süreceğini vurguladı."
+          ]
+        },
+        "background_image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+        "title": "Şahinbey'den 121 engelli vatandaşa tekerlekli sandalye desteği - Habertürk",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 6,
+        "explore_score": 74.0,
+        "source_count": 3,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_965e003f_01.jpg",
+          "state/media/sahinbey_965e003f_02.jpg"
+        ],
+        "source_urls": [
+          "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcjF0YXlYMmF2V0lGVDd4T0V3S3dMcjZZcmpTcGpSaUxCelFxY29ZNlRSbGtrQmp6X1Q1ZlhyVGNxSGNpWVFQQlRJcDNuV1pyWXJvUFlfVmxuQnBPUFEwUHZrYWtWUThxaS1XN2w1UV9jZ0R4RkN6YnhLWVBIM0NuOE5acE9zc3gzYmF3bTkzQV9jU0xaQmh4bUw4ZE1STVh0UGxlWnNGS0ZvQ0E1RGxoYnRlSm9mdUdHMXFzSF92R25yOWs5Ujlj?oc=5",
+          "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeU91SEU3U1NZSkpBUkdqWHBHenhtZTRscDFzSTlWbFVmbmFLVnFjR0p2RU56eGJwWHBXVXluY2ZpbVdpVzc4YTh4ZEgxLUVNM1hoQVJwY1FvYkhmT0xEZFFhYUxIMFFsNTZLM0ZhdHAyYWlzQmQ0Rkxia0M5SDh4SU9OM1NySFZHdE5nd3Z6eDhXNmlwRGUyMDdGMVNxV1h2X1BORg?oc=5",
+          "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeUZlT0NVMHptcTNTWmlqTTNoWkR2ZG0yRldQUEpHaGVpdU10RUREWXUwY2lkbDVZb3QtbHlLcW1EamJRUGR1eFpQV3k2NVAybHpXVGRVV3dPZWd4S1l5OV83TVJMejQ0eW1sX0UtUW1UV1FMcjNkWVBTWDRVRVVIc3J1bmxUUlJkYXl4Wkp2dDF0NjlVTXc?oc=5"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_965e003f_01.jpg",
+      "caption": "Şahinbey Belediyesi'nden anlamlı destek! 💙 Gaziantep genelinde yaşayan 121 engelli vatandaşımıza tekerlekli sandalyeleri ulaştırıldı, hayatlarındaki engeller birer birer kaldırıldı.\n\nSizce yerel yönetimlerin sosyal yardımlaşma projeleri toplumsal dayanışmayı güçlendirmede ne kadar etkili? Görüşlerinizi yorumlarda bizimle paylaşın! 👇\n\n📰 Kaynak: Habertürk, DHA | Demirören Haber Ajansı, Gaziantep Söz\n\n#Şahinbey #Gaziantep #ŞahinbeyBelediyesi #SonDakika #EngelsizYaşam #SosyalBelediyecilik #Haber #GaziantepSonDakika #TekerlekliSandalye #Destek",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-02T00:04:00.713960+00:00"
     }
   },
   "seen_articles": {
@@ -511,7 +563,15 @@
     "0f2b1b04d9521b75c43bc00f1cfc27b1": "2026-12-02T00:01:38.421186+00:00",
     "68fb3945dec250238103f0c5e70e8fe5": "2026-12-02T00:01:38.421186+00:00",
     "393c1eebdb35f61dd3dbfd85559cc260": "2026-12-02T00:01:38.421186+00:00",
-    "46d21dbc0500e1fd763d90703b27a52f": "2026-12-02T00:01:38.421186+00:00"
+    "46d21dbc0500e1fd763d90703b27a52f": "2026-12-02T00:01:38.421186+00:00",
+    "8ef8e965f748cf9b4fd5819f02764318": "2026-12-02T00:04:02.074243+00:00",
+    "c7629c3d734a2ab86259e41d22ccfab8": "2026-12-02T00:04:02.074243+00:00",
+    "d51bea88034a0a0535e4b94683846884": "2026-12-02T00:04:02.074243+00:00",
+    "801d4e5e616664dfb43d1c5c0a493532": "2026-12-02T00:04:02.074243+00:00",
+    "b36749154edd619d04423642d2b62c32": "2026-12-02T00:04:02.074243+00:00",
+    "6c65a17c9c924040accdb863690cdfb0": "2026-12-02T00:04:02.074243+00:00",
+    "b45e79e9f00dcf04467f4cc99fdb56e0": "2026-12-02T00:04:02.074243+00:00",
+    "0798189794f2074491b32816b36135ca": "2026-12-02T00:04:02.074243+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c"
