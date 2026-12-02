@@ -1170,6 +1170,55 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-02T19:05:43.588176+00:00"
+    },
+    "362975a0-2c8e-4b77-82f6-9208c5090c2b": {
+      "id": "362975a0-2c8e-4b77-82f6-9208c5090c2b",
+      "cluster_id": "549fcf5e-dbea-42f4-bb07-e30e3f7b22cb",
+      "category": "BELEDIYE",
+      "template_type": "VIRAL_CAROUSEL",
+      "template_payload": {
+        "theme": "EMERALD_GOOD",
+        "trace_id": "c1219daf-cb3c-462e-89f1-088041c2fd5c",
+        "card_payload": {
+          "template_type": "VIRAL_CAROUSEL",
+          "theme": "EMERALD_GOOD",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "cover_image": "https://www.sahinbey.bel.tr/upload/tr/resim/haberyonetimi/02122026164812_1095_582_id_11074.jpg",
+          "hook_headline": "ŞAHİNBEY BELEDİYESİ'NDEN 5.218 ENGELLİ VATANDAŞA DESTEK",
+          "hook_subheadline": "SON DAKİKA",
+          "detail_lead": "3 Aralık Dünya Engelliler Günü'nde 121 vatandaşa daha akülü ve manuel tekerlekli sandalye hediye edildi.",
+          "detail_paragraphs": [
+            "Şahinbey Belediyesi, engelli vatandaşların hayatını kolaylaştırmaya ve kimseyi yalnız bırakmamaya devam ediyor. 3 Aralık Dünya Engelliler Günü dolayısıyla düzenlenen anlamlı programda, ihtiyaç sahibi 121 vatandaşa akülü ve manuel tekerlekli sandalyeleri teslim edildi.",
+            "Şahinbey Belediye Başkanı Mehmet Tahmazoğlu'nun ev sahipliğinde gerçekleşen etkinliğe AK Parti Gaziantep İl Başkanı Fatih Muhaddis Fedaioğlu ve AK Parti Şahinbey İlçe Başkanı Av. Mehmet Tiryaki de katılarak bu özel günde vatandaşların sevinçlerine ortak oldu.",
+            "Belediye tarafından bugüne kadar toplamda 5.218 engelli vatandaşa tekerlekli sandalye desteği sağlanırken; işitme cihazı, beyaz baston, hasta bakım yatağı gibi temel ihtiyaçların yanı sıra engellilere yönelik özel spor ve sosyal alan projeleri de kararlılıkla hayata geçiriliyor."
+          ]
+        },
+        "background_image": "https://www.sahinbey.bel.tr/upload/tr/resim/haberyonetimi/02122026164812_1095_582_id_11074.jpg",
+        "title": "Belediyemizden 5.218 Engelli Vatandaşa Akülü ve Manuel Tekerlekli San",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 6,
+        "explore_score": 50.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_549fcf5e_01.jpg",
+          "state/media/sahinbey_549fcf5e_02.jpg"
+        ],
+        "source_urls": [
+          "https://www.sahinbey.bel.tr/haber/1/11074/belediyemizden-5-218-engelli-vatandasa-akulu-ve-manuel-tekerlekli-san.aspx"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_549fcf5e_01.jpg",
+      "caption": "Şahinbey Belediyesi, engelleri sevgiyle ve dayanışmayla aşmaya devam ediyor! ❤️ 3 Aralık Dünya Engelliler Günü dolayısıyla düzenlenen programda, Başkan Mehmet Tahmazoğlu'nun ev sahipliğinde 121 vatandaşımıza daha akülü ve manuel tekerlekli sandalyeleri teslim edildi. Göreve geldiğimiz günden bu yana toplamda 5.218 engelli kardeşimizin hayatına dokunmanın mutluluğunu yaşıyoruz. \n\nSizce yerel yönetimlerin engelli bireyler için hayata geçirdiği projeler hayatı nasıl değiştiriyor? Görüşlerinizi yorumlarda bizimle paylaşın! 👇\n\n#Şahinbey #Gaziantep #MehmetTahmazoğlu #DünyaEngellilerGünü #SosyalBelediyecilik #SonDakika\n\n📰 Kaynak: Şahinbey Belediyesi\n\n#Şahinbey #Gaziantep #MehmetTahmazoğlu #DünyaEngellilerGünü #SosyalBelediyecilik #EngelliHakları #SonDakika #ŞahinbeyBelediyesi",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-02T23:23:31.889715+00:00"
     }
   },
   "seen_articles": {
@@ -1220,7 +1269,8 @@
     "d1ef116937cc60b47b10740bb23b290b": "2026-12-02T18:13:46.672690+00:00",
     "053a8b381cfacdc414ae8a8b57912c4b": "2026-12-02T18:13:46.672690+00:00",
     "6dd52d6d2d582d73f2b60ff09ae835b3": "2026-12-02T19:05:45.012520+00:00",
-    "e03149a367a02f02298b8cdb85fe7c0b": "2026-12-02T19:05:45.012520+00:00"
+    "e03149a367a02f02298b8cdb85fe7c0b": "2026-12-02T19:05:45.012520+00:00",
+    "ddda5ba254fc214b58a375d16a96f42f": "2026-12-02T23:23:33.910342+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
