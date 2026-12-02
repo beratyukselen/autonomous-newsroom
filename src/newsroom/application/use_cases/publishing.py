@@ -481,6 +481,7 @@ class EditorialPublishingUseCase:
                 self.regen_output_dir / "backgrounds" / f"bg_{str(post.id)[:8]}_v{attempt}.jpg"
             )
             generated_bg = await self.image_generator.generate_background(
+                f"[CATEGORY:{category.value}] [VARIANT:{attempt}] "
                 f"Editorial documentary backdrop in Gaziantep Turkey, no text: {title}",
                 bg_path,
             )

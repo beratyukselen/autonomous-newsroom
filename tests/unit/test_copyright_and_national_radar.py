@@ -19,6 +19,7 @@ from newsroom.domain.rules import (
     extract_source_labels,
     is_agency_protected_media,
     is_article_fresh,
+    is_placeholder_or_logo_media,
 )
 from newsroom.infrastructure.ai import (
     DeterministicMockLLMClient,
@@ -31,6 +32,7 @@ from newsroom.infrastructure.publishers import DryRunInstagramPublisher, DryRunT
 from newsroom.infrastructure.scrapers import (
     HtmlListingScraper,
     extract_date_from_url,
+    extract_opengraph_and_body,
     extract_published_at_from_html,
 )
 from newsroom.infrastructure.vision import LocalAtmosphericBackgroundGenerator
@@ -364,3 +366,37 @@ def test_strict_freshness_gate_blocks_2024_archives_and_allows_today_articles() 
     assert (
         is_article_fresh(parsed_items[0].published_at, now_utc=now_utc, max_age_hours=36) is False
     )
+
+
+async def test_placeholder_logo_blocker_and_curated_editorial_backdrops(tmp_path: Path) -> None:
+    gnews_logo = (
+        "https://lh3.googleusercontent.com/"
+        "J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    )
+    assert is_placeholder_or_logo_media(gnews_logo) is True
+    assert is_placeholder_or_logo_media("https://example.com/assets/site-logo.png") is True
+    assert is_placeholder_or_logo_media("https://example.com/favicon.ico") is True
+    assert (
+        is_placeholder_or_logo_media(
+            "https://enerjiajansi.com.tr/wp-content/uploads/2026/11/gaziantep-elektrik.webp"
+        )
+        is False
+    )
+
+    gnews_wrapper = f'<html><head><meta property="og:image" content="{gnews_logo}" /></head></html>'
+    imgs, _ = extract_opengraph_and_body(gnews_wrapper, base_url="https://news.google.com/rss/1")
+    assert imgs == []
+
+    # Curated Gaziantep backdrop library produces real 1080x900 photo JPEGs & rotates variants
+    gen = LocalAtmosphericBackgroundGenerator(width=1080, height=900)
+    b1 = await gen.generate_background(
+        "[CATEGORY:ASAYIS] [VARIANT:0] 11 Yıllık Cinayet Zanlısı Yakalandı",
+        tmp_path / "asayis_v0.jpg",
+    )
+    b2 = await gen.generate_background(
+        "[CATEGORY:ASAYIS] [VARIANT:1] 11 Yıllık Cinayet Zanlısı Yakalandı",
+        tmp_path / "asayis_v1.jpg",
+    )
+    assert b1.exists() and b2.exists()
+    assert b1.read_bytes() != b2.read_bytes()
+    assert b1.stat().st_size > 40_000  # Real photo detail, not flat low-entropy gradient

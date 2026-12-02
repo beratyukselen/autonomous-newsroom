@@ -21,6 +21,7 @@ from newsroom.infrastructure.scrapers.rss_scraper import (
     extract_date_from_url,
     extract_opengraph_and_body,
     extract_published_at_from_html,
+    resolve_google_news_article,
 )
 
 __all__ = [
@@ -37,5 +38,6 @@ __all__ = [
     "extract_opengraph_and_body",
     "extract_published_at_from_html",
     "normalize_gaziantep_phone",
+    "resolve_google_news_article",
     "tr_upper",
 ]
