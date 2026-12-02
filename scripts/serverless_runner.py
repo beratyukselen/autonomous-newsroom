@@ -44,6 +44,7 @@ from newsroom.infrastructure.ai import (
 from newsroom.infrastructure.db import JsonFilePostRepository
 from newsroom.infrastructure.publishers import (
     EditorActionName,
+    TelegramEditorNotifier,
     build_editor_keyboard,
     create_instagram_publisher,
     create_telegram_notifier,
@@ -473,7 +474,18 @@ async def cmd_outages(state_dir: Path) -> None:
         return
 
     district = profile.region.primary_district
-    payload = await GaskiWaterOutageScraper().fetch_outage_card(district=district)
+    try:
+        scraper = GaskiWaterOutageScraper(
+            http_client=ResilientHttpClient(timeout_seconds=12.0, max_retries=2)
+        )
+        payload = await scraper.fetch_outage_card(district=district)
+    except RuntimeError as exc:
+        logger.warning("outages.gaski_unreachable", district=district, error=str(exc))
+        print(
+            "⚠️ GASKİ API geçici olarak erişilemedi (bağlantı zaman aşımı / yurtdışı IP kısıtı), "
+            f"bu tarama atlandı: {exc}"
+        )
+        return
     if payload is None:
         print("ℹ️ Bugün Şahinbey'de aktif GASKİ su kesintisi yok.")
         return
@@ -604,20 +616,13 @@ async def cmd_handle_action(
             new_caption=decoded_text,
         )
         # Re-send confirmation with 5 buttons so editor can immediately publish/queue
-        from aiogram import Bot
-        from aiogram.enums import ParseMode
-
-        if settings.telegram_bot_token and chat_id:
-            bot = Bot(token=settings.telegram_bot_token)
-            try:
-                await bot.send_message(
-                    chat_id=chat_id,
-                    text=reply_html,
-                    parse_mode=ParseMode.HTML,
-                    reply_markup=build_editor_keyboard(pending_pid),
-                )
-            finally:
-                await bot.session.close()
+        if isinstance(notifier, TelegramEditorNotifier):
+            await notifier.notify_status(
+                reply_html,
+                reply_markup=build_editor_keyboard(pending_pid),
+            )
+        else:
+            await notifier.notify_status(reply_html)
         return
 
     if action in {"publish", "queue", "regen", "reject"}:
