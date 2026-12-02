@@ -584,6 +584,69 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-02T01:29:24.097629+00:00"
+    },
+    "b77cd474-9864-40b7-8e3b-496a9245df5f": {
+      "id": "b77cd474-9864-40b7-8e3b-496a9245df5f",
+      "cluster_id": "c3d97b3c-2490-4860-b2af-b748e088e12c",
+      "category": "ELEKTRIK",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "AMBER_UTILITY",
+        "trace_id": "b7601923-d844-468d-9285-c41c92ebf4b1",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "AMBER_UTILITY",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "PLANLI KESİNTİ",
+          "headline_white": "ŞAHİNBEY VE ŞEHİTKAMİL'DE",
+          "headline_accent": "ELEKTRİK KESİNTİSİ!",
+          "subheadline": "Gaziantep şehir merkezinde yapılacak çalışmalar nedeniyle Şahinbey ve Şehitkamil ilçelerinin bazı bölgelerinde elektrik kesintisi yaşanacak.",
+          "background_image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "bolt",
+              "highlight_title": "Etkilenen Bölge",
+              "body_text": "Şahinbey ve Şehitkamil ilçeleri."
+            },
+            {
+              "icon": "calendar",
+              "highlight_title": "Zamanlama",
+              "body_text": "Yarın gün boyu planlı kesinti."
+            },
+            {
+              "icon": "info",
+              "highlight_title": "Uyarı",
+              "body_text": "Vatandaşların tedbirli olması istendi."
+            }
+          ]
+        },
+        "background_image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+        "title": "Gaziantep şehir merkezinde yarın elektrik kesintisi! Şahinbey ve Şehitkamil'de hangi sokaklar etkilenecek? - Batman Rehber Gazetesi",
+        "category": "ELEKTRIK",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 72.0,
+        "source_count": 2,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_c3d97b3c.jpg"
+        ],
+        "source_urls": [
+          "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVTh0eW9ZaWhtQXdIZERsTTZkS21PTDA5c3NBMGNiZGYyUkN2MFFJZ0NzZEpLMkh0MDVCbmxidkRQQWE1ejdDYTgyQkJBWUlGTHdDTnFaU3l2RTVxOHB4QTBReGJkamFvN0NqbjJhRXpfdTZfUm5TQTVnWk0yVHZiUEdMSVNNRl9KYy1HclozeUd2SElIMDROLUZHT1RfdDRxVGVBM0pMV3drdEJaSjhKNVBwVjgwYXVhSmg3WE93QjZCX0tValVrMWhiV1IzX1QtY0E?oc=5",
+          "https://news.google.com/rss/articles/CBMilgFBVV95cUxONUduWjJPbjZ6ZmtpWjZXRkFrNGlqcDNuR3JvUkJTRXFhbGlyUXZla1R6NzhZaFIxZkJCdzZDaUZjVFFqTUlxSmtBb0t1MVhLTEJ5cGEwTEYxUkhCVmRmUUx4NnBHZzdJNnRTZF9yanJRc3RXcEFGZE9oUUY5UVp1TDNWNXZQTHh3eHRGUEZDR2pwRi1KZXfSAZYBQVVfeXFMTjVHbloyT242emZraVo2V0ZBazRpanAzbkdyb1JCU0VxYWxpclF2ZWtUejc4WWhSMWZCQnc2Q2lGY1RRak1JcUprQW9LdTFYS0xCeXBhMExGMVJIQlZkZlFMeDZwR2c3STZ0U2RfcmpyUXN0V3BBRmRPaFFGOVFadUwzVjV2UEx4d3h0RlBGQ0dqcEYtSmV3?oc=5"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_c3d97b3c.jpg",
+      "caption": "Gaziantep'te yaşayanlar dikkat! Şahinbey ve Şehitkamil ilçelerinde yarın planlı elektrik kesintisi yaşanacak. Hazırlığınızı yaptınız mı? Yorumlarda buluşalım! 👇\n\nDetaylar profilimizdeki bağlantıda ve birazdan story'de! 📲\n\n#Gaziantep #Şahinbey #Şehitkamil #ElektrikKesintisi #SonDakika #GaziantepHaber\n\n📰 Kaynak: Batman Rehber Gazetesi, Gaziantep Haber\n\n#Gaziantep #Şahinbey #Şehitkamil #ElektrikKesintisi #SonDakika #GaziantepHaber #ŞahinbeySonDakika",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-02T05:31:16.426486+00:00"
     }
   },
   "seen_articles": {
@@ -622,7 +685,9 @@
     "6c65a17c9c924040accdb863690cdfb0": "2026-12-02T00:04:02.074243+00:00",
     "b45e79e9f00dcf04467f4cc99fdb56e0": "2026-12-02T00:04:02.074243+00:00",
     "0798189794f2074491b32816b36135ca": "2026-12-02T00:04:02.074243+00:00",
-    "c4126f15d040b478e463de9b48b36df5": "2026-12-02T01:29:26.153511+00:00"
+    "c4126f15d040b478e463de9b48b36df5": "2026-12-02T01:29:26.153511+00:00",
+    "f1c6d6165b38f4ceba4dcee85a868f18": "2026-12-02T05:31:18.088401+00:00",
+    "0d0e2cc97bd67d16e7e6de2ff42e244a": "2026-12-02T05:31:18.088401+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c"
