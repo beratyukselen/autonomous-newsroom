@@ -918,6 +918,69 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-02T15:31:28.546056+00:00"
+    },
+    "851ae576-503f-424b-ace1-347c4cf264ea": {
+      "id": "851ae576-503f-424b-ace1-347c4cf264ea",
+      "cluster_id": "ea012415-cd61-4f70-968f-a180463eeb09",
+      "category": "ASAYIS",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "0a9a1199-4459-4bd6-bb84-d8594e238087",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "11 Yıllık Firari",
+          "headline_accent": "Gaziantep'te Yakalandı!",
+          "subheadline": "Kilis'te 11 yıl önce işlenen cinayetin katil zanlısı, Gaziantep'te polisin titiz çalışmasıyla saklandığı delikte ele geçirildi.",
+          "background_image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "calendar",
+              "highlight_title": "11 Yıl Sonra",
+              "body_text": "Kilis'teki cinayetin firari zanlısı uzun süredir aranıyordu."
+            },
+            {
+              "icon": "pin",
+              "highlight_title": "Gaziantep'te Operasyon",
+              "body_text": "Zanlı, Gaziantep'te saklandığı adreste yakalanarak gözaltına alındı."
+            },
+            {
+              "icon": "check",
+              "highlight_title": "Adliyeye Sevk",
+              "body_text": "Emniyetteki işlemleri tamamlanan zanlı adli makamlara sevk edildi."
+            }
+          ]
+        },
+        "background_image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+        "title": "Kilis’te 11 yıl önce işlenen cinayetin firari zanlısı Gaziantep’te yakalandı - Medya Gazete",
+        "category": "ASAYIS",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 72.0,
+        "source_count": 2,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_ea012415.jpg"
+        ],
+        "source_urls": [
+          "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR2RTMmZuTjNGdUUtYU5ZRlJ0WG1iXzQwRFdiMGk1aHd5cjRXQzRqUFUxUGJweC00cWtWbVlhaUVOSUFQZmdfUG5PQV85ckNMRE5GQXp5QkV2NTlBdmdhVDg2NkJsdC1BVVh2bTZRVUo5RkJxdFljSnpjSFNCQkRRZVMzTEZmaFRmVnYtVktIdXY4X1JSN1g1V2tJSzEyVGs2b05IZm1OSlN4SnlO?oc=5",
+          "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTy1DQjIxb2RmWWpiV0ZvdGJpMU5NNTQ0Qk8zNHdvQ2pYcWc3Y0Jtcl9PX3J6MHNKbUlfY0gyTG9HektoWkNBVm1KY2pPVFc3Q1dYcGhlN01ybldfclNhaGJ6NHVqU2Y5aGthYlljSHk2Q1ZoR3ZqUUxKX21PRnpuUHJiVTE1bTdaZ2YwZzFXWEx1SXo4WnJiaTVWMktaUVBNZlhGNUIwQk5aMmxhWmVvczNfUmRFRGQ0aHJhN0ZuWV94QXhoSnJSeGdFOEIyeE12Q2F2djQ1eWE?oc=5"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_ea012415.jpg",
+      "caption": "Kilis'te 11 yıl önce işlenen cinayetin firari zanlısı, Gaziantep'te gerçekleştirilen başarılı operasyonla yakalandı. Adaletten kaçamayacağını bir kez daha anlayan zanlı gözaltına alındı.\n\nSizce suçlular ne kadar saklanabilir? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: Medya Gazete, Habertürk\n\n#Gaziantep #Şahinbey #Kilis #Asayiş #SonDakika #Operasyon #Emniyet #SahinbeySonDakika",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-02T16:48:21.178533+00:00"
     }
   },
   "seen_articles": {
@@ -961,7 +1024,9 @@
     "0d0e2cc97bd67d16e7e6de2ff42e244a": "2026-12-02T05:31:18.088401+00:00",
     "753c76c275eea1855fcfb0275a5198b4": "2026-12-02T09:35:19.038267+00:00",
     "a07a19bd7f023a7ac17931df5bd33f95": "2026-12-02T09:35:19.038267+00:00",
-    "b8ba37a669356e3d0daf9dfe5471089b": "2026-12-02T12:33:03.641775+00:00"
+    "b8ba37a669356e3d0daf9dfe5471089b": "2026-12-02T12:33:03.641775+00:00",
+    "38d0f2f082ab97ee0571d2ab506b8a7b": "2026-12-02T16:48:23.137997+00:00",
+    "9788fba3db6fe4dcaae80ad8843ba61f": "2026-12-02T16:48:23.137997+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
