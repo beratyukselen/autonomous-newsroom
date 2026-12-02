@@ -1114,40 +1114,40 @@
       "category": "SU_KESINTISI",
       "template_type": "BREAKING_NEWS",
       "template_payload": {
-        "theme": "AMBER_UTILITY",
+        "theme": "CRIMSON_ALERT",
         "trace_id": "bd5a22ef-774c-425b-9aa5-44c94b4b762a",
         "card_payload": {
           "template_type": "BREAKING_NEWS",
-          "theme": "AMBER_UTILITY",
+          "theme": "CRIMSON_ALERT",
           "brand_name": "ŞAHİNBEY SON DAKİKA",
           "instagram_handle": "@sahinbeysondakika",
           "location_badge": "GAZİANTEP / ŞAHİNBEY",
           "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "ŞAHİNBEY'DE",
-          "headline_accent": "SU ARIZASI",
-          "subheadline": "Gaziantep Şahinbey'de 02 Aralık 2026 Çarşamba günü yaşanan su kesintisi ve arıza detayları netleşti.",
-          "background_image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "kicker": "ŞAHİNBEY'DE KRİTİK GÜN",
+          "headline_white": "SULAR KESİLDİ!",
+          "headline_accent": "GASKİ'DEN SON DAKİKA",
+          "subheadline": "02 Aralık Çarşamba günü Şahinbey ilçesinde meydana gelen ani su arızası nedeniyle binlerce vatandaş susuz kaldı. Çalışmalar aralıksız sürüyor.",
+          "background_image": "state/media/backgrounds/bg_4422c01e_v1.jpg",
           "inset": null,
           "summary_items": [
             {
-              "icon": "calendar",
-              "highlight_title": "Tarih",
-              "body_text": "02 Aralık 2026 Çarşamba"
-            },
-            {
-              "icon": "pin",
-              "highlight_title": "Bölge",
-              "body_text": "Şahinbey, Gaziantep"
-            },
-            {
               "icon": "droplet",
-              "highlight_title": "Durum",
-              "body_text": "Planlı/arıza bazlı su kesintisi"
+              "highlight_title": "Su Kesintisi",
+              "body_text": "Şahinbey genelinde ani basınç düşüklüğü ve su kesintileri yaşanıyor."
+            },
+            {
+              "icon": "clock",
+              "highlight_title": "Onarım Süreci",
+              "body_text": "Ekipler arızayı gidermek için sahada çalışmalarına devam ediyor."
+            },
+            {
+              "icon": "info",
+              "highlight_title": "Mahalleler",
+              "body_text": "Kesintiden etkilenen bölgeler GASKİ tarafından güncelleniyor."
             }
           ]
         },
-        "background_image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+        "background_image": "state/media/backgrounds/bg_4422c01e_v1.jpg",
         "title": "02 Aralık Çarşamba - 2026 Gaziantep-Şahinbey Su Arızası Hakkında Detaylar - guncelkesintiler.com",
         "category": "SU_KESINTISI",
         "district": "Şahinbey",
@@ -1157,14 +1157,15 @@
         "source_count": 2,
         "has_real_media": true,
         "rendered_paths": [
-          "state/media/sahinbey_846bc87a.jpg"
+          "state/media/sahinbey_4422c01e_v1.jpg"
         ],
         "source_urls": [
           "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSVhlT1JSYjlNckFSRmNjTDJnOE1CeGQ5M3ZicDF4SzRZb0ZVUWxhalZSWjlfNEhWcWxNRGZVU0JpeGllTGs5ZWRqZkdLWU9KQXJJczBJNFhodUdOR2R4ejFhcEJWNDNvRFl5NEFJWkVya2x3VDM2aHZOZWxMZ0ZwLV80NzNwVGJTMDZuUmZHTTRpeHJNOHN4X0FsaG5hTjJvRWR4YU4tOVRKNDVDR1JsX0FvTWxycmRoWGpZNVdFdW8?oc=5",
           "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcUlEVU9aS1I0QmhCZngwMk0yQ0pQTm9qTXp1bERoaWNOVnhVWjMyMzBvblF0ZE5HeXl2UG5JLVpWVHlqaEZJbnpSSkR2cC1yb3FvTFFSaFRmU2xvQTNXdERBUHRIR3JOdXV2dlNmejhGZG9QVGs1aXNHR1NkT1U3RVd3SUZLR2FyV1EyaC0tcmZKX2xNYzJUNVVvQlRkOXpDc2Noc25tZlJ4NEVwbHZDMnZCenk?oc=5"
-        ]
+        ],
+        "regen_attempt": 1
       },
-      "rendered_image_path": "state/media/sahinbey_846bc87a.jpg",
+      "rendered_image_path": "state/media/sahinbey_4422c01e_v1.jpg",
       "caption": "Şahinbey'de su kesintisi! 02 Aralık 2026 Çarşamba günü yaşanan bu arıza hakkında sizin mahallenizde durum nedir? Sularınız akıyor mu? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: guncelkesintiler.com\n\n#Şahinbey #Gaziantep #SuKesintisi #SonDakika #GaziantepSonDakika #ŞahinbeyHaber #Gaski",
       "approval_status": "PENDING",
       "instagram_media_id": null,
