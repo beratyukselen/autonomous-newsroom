@@ -1107,6 +1107,69 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-02T18:13:45.155553+00:00"
+    },
+    "4422c01e-29af-4bef-828c-163a67049ce4": {
+      "id": "4422c01e-29af-4bef-828c-163a67049ce4",
+      "cluster_id": "846bc87a-04e1-41f6-800a-19c76cee1783",
+      "category": "SU_KESINTISI",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "AMBER_UTILITY",
+        "trace_id": "bd5a22ef-774c-425b-9aa5-44c94b4b762a",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "AMBER_UTILITY",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "ŞAHİNBEY'DE",
+          "headline_accent": "SU ARIZASI",
+          "subheadline": "Gaziantep Şahinbey'de 02 Aralık 2026 Çarşamba günü yaşanan su kesintisi ve arıza detayları netleşti.",
+          "background_image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "calendar",
+              "highlight_title": "Tarih",
+              "body_text": "02 Aralık 2026 Çarşamba"
+            },
+            {
+              "icon": "pin",
+              "highlight_title": "Bölge",
+              "body_text": "Şahinbey, Gaziantep"
+            },
+            {
+              "icon": "droplet",
+              "highlight_title": "Durum",
+              "body_text": "Planlı/arıza bazlı su kesintisi"
+            }
+          ]
+        },
+        "background_image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+        "title": "02 Aralık Çarşamba - 2026 Gaziantep-Şahinbey Su Arızası Hakkında Detaylar - guncelkesintiler.com",
+        "category": "SU_KESINTISI",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 72.0,
+        "source_count": 2,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_846bc87a.jpg"
+        ],
+        "source_urls": [
+          "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSVhlT1JSYjlNckFSRmNjTDJnOE1CeGQ5M3ZicDF4SzRZb0ZVUWxhalZSWjlfNEhWcWxNRGZVU0JpeGllTGs5ZWRqZkdLWU9KQXJJczBJNFhodUdOR2R4ejFhcEJWNDNvRFl5NEFJWkVya2x3VDM2aHZOZWxMZ0ZwLV80NzNwVGJTMDZuUmZHTTRpeHJNOHN4X0FsaG5hTjJvRWR4YU4tOVRKNDVDR1JsX0FvTWxycmRoWGpZNVdFdW8?oc=5",
+          "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcUlEVU9aS1I0QmhCZngwMk0yQ0pQTm9qTXp1bERoaWNOVnhVWjMyMzBvblF0ZE5HeXl2UG5JLVpWVHlqaEZJbnpSSkR2cC1yb3FvTFFSaFRmU2xvQTNXdERBUHRIR3JOdXV2dlNmejhGZG9QVGs1aXNHR1NkT1U3RVd3SUZLR2FyV1EyaC0tcmZKX2xNYzJUNVVvQlRkOXpDc2Noc25tZlJ4NEVwbHZDMnZCenk?oc=5"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_846bc87a.jpg",
+      "caption": "Şahinbey'de su kesintisi! 02 Aralık 2026 Çarşamba günü yaşanan bu arıza hakkında sizin mahallenizde durum nedir? Sularınız akıyor mu? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: guncelkesintiler.com\n\n#Şahinbey #Gaziantep #SuKesintisi #SonDakika #GaziantepSonDakika #ŞahinbeyHaber #Gaski",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-02T19:05:43.588176+00:00"
     }
   },
   "seen_articles": {
@@ -1155,7 +1218,9 @@
     "9788fba3db6fe4dcaae80ad8843ba61f": "2026-12-02T16:48:23.137997+00:00",
     "85d05fd015ef4ee056968b255be50cf9": "2026-12-02T18:13:46.672690+00:00",
     "d1ef116937cc60b47b10740bb23b290b": "2026-12-02T18:13:46.672690+00:00",
-    "053a8b381cfacdc414ae8a8b57912c4b": "2026-12-02T18:13:46.672690+00:00"
+    "053a8b381cfacdc414ae8a8b57912c4b": "2026-12-02T18:13:46.672690+00:00",
+    "6dd52d6d2d582d73f2b60ff09ae835b3": "2026-12-02T19:05:45.012520+00:00",
+    "e03149a367a02f02298b8cdb85fe7c0b": "2026-12-02T19:05:45.012520+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
