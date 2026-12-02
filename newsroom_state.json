@@ -534,6 +534,56 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-02T00:04:00.713960+00:00"
+    },
+    "a75fda17-a0ed-46cc-8693-32818841c97c": {
+      "id": "a75fda17-a0ed-46cc-8693-32818841c97c",
+      "cluster_id": "7ee0cdb4-4e1c-41c4-b532-d15daa852784",
+      "category": "BELEDIYE",
+      "template_type": "VIRAL_CAROUSEL",
+      "template_payload": {
+        "theme": "EMERALD_GOOD",
+        "trace_id": "adf4d219-d50a-41e0-bdad-bdc46d13b7ee",
+        "card_payload": {
+          "template_type": "VIRAL_CAROUSEL",
+          "theme": "EMERALD_GOOD",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "cover_image": "https://www.sahinbey.bel.tr/upload/tr/resim/haberyonetimi/01122026145532_1095_582_id_11068.jpg",
+          "hook_headline": "Şahinbey Belediyesi'nden Uygun Fiyatlı Zeytinyağı Satışı",
+          "hook_subheadline": "ŞAHİNBEY'DE EKONOMİK DESTEK",
+          "detail_lead": "Üreticiden doğrudan temin edilen kaliteli zeytinyağı Et Satış Noktası'nda 4 bin 250 TL'den vatandaşlara sunuluyor.",
+          "detail_paragraphs": [
+            "Şahinbey Belediyesi, vatandaşların kaliteli ve uygun fiyatlı gıdaya ulaşabilmesi için başlattığı çalışmalara bir yenisini ekledi.",
+            "Üreticilerden doğrudan ve peşin parayla temin edilen zeytinyağı, Et Satış Noktası'nda 4 bin 250 TL fiyatla satışa sunuldu.",
+            "Uygulama sayesinde hem üretici ürününü değerinde satma imkanı buluyor hem de vatandaşlar ekonomik zeytinyağına güvenle ulaşıyor.",
+            "Satışa sunulan ürünlerin dolum ve hazırlık süreçleri zabıta ekipleri ile gıda mühendislerinin titiz denetiminde gerçekleştiriliyor."
+          ]
+        },
+        "background_image": "https://www.sahinbey.bel.tr/upload/tr/resim/haberyonetimi/01122026145532_1095_582_id_11068.jpg",
+        "title": "Belediyemizin Uygun Fiyatlı Zeytinyağına Vatandaştan Yoğun İlgi",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 60.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_7ee0cdb4_01.jpg",
+          "state/media/sahinbey_7ee0cdb4_02.jpg"
+        ],
+        "source_urls": [
+          "https://www.sahinbey.bel.tr/haber/1/11068/belediyemizin-uygun-fiyatli-zeytinyagina-vatandastan-yogun-ilgi.aspx"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_7ee0cdb4_01.jpg",
+      "caption": "Şahinbey Belediyesi'nin üreticiden doğrudan temin ederek Et Satış Noktası'nda 4 bin 250 TL'den satışa sunduğu zeytinyağına vatandaşlar yoğun ilgi gösterdi! 🫒✨ Hem üreticinin yüzünü güldüren hem de bütçe dostu olan bu uygulama hakkında siz ne düşünüyorsunuz? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: Şahinbey Belediyesi\n\n#Şahinbey #Gaziantep #ŞahinbeyBelediyesi #Zeytinyağı #SonDakika #HalktanYoğunİlgi #MehmetTahmazoğlu #BelediyeHizmetleri",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-02T01:29:24.097629+00:00"
     }
   },
   "seen_articles": {
@@ -571,7 +621,8 @@
     "b36749154edd619d04423642d2b62c32": "2026-12-02T00:04:02.074243+00:00",
     "6c65a17c9c924040accdb863690cdfb0": "2026-12-02T00:04:02.074243+00:00",
     "b45e79e9f00dcf04467f4cc99fdb56e0": "2026-12-02T00:04:02.074243+00:00",
-    "0798189794f2074491b32816b36135ca": "2026-12-02T00:04:02.074243+00:00"
+    "0798189794f2074491b32816b36135ca": "2026-12-02T00:04:02.074243+00:00",
+    "c4126f15d040b478e463de9b48b36df5": "2026-12-02T01:29:26.153511+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c"
