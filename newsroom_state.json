@@ -1283,6 +1283,118 @@
       "instagram_media_id": "17919309339539922",
       "published_at": "2026-12-03T08:48:51.751446+00:00",
       "created_at": "2026-12-03T05:31:20.608840+00:00"
+    },
+    "b759c266-96f3-4a4e-aa07-72a604d847ec": {
+      "id": "b759c266-96f3-4a4e-aa07-72a604d847ec",
+      "cluster_id": "807f1ec2-34b7-4fcb-a37f-48a8ad4e5901",
+      "category": "BELEDIYE",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "OCEAN_CIVIC",
+        "trace_id": "7142215e-892f-4129-a423-dd9a54542142",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "OCEAN_CIVIC",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "HİÇ KİMSENİN BİR DAKİKA",
+          "headline_accent": "SONRASININ GARANTİSİ YOK!",
+          "subheadline": "Şahinbey Belediye Başkanı Mehmet Tahmazoğlu'ndan 3 Aralık Engelliler Günü'nde anlamlı ve düşündürücü mesaj.",
+          "background_image": "https://cdn.olaymedya.com/news/149768.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "calendar",
+              "highlight_title": "3 Aralık",
+              "body_text": "Dünya Engelliler Günü dolayısıyla özel bir mesaj yayımlandı."
+            },
+            {
+              "icon": "user",
+              "highlight_title": "Mehmet Tahmazoğlu",
+              "body_text": "Şahinbey Belediye Başkanı'ndan anlamlı farkındalık çağrısı."
+            },
+            {
+              "icon": "info",
+              "highlight_title": "Engelsiz Yaşam",
+              "body_text": "Hiç kimsenin yarın ne yaşayacağının garantisi olmadığı vurgulandı."
+            }
+          ]
+        },
+        "background_image": "https://cdn.olaymedya.com/news/149768.jpg",
+        "title": "Tahmazoğlu, Engelliler Günü’nü kutladı",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 3,
+        "explore_score": 47.0,
+        "source_count": 2,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_807f1ec2.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/yasam/17425193/tahmazoglu-engelliler-gununu-kutladi",
+          "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZGFqc0RXR3hRMnN6YVBKOEF6X0ZTMXpuYnFFdnVQTTZMTmZVdG15ak56U2F2RFpNV3ZVWnZPTk12SmxqaGVJdjJfNnlnOVY1TG56QzhGUHFZTi1ueVpyM2dXM2ZzSmc1UTRwbklUVmtwaUJ2eGFLa3I0TzJ6eWNITHYtMl9nYkJzUnJTV2toNzVrOGl1bENKekp0Q2xmRHRSZDItbHh6TQ?oc=5"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_807f1ec2.jpg",
+      "caption": "Şahinbey Belediye Başkanı Mehmet Tahmazoğlu, 3 Aralık Dünya Engelliler Günü dolayısıyla anlamlı bir mesaj yayımlayarak hayatın gerçeğine dikkat çekti: 'Hiç kimsenin bir dakika sonrasının garantisi yok.' \n\nPeki sizce engelsiz bir yaşam için bireysel olarak daha neler yapmalıyız? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: Olay Medya, Kenthaber27\n\n#Şahinbey #MehmetTahmazoğlu #3AralıkDünyaEngellilerGünü #EngelsizYaşam #Gaziantep #SonDakika #ŞahinbeyBelediyesi",
+      "approval_status": "REJECTED",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-03T09:31:10.308799+00:00"
+    },
+    "ae8d3a1c-50b3-4e99-9205-978cd5a46961": {
+      "id": "ae8d3a1c-50b3-4e99-9205-978cd5a46961",
+      "cluster_id": "10a7bb5b-9dc2-4500-ae46-e8abc21b9585",
+      "category": "BELEDIYE",
+      "template_type": "VIRAL_CAROUSEL",
+      "template_payload": {
+        "theme": "OCEAN_CIVIC",
+        "trace_id": "b3ebbf8c-d1d8-4efd-bb96-00c119e3648b",
+        "card_payload": {
+          "template_type": "VIRAL_CAROUSEL",
+          "theme": "OCEAN_CIVIC",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "cover_image": "https://image.gazetevatan.com/i/gazetevatan/75/1200x0/6b10f40a9906868d8e95a6a7.jpg",
+          "hook_headline": "Gaziantep'in Altında Gizli Bir Medeniyet Var!",
+          "hook_subheadline": "YERALTI ŞEHRİ",
+          "detail_lead": "Evlerin altından geçen tüneller, su kanalları ve antik tapınaklarla Gaziantep, yer üstü kadar yer altında da büyüliyor!",
+          "detail_paragraphs": [
+            "Gaziantep, sadece zengin mutfağı ve yer üstü tarihiyle değil, adeta ikinci bir şehri andıran yeraltı yapılarıyla da dikkat çekiyor.",
+            "Şehrin su ihtiyacını karşılayan 'livas' adı verilen kaya galerileri ve sosyal yaşamın merkezi olan altı kastel günümüze kadar ulaştı.",
+            "Asri Mezarlık çevresindeki 62 bin 500 metrekarelik devasa insan yapımı mağara ağı ve Dülük Antik Kenti'ndeki Mitras Tapınağı kentin gizemini gözler önüne seriyor."
+          ]
+        },
+        "background_image": "https://image.gazetevatan.com/i/gazetevatan/75/1200x0/6b10f40a9906868d8e95a6a7.jpg",
+        "title": "Gaziantep'in altında adeta ikinci bir şehir var! Evlerin altından geçiyor - Gazete Vatan",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 6,
+        "explore_score": 50.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_10a7bb5b_01.jpg",
+          "state/media/sahinbey_10a7bb5b_02.jpg"
+        ],
+        "source_urls": [
+          "https://www.gazetevatan.com/sehirler/gaziantep/gaziantepin-altinda-adeta-ikinci-bir-sehir-var-evlerin-altindan-geciyor-2471602"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_10a7bb5b_01.jpg",
+      "caption": "Gaziantep'in evlerinin altında devasa bir tarih yattığını biliyor muydunuz? 🏛️ Livaslar, kasteller, devasa mağara ağları ve Anadolu'nun ilk Mitras Tapınağı bu şehrin en büyük gizemleri arasında yer alıyor. Peki siz Gaziantep'in yeraltı zenginliklerinden hangisini gördünüz? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: Gazete Vatan\n\n#Şahinbey #Gaziantep #ŞahinbeySonDakika #YeraltıŞehri #Kastel #Livas #DülükAntikKenti #Tarih #Keşfet",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-03T09:34:15.664728+00:00"
     }
   },
   "seen_articles": {
@@ -1336,7 +1448,17 @@
     "e03149a367a02f02298b8cdb85fe7c0b": "2026-12-02T19:05:45.012520+00:00",
     "ddda5ba254fc214b58a375d16a96f42f": "2026-12-02T23:23:33.910342+00:00",
     "73dc4b7e30584f72ce1d5b3501741e16": "2026-12-03T05:31:22.357617+00:00",
-    "fe1723bda012917490b03e3bf4c941e6": "2026-12-03T05:31:22.357617+00:00"
+    "fe1723bda012917490b03e3bf4c941e6": "2026-12-03T05:31:22.357617+00:00",
+    "4303877a9e82f7ec9c41c3c8a4b817d5": "2026-12-03T09:34:17.712968+00:00",
+    "ffcc302fa241cf7790d4c5ef7854ffcf": "2026-12-03T09:34:17.712968+00:00",
+    "20386ba8d67fd6e852ab3111f17301a3": "2026-12-03T09:34:17.712968+00:00",
+    "8cbefc60611391b2bb0ae983c51ccd76": "2026-12-03T09:34:17.712968+00:00",
+    "53dfa2389c09e979324247aebc941ef3": "2026-12-03T09:34:17.712968+00:00",
+    "3dc4bb6f231769541fac689e9fca13a2": "2026-12-03T09:34:17.712968+00:00",
+    "f62897afcc341b7e8be369f6048c1089": "2026-12-03T09:34:17.712968+00:00",
+    "8129a307864734cbf2c864c0cd87069e": "2026-12-03T09:34:17.712968+00:00",
+    "0197ddf582bb3d4a38196342abc9b275": "2026-12-03T09:34:17.712968+00:00",
+    "c17dd7a1a7e1dc32f026cc185a8b548a": "2026-12-03T09:34:17.712968+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
