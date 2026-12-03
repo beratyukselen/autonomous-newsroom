@@ -1220,6 +1220,69 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-02T23:23:31.889715+00:00"
+    },
+    "5162ef99-4cf6-4786-8ac6-b8cd0f9cda1b": {
+      "id": "5162ef99-4cf6-4786-8ac6-b8cd0f9cda1b",
+      "cluster_id": "8d1b3490-1c1d-4102-8de3-d6d4dc7965c2",
+      "category": "ELEKTRIK",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "AMBER_UTILITY",
+        "trace_id": "9153caf9-5f37-4513-97b1-8470dd87544b",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "AMBER_UTILITY",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "PLANLI KESİNTİ",
+          "headline_white": "ŞAHİNBEY'DE ELEKTRİKLER",
+          "headline_accent": "NE ZAMAN GELECEK?",
+          "subheadline": "3 Aralık 2026 Perşembe günü şebeke iyileştirme çalışmaları nedeniyle Şahinbey genelinde planlı kesinti yaşanacak.",
+          "background_image": "https://www.mersinhaber.com/cropp/1200x675/Depo/haber/865892/org/865892.webp",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "calendar",
+              "highlight_title": "Kesinti Tarihi",
+              "body_text": "3 Aralık 2026 Perşembe günü planlanmıştır."
+            },
+            {
+              "icon": "clock",
+              "highlight_title": "Kesinti Saatleri",
+              "body_text": "Sabah 09:30 ile akşam 17:30 saatleri arasındadır."
+            },
+            {
+              "icon": "pin",
+              "highlight_title": "Etkilenen Bölge",
+              "body_text": "Şahinbey ilçesine bağlı 23 mahalle etkilenecektir."
+            }
+          ]
+        },
+        "background_image": "https://www.mersinhaber.com/cropp/1200x675/Depo/haber/865892/org/865892.webp",
+        "title": "Gaziantep Şahinbey Elektrik Kesintileri (3 Aralık 2026 Perşembe ve Takip Eden Günler) - Mersin Haber",
+        "category": "ELEKTRIK",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 72.0,
+        "source_count": 2,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_8d1b3490.jpg"
+        ],
+        "source_urls": [
+          "https://www.mersinhaber.com/haber-gaziantep-sahinbey-elektrik-kesintileri-3-aralik-2026-persembe-ve-takip-eden-gunler/865892",
+          "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeFBZcUlfbTlzbUZ2cm1ZZ0dKNDdtOU1HeUZ2UWxkY3NlaGdQWmRlYXpaa0RnZjM2SGF6LVMzelR6VVJuRlpoSnlHSUtRSll2TEsxR29nRWlyakJHSkphN2NJNHNlY1JfdFM1aDhfdjFDTnhBcm0zeWtRVTVUbFpGdDFaSFgyS3FWcTI3dWstb0pPQUdVTGx5M3VIS1NBQWpKQ0ZiQjM4RG5Od1VuRm1HMVhibUFQMFZLemxOaDk3MUFCSDgyd0pMMEg1ZlZFQmFqdk1n?oc=5"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_8d1b3490.jpg",
+      "caption": "Şahinbey'de yaşanacak planlı elektrik kesintisi hakkında ne düşünüyorsunuz? Hazırlığınızı yaptınız mı? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: Mersin Haber, Türkiye Gazetesi\n\n#Şahinbey #Gaziantep #SonDakika #ElektrikKesintisi #ŞahinbeySonDakika #Haber #3Aralık2026",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-03T05:31:20.608840+00:00"
     }
   },
   "seen_articles": {
@@ -1271,7 +1334,9 @@
     "053a8b381cfacdc414ae8a8b57912c4b": "2026-12-02T18:13:46.672690+00:00",
     "6dd52d6d2d582d73f2b60ff09ae835b3": "2026-12-02T19:05:45.012520+00:00",
     "e03149a367a02f02298b8cdb85fe7c0b": "2026-12-02T19:05:45.012520+00:00",
-    "ddda5ba254fc214b58a375d16a96f42f": "2026-12-02T23:23:33.910342+00:00"
+    "ddda5ba254fc214b58a375d16a96f42f": "2026-12-02T23:23:33.910342+00:00",
+    "73dc4b7e30584f72ce1d5b3501741e16": "2026-12-03T05:31:22.357617+00:00",
+    "fe1723bda012917490b03e3bf4c941e6": "2026-12-03T05:31:22.357617+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
