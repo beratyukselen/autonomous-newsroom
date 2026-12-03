@@ -1402,40 +1402,40 @@
       "category": "ASAYIS",
       "template_type": "BREAKING_NEWS",
       "template_payload": {
-        "theme": "CRIMSON_ALERT",
+        "theme": "OCEAN_CIVIC",
         "trace_id": "4b6cd733-ea2a-4761-b0b9-beb48f851a4c",
         "card_payload": {
           "template_type": "BREAKING_NEWS",
-          "theme": "CRIMSON_ALERT",
+          "theme": "OCEAN_CIVIC",
           "brand_name": "ŞAHİNBEY SON DAKİKA",
           "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "TÜRKİYE / SON DAKİKA",
+          "location_badge": "GAZİANTEP / TÜRKİYE",
           "logo_path": "assets/logo.jpg",
           "kicker": "SON DAKİKA",
-          "headline_white": "ÇORUM İSKİLİP'TE",
-          "headline_accent": "5.5 BÜYÜKLÜĞÜNDE DEPREM!",
-          "subheadline": "AFAD verilerine göre Çorum İskilip merkezli 5.5 büyüklüğünde deprem meydana geldi. Sarsıntı Ankara başta olmak üzere çevre illerden de hissedildi.",
-          "background_image": "https://cdn.olaymedya.com/news/149776.jpg",
+          "headline_white": "ÇORUM'DA KORKUTAN DEPREM:",
+          "headline_accent": "5.5 BÜYÜKLÜĞÜNDE SARSINTI!",
+          "subheadline": "Merkez üssü İskilip olan 5.5 büyüklüğündeki deprem Ankara başta olmak üzere çevre illerden de hissedildi. Ekipler saha taramasına başladı.",
+          "background_image": "state/media/backgrounds/bg_64194ab1_v1.jpg",
           "inset": null,
           "summary_items": [
             {
               "icon": "bolt",
               "highlight_title": "BÜYÜKLÜK",
-              "body_text": "Depremin şiddeti 5.5 olarak ölçüldü."
+              "body_text": "Afet ve Acil Durum Yönetimi depremin büyüklüğünü 5.5 olarak duyurdu."
             },
             {
               "icon": "pin",
               "highlight_title": "MERKEZ ÜSSÜ",
-              "body_text": "Sarsıntının merkezi Çorum İskilip."
+              "body_text": "Sarsıntının merkez üssü Çorum'un İskilip ilçesi olarak açıklandı."
             },
             {
               "icon": "info",
-              "highlight_title": "HİSSEDİLEN İLLER",
-              "body_text": "Ankara ve çevre illerde de hissedildi."
+              "highlight_title": "SAHA TARAMASI",
+              "body_text": "Ekipler bölgede hasar tespiti için çalışmalarını sürdürüyor."
             }
           ]
         },
-        "background_image": "https://cdn.olaymedya.com/news/149776.jpg",
+        "background_image": "state/media/backgrounds/bg_64194ab1_v1.jpg",
         "title": "Çorum İskilip’te 5,5 büyüklüğünde deprem",
         "category": "ASAYIS",
         "district": "Türkiye",
@@ -1445,14 +1445,15 @@
         "source_count": 2,
         "has_real_media": true,
         "rendered_paths": [
-          "state/media/sahinbey_eb21d116.jpg"
+          "state/media/sahinbey_64194ab1_v1.jpg"
         ],
         "source_urls": [
           "https://www.olaymedya.com/haber/17425201/corum-iskilipte-55-buyuklugunde-deprem",
           "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdUE4TmRSVzhGSm9vZnQzMXJyTVM0UWhqakZocHJLWEJZYTN1Y1Y5WEVTZnIyM2hFa2lBNnllSWZxNmRSZkJhRFN5d1JuOGo0bVZnbkZzd0VQQTRUVjRQNkg5SzlQaExqU3ZHMjRkLUZ1YURnTHV1bnA4YW5zeXZBb095MnR2c0k?oc=5"
-        ]
+        ],
+        "regen_attempt": 1
       },
-      "rendered_image_path": "state/media/sahinbey_eb21d116.jpg",
+      "rendered_image_path": "state/media/sahinbey_64194ab1_v1.jpg",
       "caption": "Çorum İskilip'te meydana gelen 5.5 büyüklüğündeki deprem Ankara ve çevre illerde de hissedildi. İlk belirlemelere göre panik yaşanırken ekipler sahada taramalara devam ediyor. Tüm hemşehrilerimize geçmiş olsun.\n\nSiz sarsıntıyı nerede hissettiniz? Durumunuz nasıl?\n\n📰 Kaynak: Olay Medya, TRT Haber\n\n#Çorum #İskilip #Deprem #SonDakika #Ankara #AFAD #GeçmişOlsunÇorum #SondakikaHaber",
       "approval_status": "PENDING",
       "instagram_media_id": null,
