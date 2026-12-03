@@ -1395,6 +1395,69 @@
       "instagram_media_id": "18148886266606732",
       "published_at": "2026-12-03T09:36:12.403687+00:00",
       "created_at": "2026-12-03T09:34:15.664728+00:00"
+    },
+    "64194ab1-c2c8-41a6-befd-d8a2f1d4893e": {
+      "id": "64194ab1-c2c8-41a6-befd-d8a2f1d4893e",
+      "cluster_id": "eb21d116-e441-456b-82f0-195024938af7",
+      "category": "ASAYIS",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "4b6cd733-ea2a-4761-b0b9-beb48f851a4c",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "TÜRKİYE / SON DAKİKA",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "ÇORUM İSKİLİP'TE",
+          "headline_accent": "5.5 BÜYÜKLÜĞÜNDE DEPREM!",
+          "subheadline": "AFAD verilerine göre Çorum İskilip merkezli 5.5 büyüklüğünde deprem meydana geldi. Sarsıntı Ankara başta olmak üzere çevre illerden de hissedildi.",
+          "background_image": "https://cdn.olaymedya.com/news/149776.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "bolt",
+              "highlight_title": "BÜYÜKLÜK",
+              "body_text": "Depremin şiddeti 5.5 olarak ölçüldü."
+            },
+            {
+              "icon": "pin",
+              "highlight_title": "MERKEZ ÜSSÜ",
+              "body_text": "Sarsıntının merkezi Çorum İskilip."
+            },
+            {
+              "icon": "info",
+              "highlight_title": "HİSSEDİLEN İLLER",
+              "body_text": "Ankara ve çevre illerde de hissedildi."
+            }
+          ]
+        },
+        "background_image": "https://cdn.olaymedya.com/news/149776.jpg",
+        "title": "Çorum İskilip’te 5,5 büyüklüğünde deprem",
+        "category": "ASAYIS",
+        "district": "Türkiye",
+        "neighborhood": null,
+        "urgency_score": 9,
+        "explore_score": 69.0,
+        "source_count": 2,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_eb21d116.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/haber/17425201/corum-iskilipte-55-buyuklugunde-deprem",
+          "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdUE4TmRSVzhGSm9vZnQzMXJyTVM0UWhqakZocHJLWEJZYTN1Y1Y5WEVTZnIyM2hFa2lBNnllSWZxNmRSZkJhRFN5d1JuOGo0bVZnbkZzd0VQQTRUVjRQNkg5SzlQaExqU3ZHMjRkLUZ1YURnTHV1bnA4YW5zeXZBb095MnR2c0k?oc=5"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_eb21d116.jpg",
+      "caption": "Çorum İskilip'te meydana gelen 5.5 büyüklüğündeki deprem Ankara ve çevre illerde de hissedildi. İlk belirlemelere göre panik yaşanırken ekipler sahada taramalara devam ediyor. Tüm hemşehrilerimize geçmiş olsun.\n\nSiz sarsıntıyı nerede hissettiniz? Durumunuz nasıl?\n\n📰 Kaynak: Olay Medya, TRT Haber\n\n#Çorum #İskilip #Deprem #SonDakika #Ankara #AFAD #GeçmişOlsunÇorum #SondakikaHaber",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-03T12:31:25.726177+00:00"
     }
   },
   "seen_articles": {
@@ -1458,7 +1521,10 @@
     "f62897afcc341b7e8be369f6048c1089": "2026-12-03T09:34:17.712968+00:00",
     "8129a307864734cbf2c864c0cd87069e": "2026-12-03T09:34:17.712968+00:00",
     "0197ddf582bb3d4a38196342abc9b275": "2026-12-03T09:34:17.712968+00:00",
-    "c17dd7a1a7e1dc32f026cc185a8b548a": "2026-12-03T09:34:17.712968+00:00"
+    "c17dd7a1a7e1dc32f026cc185a8b548a": "2026-12-03T09:34:17.712968+00:00",
+    "7cd996b6510e402d93f0b69529eb16be": "2026-12-03T12:31:27.562333+00:00",
+    "d13af9a2f9bac9f09136187d75ec626d": "2026-12-03T12:31:27.562333+00:00",
+    "aeacc85c45ad854b8e6572f33fa0fa10": "2026-12-03T12:31:27.562333+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
