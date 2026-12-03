@@ -1667,6 +1667,68 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-03T15:32:09.697261+00:00"
+    },
+    "4ece0cd7-56d6-48d6-8e9e-8b801cfd922d": {
+      "id": "4ece0cd7-56d6-48d6-8e9e-8b801cfd922d",
+      "cluster_id": "05c72d86-4a06-4395-9052-4b5f8cc01d17",
+      "category": "ELEKTRIK",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "AMBER_UTILITY",
+        "trace_id": "75fd6399-0ccf-4ca3-8ca4-bd90436ef4a8",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "AMBER_UTILITY",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "ŞAHİNBEY / BÜLBÜLZADE",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "GAZİANTEP'TE ELEKTRİK İSYANI",
+          "headline_accent": "Bülbülzade ve Çevre Mahallelerde Eylem Kapıda!",
+          "subheadline": "Şahinbey'e bağlı 23 Nisan, Çağdaş ve Bülbülzade mahallelerinde ardı arkası kesilmeyen elektrik kesintileri, bölge halkını sokağa dökmeye hazırlanıyor!",
+          "background_image": "https://cdn.olaymedya.com/news/149783.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "Hedef Bölge",
+              "body_text": "23 Nisan, Çağdaş ve Bülbülzade mahalleleri."
+            },
+            {
+              "icon": "bolt",
+              "highlight_title": "Yaşanan Sorun",
+              "body_text": "Günlerdir süren ve hayatı durma noktasına getiren kesintiler."
+            },
+            {
+              "icon": "gavel",
+              "highlight_title": "Halkın Tepkisi",
+              "body_text": "Vatandaşlar mağduriyetin giderilmemesi durumunda eylem yapacak."
+            }
+          ]
+        },
+        "background_image": "https://cdn.olaymedya.com/news/149783.jpg",
+        "title": "Gaziantep’te 'DONARAK ÖLECEĞİZ': O mahallelerde eylem kapıda!",
+        "category": "ELEKTRIK",
+        "district": "Şahinbey",
+        "neighborhood": "Bülbülzade",
+        "urgency_score": 9,
+        "explore_score": 71.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_05c72d86.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/gaziantephaberler-gaziantep/17425207/gaziantepte-donarak-olecegiz-o-mahallelerde-eylem-kapida"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_05c72d86.jpg",
+      "caption": "Gaziantep'in Şahinbey ilçesinde elektrik kesintileri çileden çıkardı! Bülbülzade, Çağdaş ve 23 Nisan mahallelerinde günlerdir süren kesintiler nedeniyle halk eyleme hazırlanıyor. \n\nSiz de mahallenizde sık sık elektrik kesintisi yaşıyor musunuz? Yetkililerin bu soruna sessiz kalmasını nasıl değerlendiriyorsunuz? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: Olay Medya\n\n#Şahinbey #Gaziantep #Bülbülzade #ElektrikKesintisi #SonDakika #GaziantepHaber #Haber #ŞahinbeySonDakika",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-03T17:33:53.584148+00:00"
     }
   },
   "seen_articles": {
@@ -1744,7 +1806,8 @@
     "e9963b0112ea47ca7fe50e121456cdad": "2026-12-03T15:33:49.131418+00:00",
     "c8293411526199a464e98f8394d98fa9": "2026-12-03T15:33:49.131418+00:00",
     "d09e6fd6aa05cdbb566c6d440c8004db": "2026-12-03T15:33:49.131418+00:00",
-    "8aac10ff3e5a5ca4a366a8f87a46e3b5": "2026-12-03T15:33:49.131418+00:00"
+    "8aac10ff3e5a5ca4a366a8f87a46e3b5": "2026-12-03T15:33:49.131418+00:00",
+    "8f94ce6ccc2f6a0a2f03fe58ee9eb61f": "2026-12-03T17:33:54.957533+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
