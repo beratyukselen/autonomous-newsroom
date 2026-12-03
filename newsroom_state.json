@@ -1605,6 +1605,68 @@
       "instagram_media_id": "18171628534468852",
       "published_at": "2026-12-03T14:32:04.123668+00:00",
       "created_at": "2026-12-03T14:31:56.223780+00:00"
+    },
+    "6d78032c-6d7f-4171-aa8b-190c1bc13d58": {
+      "id": "6d78032c-6d7f-4171-aa8b-190c1bc13d58",
+      "cluster_id": "0175bfd8-be76-45ac-93cd-2ab9f7c0c8f3",
+      "category": "BELEDIYE",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "OCEAN_CIVIC",
+        "trace_id": "15024a7e-70f9-4e36-8c4d-1c9492a47584",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "OCEAN_CIVIC",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "ŞAHİNBEY BELEDİYESİ",
+          "headline_white": "ARALIK AYI MECLİS TOPLANTISI",
+          "headline_accent": "GERÇEKLEŞTİRİLDİ",
+          "subheadline": "Şahinbey Belediyesi Aralık ayı olağan meclis toplantısının ilk oturumu Başkan Mehmet Tahmazoğlu yönetiminde gerçekleştirildi.",
+          "background_image": "https://www.sahinbey.bel.tr/upload/tr/resim/haberyonetimi/02122026164558_1095_582_id_11073.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "calendar",
+              "highlight_title": "Toplantı Tarihi",
+              "body_text": "Aralık ayı olağan meclis toplantısının birinci oturumu tamamlandı."
+            },
+            {
+              "icon": "gavel",
+              "highlight_title": "Gündem Maddeleri",
+              "body_text": "7 madde görüşülerek ilgili komisyonlara havale edildi ve karara bağlandı."
+            },
+            {
+              "icon": "clock",
+              "highlight_title": "İkinci Oturum",
+              "body_text": "Meclisin ikinci oturumu 4 Aralık 2026 Cuma günü saat 16.00'da yapılacak."
+            }
+          ]
+        },
+        "background_image": "https://www.sahinbey.bel.tr/upload/tr/resim/haberyonetimi/02122026164558_1095_582_id_11073.jpg",
+        "title": "Belediyemiz Aralık Ayı Meclis Toplantısı Yapıldı",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 3,
+        "explore_score": 35.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_0175bfd8.jpg"
+        ],
+        "source_urls": [
+          "https://www.sahinbey.bel.tr/haber/1/11073/belediyemiz-aralik-ayi-meclis-toplantisi-yapildi.aspx"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_0175bfd8.jpg",
+      "caption": "Şahinbey Belediyesi Aralık ayı olağan meclis toplantısı, Meclis Başkanı Mehmet Tahmazoğlu'nun yönetiminde gerçekleştirildi. Gündemdeki maddelerin komisyonlara havale edildiği toplantıda alınan kararlar Şahinbey'imiz için hayırlı olsun.\n\nSizce Şahinbey'de öncelikli olarak çözülmesi gereken en önemli konu nedir?\n\n📰 Kaynak: Şahinbey Belediyesi\n\n#Şahinbey #Gaziantep #ŞahinbeyBelediyesi #MehmetTahmazoğlu #MeclisToplantısı #SonDakika #ŞahinbeySonDakika",
+      "approval_status": "REJECTED",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-03T15:32:09.697261+00:00"
     }
   },
   "seen_articles": {
@@ -1672,7 +1734,17 @@
     "7cd996b6510e402d93f0b69529eb16be": "2026-12-03T12:31:27.562333+00:00",
     "d13af9a2f9bac9f09136187d75ec626d": "2026-12-03T12:31:27.562333+00:00",
     "aeacc85c45ad854b8e6572f33fa0fa10": "2026-12-03T12:31:27.562333+00:00",
-    "c6d0c0a1f16f9310487ce8ef64b7276d": "2026-12-03T13:37:20.807659+00:00"
+    "c6d0c0a1f16f9310487ce8ef64b7276d": "2026-12-03T13:37:20.807659+00:00",
+    "72ca512add5d1b39098b465ae74cefcf": "2026-12-03T15:33:49.131418+00:00",
+    "ef7a931da43d3d9202886d4005f12321": "2026-12-03T15:33:49.131418+00:00",
+    "8e7923d9fc2328f52d2100c883d36a07": "2026-12-03T15:33:49.131418+00:00",
+    "beacae3c14320487d42b2b3cac07403a": "2026-12-03T15:33:49.131418+00:00",
+    "0c9874a5f5eb485d8c184cd412623720": "2026-12-03T15:33:49.131418+00:00",
+    "a6f28c9e32a0d0faeb4775c94bd03a2a": "2026-12-03T15:33:49.131418+00:00",
+    "e9963b0112ea47ca7fe50e121456cdad": "2026-12-03T15:33:49.131418+00:00",
+    "c8293411526199a464e98f8394d98fa9": "2026-12-03T15:33:49.131418+00:00",
+    "d09e6fd6aa05cdbb566c6d440c8004db": "2026-12-03T15:33:49.131418+00:00",
+    "8aac10ff3e5a5ca4a366a8f87a46e3b5": "2026-12-03T15:33:49.131418+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
