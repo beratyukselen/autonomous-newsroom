@@ -1459,6 +1459,68 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-03T12:31:25.726177+00:00"
+    },
+    "8dacc69e-cdb4-405f-8d02-f00b56c4521a": {
+      "id": "8dacc69e-cdb4-405f-8d02-f00b56c4521a",
+      "cluster_id": "a8393426-4941-407b-af58-46eb1b11c88e",
+      "category": "HAVA",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "2e56ad41-626b-4d45-b062-42e89843cf8b",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "TÜRKİYE / SON DAKİKA",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "Ankara'da",
+          "headline_accent": "5.7 Büyüklüğünde Deprem!",
+          "subheadline": "EMSC verilerine göre Ankara'nın kuzeyinde meydana gelen deprem çevre illerde de şiddetli şekilde hissedildi.",
+          "background_image": "https://cdn.olaymedya.com/news/149775.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "bolt",
+              "highlight_title": "BÜYÜKLÜK",
+              "body_text": "Depremin şiddeti 5.7 olarak ölçüldü."
+            },
+            {
+              "icon": "pin",
+              "highlight_title": "MERKEZ ÜSSÜ",
+              "body_text": "Sarsıntı Ankara'nın kuzeyinde gerçekleşti."
+            },
+            {
+              "icon": "info",
+              "highlight_title": "KAYNAK",
+              "body_text": "Veriler EMSC tarafından açıklandı."
+            }
+          ]
+        },
+        "background_image": "https://cdn.olaymedya.com/news/149775.jpg",
+        "title": "Son Dakika! Ankara’da hissedilen deprem!",
+        "category": "HAVA",
+        "district": "Türkiye",
+        "neighborhood": null,
+        "urgency_score": 10,
+        "explore_score": 62.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_a8393426.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/gundem/17425200/son-dakika-ankarada-hissedilen-deprem"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_a8393426.jpg",
+      "caption": "Ankara'da hissettiğiniz sarsıntıyı ne kadar yoğun yaşadınız? Geçmiş olsun dileklerinizi ve bulunduğunuz konumu yorumlarda bizimle paylaşın. 🔴\n\n#Ankara #SonDakika #Deprem #AnkaraDeprem\n\n📰 Kaynak: Olay Medya\n\n#ankara #sondakika #deprem #ankaradeprem #gündem #haber #türkiye",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-03T13:37:19.261151+00:00"
     }
   },
   "seen_articles": {
@@ -1525,7 +1587,8 @@
     "c17dd7a1a7e1dc32f026cc185a8b548a": "2026-12-03T09:34:17.712968+00:00",
     "7cd996b6510e402d93f0b69529eb16be": "2026-12-03T12:31:27.562333+00:00",
     "d13af9a2f9bac9f09136187d75ec626d": "2026-12-03T12:31:27.562333+00:00",
-    "aeacc85c45ad854b8e6572f33fa0fa10": "2026-12-03T12:31:27.562333+00:00"
+    "aeacc85c45ad854b8e6572f33fa0fa10": "2026-12-03T12:31:27.562333+00:00",
+    "c6d0c0a1f16f9310487ce8ef64b7276d": "2026-12-03T13:37:20.807659+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
