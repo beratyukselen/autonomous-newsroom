@@ -1729,6 +1729,194 @@
       "instagram_media_id": "18374349541245166",
       "published_at": "2026-12-03T17:38:07.135780+00:00",
       "created_at": "2026-12-03T17:33:53.584148+00:00"
+    },
+    "c3ee25d3-f53d-4899-a77a-6dedc0d65132": {
+      "id": "c3ee25d3-f53d-4899-a77a-6dedc0d65132",
+      "cluster_id": "a418b88b-31e6-408e-a8f3-e309f445f89d",
+      "category": "BELEDIYE",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "OCEAN_CIVIC",
+        "trace_id": "c97d2aab-039b-407c-bd07-6bddc3a9fbf6",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "OCEAN_CIVIC",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "ŞAHİNBEY",
+          "headline_white": "TAHMAZOĞLU'NDAN ANLAMLI MESAJ",
+          "headline_accent": "HERKES ENGELLİ ADAYIDIR",
+          "subheadline": "Şahinbey Belediye Başkanı Mehmet Tahmazoğlu, Engelliler Günü mesajında engelli vatandaşların sadece bir gün değil 365 gün yanlarında olduklarını vurguladı.",
+          "background_image": "https://www.gazianteppostasi.com/uploads/news/2026/12/6b1180739aa51_1796309107.png",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "quote",
+              "highlight_title": "ANLAMLI VURGU",
+              "body_text": "Önemli olan beyinlerin engelli olmamasıdır."
+            },
+            {
+              "icon": "calendar",
+              "highlight_title": "365 GÜN DESTEK",
+              "body_text": "Engelli vatandaşlar için tüm imkânlar seferber ediliyor."
+            },
+            {
+              "icon": "user",
+              "highlight_title": "EŞİT VE KAPSAYICI",
+              "body_text": "Tüm bireyler ötekileştirilmeden kucaklanıyor."
+            }
+          ]
+        },
+        "background_image": "https://www.gazianteppostasi.com/uploads/news/2026/12/6b1180739aa51_1796309107.png",
+        "title": "Tahmazoğlu, Engelliler Günü’nü kutladı - Gaziantep Postası",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 3,
+        "explore_score": 47.0,
+        "source_count": 2,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_a418b88b.jpg"
+        ],
+        "source_urls": [
+          "https://www.gazianteppostasi.com/gundem/tahmazoglu-engelliler-gunu-nu-kutladi",
+          "https://news.google.com/rss/articles/CBMilAFBVV95cUxPT201YWtHdjNqRzlkWTczOVU3Y1BfWTF4c0xMdTZINDUtdlBkX0c5R3Nsa1pFZUVjSEF6ZWduTV9lWTlSUHRrUUN6V3A5bEVSYkZuN2h1TEFoNDI5aXpDeTlOQ1MzUHg4ZUtxSkxVVkg5Y1FjSjhveURBb2RlV0tCb0JZRTBYRnlqc1hPbU03MkVhWkhB?oc=5"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_a418b88b.jpg",
+      "caption": "Şahinbey Belediye Başkanı Mehmet Tahmazoğlu, Engelliler Günü dolayısıyla yayımladığı anlamlı mesajda sevgi, saygı ve toplumsal dayanışmanın önemine vurgu yaptı. 💛\n\n'Hiç kimsenin bir dakika sonrasının garantisi yok, hepimiz birer engelli adayıyız' diyen Tahmazoğlu, engelli vatandaşların sadece bir gün değil 365 gün boyunca yanlarında olduklarını belirtti.\n\nSizce engelsiz bir Şahinbey ve Gaziantep için günlük hayatta atılması gereken en önemli adım nedir? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: Gaziantep Postası, Gaziantep Söz\n\n#gaziantep #sahinbey #mehmettahmazoglu #engellilergunu #sahinbeysondakika #gaziantephaber #sahinbeybelediyesi #farkindalik",
+      "approval_status": "REJECTED",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-04T09:31:53.254524+00:00"
+    },
+    "9d08e8b4-bd47-47a8-b832-ac05832b0355": {
+      "id": "9d08e8b4-bd47-47a8-b832-ac05832b0355",
+      "cluster_id": "57c7f5e3-8b29-4a89-808c-c994d68286ab",
+      "category": "HAVA",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "OCEAN_CIVIC",
+        "trace_id": "c0c930dc-5e8f-41aa-bdac-33749efd77a9",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "OCEAN_CIVIC",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "4 ARALIK HAVA DURUMU",
+          "headline_white": "ŞAHİNBEY'DE BUGÜN",
+          "headline_accent": "HAVA NASIL OLACAK?",
+          "subheadline": "Gaziantep Şahinbey'de bugün havanın genel olarak açık, zaman zaman hafif yağışlı geçmesi bekleniyor. Sıcaklık 6°C ile 14°C arasında değişecek.",
+          "background_image": "https://proj-assets.onedio.com/hava-durumu/1200/meta/27-gaziantep.webp",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "droplet",
+              "highlight_title": "6°C / 14°C",
+              "body_text": "Açık ve yer yer hafif yağışlı hava"
+            },
+            {
+              "icon": "clock",
+              "highlight_title": "Gün İçi Dereceler",
+              "body_text": "Sabah 6°C, Öğle 12°C, Akşam 9°C"
+            },
+            {
+              "icon": "info",
+              "highlight_title": "Rüzgar Durumu",
+              "body_text": "Kuzeyden 10 km/s hızla esecek"
+            }
+          ]
+        },
+        "background_image": "https://proj-assets.onedio.com/hava-durumu/1200/meta/27-gaziantep.webp",
+        "title": "4 Aralık Gaziantep Şahinbey Bugün Saatlik Hava Durumu - Onedio",
+        "category": "HAVA",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 4,
+        "explore_score": 52.0,
+        "source_count": 2,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_57c7f5e3.jpg"
+        ],
+        "source_urls": [
+          "https://onedio.com/hava-durumu/gaziantep-sahinbey-hava-durumu-bugun-saatlik",
+          "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUFoxMEo4TExSZHlIVzA0eDFucWtzcmRhRUs1VVhNMXdVUUNJMjNIT2V2TDBmRVB0OU9nb1FzY2M5d3pVTURuamViTWFHbl9Hd2JtUlVjSmFmalFSVnNKQVVhQ3JveTRmWG1VazJFVWk5dHlpVEtySjVLalpIbkEtYmZVY3Vfa3FHWjZXYWhtaWthV0VmcDdrUk5PTGw?oc=5"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_57c7f5e3.jpg",
+      "caption": "🌤️ Şahinbeyliler dikkat! Bugün hava nasıl olacak?\n\n4 Aralık Cuma günü Şahinbey ilçemizde havanın genel olarak açık, zaman zaman ise hafif yağışlı geçmesi bekleniyor. Gün içinde termometreler en düşük 6°C, en yüksek 14°C gösterecek.\n\n📊 Gün İçi Sıcaklık Seyri:\n• Sabah: 6°C\n• Öğle: 12°C\n• Akşam: 9°C\n\n💨 Rüzgar kuzey yönünden 10 km/s hızla hafif şekilde esecek. Dışarı çıkacak vatandaşlarımızın hava şartlarına göre tedbirli olmaları önerilir.\n\nSizin mahallenizde şu an hava nasıl, yağmur başladı mı? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: Onedio, Canlı Gaste\n\n#Gaziantep #Şahinbey #HavaDurumu #GaziantepHavaDurumu #ŞahinbeyHavaDurumu #SonDakikaGaziantep #GaziantepHaber",
+      "approval_status": "REJECTED",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-04T09:32:19.364091+00:00"
+    },
+    "219f3ae6-21d1-4a34-b251-f7aaf42ca6b6": {
+      "id": "219f3ae6-21d1-4a34-b251-f7aaf42ca6b6",
+      "cluster_id": "54b4adc5-3836-474f-934d-5bfd80d5e354",
+      "category": "ELEKTRIK",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "AMBER_UTILITY",
+        "trace_id": "cbcb6432-56ae-4d7e-9659-ef020ac51270",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "AMBER_UTILITY",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "ELEKTRİK KESİNTİSİ",
+          "headline_white": "ŞAHİNBEY VE ŞEHİTKAMİL'DE",
+          "headline_accent": "SAATLERCE SÜRECEK!",
+          "subheadline": "4 Aralık Cuma günü Toroslar EDAŞ'ın şebeke iyileştirme çalışmaları nedeniyle Gaziantep'te kademeli elektrik kesintileri uygulanacak.",
+          "background_image": "https://batmanrehbergazetesicom.teimg.com/batmanrehbergazetesi-com/uploads/2025/05/elektrik/genis-elektrik-kesintisi-18-1.webp",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "calendar",
+              "highlight_title": "Kesinti Tarihi:",
+              "body_text": "4 Aralık 2026 Cuma"
+            },
+            {
+              "icon": "clock",
+              "highlight_title": "Şahinbey:",
+              "body_text": "09.00 - 17.30 arası"
+            },
+            {
+              "icon": "bolt",
+              "highlight_title": "Şehitkamil:",
+              "body_text": "09.15 - 18.00 arası"
+            }
+          ]
+        },
+        "background_image": "https://batmanrehbergazetesicom.teimg.com/batmanrehbergazetesi-com/uploads/2025/05/elektrik/genis-elektrik-kesintisi-18-1.webp",
+        "title": "Gaziantep Şehir Merkezinde Elektrik Kesintisi! Şahinbey ve Şehitkamil'de Hangi Sokaklar Etkilenecek? - Batman Rehber Gazetesi",
+        "category": "ELEKTRIK",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 60.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_54b4adc5.jpg"
+        ],
+        "source_urls": [
+          "https://batmanrehbergazetesi.com/gaziantep-sehir-merkezinde-elektrik-kesintisi-sahinbey-ve-sehitkamilde-hangi-sokaklar-etkilenecek"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_54b4adc5.jpg",
+      "caption": "⚡ GAZİANTEP'TE DİKKAT: ŞAHİNBEY VE ŞEHİTKAMİL'DE KESİNTİ VAR!\n\nToroslar EDAŞ tarafından yürütülecek şebeke iyileştirme çalışmaları nedeniyle 4 Aralık 2026 Cuma günü Gaziantep'in Şahinbey ve Şehitkamil ilçelerinde planlı elektrik kesintileri yapılacaktır.\n\n📍 Şahinbey'de kesintiler 09.00 ile 17.30 saatleri arasında,\n📍 Şehitkamil'de ise 09.15 ile 18.00 saatleri arasında kademeli olarak uygulanacaktır.\n\nGün boyu sürecek çalışmalar nedeniyle elektrikle çalışan cihazların korunması ve mağduriyet yaşanmaması adına vatandaşlarımızın önceden tedbir alması tavsiye edilmektedir.\n\n❓ Sizin bulunduğunuz sokak veya mahallede kesinti duyurusu var mı? Yorumlarda paylaşın!\n\n📰 Kaynak: Toroslar EDAŞ\n\n#Gaziantep #Sahinbey #Sehitkamil #ElektrikKesintisi #ToroslarEDAS #GaziantepHaber #SahinbeySondakika",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-04T09:32:49.645377+00:00"
     }
   },
   "seen_articles": {
@@ -1807,7 +1995,13 @@
     "c8293411526199a464e98f8394d98fa9": "2026-12-03T15:33:49.131418+00:00",
     "d09e6fd6aa05cdbb566c6d440c8004db": "2026-12-03T15:33:49.131418+00:00",
     "8aac10ff3e5a5ca4a366a8f87a46e3b5": "2026-12-03T15:33:49.131418+00:00",
-    "8f94ce6ccc2f6a0a2f03fe58ee9eb61f": "2026-12-03T17:33:54.957533+00:00"
+    "8f94ce6ccc2f6a0a2f03fe58ee9eb61f": "2026-12-03T17:33:54.957533+00:00",
+    "86a04a12a695e0826ff72ec3091e9713": "2026-12-04T09:32:51.316459+00:00",
+    "7091407d2d858eedb8399a234bde04f6": "2026-12-04T09:32:51.316459+00:00",
+    "d5f47a56c8143598b48163723cb18f79": "2026-12-04T09:32:51.316459+00:00",
+    "68227e36e941b113154d5f87b17cb97b": "2026-12-04T09:32:51.316459+00:00",
+    "5154dd52c97d99687279a702e0154dd2": "2026-12-04T09:32:51.316459+00:00",
+    "1fc4e7f334766954d5a343510a63b1d1": "2026-12-04T09:32:51.316459+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
