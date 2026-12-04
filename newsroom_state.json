@@ -2064,6 +2064,68 @@
       "instagram_media_id": "18108717851368023",
       "published_at": "2026-12-04T14:31:51.634725+00:00",
       "created_at": "2026-12-04T14:31:39.204003+00:00"
+    },
+    "577fe8b5-b146-417d-98fd-273e01ff4052": {
+      "id": "577fe8b5-b146-417d-98fd-273e01ff4052",
+      "cluster_id": "9423f699-7093-4194-963b-f4939a4d0804",
+      "category": "HAVA",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "ffa2f3d6-e706-44e0-88d6-ade9caf8b577",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "TÜRKİYE / SON DAKİKA",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "ŞİDDETLİ DEPREM PANİK YARATTI",
+          "headline_accent": "5.5 İLE SALLANDIK!",
+          "subheadline": "Çorum İskilip merkezli 5.5 büyüklüğündeki deprem Ankara ve çevre illerde hissedildi. Vatandaşlar korkuyla sokağa döküldü.",
+          "background_image": "https://www.gazianteppostasi.com/uploads/news/2026/12/6b1193c54134f_1796314053.png",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "MERKEZ ÜSSÜ",
+              "body_text": "Çorum - İskilip"
+            },
+            {
+              "icon": "bolt",
+              "highlight_title": "BÜYÜKLÜK",
+              "body_text": "5.5 (Kandilli: 5.6)"
+            },
+            {
+              "icon": "bell",
+              "highlight_title": "ETKİ ALANI",
+              "body_text": "Ankara ve çevre iller"
+            }
+          ]
+        },
+        "background_image": "https://www.gazianteppostasi.com/uploads/news/2026/12/6b1193c54134f_1796314053.png",
+        "title": "Son Dakika 5.5 deprem halkı sokağa döktü! - Gaziantep Postası",
+        "category": "HAVA",
+        "district": "Türkiye",
+        "neighborhood": null,
+        "urgency_score": 9,
+        "explore_score": 57.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_9423f699.jpg"
+        ],
+        "source_urls": [
+          "https://www.gazianteppostasi.com/gundem/son-dakika-5-5-deprem-halki-sokaga-doktu"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_9423f699.jpg",
+      "caption": "🚨 SON DAKİKA: Çorum İskilip merkezli korkutan deprem!\n\nÇorum'un İskilip ilçesinde meydana gelen 5.5 büyüklüğündeki şiddetli sarsıntı, Ankara ve çevre illerde de hissedildi. Kandilli Rasathanesi depremin ilk büyüklüğünü 5.6 olarak açıkladı.\n\nDeprem nedeniyle büyük panik yaşayan vatandaşlar kendilerini sokağa attı.\n\nSiz sarsıntıyı hissettiniz mi? Bulunduğunuz bölgede durum nasıl? Yorumlarda paylaşın 👇\n\n📰 Kaynak: Gaziantep Postası\n\n#deprem #çorum #iskilip #ankara #sondakika #kandilli #sahinbeysondakika",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-04T15:31:26.067326+00:00"
     }
   },
   "seen_articles": {
@@ -2150,7 +2212,8 @@
     "5154dd52c97d99687279a702e0154dd2": "2026-12-04T09:32:51.316459+00:00",
     "1fc4e7f334766954d5a343510a63b1d1": "2026-12-04T09:32:51.316459+00:00",
     "9c7a99c5bb8f0edae59123e1c36366dc": "2026-12-04T12:31:29.445305+00:00",
-    "e0e5fc45e593d37414a4fb69307fbe1d": "2026-12-04T12:31:29.445305+00:00"
+    "e0e5fc45e593d37414a4fb69307fbe1d": "2026-12-04T12:31:29.445305+00:00",
+    "a39b6a4b578b2c73b303e048d0f08115": "2026-12-04T15:31:27.448630+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
