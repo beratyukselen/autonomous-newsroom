@@ -1917,6 +1917,69 @@
       "instagram_media_id": "17919079470490768",
       "published_at": "2026-12-04T09:34:05.940855+00:00",
       "created_at": "2026-12-04T09:32:49.645377+00:00"
+    },
+    "02ef510a-87a1-4d35-8299-36a8541000d2": {
+      "id": "02ef510a-87a1-4d35-8299-36a8541000d2",
+      "cluster_id": "22404f05-cd97-4eec-9fd8-8bd5f95a0f33",
+      "category": "SPOR",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "EMERALD_GOOD",
+        "trace_id": "fd85a69d-4b51-4953-b7a6-d87948eafb3f",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "EMERALD_GOOD",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "Konyaspor ile Gaziantep FK",
+          "headline_accent": "15. Kez Sahada",
+          "subheadline": "Trendyol Süper Lig'in 14. haftasında kritik randevu: Gaziantep FK deplasmanda galibiyet arıyor!",
+          "background_image": "https://cdn.olaymedya.com/news/149804.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "calendar",
+              "highlight_title": "14. Hafta",
+              "body_text": "Trendyol Süper Lig'de heyecan devam ediyor."
+            },
+            {
+              "icon": "trophy",
+              "highlight_title": "15. Randevu",
+              "body_text": "İki ekip lig tarihinde 15. kez karşı karşıya geliyor."
+            },
+            {
+              "icon": "pin",
+              "highlight_title": "Deplasman",
+              "body_text": "Kritik karşılaşma Konyaspor'un sahasında oynanacak."
+            }
+          ]
+        },
+        "background_image": "https://cdn.olaymedya.com/news/149804.jpg",
+        "title": "Konyaspor ile Gaziantep FK 15. randevuda",
+        "category": "SPOR",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 6,
+        "explore_score": 62.0,
+        "source_count": 2,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_22404f05.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/spor/17425226/konyaspor-ile-gaziantep-fk-15-randevuda",
+          "https://news.google.com/rss/articles/CBMipAFBVV95cUxOR2VVQWIzdFBrTEJtVkRKVEhuMlA0YjB4V0xIQks3QV9ieWNvemtzOTU3RnFMeUhxUTdCaUhqdV9iaF9rZlU5WU0tRDJiU1RXMW9FMjVmalJjZHlVdUVDMjZWWk5Bc1p1aXF1Sl9IYTNEaWcyTnRGbVEyVi1RX1E3eDg3djY5ZG9PMmczcTFiUHp3b01RcElYMDVoVm9nVDdLazd2eg?oc=5"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_22404f05.jpg",
+      "caption": "Trendyol Süper Lig'de gözler bu maça çevrildi! Konyaspor ile Gaziantep FK lig tarihindeki 15. randevusuna çıkıyor. Temsilcimiz Gaziantep FK'nın deplasmandaki bu kritik mücadelesinden beklentiniz ne? Skor tahminlerinizi alalım! 👇\n\n📰 Kaynak: Olay Medya, Habertürk\n\n#GaziantepFK #Konyaspor #SüperLig #Şahinbey #Gaziantep #MaçGünü #Futbol #SonDakika",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-04T12:31:27.508436+00:00"
     }
   },
   "seen_articles": {
@@ -2001,7 +2064,9 @@
     "d5f47a56c8143598b48163723cb18f79": "2026-12-04T09:32:51.316459+00:00",
     "68227e36e941b113154d5f87b17cb97b": "2026-12-04T09:32:51.316459+00:00",
     "5154dd52c97d99687279a702e0154dd2": "2026-12-04T09:32:51.316459+00:00",
-    "1fc4e7f334766954d5a343510a63b1d1": "2026-12-04T09:32:51.316459+00:00"
+    "1fc4e7f334766954d5a343510a63b1d1": "2026-12-04T09:32:51.316459+00:00",
+    "9c7a99c5bb8f0edae59123e1c36366dc": "2026-12-04T12:31:29.445305+00:00",
+    "e0e5fc45e593d37414a4fb69307fbe1d": "2026-12-04T12:31:29.445305+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
