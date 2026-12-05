@@ -2654,6 +2654,71 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-05T17:31:15.595891+00:00"
+    },
+    "42ff39ce-40df-4c16-aed9-342c6634e9f1": {
+      "id": "42ff39ce-40df-4c16-aed9-342c6634e9f1",
+      "cluster_id": "b0c356ff-403e-4d63-bdbb-c6b39d2c48d1",
+      "category": "BELEDIYE",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "OCEAN_CIVIC",
+        "trace_id": "d7d9992b-266e-4ce1-a425-5621870e649c",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "OCEAN_CIVIC",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "ŞAHİNBEY / GÜNEYŞEHİR",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "GÜNEYŞEHİR'DE",
+          "headline_accent": "3 BİN 414 KONUTUN KURA ÇEKİMİ YAPILDI!",
+          "subheadline": "Şahinbey Belediyesi tarafından Güneyşehir'de tamamlanan sosyal konutların hak sahipleri için heyecan dolu kat kura çekimi gerçekleştirildi.",
+          "background_image": "https://cdn.olaymedya.com/news/149843.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "home",
+              "highlight_title": "Proje Tamamlandı",
+              "body_text": "Şahinbey Belediyesi'nin Güneyşehir'deki modern konutları hak sahipleri için hazır."
+            },
+            {
+              "icon": "check",
+              "highlight_title": "Kat Kurası Çekildi",
+              "body_text": "Toplam 3 bin 414 sosyal konutun kat kura sonuçları belirlendi."
+            },
+            {
+              "icon": "bell",
+              "highlight_title": "Heyecanlı Bekleyiş",
+              "body_text": "Hak sahipleri sonuçları öğrenmek için sistem üzerinden sorgulama yapıyor."
+            }
+          ]
+        },
+        "background_image": "https://cdn.olaymedya.com/news/149843.jpg",
+        "title": "Şahinbey'de 3 Bin 414 Konutun Kura Sonucu...",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": "Güneyşehir",
+        "urgency_score": 7,
+        "explore_score": 85.0,
+        "source_count": 4,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_b0c356ff.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/gaziantephaberler-gaziantep/17425258/sahinbeyde-3-bin-414-konutun-kura-sonucu",
+          "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVmVYTnhyYmh2eEdQcUZtVFpZUW5LVGFPVmcwUVBPQkQ1eTRQakpOTmNhQ1hBR0JaQnQteGdxWl9VOGhxSllJMlNqU3lMM3ptQWhTek9TaFFIYXVjWUpkRTJuYWVBblRkblpielc3TTg0WHFxVU9WOGh6eFdzTmVEZ3F4YnRLRlQ3RTAtZjc2REpiVkNn0gGUAUFVX3lxTE5WZVhOeHJiaHZ4R1BxRm1UWllRbktUYU9WZzBRUE9CRDV5NFBqSk5OY2FDWEFHQlpCdC14Z3FaX1U4aHFKWUkyU2pTeUwzem1BaFN6T1NoUUhhdWNZSmRFMm5hZUFuVGRuWmJ6VzdNODRYcXFVT1Y4aHp4V3NOZURncXhidEtGVDdFMC1mNzZESmJWQ2c?oc=5",
+          "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdzdkendSdE1jakk1SGVRSTlpdVROUHc1QXdFOUxobVJxdXkxOGJucWpleHc5RlhXN3VFWU5qTkZTUFdTbXFuZ09Pc3hVc1pobGNrLVNRTjJzeEQyTFF2eVMwbURETEo3VURTQjVfemRvSlN6WVVEb3BIZUstUG1uamJ6Zw?oc=5",
+          "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWHZVZHRyUFdUbDRuNVRxaXJJSXJSRFNCZDhuLWpVcDNKVThDZ2RSc2U0aV93Z2h3TVphTVNROUVETmRaeGZucFNMVzdycTFpZ2tzMUhoLWxYUFZUTlJDMVpEeUdQMFViZ2NHVHdERzFuQkRxSUNrUGxtMHRuYjRrR1MyakZPNmZiek1nQkRFdG1OdlE?oc=5"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_b0c356ff.jpg",
+      "caption": "Şahinbey Belediyesi'nden ev sahibi olmayı bekleyen binlerce vatandaşı heyecanlandıran gelişme! Güneyşehir'de tamamlanan 3 bin 414 sosyal konutun kat kura çekimi tamamlandı. Yeni yuvalarına kavuşacak olan komşularımızı şimdiden tebrik ediyoruz. Sizce Güneyşehir bölgesi Şahinbey'in değerini nasıl değiştirecek? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: Olay Medya, Gaziantep Haber, Gaziantep Postası\n\n#Şahinbey #Güneyşehir #Gaziantep #ŞahinbeyBelediyesi #KuraÇekimi #SosyalKonut #SonDakika #GaziantepHaber",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-05T20:14:37.674731+00:00"
     }
   },
   "seen_articles": {
@@ -2762,7 +2827,11 @@
     "212955bff303f351f255f1627d5ae32a": "2026-12-05T15:31:24.777403+00:00",
     "37abb565fd908afe9f955d946819a460": "2026-12-05T17:31:17.457879+00:00",
     "3012880446d582ef3e980b9a3065194f": "2026-12-05T17:31:17.457879+00:00",
-    "30d047f9987f63ed6b66c80b4ffe2603": "2026-12-05T17:31:17.457879+00:00"
+    "30d047f9987f63ed6b66c80b4ffe2603": "2026-12-05T17:31:17.457879+00:00",
+    "7248818c32bb5b056e2ad31069709947": "2026-12-05T20:14:40.171414+00:00",
+    "c0fef001c284d9894ec4855bc8c5e1a1": "2026-12-05T20:14:40.171414+00:00",
+    "0b3bef4f9b348e47689c88917694593c": "2026-12-05T20:14:40.171414+00:00",
+    "4f044dc061be8142516b823e66f8c6bb": "2026-12-05T20:14:40.171414+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
