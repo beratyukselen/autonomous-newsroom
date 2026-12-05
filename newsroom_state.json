@@ -2441,6 +2441,90 @@
       "instagram_media_id": "17999451699049681",
       "published_at": "2026-12-05T12:32:12.405007+00:00",
       "created_at": "2026-12-05T12:31:26.388077+00:00"
+    },
+    "b6a3bdf9-0978-4f97-a5aa-de3a783539f1": {
+      "id": "b6a3bdf9-0978-4f97-a5aa-de3a783539f1",
+      "cluster_id": "55654563-0c1d-45f3-8300-97f7b5524a60",
+      "category": "ECZANE",
+      "template_type": "PHARMACY_DUTY",
+      "template_payload": {
+        "card_payload": {
+          "template_type": "PHARMACY_DUTY",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "city_badge": "GAZİANTEP",
+          "district_title": "ŞAHİNBEY",
+          "slogan": "Sağlığınız Her Zaman Önceliğimiz",
+          "duty_start_label": "5 ARALIK 2026 CUMARTESİ AKŞAMINDAN",
+          "duty_end_label": "6 ARALIK 2026 PAZAR SABAHINA KADAR",
+          "background_image": null,
+          "pharmacies": [
+            {
+              "name": "SERHAT ECZANESİ",
+              "address": "Eski Garajlar Türkmenler Cd.No:52 (Büyük Veliç Oteli 200 mt.Yukarısı-Sağlık Ocğ Kar.)",
+              "phone": "0 (342) 252-05-84"
+            },
+            {
+              "name": "GÜNEŞ ECZANESI",
+              "address": "GÜNEŞ MAHALLESİ 1 NOLU CADDE NO:181/A (ŞEHİT TANER CİNPOLAT SOSYAL TESİSİ CİVARI TAŞKIN SOMUN FIRINI BİTİŞİĞİ)",
+              "phone": "0 (342) 220-19-55"
+            },
+            {
+              "name": "FIRAT ECZANESİ",
+              "address": "Güzelvadi Mah. 67. sokak no 12/A (Cengiztopel Cergibozanlar market arkası)",
+              "phone": "0 (342) 271-54-74"
+            },
+            {
+              "name": "AYBÜKE ECZANESİ",
+              "address": "Öğretmenevleri Mah. Ordu Caddesi No:120/E BİNEVLER POSTANESİ CİVARI ARENA OTEL İLERİSİ ASKERİYENİN KARŞISI",
+              "phone": "0 (501) 686-27-00"
+            },
+            {
+              "name": "GAZİ ECZANESİ",
+              "address": "Akkent Mahallesi 134017 nolu sokak No: 1GH Günsev 2 sitesi girişi Ali Tiryakioğlu Ticaret Meslek Lisesi karşısı (Ercan oyuncak arkası,Akkent Şirin Park karşısı)",
+              "phone": "0 (342) 230-55-44"
+            },
+            {
+              "name": "NARİN ECZANESİ",
+              "address": "Yeditepe Mahallesi Adnan Menderes Bulvarı No: 89/A (Özel Defa Life Hastanesi çaprazı, Özgecan Yüzme Havuz yukarısı, Erdem Koleji yakını, 13. Noter yanı)",
+              "phone": "0 (342) 999-12-20"
+            },
+            {
+              "name": "HELİN ILGIT ECZANESİ",
+              "address": "DENİZ MAHALLESİ, 83039 NOLU SOKAK NO:40/A (DENİZ SEMT PAZARI VE TÜRKİYE PETROLLERİ ARKASI, YENİ İŞKUR BİNASI ÇAPRAZI, M.ALİ ÖZKARA ASM)",
+              "phone": "0 (342) 360-04-22"
+            },
+            {
+              "name": "EVREN ECZANESİ",
+              "address": "ERTUĞRULGAZİ MAHALLESİ 189012 NOLU CADDE NO:10/B (DOĞUSER SERAMİK KARŞI SOKAĞI-ERTUĞRULGAZİ 32 NOLU SAĞLIK OCAĞI KARŞISI)",
+              "phone": "0 (538) 596-90-27"
+            }
+          ]
+        },
+        "title": "5 ARALIK 2026 CUMARTESİ AKŞAMINDAN — Şahinbey Nöbetçi Eczaneler",
+        "category": "ECZANE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 60.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_pharmacy_20261205_1731.jpg"
+        ],
+        "source_urls": [
+          "https://www.gaziantepeo.org.tr/nobetci-eczaneler"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_pharmacy_20261205_1731.jpg",
+      "caption": "💊 5 ARALIK 2026 CUMARTESİ AKŞAMINDAN — Gaziantep Şahinbey Nöbetçi Eczaneleri\n\nŞahinbey ilçemizde bugün nöbetçi olan 8 eczanenin güncel adres ve telefon bilgileri görselde yer almaktadır. 🏥\n\nAcil şifalar dileriz. İhtiyacı olabilecek sevdiklerinizle paylaşmayı ve kaydetmeyi unutmayın! 👇\n\n📰 Kaynak: Gaziantep Eczacı Odası\n\n#şahinbey #gaziantep #nöbetçieczane #şahinbeynöbetçieczane #sahinbeysondakika",
+      "approval_status": "AUTO_APPROVED",
+      "instagram_media_id": "17942126859406782",
+      "published_at": "2026-12-05T14:31:41.299329+00:00",
+      "created_at": "2026-12-05T14:31:30.210922+00:00"
     }
   },
   "seen_articles": {
@@ -2548,7 +2632,8 @@
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
     "pharmacy:20261202": "89a92df8-cf2c-486d-9a99-a98b03affa60",
     "pharmacy:20261203": "8329b8b1-9bca-483d-8858-ae3874b67e0e",
-    "pharmacy:20261204": "18ad212d-0858-4b6c-b828-817becca0418"
+    "pharmacy:20261204": "18ad212d-0858-4b6c-b828-817becca0418",
+    "pharmacy:20261205": "b6a3bdf9-0978-4f97-a5aa-de3a783539f1"
   },
   "pending_edits": {}
 }
