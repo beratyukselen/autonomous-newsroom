@@ -2190,6 +2190,69 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-04T17:32:16.742800+00:00"
+    },
+    "580c9a84-e009-4020-a0a4-6e6c7481455c": {
+      "id": "580c9a84-e009-4020-a0a4-6e6c7481455c",
+      "cluster_id": "881765df-2080-4304-b6f8-8e2b7e488a93",
+      "category": "SPOR",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "OCEAN_CIVIC",
+        "trace_id": "7d884e69-6495-46a4-a9ad-a602abbb7932",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "OCEAN_CIVIC",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "GAZİANTEP FK ÖZEL",
+          "headline_white": "KONYA MAÇI HAZIRLIKLARI",
+          "headline_accent": "TAMAMLANDI!",
+          "subheadline": "Gaziantep FK, Süper Lig'in 14. haftasındaki Konyaspor deplasmanı için hazırlıklarını tamamlayarak Konya'ya gitti.",
+          "background_image": "state/media/backgrounds/bg_881765df-2080-4304-b6f8-8e2b7e488a93.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "bolt",
+              "highlight_title": "1 Saat 10 Dakika",
+              "body_text": "Antrenman, teknik direktör Volkan Demirel yönetiminde yüksek tempoda gerçekleşti."
+            },
+            {
+              "icon": "check",
+              "highlight_title": "Taktik Çalışma",
+              "body_text": "İdman ısınma, koordinasyon, pas ve taktik çalışmalarıyla son buldu."
+            },
+            {
+              "icon": "pin",
+              "highlight_title": "Kampa Girildi",
+              "body_text": "Kırmızı-siyahlı ekip akşam saatlerinde Konya'ya hareket ederek kampa girdi."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_881765df-2080-4304-b6f8-8e2b7e488a93.jpg",
+        "title": "Gaziantep FK, Konyaspor maçının hazırlıklarını tamamladı - Habertürk",
+        "category": "SPOR",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 6,
+        "explore_score": 62.0,
+        "source_count": 2,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_881765df.jpg"
+        ],
+        "source_urls": [
+          "https://yerel-haberler.haberturk.com/gaziantep-haberleri/gaziantep-fk-konyaspor-macinin-hazirliklarini-tamamladi-119541604",
+          "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOUtQbjB2U19PZmJfSzUyNEI2N1F2aG9CT0M5UWFVNmpMb3U1UkJNUEZ1SWgyeG9TM2cwS01ra2lqUTg1MlVEek5OWVZlVmJPTEZPME9RS0l5NjkyaGcteXVqVFRfV2VzTTdiQkczNU52QVBiRXAzU25MOWNsRjZxNWFwbWJsTVlZaFlLUUFvR2pkOUxLWEVfZnplYjI?oc=5"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_881765df.jpg",
+      "caption": "Gaziantep FK'da Konyaspor maçı hazırlıkları tamamlandı! ⚽🔴⚪\n\nTeknik direktör Volkan Demirel yönetiminde son idmanını gerçekleştiren kırmızı-siyahlı ekibimiz, galibiyet için Konya'da kampa girdi.\n\nSizce Gaziantep FK bu deplasmandan 3 puanla dönebilecek mi? Skor tahminlerinizi alalım! 👇\n\n📰 Kaynak: Habertürk, Canlı Gaste\n\n#GaziantepFK #Gaziantep #Şahinbey #Konyaspor #SüperLig #Futbol #VolkanDemirel #MaçGünü #SonDakika #ŞahinbeySonDakika",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-05T05:31:53.607790+00:00"
     }
   },
   "seen_articles": {
@@ -2280,7 +2343,9 @@
     "a39b6a4b578b2c73b303e048d0f08115": "2026-12-04T15:31:27.448630+00:00",
     "08605f9021f31c051d928303d700982f": "2026-12-04T17:32:19.000728+00:00",
     "da18ee1f1a1eaf764feef73b88035a7d": "2026-12-04T17:32:19.000728+00:00",
-    "e00877489044986041ccb39f6e367fac": "2026-12-04T17:32:19.000728+00:00"
+    "e00877489044986041ccb39f6e367fac": "2026-12-04T17:32:19.000728+00:00",
+    "15177d7c734a722abfc574a468448a5c": "2026-12-05T05:31:55.213430+00:00",
+    "e5aff747926d6c0c0568de5a99dc9949": "2026-12-05T05:31:55.213430+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
