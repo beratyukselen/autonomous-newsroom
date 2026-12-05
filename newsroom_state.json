@@ -2315,6 +2315,70 @@
       "instagram_media_id": "18134241068513124",
       "published_at": "2026-12-05T10:06:39.340688+00:00",
       "created_at": "2026-12-05T09:31:29.105395+00:00"
+    },
+    "f6eb944c-95f0-4ee5-98e6-65f59a8e75ab": {
+      "id": "f6eb944c-95f0-4ee5-98e6-65f59a8e75ab",
+      "cluster_id": "0973bcc9-5178-4ebd-bf62-9ef996ee6c03",
+      "category": "BELEDIYE",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "OCEAN_CIVIC",
+        "trace_id": "5e07174b-f8c1-4d01-9bdd-a5a3442a56e0",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "OCEAN_CIVIC",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "ŞAHİNBEY'DE BÜYÜK HEYECAN",
+          "headline_accent": "3 BİN 414 KONUTUN KURASI ÇEKİLDİ",
+          "subheadline": "Şahinbey Belediyesi'nin öncülüğünde hayata geçirilen sosyal konut projesinde hak sahipleri ve katlar kura ile belirlendi.",
+          "background_image": "state/media/backgrounds/bg_0973bcc9-5178-4ebd-bf62-9ef996ee6c03.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "check",
+              "highlight_title": "3.414 Konut",
+              "body_text": "Binlerce vatandaş ev sahibi olmanın mutluluğunu yaşadı."
+            },
+            {
+              "icon": "pin",
+              "highlight_title": "Şahinbey",
+              "body_text": "İlçede gerçekleştirilen dev projede kuralar noter huzurunda çekildi."
+            },
+            {
+              "icon": "star",
+              "highlight_title": "Yeni Yuvalar",
+              "body_text": "Hak sahiplerinin daire katları düzenlenen törenle netleşti."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_0973bcc9-5178-4ebd-bf62-9ef996ee6c03.jpg",
+        "title": "Şahinbey’de 3 bin 414 sosyal konutun kat kurası çekildi İhlas Haber Ajansı - İhlas Haber Ajansı",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 7,
+        "explore_score": 67.0,
+        "source_count": 3,
+        "has_real_media": false,
+        "rendered_paths": [
+          "state/media/sahinbey_0973bcc9.jpg"
+        ],
+        "source_urls": [
+          "https://www.iha.com.tr/gaziantep-haberleri/sahinbeyde-3-bin-414-sosyal-konutun-kat-kurasi-cekildi-526726378?__cf_chl_rt_tk=Cs6CD-h-noj5-_mwwZGuB2Gq1UkKPo61MfjXtWNtl0cr3Cxkr_IjO5ps7KWXDq0zgUSgVW1Rm99VTs_kM2OAChRMotwUVAKQYFyCpOfhf_GGxU2xY324lyJ2Mnu5J-sFIz4i0425g_cpjnBl3pFlaiQArtSYtvySLg",
+          "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZThlWlFiOWl0MnVMNDh3dXgyTk9QQ0tHXzBGTS1FWUI0VGs0QmhVNDBIMHNta2lRa2xob2ExQ3UtalQ4cEN3U2ZOYTZaeGh3MUljY1VxS2FqVmJ6WjZiaHJfQmY3Yk5MeE1uQnBPWVV0X1pUWmlUb1FZZmZJOTAzcFktV2k1eWdBSUtQOWhNMk91Y2FHR1hRYkhPYTFjU3BtUXdIZkFCUW5Odjh5enBNUGVXRjQxVUNxeEJmREFUQWR4OFAwSmVTaA?oc=5",
+          "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZk9wUlNnSzdfcVpTOEpOaGlDdWFqRENUOWdIMi1zTkNUMDYtOVBZN3RNVXpGMi1VMEVBRUZNZnRMOEh6N1c3VjhCQWc1ZTVmRFY5THhDMk5KeGNkdHd0UWhfUUhxTHRWeWVaOExGNE52ZzVsMkFFNGt4R3Z4ODBFMm5GeUR1TWFk0gGOAUFVX3lxTE5KLWxxWkdVWXpUdmxoZTlVcHBKYWd0MFJpZ1hVZU44YVpWT0NyaG9PbUU3VHpVS0E4cTJCWUV0aGF4cmFSMzdNOVE1MmpoV1VpNDBWVmhKNUdlQUhLTWw1V2tFSkctc2VKdzJJR2hzTnRQVE01cENvZFNBWDQ2T1J1NUhTcUI5b1VnbEtmVFE?oc=5"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_0973bcc9.jpg",
+      "caption": "Şahinbey'de ev sahibi olma hayali kuran binlerce vatandaş için heyecan dolu gün geldi! 3 bin 414 sosyal konutun hak sahipleri ve katları kura töreniyle belirlendi. Yeni yuvalarına kavuşacak tüm vatandaşlarımızı tebrik ederiz. Siz bu dev projeyi nasıl buluyorsunuz? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: İHA, Habertürk, Haber 342\n\n#Şahinbey #Gaziantep #SosyalKonut #SonDakika #KuraÇekimi #ŞahinbeyBelediyesi #Haber #Gündem",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-05T11:50:46.138242+00:00"
     }
   },
   "seen_articles": {
@@ -2408,7 +2472,14 @@
     "e00877489044986041ccb39f6e367fac": "2026-12-04T17:32:19.000728+00:00",
     "15177d7c734a722abfc574a468448a5c": "2026-12-05T05:31:55.213430+00:00",
     "e5aff747926d6c0c0568de5a99dc9949": "2026-12-05T05:31:55.213430+00:00",
-    "861fe720c56d5bf2323220c07ff6a992": "2026-12-05T09:31:30.646503+00:00"
+    "861fe720c56d5bf2323220c07ff6a992": "2026-12-05T09:31:30.646503+00:00",
+    "7664188c5bbd1e6e731812f4b5838a2e": "2026-12-05T11:50:49.065309+00:00",
+    "dbb44e3d6cc6ddc99088b9b5a30b2118": "2026-12-05T11:50:49.065309+00:00",
+    "45097203cd61c1589abd5df7553f5a6e": "2026-12-05T11:50:49.065309+00:00",
+    "abe813d8304670046040be1d0526a1bd": "2026-12-05T11:50:49.065309+00:00",
+    "f14cd4129fd826e9e1aec78db0b0ddaf": "2026-12-05T11:50:49.065309+00:00",
+    "f4ce02f22031e98f94c9e256bac7e215": "2026-12-05T11:50:49.065309+00:00",
+    "b9bc03d94e8e0a54c66399fc15ba0283": "2026-12-05T11:50:49.065309+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
