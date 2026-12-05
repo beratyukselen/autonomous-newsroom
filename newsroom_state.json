@@ -2525,6 +2525,71 @@
       "instagram_media_id": "17942126859406782",
       "published_at": "2026-12-05T14:31:41.299329+00:00",
       "created_at": "2026-12-05T14:31:30.210922+00:00"
+    },
+    "b9c86519-c5d5-47a9-9fdc-6f105a22864b": {
+      "id": "b9c86519-c5d5-47a9-9fdc-6f105a22864b",
+      "cluster_id": "7586c87a-4be4-4ea3-900a-690e3cbc710d",
+      "category": "BELEDIYE",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "OCEAN_CIVIC",
+        "trace_id": "83ee6aea-ff1b-46d7-b1b2-932586f75c72",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "OCEAN_CIVIC",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "ŞAHİNBEY / GÜNEYŞEHİR",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "GÜNEYŞEHİR'DE 3 BİN 414 KONUTUN",
+          "headline_accent": "KAT KURA ÇEKİMİ GERÇEKLEŞTİ",
+          "subheadline": "Şahinbey Belediyesi'nin 10 bin konutluk dev projesinde ilk etap heyecanı yaşandı; binlerce vatandaş yeni yuvalarına kavuştu.",
+          "background_image": "state/media/backgrounds/bg_7586c87a-4be4-4ea3-900a-690e3cbc710d.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "calendar",
+              "highlight_title": "Noter Huzurunda",
+              "body_text": "Kura çekimi Şahinbey Kongre ve Sanat Merkezi'nde şeffaf bir şekilde yapıldı."
+            },
+            {
+              "icon": "user",
+              "highlight_title": "Geniş Katılım",
+              "body_text": "Törene Gaziantep Valisi ve Şahinbey Belediye Başkanı Mehmet Tahmazoğlu katıldı."
+            },
+            {
+              "icon": "star",
+              "highlight_title": "51 Yeni Proje",
+              "body_text": "Programda Şahinbey'in geleceğine değer katacak 51 yeni projenin de tanıtımı yapıldı."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_7586c87a-4be4-4ea3-900a-690e3cbc710d.jpg",
+        "title": "Gaziantep’te 3 bin 414 sosyal konut kat kura çekimi gerçekleşti - DHA | Demirören Haber Ajansı",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": "Güneyşehir",
+        "urgency_score": 7,
+        "explore_score": 85.0,
+        "source_count": 4,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_7586c87a.jpg"
+        ],
+        "source_urls": [
+          "https://www.dha.com.tr/yerel-haberler/gaziantep/gaziantepte-3-bin-414-sosyal-konut-kat-kura-ce-2994854",
+          "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR2VjenpZckVkT0l2S2piS2RrcjJENVpQZ0hMcFZwLXR5SmsxTUJFYWVrNDBzVXV6aUs3TUZNWFZiOFg2U19lNDZocnNOM05mZ3VWNGhneWNKdFhtTkJaQzJCYmlsSEFoeWVNTUNtcmdxbnZvUGhwS0xURE1OYnFLelBrRGFGTmJOSEREVXhGWXZLYUpRR3JicV82enpoLTJXQU9NT2V4dUpvLU0?oc=5",
+          "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPelo4Vi16Ul9VaHNuYTQxbDhPRXFucHUtTGwtWTJ0dzBtT3g3RGtOc0xuTU1VQXBCTkNxbDJyQ0tjQXBHekRGeVk2c2hrR3A4Nm5NaUZONE4taXFCdm01VkdOY3E4UlFFaEJkblV3Y3p3VHhHZW4xaWtDaUtFWU4zY0tDWEVpRWdXWjNKZlJ3T3NzXzJ5SjVUME04NUI2M1daOUdOVlBXQmQ5Rk92MkhPWHpCZC14N0hf0gG4AUFVX3lxTE96WjhWLXpSX1Voc25hNDFsOE9FcW5wdS1MbC1ZMnR3MG1PeDdEa05zTG5NTVVBcEJOQ3FsMnJDS2NBcEd6REZ5WTZzaGtHcDg2bk1pRk40Ti1pcUJ2bTVWR05jcThSUUVoQmRuVXdjendUeEdlbjFpa0NpS0VZTjNjS0NYRWlFZ1daM0pmUndPc3NfMnlKNVQwTTg1QjYzV1o5R05WUFdCZDlGT3YySE9YekJkLXg3SF8?oc=5",
+          "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdzRhcV9WYWc0OUx5aHIwQ285MTI5Y2QxeEZyQnZFXzVKSElSY0V3VnpKdDlqVXpUNHpQS1ZMS2s5dzQ2dWhEdi1ObC1ZcXFVT2lIdHNDb1NNYWZ4VjUtZ3lYc2x6WUlTbm5HSUEtdzNKall0c2JSLTk2cU1BZWtoVlRXSVh0UUlQcVpXYWhn?oc=5"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_7586c87a.jpg",
+      "caption": "Şahinbey'imizde ev sahibi olma hayali kuran binlerce vatandaşımızın yüzü güldü! 🏡 Güneyşehir'deki 3 bin 414 sosyal konutumuzun kat kura çekimi noter huzurunda coşkuyla gerçekleştirildi. Yeni yuvalarına kavuşan tüm hemşehrilerimize hayırlı ve uğurlu olsun.\n\nSizce Güneyşehir projesi bölgeye nasıl bir hareketlilik katacak? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: DHA, Yozgat Gazetesi, Habername.com\n\n#Şahinbey #Gaziantep #Güneyşehir #Konut #KuraÇekimi #MehmetTahmazoğlu #SonDakika #Belediye #Emlak #GaziantepSonDakika",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-05T15:31:21.545675+00:00"
     }
   },
   "seen_articles": {
@@ -2626,7 +2691,11 @@
     "f14cd4129fd826e9e1aec78db0b0ddaf": "2026-12-05T11:50:49.065309+00:00",
     "f4ce02f22031e98f94c9e256bac7e215": "2026-12-05T11:50:49.065309+00:00",
     "b9bc03d94e8e0a54c66399fc15ba0283": "2026-12-05T11:50:49.065309+00:00",
-    "08a84c82da4d37a088c328febb67ccfe": "2026-12-05T12:31:27.706771+00:00"
+    "08a84c82da4d37a088c328febb67ccfe": "2026-12-05T12:31:27.706771+00:00",
+    "e072d9b0709bd54357c017c17294d3a9": "2026-12-05T15:31:24.777403+00:00",
+    "fa896fa654b0b033b41dd2677f808a9b": "2026-12-05T15:31:24.777403+00:00",
+    "58c240ba9a51c083ae8e2b7f73bad7bb": "2026-12-05T15:31:24.777403+00:00",
+    "212955bff303f351f255f1627d5ae32a": "2026-12-05T15:31:24.777403+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
