@@ -2253,6 +2253,68 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-05T05:31:53.607790+00:00"
+    },
+    "90ac6ab0-bdfc-424c-9deb-9a97a5529b81": {
+      "id": "90ac6ab0-bdfc-424c-9deb-9a97a5529b81",
+      "cluster_id": "7731c71c-e940-4213-ad9c-1be1e9edd381",
+      "category": "HAVA",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "AMBER_UTILITY",
+        "trace_id": "528ff60f-7df7-4dec-9f80-660d0cd37507",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "AMBER_UTILITY",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "GAZİANTEP'TE KAR YAĞIŞI",
+          "headline_accent": "KRİTİK UYARI YAPILDI",
+          "subheadline": "5-9 Aralık tarihleri arasında sıcaklıklar düşüyor, gözler kar yağışı beklentisine çevrildi!",
+          "background_image": "https://cdn.olaymedya.com/news/149818.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "calendar",
+              "highlight_title": "Tarih Aralığı",
+              "body_text": "5-9 Aralık tarihleri arasındaki hava durumu tahminleri açıklandı."
+            },
+            {
+              "icon": "bolt",
+              "highlight_title": "Sıcaklık Düşüşü",
+              "body_text": "Ani sıcaklık düşüşleri ve yüksek kesimlerde kar ihtimali bulunuyor."
+            },
+            {
+              "icon": "info",
+              "highlight_title": "Detaylı Tahmin",
+              "body_text": "Meteorolojik verilere göre saatlik ve 5 günlük raporlar paylaşıldı."
+            }
+          ]
+        },
+        "background_image": "https://cdn.olaymedya.com/news/149818.jpg",
+        "title": "Gaziantep'te Kar Yağacak mı? Gaziantep için kritik uyarı",
+        "category": "HAVA",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 60.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_7731c71c.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/yasam/17425239/gaziantepte-kar-yagacak-mi-gaziantep-icin-kritik-uyari"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_7731c71c.jpg",
+      "caption": "Gaziantep için kritik hava durumu uyarısı! ❄️ 5-9 Aralık tarihleri arasında sıcaklıkların düşmesiyle birlikte kar yağışı beklentisi gündeme geldi. Meteorolojik veriler doğrultusunda yetkililer vatandaşları uyardı.\n\nSizce Şahinbey'e bu yıl ilk kar ne zaman yağacak? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: Olay Medya\n\n#Gaziantep #Şahinbey #GaziantepHavaDurumu #SonDakika #KarYağışı #Meteoroloji #Haber #ŞahinbeySonDakika",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-05T09:31:29.105395+00:00"
     }
   },
   "seen_articles": {
@@ -2345,7 +2407,8 @@
     "da18ee1f1a1eaf764feef73b88035a7d": "2026-12-04T17:32:19.000728+00:00",
     "e00877489044986041ccb39f6e367fac": "2026-12-04T17:32:19.000728+00:00",
     "15177d7c734a722abfc574a468448a5c": "2026-12-05T05:31:55.213430+00:00",
-    "e5aff747926d6c0c0568de5a99dc9949": "2026-12-05T05:31:55.213430+00:00"
+    "e5aff747926d6c0c0568de5a99dc9949": "2026-12-05T05:31:55.213430+00:00",
+    "861fe720c56d5bf2323220c07ff6a992": "2026-12-05T09:31:30.646503+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
