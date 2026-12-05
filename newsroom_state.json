@@ -2590,6 +2590,70 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-05T15:31:21.545675+00:00"
+    },
+    "1e2f1e9d-7df9-4c8b-920c-dc5ba6bd55ba": {
+      "id": "1e2f1e9d-7df9-4c8b-920c-dc5ba6bd55ba",
+      "cluster_id": "33a25f4b-7059-4c98-a7c2-6c33bebb4e9b",
+      "category": "SPOR",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "OCEAN_CIVIC",
+        "trace_id": "b7650d7e-ba25-48fa-aa9e-e9ac78fd29de",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "OCEAN_CIVIC",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "GAZİANTEP FK YİNE KAZANAMADI",
+          "headline_accent": "KONYA'DA HÜSRAN: 2-0",
+          "subheadline": "Volkan Demirel yönetimindeki Gaziantep FK deplasmanda Konyaspor'a 2-0 mağlup olarak galibiyet hasretini sürdürdü ve düşme hattından çıkamadı.",
+          "background_image": "https://foto.sondakika.com/crop/1210x0/haber/2026/12/05/volkan-demirelin-gaziantep-fksi-yine-kazanamadi-20494585_3406_sd.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "clock",
+              "highlight_title": "Maç Skoru",
+              "body_text": "Konyaspor sahasında Gaziantep FK'yı 2-0 mağlup etti."
+            },
+            {
+              "icon": "bolt",
+              "highlight_title": "Goller",
+              "body_text": "Ev sahibinin gollerini Muleka (52') ve Emir Bars (90+3') kaydetti."
+            },
+            {
+              "icon": "info",
+              "highlight_title": "Puan Durumu",
+              "body_text": "8 puanda kalan kırmızı-siyahlılar düşme hattından kurtulamadı."
+            }
+          ]
+        },
+        "background_image": "https://foto.sondakika.com/crop/1210x0/haber/2026/12/05/volkan-demirelin-gaziantep-fksi-yine-kazanamadi-20494585_3406_sd.jpg",
+        "title": "Volkan Demirel'in Gaziantep FK'sı yine kazanamadı - Son Dakika",
+        "category": "SPOR",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 6,
+        "explore_score": 74.0,
+        "source_count": 3,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_33a25f4b.jpg"
+        ],
+        "source_urls": [
+          "https://www.sondakika.com/amp/haber-volkan-demirelin-gaziantep-fksi-yine-kazanamadi-20494586/",
+          "https://news.google.com/rss/articles/CBMifEFVX3lxTE9IVkxKdG1sS3hDaEdKeWRiR0owWW84dkI0ZFVNdTZqVkMzcEQxWF84cmRMQkRKbnowRlhaeVFGbkg3WWV6blBWQ096UUloWXctc052ZWd4MkNNYXVmUkdFQjRhX2ZPVEFtU2NES2RxUUxRQUhZbDJ4VWFSYkPSAXxBVV95cUxPSFZMSnRtbEt4Q2hHSnlkYkdKMFlvOHZCNGRVTXU2alZDM3BEMVhfOHJkTEJESm56MEZYWnlRRm5IN1llem5QVkNPelFJaFl3LXNOdmVneDJDTWF1ZlJHRUI0YV9mT1RBbVNjREtkcVFMUUFIWWwyeFVhUmJD?oc=5",
+          "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYkxVZFFOUWpPVlIySUl5MTN5TXlZcWdSQXItSmtCaGZSS19vUXZoTjZmSDdVT1FZQU9CT1pHbEdzMS1jV2ZSOG1qMHhlYndwcGhQbnZvaTdlLTVIMHpLRjRrUy1rVXQ1clVjalloZG5ZWDhtU0d3QU9BZVBqdUIxdWw3VUVBalYxQ2o1cmxrWkZFQmFHU1HSAZgBQVVfeXFMT0JoYWluRWh6UlNicWFpMy1pZUx3SFFMX2lrdDFIa09ZOFEtNWZ2eUtaY3dadkdOcTNVdDJJNk80YlhRb0M4aS1mTEh6aU5mTjVXMEFqd0otRklmTjN1Zlp3RTRtQm9kODFJdWZqVmdxajR1SEtmYWpWejFlSHJVMWptOVJBS3l2UjdCUjRIdWRDaGw3ZElMTmk?oc=5"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_33a25f4b.jpg",
+      "caption": "Trendyol Süper Lig'de Volkan Demirel yönetimindeki Gaziantep FK, Konyaspor deplasmanından da puansız döndü! 🔴⚪ Düşme hattından çıkma mücadelesi veren kırmızı-siyahlılar, sahadan 2-0 mağlup ayrıldı ve galibiyet hasretini sürdürdü.\n\nSizce Gaziantep FK'nın bu gidişatı durdurmak için ne yapması gerekiyor? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: SonDakika.com, Gaziantep Haber, Sabah\n\n#GaziantepFK #Şahinbey #Gaziantep #Konyaspor #VolkanDemirel #SüperLig #SonDakika #Futbol #Spor",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-05T17:31:15.595891+00:00"
     }
   },
   "seen_articles": {
@@ -2695,7 +2759,10 @@
     "e072d9b0709bd54357c017c17294d3a9": "2026-12-05T15:31:24.777403+00:00",
     "fa896fa654b0b033b41dd2677f808a9b": "2026-12-05T15:31:24.777403+00:00",
     "58c240ba9a51c083ae8e2b7f73bad7bb": "2026-12-05T15:31:24.777403+00:00",
-    "212955bff303f351f255f1627d5ae32a": "2026-12-05T15:31:24.777403+00:00"
+    "212955bff303f351f255f1627d5ae32a": "2026-12-05T15:31:24.777403+00:00",
+    "37abb565fd908afe9f955d946819a460": "2026-12-05T17:31:17.457879+00:00",
+    "3012880446d582ef3e980b9a3065194f": "2026-12-05T17:31:17.457879+00:00",
+    "30d047f9987f63ed6b66c80b4ffe2603": "2026-12-05T17:31:17.457879+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
