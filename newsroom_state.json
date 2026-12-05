@@ -2379,6 +2379,68 @@
       "instagram_media_id": "18012960230782020",
       "published_at": "2026-12-05T11:52:15.070195+00:00",
       "created_at": "2026-12-05T11:50:46.138242+00:00"
+    },
+    "0ae5e06d-7aa9-4651-b03c-03caefa21b56": {
+      "id": "0ae5e06d-7aa9-4651-b03c-03caefa21b56",
+      "cluster_id": "a4c0ecf9-d35a-48dc-824a-742c3959bad0",
+      "category": "TRAFIK",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "fb34b11c-6f58-4138-bbd1-63f8d4156bdb",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "ŞAHİNBEY / MAVİKENT MAHALLESİ",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "MAVİKENT'TE YOLCU OTOBÜSÜ",
+          "headline_accent": "ARAZİYE UÇTU: 5 YARALI!",
+          "subheadline": "Şahinbey Mavikent Mahallesi'nde kontrolden çıkan şehir içi yolcu otobüsü boş araziye devrildi. Aralarında çocukların da olduğu 5 kişi hastaneye kaldırıldı.",
+          "background_image": "state/media/backgrounds/bg_a4c0ecf9-d35a-48dc-824a-742c3959bad0.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "Mavikent Mahallesi",
+              "body_text": "27 HO 1172 plakalı otobüs kontrolden çıkarak yan yattı."
+            },
+            {
+              "icon": "hospital",
+              "highlight_title": "5 Kişi Yaralandı",
+              "body_text": "Aralarında çocukların da olduğu yaralılar hastaneye kaldırıldı."
+            },
+            {
+              "icon": "gavel",
+              "highlight_title": "Sürücü Gözaltında",
+              "body_text": "Otobüs şoförü gözaltına alınırken adli tahkikat başlatıldı."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_a4c0ecf9-d35a-48dc-824a-742c3959bad0.jpg",
+        "title": "Gaziantep Şahinbey'de Yolcu Otobüsü Araziye Uçtu, 5 Yaralı - Mersin Haber",
+        "category": "TRAFIK",
+        "district": "Şahinbey",
+        "neighborhood": "Mavikent Mahallesi",
+        "urgency_score": 8,
+        "explore_score": 54.0,
+        "source_count": 1,
+        "has_real_media": false,
+        "rendered_paths": [
+          "state/media/sahinbey_a4c0ecf9.jpg"
+        ],
+        "source_urls": [
+          "https://www.mersinhaber.com/amp/haber/868216"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_a4c0ecf9.jpg",
+      "caption": "Gaziantep Şahinbey Mavikent Mahallesi'nde yürekleri ağza getiren kaza! 27 HO 1172 plakalı şehir içi yolcu otobüsü, sürücüsünün kontrolünden çıkarak araziye uçup yan yattı.\n\nKazada aralarında çocukların da olduğu 5 kişi yaralanırken, yaralılar ambulanslarla hastaneye kaldırıldı. Şans eseri can kaybı yaşanmazken otobüs sürücüsü gözaltına alındı.\n\nSizce toplu taşıma araçlarında hız ve denetimler yeterli mi? Yorumlarda buluşalım.\n\n📰 Kaynak: Mersin Haber\n\n#gaziantep #sahinbey #mavikent #gaziantephaber #sondakika #trafikkazası #şahinbeysondakika",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-05T12:31:26.388077+00:00"
     }
   },
   "seen_articles": {
@@ -2479,7 +2541,8 @@
     "abe813d8304670046040be1d0526a1bd": "2026-12-05T11:50:49.065309+00:00",
     "f14cd4129fd826e9e1aec78db0b0ddaf": "2026-12-05T11:50:49.065309+00:00",
     "f4ce02f22031e98f94c9e256bac7e215": "2026-12-05T11:50:49.065309+00:00",
-    "b9bc03d94e8e0a54c66399fc15ba0283": "2026-12-05T11:50:49.065309+00:00"
+    "b9bc03d94e8e0a54c66399fc15ba0283": "2026-12-05T11:50:49.065309+00:00",
+    "08a84c82da4d37a088c328febb67ccfe": "2026-12-05T12:31:27.706771+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
