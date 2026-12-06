@@ -3032,6 +3032,69 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-06T13:40:29.498637+00:00"
+    },
+    "cff36301-7b67-4056-97af-108152c5d171": {
+      "id": "cff36301-7b67-4056-97af-108152c5d171",
+      "cluster_id": "126eab16-e598-472c-a581-4c5545b07c68",
+      "category": "HAVA",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "AMBER_UTILITY",
+        "trace_id": "d1997d61-4f8d-4941-a408-62a50f9e6600",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "AMBER_UTILITY",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "GAZİANTEP'TE KAR YAĞIŞI",
+          "headline_accent": "DONDURUCU SOĞUK KAPIDA!",
+          "subheadline": "Gaziantep genelinde mevsimin ilk karı başladı, Sof Dağı beyaza büründü! Yetkililer buzlanma riskine karşı uyardı.",
+          "background_image": "https://cdn.olaymedya.com/news/149852.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "snowflake",
+              "highlight_title": "İLK KAR",
+              "body_text": "Gaziantep genelinde mevsimin ilk kar yağışı etkisini gösterdi."
+            },
+            {
+              "icon": "pin",
+              "highlight_title": "SOF DAĞI",
+              "body_text": "Yüksek kesimlerden Sof Dağı Yaylası tamamen beyaza büründü."
+            },
+            {
+              "icon": "alert",
+              "highlight_title": "DİKKAT",
+              "body_text": "Bölgede dondurucu soğuklar ve buzlanma riskine karşı uyarı yapıldı."
+            }
+          ]
+        },
+        "background_image": "https://cdn.olaymedya.com/news/149852.jpg",
+        "title": "SON DAKİKA | Gaziantep'te Kar Yağışı Başladı: Dondurucu Soğuk Kapıda",
+        "category": "HAVA",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 72.0,
+        "source_count": 2,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_126eab16.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/yasam/17425267/son-dakika-gaziantepte-kar-yagisi-basladi-dondurucu-soguk-kapida",
+          "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CR1lENGpUVnFDUkctZmJ2V19UTE12ZDdrQWkyWUo2R0N2SmRkajUtTmVxSWlXWnBXUFlvbzJPd3plUzNseXIwWlNDcVA4bGlvODVDYnlTQWdoMGowV01zNHJnUURwQmVRSldHc0FCbDA?oc=5"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_126eab16.jpg",
+      "caption": "Gaziantep'te beklenen kar yağışı başladı! ❄️ Sof Dağı beyaza bürünürken dondurucu soğuklar da kapıya dayandı. Yetkililer buzlanma riskine karşı uyardı. Sizce bu kış Şahinbey'e kar ne zaman yağacak? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: Olay Medya, Narkoz Haber\n\n#Gaziantep #Şahinbey #SonDakika #KarYağışı #HavaDurumu #SofDağı #Kış #GaziantepHaber",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-06T13:45:17.452293+00:00"
     }
   },
   "seen_articles": {
@@ -3152,7 +3215,9 @@
     "8a6ca091aa621689adc8964a8edf0eec": "2026-12-06T12:31:49.710028+00:00",
     "6b6c0fa71ee0931dcf8c7128e3c23abe": "2026-12-06T12:31:49.710028+00:00",
     "4da02044e41f5878edc15db2fb665304": "2026-12-06T13:40:31.275640+00:00",
-    "d8872243c81595a713dba2fb13a94464": "2026-12-06T13:40:31.275640+00:00"
+    "d8872243c81595a713dba2fb13a94464": "2026-12-06T13:40:31.275640+00:00",
+    "5293f265dedd9e39a7343c6c3916239a": "2026-12-06T13:45:19.678600+00:00",
+    "cca8f80875f41c875c4c9500c140cf19": "2026-12-06T13:45:19.678600+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
