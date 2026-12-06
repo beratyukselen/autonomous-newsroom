@@ -3395,6 +3395,68 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-06T18:08:01.266715+00:00"
+    },
+    "fd551d9e-38db-405f-a096-3cf0b348d527": {
+      "id": "fd551d9e-38db-405f-a096-3cf0b348d527",
+      "cluster_id": "4911b59a-2e42-4903-a9c7-61909e52d314",
+      "category": "BELEDIYE",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "OCEAN_CIVIC",
+        "trace_id": "2dc53a8c-a1df-4b2b-8d04-7fc24b4821f6",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "OCEAN_CIVIC",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "ŞAHİNBEY'DE 17 YIL",
+          "headline_white": "Mehmet Tahmazoğlu",
+          "headline_accent": "18. Hizmet Yılında",
+          "subheadline": "Şahinbey Belediye Başkanı Mehmet Tahmazoğlu, 17 yıllık görev süresini geride bırakarak ilçeye değer katan dev projelerle 18. hizmet yılına girdi.",
+          "background_image": "state/media/backgrounds/bg_4911b59a-2e42-4903-a9c7-61909e52d314.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "calendar",
+              "highlight_title": "29 Mart 2009",
+              "body_text": "Göreve başladığı günden bu yana kesintisiz hizmet sürüyor."
+            },
+            {
+              "icon": "trophy",
+              "highlight_title": "17 Yıllık Eser",
+              "body_text": "Türkiye genelinde örnek gösterilen projelere imza atıldı."
+            },
+            {
+              "icon": "check",
+              "highlight_title": "Dev Yatırımlar",
+              "body_text": "Şahinbey'in çehresini değiştiren yatırımlar hayata geçirildi."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_4911b59a-2e42-4903-a9c7-61909e52d314.jpg",
+        "title": "17 Yıllık Hizmet, Bitmeyen Projeler: Mehmet Tahmazoğlu - Gaziantep Postası",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 4,
+        "explore_score": 40.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_4911b59a.jpg"
+        ],
+        "source_urls": [
+          "https://www.gazianteppostasi.com/gundem/17-yillik-hizmet-bitmeyen-projeler-mehmet-tahmazoglu"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_4911b59a.jpg",
+      "caption": "Şahinbey Belediye Başkanı Mehmet Tahmazoğlu, 17 yıllık hizmet süresini geride bırakarak 18. hizmet yılına adım attı! Şahinbey'in çehresini değiştiren projeler ve yatırımlar hakkında ne düşünüyorsunuz? Görüşlerinizi yorumlarda bizimle paylaşın! 👇\n\n📰 Kaynak: Gaziantep Postası\n\n#Şahinbey #MehmetTahmazoğlu #Gaziantep #SonDakika #ŞahinbeyBelediyesi #Hizmet #Proje #GaziantepPostası #Başkan",
+      "approval_status": "REJECTED",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-06T21:30:44.374702+00:00"
     }
   },
   "seen_articles": {
@@ -3523,7 +3585,14 @@
     "69f1e7d5b5f93915feaf1a9ff659ccee": "2026-12-06T15:31:34.126643+00:00",
     "e219064f352b77a71cdec8cf2f3dbdff": "2026-12-06T15:31:34.126643+00:00",
     "364c06bca5ad395352a8c653a91d2701": "2026-12-06T17:31:23.812386+00:00",
-    "98ca67bc1d3c3d06d79442cff40034da": "2026-12-06T18:08:04.611494+00:00"
+    "98ca67bc1d3c3d06d79442cff40034da": "2026-12-06T18:08:04.611494+00:00",
+    "321e2417d00ea5b2e75ae997c5084e63": "2026-12-06T21:30:44.382641+00:00",
+    "5e085e0ba0f83c9ca67cd9c637e69a09": "2026-12-06T21:30:44.382641+00:00",
+    "22fc82c42fa9b717e71ebc871de72763": "2026-12-06T21:30:44.382641+00:00",
+    "0a7ff9fdd2510af6485e759c860e99ba": "2026-12-06T21:30:44.382641+00:00",
+    "6514813ec1508a7e1ba636d250a685bf": "2026-12-06T21:30:44.382641+00:00",
+    "9edf2fae505de6b9dae03cf415d2211d": "2026-12-06T21:30:44.382641+00:00",
+    "6e14a340fc136a2b45590ed1a59ba10f": "2026-12-06T21:30:44.382641+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
