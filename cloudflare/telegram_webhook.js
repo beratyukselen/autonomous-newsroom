@@ -1,5 +1,5 @@
 /**
- * Autonomous Newsroom — $0/month Cloudflare Worker Telegram Webhook & Cron Scheduler
+ * Autonomous Newsroom — $0/month Cloudflare Worker Telegram Webhook, Cron & Workers AI Image Gen
  *
  * 1. Receives Telegram inline button callbacks and editor commands 24/7 (100k req/day free,
  *    zero credit card), validates secret header + authorized chat_id, acknowledges button taps
@@ -7,6 +7,9 @@
  * 2. Fires exact-to-the-second Cloudflare Cron Triggers (free tier includes up to 5 crons)
  *    and dispatches `repository_dispatch` (`scheduled_newsroom_slot`) to GitHub Actions,
  *    eliminating GitHub Actions native `on: schedule` delays and dropped runs.
+ * 3. Serves authenticated `POST /generate-image` powered by Cloudflare Workers AI Free Tier
+ *    (`@cf/black-forest-labs/flux-1-schnell`, 10,000 free Neurons/day = ~60-90 bespoke AI news
+ *    photographs per day at $0/month) when the `AI` binding is enabled on the Worker.
  *
  * Required Cloudflare Worker Secrets / Environment Variables:
  *   - TELEGRAM_BOT_TOKEN       : Bot token from @BotFather
@@ -14,6 +17,10 @@
  *   - TELEGRAM_WEBHOOK_SECRET  : Random secret passed to Telegram `setWebhook` secret_token
  *   - GITHUB_PAT               : Fine-grained GitHub token (Contents: Read & Write)
  *   - GITHUB_REPO              : e.g. "beratyukselen/autonomous-newsroom"
+ * Optional Bindings / Secrets for $0 Bespoke AI News Photos:
+ *   - AI (Workers AI binding)  : Settings -> Bindings -> Add -> Workers AI -> Variable name: `AI`
+ *   - IMAGE_GEN_SECRET         : Optional override auth secret (defaults to SHA-256 derived from
+ *                                `TELEGRAM_BOT_TOKEN`, so zero extra secrets are required!)
  *
  * Cloudflare Cron Triggers (UTC -> Istanbul = UTC+3):
  *   - "0 5 * * *"              -> 08:00 Istanbul (outages: GASKİ water outage auto-publish)
@@ -22,8 +29,8 @@
  */
 
 const ACK_LABELS = {
-  publish: "🚀 Instagram'da yayınlanıyor (~25 sn)...",
-  regen: "🎨 Yeni görsel varyasyonu hazırlanıyor (~30 sn)...",
+  publish: "🚀 Instagram'da yayınlanıyor (~20 sn)...",
+  regen: "🎨 Habere özel yeni AI görsel üretiliyor (~20 sn)...",
   queue: "⏰ Sıraya ekleniyor...",
   edit: "✏️ Yeni açıklamayı metin olarak gönderin.",
   reject: "❌ Reddediliyor...",
@@ -42,6 +49,90 @@ function toBase64Utf8(text) {
     binary += String.fromCharCode(b);
   }
   return btoa(binary);
+}
+
+async function sha256Hex(input) {
+  const data = new TextEncoder().encode(input);
+  const digest = await crypto.subtle.digest("SHA-256", data);
+  return Array.from(new Uint8Array(digest))
+    .map((b) => b.toString(16).padStart(2, "0"))
+    .join("");
+}
+
+function timingSafeEqual(a, b) {
+  if (!a || !b || a.length !== b.length) return false;
+  let diff = 0;
+  for (let i = 0; i < a.length; i += 1) {
+    diff |= a.charCodeAt(i) ^ b.charCodeAt(i);
+  }
+  return diff === 0;
+}
+
+async function expectedImageAuthToken(env) {
+  if (env.IMAGE_GEN_SECRET && String(env.IMAGE_GEN_SECRET).trim()) {
+    return String(env.IMAGE_GEN_SECRET).trim();
+  }
+  if (env.TELEGRAM_BOT_TOKEN && String(env.TELEGRAM_BOT_TOKEN).trim()) {
+    return sha256Hex(`newsroom-ai-image:${String(env.TELEGRAM_BOT_TOKEN).trim()}`);
+  }
+  return "";
+}
+
+async function handleGenerateImage(request, env) {
+  const expected = await expectedImageAuthToken(env);
+  const provided = String(request.headers.get("X-Newsroom-Auth") || "").trim();
+  if (!expected || !timingSafeEqual(provided, expected)) {
+    return Response.json({ error: "Unauthorized" }, { status: 401 });
+  }
+  if (!env.AI) {
+    return Response.json(
+      { error: "Cloudflare Workers AI binding (AI) is not configured" },
+      { status: 503 },
+    );
+  }
+
+  let body;
+  try {
+    body = await request.json();
+  } catch {
+    return Response.json({ error: "Invalid JSON body" }, { status: 400 });
+  }
+
+  const prompt = String(body?.prompt || "").trim().slice(0, 1000);
+  if (!prompt) {
+    return Response.json({ error: "Missing prompt" }, { status: 400 });
+  }
+
+  const rawSteps = Number(body?.steps ?? 4);
+  const steps = Number.isFinite(rawSteps) ? Math.min(8, Math.max(2, Math.round(rawSteps))) : 4;
+  const aiInput = { prompt, steps };
+  if (Number.isInteger(body?.seed)) {
+    aiInput.seed = body.seed;
+  }
+
+  try {
+    const result = await env.AI.run("@cf/black-forest-labs/flux-1-schnell", aiInput);
+    if (!result || !result.image) {
+      return Response.json({ error: "Empty image response from FLUX" }, { status: 502 });
+    }
+    const binary = atob(result.image);
+    const bytes = new Uint8Array(binary.length);
+    for (let i = 0; i < binary.length; i += 1) {
+      bytes[i] = binary.charCodeAt(i);
+    }
+    return new Response(bytes, {
+      status: 200,
+      headers: {
+        "Content-Type": "image/jpeg",
+        "Cache-Control": "no-store",
+      },
+    });
+  } catch (err) {
+    return Response.json(
+      { error: `Workers AI FLUX failed: ${String(err?.message || err).slice(0, 200)}` },
+      { status: 502 },
+    );
+  }
 }
 
 async function answerCallback(botToken, callbackQueryId, text) {
@@ -107,8 +198,16 @@ export default {
   },
 
   async fetch(request, env, ctx) {
+    const url = new URL(request.url);
     if (request.method === "GET") {
-      return new Response("Autonomous Newsroom Telegram Webhook & Cron OK", { status: 200 });
+      const aiReady = Boolean(env.AI);
+      return new Response(
+        `Autonomous Newsroom Telegram Webhook, Cron & AI Image OK (ai_ready=${aiReady})`,
+        { status: 200 },
+      );
+    }
+    if (request.method === "POST" && url.pathname === "/generate-image") {
+      return handleGenerateImage(request, env);
     }
     if (request.method !== "POST") {
       return new Response("Method Not Allowed", { status: 405 });

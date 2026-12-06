@@ -4,6 +4,7 @@ import argparse
 import asyncio
 import base64
 import html
+import re
 from datetime import datetime
 from pathlib import Path
 from typing import cast
@@ -61,7 +62,7 @@ from newsroom.infrastructure.scrapers import (
     extract_published_at_from_html,
     resolve_google_news_article,
 )
-from newsroom.infrastructure.vision import create_image_generator
+from newsroom.infrastructure.vision import create_image_generator, create_photo_auditor
 
 logger = structlog.get_logger(__name__)
 
@@ -87,6 +88,72 @@ def _build_workflow(
         image_generator=create_image_generator(settings),
         regen_output_dir=media_dir,
     )
+
+
+_DEDUP_TOKEN_RE = re.compile(r"[a-zçğıöşü0-9]+")
+_DEDUP_STOPWORDS = frozenset(
+    {
+        "gaziantep",
+        "gaziantepte",
+        "gaziantepli",
+        "şahinbey",
+        "şahinbeyde",
+        "şehitkamil",
+        "son",
+        "dakika",
+        "haber",
+        "haberi",
+        "haberleri",
+        "gazetesi",
+        "olay",
+        "medya",
+        "sabah",
+        "postası",
+        "telgraf",
+        "bir",
+        "ile",
+        "için",
+        "daha",
+        "kadar",
+        "olarak",
+        "işte",
+        "yeni",
+    }
+)
+
+
+def _significant_title_tokens(title: str) -> set[str]:
+    """Extract informative lowercase Turkish tokens for cross-outlet duplicate detection."""
+    lowered = title.replace("İ", "i").replace("I", "ı").lower()
+    return {
+        tok
+        for tok in _DEDUP_TOKEN_RE.findall(lowered)
+        if len(tok) >= 3 and tok not in _DEDUP_STOPWORDS
+    }
+
+
+def _is_duplicate_of_recent_title(
+    candidate_title: str,
+    candidate_vec: list[float],
+    recent_entries: list[tuple[str, set[str], list[float]]],
+    *,
+    similarity_threshold: float = 0.78,
+) -> bool:
+    """Return True if candidate matches a story already sent to Telegram within 48 hours."""
+    cand_tokens = _significant_title_tokens(candidate_title)
+    for _, rec_tokens, rec_vec in recent_entries:
+        if cosine_similarity(candidate_vec, rec_vec) >= similarity_threshold:
+            return True
+        if cand_tokens and rec_tokens:
+            shared = cand_tokens & rec_tokens
+            union = cand_tokens | rec_tokens
+            if len(shared) >= 3 and (len(shared) / len(union)) >= 0.45:
+                return True
+            # Also catch identical key numbers + topic (e.g. "3 bin 414 sosyal konut")
+            shared_nums = {t for t in shared if t.isdigit() and len(t) >= 2}
+            if shared_nums and len(shared) >= 2:
+                return True
+    return False
 
 
 def _export_jpegs(paths: list[Path]) -> list[Path]:
@@ -175,14 +242,33 @@ async def cmd_news_slot(state_dir: Path, max_posts: int) -> None:
     embedder = create_embedding_provider(settings)
     threshold = profile.deduplication.similarity_threshold
     top_candidates = candidates[:20]
-    vectors = await asyncio.gather(
+    recent_titles = repo.get_recent_post_titles(hours=48)
+    all_texts = [
         *(
-            embedder.embed_text(prepare_article_embedding_text(item.title, item.content))
+            prepare_article_embedding_text(item.title, item.content)
             for _, _, item in top_candidates
-        )
-    )
+        ),
+        *recent_titles,
+    ]
+    all_vectors = await asyncio.gather(*(embedder.embed_text(txt) for txt in all_texts))
+    vectors = all_vectors[: len(top_candidates)]
+    recent_vectors = all_vectors[len(top_candidates) :]
+    recent_entries = [
+        (title, _significant_title_tokens(title), vec)
+        for title, vec in zip(recent_titles, recent_vectors, strict=True)
+    ]
+
     clusters: list[tuple[EventClusterEntity, list[RawArticleEntity], list[float], float]] = []
+    cross_run_dup_ids: list[str] = []
     for (cand_score, geo, item), vec in zip(top_candidates, vectors, strict=True):
+        if recent_entries and _is_duplicate_of_recent_title(
+            item.title,
+            vec,
+            recent_entries,
+            similarity_threshold=min(threshold, 0.78),
+        ):
+            cross_run_dup_ids.append(item.external_id)
+            continue
         best_idx: int | None = None
         best_sim = -1.0
         for idx, (_, _, c_vec, _) in enumerate(clusters):
@@ -222,6 +308,13 @@ async def cmd_news_slot(state_dir: Path, max_posts: int) -> None:
             )
             clusters.append((cluster, [article_ent], vec, cand_score))
 
+    if cross_run_dup_ids:
+        print(f"🧹 {len(cross_run_dup_ids)} haber son 48 saatte benzeri işlendiği için atlandı.")
+    if not clusters:
+        print("ℹ️ Son 48 saatlik tekrar filtresinden sonra yeni haber kalmadı.")
+        repo.mark_articles_seen([*stale_ids, *cross_run_dup_ids])
+        return
+
     # Rank by viral Explore score + multi-source corroboration bonus (+14 per extra outlet)
     clusters.sort(
         key=lambda row: (
@@ -238,7 +331,11 @@ async def cmd_news_slot(state_dir: Path, max_posts: int) -> None:
         image_generator=create_image_generator(settings),
         tracer=create_llmops_tracer(settings),
     )
-    producer = ProducePostFromClusterUseCase(graph=graph, renderer=PlaywrightCardRenderer())
+    producer = ProducePostFromClusterUseCase(
+        graph=graph,
+        renderer=PlaywrightCardRenderer(),
+        photo_auditor=create_photo_auditor(settings),
+    )
 
     submitted = 0
     seen_ids: list[str] = []
@@ -377,7 +474,7 @@ async def cmd_news_slot(state_dir: Path, max_posts: int) -> None:
             f"| explore={outcome.explore_score} | msg={outcome.telegram_message_id}"
         )
 
-    repo.mark_articles_seen([*stale_ids, *seen_ids])
+    repo.mark_articles_seen([*stale_ids, *cross_run_dup_ids, *seen_ids])
     repo.prune_old_records(keep_days=14, media_dir=media_dir)
 
 

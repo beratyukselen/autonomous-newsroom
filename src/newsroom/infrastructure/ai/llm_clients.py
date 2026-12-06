@@ -9,7 +9,7 @@ from typing import Any
 
 import httpx
 import structlog
-from pydantic import BaseModel
+from pydantic import BaseModel, ValidationError
 
 from newsroom.application.dto.agent_outputs import (
     ArtDirectionPackage,
@@ -28,13 +28,13 @@ logger = structlog.get_logger(__name__)
 
 
 def _extract_json_block(raw_text: str) -> str:
-    """Extract the final valid JSON object from raw LLM output (handles fences & echoed schemas)."""
+    """Extract the final non-schema JSON object from raw LLM output (handles fences & echoes)."""
     cleaned = raw_text.strip()
     fence_match = re.search(r"```(?:json)?\s*(\{.*\})\s*```", cleaned, re.DOTALL)
     candidate = fence_match.group(1) if fence_match else cleaned
 
     decoder = json.JSONDecoder()
-    objects: list[str] = []
+    objects: list[tuple[dict[str, Any], str]] = []
     idx = 0
     while idx < len(candidate):
         brace_pos = candidate.find("{", idx)
@@ -43,13 +43,20 @@ def _extract_json_block(raw_text: str) -> str:
         try:
             parsed_obj, end_pos = decoder.raw_decode(candidate, brace_pos)
             if isinstance(parsed_obj, dict):
-                objects.append(candidate[brace_pos:end_pos])
+                objects.append((parsed_obj, candidate[brace_pos:end_pos]))
             idx = end_pos
         except json.JSONDecodeError:
             idx = brace_pos + 1
 
     if objects:
-        return objects[-1]
+        # Filter out echoed JSON schemas (`$defs` or `properties` + `type`) and prefer top-level
+        non_schema = [
+            (obj, raw)
+            for obj, raw in objects
+            if "$defs" not in obj and not ("properties" in obj and "type" in obj)
+        ]
+        pool = non_schema or objects
+        return pool[-1][1]
     return candidate
 
 
@@ -114,6 +121,7 @@ class GeminiStructuredLLMClient:
         candidate_models = list(self._model_order)
         t0 = time.perf_counter()
         data: dict[str, Any] | None = None
+        parsed: T | None = None
         used_model = candidate_models[0]
         last_exc: Exception | None = None
 
@@ -168,7 +176,14 @@ class GeminiStructuredLLMClient:
                             )
                             break
                         resp.raise_for_status()
-                        data = resp.json()
+                        candidate_data = resp.json()
+                        parts = candidate_data["candidates"][0]["content"]["parts"]
+                        text_parts = [
+                            str(p["text"]) for p in parts if "text" in p and not p.get("thought")
+                        ]
+                        raw_text = text_parts[-1] if text_parts else str(parts[0].get("text", ""))
+                        parsed = response_model.model_validate_json(_extract_json_block(raw_text))
+                        data = candidate_data
                         used_model = active_model
                         # Sticky promotion: keep healthy fallback first for subsequent agents
                         if used_model != self._model_order[0]:
@@ -177,24 +192,29 @@ class GeminiStructuredLLMClient:
                                 *[m for m in self._model_order if m != used_model],
                             ]
                         break
-                    except httpx.HTTPError as exc:
+                    except (httpx.HTTPError, ValidationError, KeyError, IndexError) as exc:
                         last_exc = exc
+                        if isinstance(exc, ValidationError) and model_idx + 1 < len(
+                            candidate_models
+                        ):
+                            logger.warning(
+                                "llm.gemini_schema_failover",
+                                failed_model=active_model,
+                                next_model=candidate_models[model_idx + 1],
+                                error=str(exc)[:200],
+                            )
+                            break
                         if attempt < self.max_retries and self.retry_base_seconds > 0:
                             await asyncio.sleep(self.retry_base_seconds * attempt)
-                if data is not None:
+                if data is not None and parsed is not None:
                     break
 
-        if data is None:
+        if data is None or parsed is None:
             tried = ", ".join(candidate_models)
             msg = f"Gemini request failed across models [{tried}]: {last_exc}"
             raise RuntimeError(msg) from last_exc
 
         latency_ms = (time.perf_counter() - t0) * 1000.0
-        parts = data["candidates"][0]["content"]["parts"]
-        text_parts = [str(p["text"]) for p in parts if "text" in p and not p.get("thought")]
-        raw_text = text_parts[-1] if text_parts else str(parts[0].get("text", ""))
-
-        parsed = response_model.model_validate_json(_extract_json_block(raw_text))
         usage = data.get("usageMetadata", {})
         return LLMCallResult(
             parsed=parsed,
