@@ -3096,6 +3096,90 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-06T13:45:17.452293+00:00"
+    },
+    "f62d327b-532d-493a-a945-d63148c120c8": {
+      "id": "f62d327b-532d-493a-a945-d63148c120c8",
+      "cluster_id": "cf8fd773-e110-43b5-9d82-7000ab2158f3",
+      "category": "ECZANE",
+      "template_type": "PHARMACY_DUTY",
+      "template_payload": {
+        "card_payload": {
+          "template_type": "PHARMACY_DUTY",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "city_badge": "GAZİANTEP",
+          "district_title": "ŞAHİNBEY",
+          "slogan": "Sağlığınız Her Zaman Önceliğimiz",
+          "duty_start_label": "6 ARALIK 2026 PAZAR AKŞAMINDAN",
+          "duty_end_label": "7 ARALIK 2026 PAZARTESİ SABAHINA KADAR",
+          "background_image": null,
+          "pharmacies": [
+            {
+              "name": "T.SEPIN ECZANESI",
+              "address": "Yavuzlar Mah., Şehit Mehmet Özen Cd., No: 42, 100. Yıl Tüneli Şehreküstü Girişi Civarı, Kılınçoğlu Semt Pazarı Karşısı",
+              "phone": "0 (501) 330-43-94"
+            },
+            {
+              "name": "ISTIKLAL ENES ECZANESI",
+              "address": "İstiklal Mah. 97 nolu Sok. No:34 (Kafadar Sağ.Ocağı Karşısı)",
+              "phone": "0 (342) 339-57-00"
+            },
+            {
+              "name": "TUNA ALBAYRAM",
+              "address": "Serinevler Mahallesi 99040 Nolu Sokak No:8/B (Serinevler Sağlık Ocağının Üst Sokağı, Perilikaya Toki Konutları Arkası)",
+              "phone": "0 (553) 910-41-78"
+            },
+            {
+              "name": "AKYOL ECZANESİ",
+              "address": "BİNEVLER MAHALLESİ 81067 NOLU SOKAK NO:16/A (RASAF YOLU SHELL PETROL KARŞI SOKAĞI - BİNEVLER MERAY KURUYEMİŞ ARKA SOKAĞI)",
+              "phone": "0 (540) 001-45-46"
+            },
+            {
+              "name": "AKKENT DEMET ECZANESİ",
+              "address": "Akkent mahallesi, 134023 nolu sokak (Akkent camii civarı, Soma Evler karşısı, My Park Teras sitesi altı) No 2C/G Şahinbey",
+              "phone": "0 (342) 999-11-97"
+            },
+            {
+              "name": "PARLAR ECZANESİ",
+              "address": "Bülbülzade Mah. Yeşilvadi Bulv. No: 171 B/D (KARATAŞ ERDEM KOLEJ KARŞISI)",
+              "phone": "0 (342) 371-51-75"
+            },
+            {
+              "name": "KARAKOYUNLU ECZANESİ",
+              "address": "Deniz Mah. 83039 Nolu Sk. No:34/A (Deniz Semt Pazarı Civarı, Yeni İşkur Binası Çaprazı, M. Ali Özkara Asm Karşısı)",
+              "phone": "0 (545) 179-77-27"
+            },
+            {
+              "name": "GÜL ECZANESİ",
+              "address": "Bülbülzade Mahallesi Su Yolu Caddesi No: 140 D (Güneş Karataş Yolu Cergibozanların İlerisi)",
+              "phone": "0 (536) 589-11-91"
+            }
+          ]
+        },
+        "title": "6 ARALIK 2026 PAZAR AKŞAMINDAN — Şahinbey Nöbetçi Eczaneler",
+        "category": "ECZANE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 60.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_pharmacy_20261206_1731.jpg"
+        ],
+        "source_urls": [
+          "https://www.gaziantepeo.org.tr/nobetci-eczaneler"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_pharmacy_20261206_1731.jpg",
+      "caption": "💊 6 ARALIK 2026 PAZAR AKŞAMINDAN — Gaziantep Şahinbey Nöbetçi Eczaneleri\n\nŞahinbey ilçemizde bugün nöbetçi olan 8 eczanenin güncel adres ve telefon bilgileri görselde yer almaktadır. 🏥\n\nAcil şifalar dileriz. İhtiyacı olabilecek sevdiklerinizle paylaşmayı ve kaydetmeyi unutmayın! 👇\n\n📰 Kaynak: Gaziantep Eczacı Odası\n\n#şahinbey #gaziantep #nöbetçieczane #şahinbeynöbetçieczane #sahinbeysondakika",
+      "approval_status": "AUTO_APPROVED",
+      "instagram_media_id": "18124310704953747",
+      "published_at": "2026-12-06T14:31:51.453931+00:00",
+      "created_at": "2026-12-06T14:31:42.050919+00:00"
     }
   },
   "seen_articles": {
@@ -3225,7 +3309,8 @@
     "pharmacy:20261202": "89a92df8-cf2c-486d-9a99-a98b03affa60",
     "pharmacy:20261203": "8329b8b1-9bca-483d-8858-ae3874b67e0e",
     "pharmacy:20261204": "18ad212d-0858-4b6c-b828-817becca0418",
-    "pharmacy:20261205": "b6a3bdf9-0978-4f97-a5aa-de3a783539f1"
+    "pharmacy:20261205": "b6a3bdf9-0978-4f97-a5aa-de3a783539f1",
+    "pharmacy:20261206": "f62d327b-532d-493a-a945-d63148c120c8"
   },
   "pending_edits": {}
 }
