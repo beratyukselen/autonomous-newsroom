@@ -2969,6 +2969,69 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-06T12:31:47.465621+00:00"
+    },
+    "e1466036-ced8-42ae-ba56-3352f0a01a78": {
+      "id": "e1466036-ced8-42ae-ba56-3352f0a01a78",
+      "cluster_id": "5982811f-f19c-4ea5-b341-741356ae11ca",
+      "category": "SPOR",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "EMERALD_GOOD",
+        "trace_id": "b76c7442-4afc-439d-b2ae-5450fe475f6f",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "EMERALD_GOOD",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "GAZİANTEP FK'DA",
+          "headline_accent": "10 MAÇLIK KÂBUS!",
+          "subheadline": "Süper Lig'de galibiyete hasret kalan kırmızı-siyahlılar, Volkan Demirel yönetiminde de çıkış arıyor ancak sonuç alamıyor.",
+          "background_image": "https://iasbh.tmgrup.com.tr/6738e8/1200/675/0/213/2048/1365?u=https://isbh.tmgrup.com.tr/sbh/2026/12/06/gaziantep-fk-super-ligde-10-mactir-galibiyete-hasret-1796540054318.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "clock",
+              "highlight_title": "10 Maçtır Hasret",
+              "body_text": "Son galibiyetini 4. haftada alan ekip, 10 maçtır 3 puana hasret kaldı."
+            },
+            {
+              "icon": "user",
+              "highlight_title": "Demirel'in Kötü Başlangıcı",
+              "body_text": "Teknik direktör Volkan Demirel yönetimindeki ilk 3 maç da mağlubiyetle bitti."
+            },
+            {
+              "icon": "info",
+              "highlight_title": "17. Sırada Kaldı",
+              "body_text": "Kırmızı-siyahlılar topladığı 8 puanla ligin düşme hattında yer alıyor."
+            }
+          ]
+        },
+        "background_image": "https://iasbh.tmgrup.com.tr/6738e8/1200/675/0/213/2048/1365?u=https://isbh.tmgrup.com.tr/sbh/2026/12/06/gaziantep-fk-super-ligde-10-mactir-galibiyete-hasret-1796540054318.jpg",
+        "title": "Gaziantep FK, Süper Lig'de 10 maçtır galibiyete hasret - Sabah",
+        "category": "SPOR",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 7,
+        "explore_score": 67.0,
+        "source_count": 2,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_5982811f.jpg"
+        ],
+        "source_urls": [
+          "https://www.sabah.com.tr/spor/futbol/2026/12/06/gaziantep-fk-super-ligde-10-mactir-galibiyete-hasret",
+          "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcjdWMnhIVURfMnNFbi1DNHl0Z1pZY0JFc3RFZ1ZoMWRKYUZSWGRvNHZQV2ZuZDliTjRXR1FhcHpVWlo0SHVxTXA1blQwX0FWaDVpMERzTUpZWllfSWxqY1V1VVl3c3VLQnhQWVctOWozVDNPeko1eWE4ZndqNTByUkxoSTN4WUZNNWtqRHdnbw?oc=5"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_5982811f.jpg",
+      "caption": "Gaziantep FK'da işler yolunda gitmiyor! Süper Lig'de galibiyet hasreti 10 maça çıkan kırmızı-siyahlılarda teknik direktör Volkan Demirel yönetimindeki kötü gidişat taraftarı endişelendiriyor. 17. sırada yer alan temsilcimiz, 14 Aralık'ta Beşiktaş'ı konuk edecek.\n\nSizce takım bu kötü gidişata nasıl dur diyecek? Görüşlerinizi yorumlarda paylaşın! 👇\n\n📰 Kaynak: Sabah, Yeni Şafak\n\n#Şahinbey #Gaziantep #GaziantepFK #SüperLig #VolkanDemirel #Futbol #SonDakika #ŞahinbeySonDakika",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-06T13:40:29.498637+00:00"
     }
   },
   "seen_articles": {
@@ -3087,7 +3150,9 @@
     "3ba623c7aca6e63df02ad0665f41a9b1": "2026-12-06T09:29:26.572695+00:00",
     "dfa9a7a11429d05f9ca7c7e47372e704": "2026-12-06T09:31:36.396530+00:00",
     "8a6ca091aa621689adc8964a8edf0eec": "2026-12-06T12:31:49.710028+00:00",
-    "6b6c0fa71ee0931dcf8c7128e3c23abe": "2026-12-06T12:31:49.710028+00:00"
+    "6b6c0fa71ee0931dcf8c7128e3c23abe": "2026-12-06T12:31:49.710028+00:00",
+    "4da02044e41f5878edc15db2fb665304": "2026-12-06T13:40:31.275640+00:00",
+    "d8872243c81595a713dba2fb13a94464": "2026-12-06T13:40:31.275640+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
