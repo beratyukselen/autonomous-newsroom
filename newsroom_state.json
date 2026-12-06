@@ -3039,11 +3039,11 @@
       "category": "HAVA",
       "template_type": "BREAKING_NEWS",
       "template_payload": {
-        "theme": "AMBER_UTILITY",
+        "theme": "CRIMSON_ALERT",
         "trace_id": "d1997d61-4f8d-4941-a408-62a50f9e6600",
         "card_payload": {
           "template_type": "BREAKING_NEWS",
-          "theme": "AMBER_UTILITY",
+          "theme": "CRIMSON_ALERT",
           "brand_name": "ŞAHİNBEY SON DAKİKA",
           "instagram_handle": "@sahinbeysondakika",
           "location_badge": "GAZİANTEP / ŞAHİNBEY",
@@ -3072,7 +3072,7 @@
             }
           ]
         },
-        "background_image": "https://cdn.olaymedya.com/news/149852.jpg",
+        "background_image": "state/media/backgrounds/bg_cff36301_v1.jpg",
         "title": "SON DAKİKA | Gaziantep'te Kar Yağışı Başladı: Dondurucu Soğuk Kapıda",
         "category": "HAVA",
         "district": "Şahinbey",
@@ -3082,14 +3082,15 @@
         "source_count": 2,
         "has_real_media": true,
         "rendered_paths": [
-          "state/media/sahinbey_126eab16.jpg"
+          "state/media/sahinbey_cff36301_v1.jpg"
         ],
         "source_urls": [
           "https://www.olaymedya.com/yasam/17425267/son-dakika-gaziantepte-kar-yagisi-basladi-dondurucu-soguk-kapida",
           "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CR1lENGpUVnFDUkctZmJ2V19UTE12ZDdrQWkyWUo2R0N2SmRkajUtTmVxSWlXWnBXUFlvbzJPd3plUzNseXIwWlNDcVA4bGlvODVDYnlTQWdoMGowV01zNHJnUURwQmVRSldHc0FCbDA?oc=5"
-        ]
+        ],
+        "regen_attempt": 1
       },
-      "rendered_image_path": "state/media/sahinbey_126eab16.jpg",
+      "rendered_image_path": "state/media/sahinbey_cff36301_v1.jpg",
       "caption": "Gaziantep'te beklenen kar yağışı başladı! ❄️ Sof Dağı beyaza bürünürken dondurucu soğuklar da kapıya dayandı. Yetkililer buzlanma riskine karşı uyardı. Sizce bu kış Şahinbey'e kar ne zaman yağacak? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: Olay Medya, Narkoz Haber\n\n#Gaziantep #Şahinbey #SonDakika #KarYağışı #HavaDurumu #SofDağı #Kış #GaziantepHaber",
       "approval_status": "PENDING",
       "instagram_media_id": null,
