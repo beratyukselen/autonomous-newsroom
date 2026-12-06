@@ -19,6 +19,7 @@ jobs:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GEMINI_MODEL: ${{ secrets.GEMINI_MODEL || 'gemini-3.5-flash-lite' }}
       GEMINI_FALLBACK_MODELS: ${{ secrets.GEMINI_FALLBACK_MODELS || 'gemini-3.7-flash,gemini-3.8-flash,gemini-3.5-flash' }}
+      CLOUDFLARE_IMAGE_URL: ${{ vars.CLOUDFLARE_IMAGE_URL }}
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_EDITOR_CHAT_ID: ${{ secrets.TELEGRAM_EDITOR_CHAT_ID }}
       INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
@@ -45,6 +46,13 @@ jobs:
 
       - name: Sync dependencies
         run: uv sync --frozen --no-dev
+
+      - name: Cache Playwright Chromium when regenerating visuals
+        if: env.ACTION_NAME == 'regen'
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('uv.lock') }}
 
       - name: Install Playwright Chromium when regenerating visuals
         if: env.ACTION_NAME == 'regen'

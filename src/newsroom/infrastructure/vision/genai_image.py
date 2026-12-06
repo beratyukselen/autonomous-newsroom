@@ -1,8 +1,9 @@
-"""GenAI fallback background synthesis (Gemini Image + fail-open local studio backdrop)."""
+"""GenAI background synthesis (Cloudflare Workers AI FLUX, Gemini Image & topic-matched studio)."""
 
 import base64
 import hashlib
 import re
+from collections.abc import Sequence
 from pathlib import Path
 from typing import Any
 
@@ -18,16 +19,107 @@ logger = structlog.get_logger(__name__)
 
 _CATEGORY_TAG_RE = re.compile(r"\[CATEGORY:([A-Z_]+)\]")
 _VARIANT_TAG_RE = re.compile(r"\[VARIANT:(\d+)\]")
+_SEED_TAG_RE = re.compile(r"\[SEED:(\d+)\]")
+_INTERNAL_TAGS_RE = re.compile(r"\[(?:CATEGORY|VARIANT|SEED):[^\]]+\]\s*")
+
+# High-specificity topic cues take precedence over broad category tags so e.g. a fire
+# story classified under ASAYIS NEVER gets a courthouse photo, and housing NEVER gets a highway.
+_TOPIC_SPECIFIC_BACKDROPS: tuple[tuple[tuple[str, ...], tuple[str, ...]], ...] = (
+    (
+        (
+            "yangın",
+            "alev",
+            "itfaiye",
+            "duman",
+            "yanıyor",
+            "küle dön",
+            "firefighter",
+            "flames",
+            "burning",
+            "apartment fire",
+            "house fire",
+        ),
+        ("yangin_1.jpg", "asayis_1.jpg"),
+    ),
+    (
+        (
+            "kar yağ",
+            "karlı",
+            "lapa lapa",
+            "buzlanma",
+            "dondurucu",
+            "tipi",
+            "soğuk hava",
+            "sof dağı",
+            "snowfall",
+            "snow",
+            "blizzard",
+            "freezing",
+        ),
+        ("kar_1.jpg", "hava_1.jpg"),
+    ),
+    (
+        (
+            "sosyal konut",
+            "konut",
+            "toki",
+            "kura çek",
+            "kurası",
+            "kat kura",
+            "kentsel dönüşüm",
+            "apartman",
+            "daire",
+            "ev sahibi",
+            "social housing",
+            "residential",
+            "housing",
+        ),
+        ("konut_1.jpg", "belediye_1.jpg"),
+    ),
+    (
+        (
+            "salgın",
+            "hastane",
+            "acil servis",
+            "aciller",
+            "ambulans",
+            "sağlık",
+            "doktor",
+            "yaralı",
+            "zehirlen",
+            "hospital",
+            "ambulance",
+            "emergency room",
+        ),
+        ("saglik_1.jpg", "belediye_1.jpg"),
+    ),
+    (
+        (
+            "adliye",
+            "mahkeme",
+            "hakim",
+            "savcı",
+            "duruşma",
+            "cezaevi",
+            "hapis ceza",
+            "dava",
+            "courthouse",
+            "courtroom",
+            "verdict",
+        ),
+        ("asayis_2.jpg", "asayis_1.jpg"),
+    ),
+)
 
 _BACKDROP_MAP: dict[str, tuple[str, ...]] = {
-    "ASAYIS": ("asayis_1.jpg", "asayis_2.jpg"),
+    "ASAYIS": ("asayis_1.jpg", "yangin_1.jpg"),
     "SU_KESINTISI": ("su_kesintisi_1.jpg", "belediye_1.jpg"),
     "ELEKTRIK": ("elektrik_1.jpg", "belediye_1.jpg"),
     "TRAFIK": ("trafik_1.jpg", "asayis_1.jpg"),
     "SPOR": ("spor_1.jpg", "belediye_1.jpg"),
-    "HAVA": ("hava_1.jpg", "belediye_1.jpg"),
-    "BELEDIYE": ("belediye_1.jpg", "trafik_1.jpg"),
-    "EKONOMI": ("belediye_1.jpg", "trafik_1.jpg"),
+    "HAVA": ("hava_1.jpg", "kar_1.jpg"),
+    "BELEDIYE": ("belediye_1.jpg", "konut_1.jpg"),
+    "EKONOMI": ("belediye_1.jpg", "konut_1.jpg"),
     "VATANDAS_IHBAR": ("belediye_1.jpg", "asayis_1.jpg"),
 }
 
@@ -46,20 +138,86 @@ _KEYWORD_TO_CATEGORY: tuple[tuple[str, tuple[str, ...]], ...] = (
             "operasyon",
             "silah",
             "bıçak",
-            "yangın",
             "gasp",
             "kavga",
             "saldırı",
-            "adliye",
-            "mahkeme",
             "police",
             "crime",
-            "court",
         ),
     ),
     ("SPOR", ("gaziantep fk", "futbol", "maç", "stadyum", "süper lig", "spor", "stadium")),
-    ("HAVA", ("yağmur", "sağanak", "fırtına", "dolu", "kar", "meteoroloji", "deprem", "storm")),
+    ("HAVA", ("yağmur", "sağanak", "fırtına", "dolu", "meteoroloji", "deprem", "storm")),
 )
+
+
+def derive_cloudflare_image_auth_token(
+    bot_token: str,
+    *,
+    explicit_secret: str = "",
+) -> str:
+    """Derive auth header value matching `cloudflare/telegram_webhook.js` `/generate-image`."""
+    cleaned_explicit = explicit_secret.strip()
+    if cleaned_explicit and not cleaned_explicit.startswith("your_"):
+        return cleaned_explicit
+    cleaned_bot = bot_token.strip()
+    if cleaned_bot and not cleaned_bot.startswith("your_"):
+        return hashlib.sha256(f"newsroom-ai-image:{cleaned_bot}".encode()).hexdigest()
+    return ""
+
+
+def strip_internal_prompt_tags(prompt: str) -> str:
+    """Remove `[CATEGORY:...]`, `[VARIANT:...]`, `[SEED:...]` metadata before AI image calls."""
+    cleaned = _INTERNAL_TAGS_RE.sub("", prompt).strip()
+    # If prompt carries a `| Turkish headline` suffix used for fallback keyword routing,
+    # keep the rich English art-direction half before `|` when it is substantial.
+    if " | " in cleaned:
+        before_pipe = cleaned.split(" | ", 1)[0].strip()
+        if len(before_pipe) >= 40:
+            cleaned = before_pipe
+    if "no text" not in cleaned.lower():
+        cleaned = f"{cleaned}. Photorealistic 35mm documentary news photography, no text, no logos."
+    return cleaned[:950]
+
+
+def extract_prompt_seed(prompt: str) -> int:
+    """Derive a deterministic-yet-variant-aware positive seed for FLUX diffusion models."""
+    seed_match = _SEED_TAG_RE.search(prompt)
+    if seed_match:
+        return int(seed_match.group(1)) % 2_147_483_647
+    digest = hashlib.sha256(prompt.encode("utf-8")).digest()
+    base = int.from_bytes(digest[:4], "big") % 1_000_000
+    var_match = _VARIANT_TAG_RE.search(prompt)
+    if var_match:
+        base += int(var_match.group(1)) * 7_919
+    return max(1, base)
+
+
+def _fit_image_bytes_to_jpeg(
+    raw_bytes: bytes,
+    output_path: Path,
+    *,
+    width: int = 1080,
+    height: int = 900,
+) -> Path:
+    """Decode arbitrary JPEG/PNG bytes and center-fit to exact hero canvas dimensions."""
+    decoded = cv2.imdecode(np.frombuffer(raw_bytes, dtype=np.uint8), cv2.IMREAD_COLOR)
+    if decoded is None:
+        msg = "Failed to decode generated image bytes"
+        raise ValueError(msg)
+    h, w = decoded.shape[:2]
+    scale = max(width / w, height / h)
+    nw, nh = round(w * scale), round(h * scale)
+    resized = cv2.resize(decoded, (nw, nh), interpolation=cv2.INTER_AREA)
+    x0 = max(0, (nw - width) // 2)
+    y0 = max(0, (nh - height) // 2)
+    cropped = resized[y0 : y0 + height, x0 : x0 + width]
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    ok, encoded = cv2.imencode(".jpg", cropped, [int(cv2.IMWRITE_JPEG_QUALITY), 92])
+    if not ok:
+        msg = "Failed to encode resized AI background JPEG"
+        raise RuntimeError(msg)
+    output_path.write_bytes(encoded.tobytes())
+    return output_path
 
 
 def _default_backdrops_dir() -> Path:
@@ -72,7 +230,7 @@ def _default_backdrops_dir() -> Path:
 
 
 class LocalAtmosphericBackgroundGenerator:
-    """Selects curated copyright-free Gaziantep editorial photo backdrops with gradient fallback."""
+    """Selects topic-matched copyright-free Gaziantep editorial backdrops with gradient fallback."""
 
     def __init__(
         self,
@@ -90,16 +248,26 @@ class LocalAtmosphericBackgroundGenerator:
         if not self.backdrops_dir.is_dir():
             return None
 
-        cat_match = _CATEGORY_TAG_RE.search(prompt)
-        category = cat_match.group(1) if cat_match else ""
-        if not category:
-            lowered = prompt.lower()
-            for inferred_cat, cues in _KEYWORD_TO_CATEGORY:
-                if any(cue in lowered for cue in cues):
-                    category = inferred_cat
-                    break
+        lowered = prompt.lower()
+        candidates: list[str] = []
 
-        candidates = list(_BACKDROP_MAP.get(category, ("belediye_1.jpg", "asayis_1.jpg")))
+        # 1. High-specificity topic cues override broad category defaults
+        for cues, files in _TOPIC_SPECIFIC_BACKDROPS:
+            if any(cue in lowered for cue in cues):
+                candidates = list(files)
+                break
+
+        # 2. Fall back to explicit `[CATEGORY:...]` tag or broad keyword inference
+        if not candidates:
+            cat_match = _CATEGORY_TAG_RE.search(prompt)
+            category = cat_match.group(1) if cat_match else ""
+            if not category:
+                for inferred_cat, cues in _KEYWORD_TO_CATEGORY:
+                    if any(cue in lowered for cue in cues):
+                        category = inferred_cat
+                        break
+            candidates = list(_BACKDROP_MAP.get(category, ("belediye_1.jpg", "asayis_1.jpg")))
+
         existing = [
             self.backdrops_dir / name
             for name in candidates
@@ -111,36 +279,28 @@ class LocalAtmosphericBackgroundGenerator:
             return None
 
         var_match = _VARIANT_TAG_RE.search(prompt)
-        if var_match:
-            idx = int(var_match.group(1)) % len(existing)
-        else:
-            digest = hashlib.sha256(prompt.encode("utf-8")).digest()
-            idx = digest[0] % len(existing)
+        idx = int(var_match.group(1)) % len(existing) if var_match else 0
         return existing[idx]
 
     async def generate_background(self, prompt: str, output_path: Path) -> Path:
         """Render a thematic copyright-free Gaziantep editorial backdrop JPEG."""
         chosen = self._pick_curated_backdrop(prompt)
         if chosen is not None:
-            raw = cv2.imdecode(np.frombuffer(chosen.read_bytes(), dtype=np.uint8), cv2.IMREAD_COLOR)
-            if raw is not None:
-                h, w = raw.shape[:2]
-                scale = max(self.width / w, self.height / h)
-                nw, nh = round(w * scale), round(h * scale)
-                resized = cv2.resize(raw, (nw, nh), interpolation=cv2.INTER_AREA)
-                x0 = max(0, (nw - self.width) // 2)
-                y0 = max(0, (nh - self.height) // 2)
-                cropped = resized[y0 : y0 + self.height, x0 : x0 + self.width]
-                output_path.parent.mkdir(parents=True, exist_ok=True)
-                ok, encoded = cv2.imencode(".jpg", cropped, [int(cv2.IMWRITE_JPEG_QUALITY), 92])
-                if ok:
-                    output_path.write_bytes(encoded.tobytes())
-                    logger.info(
-                        "vision.curated_backdrop_selected",
-                        backdrop=chosen.name,
-                        output=str(output_path),
-                    )
-                    return output_path
+            try:
+                out = _fit_image_bytes_to_jpeg(
+                    chosen.read_bytes(),
+                    output_path,
+                    width=self.width,
+                    height=self.height,
+                )
+                logger.info(
+                    "vision.curated_backdrop_selected",
+                    backdrop=chosen.name,
+                    output=str(out),
+                )
+                return out
+            except (OSError, ValueError, RuntimeError):
+                pass
 
         # Fallback: moody studio gradient if curated photo library is unavailable
         y_grad = np.linspace(0.0, 1.0, self.height, dtype=np.float32)[:, None]
@@ -163,8 +323,79 @@ class LocalAtmosphericBackgroundGenerator:
         return output_path
 
 
+class CloudflareWorkersAIImageGenerator:
+    """$0/month Cloudflare Workers AI (`@cf/black-forest-labs/flux-1-schnell`) image adapter."""
+
+    def __init__(
+        self,
+        endpoint_url: str,
+        auth_token: str,
+        *,
+        steps: int = 4,
+        timeout_seconds: float = 35.0,
+        transport: httpx.AsyncBaseTransport | None = None,
+    ) -> None:
+        self.endpoint_url = endpoint_url.strip()
+        self.auth_token = auth_token.strip()
+        self.steps = steps
+        self.timeout_seconds = timeout_seconds
+        self._transport = transport
+
+    async def try_generate(self, prompt: str, output_path: Path) -> Path | None:
+        """Request a bespoke FLUX.1-schnell photograph; return Path or None on failure."""
+        clean_prompt = strip_internal_prompt_tags(prompt)
+        seed = extract_prompt_seed(prompt)
+        headers = {
+            "X-Newsroom-Auth": self.auth_token,
+            "Content-Type": "application/json",
+        }
+        payload: dict[str, Any] = {
+            "prompt": clean_prompt,
+            "steps": self.steps,
+            "seed": seed,
+        }
+        try:
+            async with httpx.AsyncClient(
+                timeout=self.timeout_seconds,
+                transport=self._transport,
+            ) as client:
+                resp = await client.post(self.endpoint_url, headers=headers, json=payload)
+                resp.raise_for_status()
+                content_type = resp.headers.get("content-type", "")
+                if "application/json" in content_type:
+                    data = resp.json()
+                    raw_b64 = str(data.get("image") or "")
+                    if not raw_b64:
+                        return None
+                    raw_bytes = base64.b64decode(raw_b64)
+                else:
+                    raw_bytes = resp.content
+            saved = _fit_image_bytes_to_jpeg(raw_bytes, output_path)
+            logger.info(
+                "vision.cloudflare_flux_generated",
+                output=str(saved),
+                seed=seed,
+                prompt_preview=clean_prompt[:90],
+            )
+            return saved
+        except (httpx.HTTPError, ValueError, RuntimeError) as exc:
+            logger.warning(
+                "vision.cloudflare_flux_fallback",
+                endpoint=self.endpoint_url,
+                error=str(exc)[:200],
+            )
+            return None
+
+    async def generate_background(self, prompt: str, output_path: Path) -> Path:
+        """Generate via Cloudflare FLUX or fall back to local curated studio backdrop."""
+        generated = await self.try_generate(prompt, output_path)
+        if generated is not None:
+            return generated
+        return await LocalAtmosphericBackgroundGenerator().generate_background(prompt, output_path)
+
+
 class ImagenBackgroundGenerator:
-    """Gemini native image generation REST adapter with fail-open local fallback."""
+    """Gemini native image generation REST adapter with 429 circuit-breaker & local fallback."""
 
     BASE_URL = "https://generativelanguage.googleapis.com/v1beta/models"
 
@@ -173,27 +404,39 @@ class ImagenBackgroundGenerator:
         api_key: str,
         model: str = "gemini-3.1-flash-image",
         timeout_seconds: float = 45.0,
+        transport: httpx.AsyncBaseTransport | None = None,
     ) -> None:
         self.api_key = api_key
         self.model = model
         self.timeout_seconds = timeout_seconds
+        self._transport = transport
+        self._quota_exhausted = False
         self._fallback = LocalAtmosphericBackgroundGenerator()
 
-    async def generate_background(self, prompt: str, output_path: Path) -> Path:
-        """Call Gemini image model using header auth; gracefully fall back on quota/tier errors."""
+    async def try_generate(self, prompt: str, output_path: Path) -> Path | None:
+        """Call Gemini image model; returns None (and trips circuit-breaker on 429) on failure."""
+        if self._quota_exhausted:
+            return None
+
+        clean_prompt = strip_internal_prompt_tags(prompt)
         url = f"{self.BASE_URL}/{self.model}:generateContent"
         headers = {
             "x-goog-api-key": self.api_key,
             "Content-Type": "application/json",
         }
         payload: dict[str, Any] = {
-            "contents": [{"parts": [{"text": prompt}]}],
+            "contents": [{"parts": [{"text": clean_prompt}]}],
             "generationConfig": {"responseModalities": ["IMAGE"]},
         }
 
         try:
-            async with httpx.AsyncClient(timeout=self.timeout_seconds) as client:
+            async with httpx.AsyncClient(
+                timeout=self.timeout_seconds,
+                transport=self._transport,
+            ) as client:
                 resp = await client.post(url, headers=headers, json=payload)
+                if resp.status_code == 429:
+                    self._quota_exhausted = True
                 resp.raise_for_status()
                 data = resp.json()
 
@@ -201,25 +444,68 @@ class ImagenBackgroundGenerator:
             for part in parts:
                 inline = part.get("inlineData")
                 if inline and inline.get("data"):
-                    output_path.parent.mkdir(parents=True, exist_ok=True)
-                    output_path.write_bytes(base64.b64decode(str(inline["data"])))
-                    return output_path
-        except (httpx.HTTPError, KeyError, IndexError) as exc:
+                    raw_bytes = base64.b64decode(str(inline["data"]))
+                    return _fit_image_bytes_to_jpeg(raw_bytes, output_path)
+        except (httpx.HTTPError, KeyError, IndexError, ValueError, RuntimeError) as exc:
             logger.warning(
                 "vision.genai_background_fallback",
                 model=self.model,
-                error=str(exc),
+                error=str(exc)[:200],
             )
+        return None
 
+    async def generate_background(self, prompt: str, output_path: Path) -> Path:
+        """Call Gemini image model; gracefully fall back to curated studio backdrop on error."""
+        generated = await self.try_generate(prompt, output_path)
+        if generated is not None:
+            return generated
         return await self._fallback.generate_background(prompt, output_path)
 
 
+class CompositeImageGenerator:
+    """Cascades across live AI image providers (Cloudflare FLUX -> Gemini) with curated fallback."""
+
+    def __init__(
+        self,
+        providers: Sequence[CloudflareWorkersAIImageGenerator | ImagenBackgroundGenerator],
+        *,
+        fallback: LocalAtmosphericBackgroundGenerator | None = None,
+    ) -> None:
+        self.providers = list(providers)
+        self.fallback = fallback or LocalAtmosphericBackgroundGenerator()
+
+    async def generate_background(self, prompt: str, output_path: Path) -> Path:
+        """Try each remote AI provider in order before falling back to local curated library."""
+        for provider in self.providers:
+            result = await provider.try_generate(prompt, output_path)
+            if result is not None:
+                return result
+        return await self.fallback.generate_background(prompt, output_path)
+
+
 def create_image_generator(settings: Settings) -> ImageGeneratorPort:
-    """Return Gemini Image generator if GEMINI_API_KEY is configured, else local studio fallback."""
-    key = settings.gemini_api_key.strip()
-    if key and not key.startswith("your_"):
-        return ImagenBackgroundGenerator(
-            api_key=key,
-            model=settings.gemini_image_model,
+    """Build cascading AI image generator: Cloudflare FLUX ($0) -> Gemini Image -> Local studio."""
+    providers: list[CloudflareWorkersAIImageGenerator | ImagenBackgroundGenerator] = []
+
+    cf_url = settings.cloudflare_image_url.strip()
+    cf_auth = derive_cloudflare_image_auth_token(
+        settings.telegram_bot_token,
+        explicit_secret=settings.cloudflare_image_secret,
+    )
+    if cf_url and cf_auth:
+        providers.append(CloudflareWorkersAIImageGenerator(endpoint_url=cf_url, auth_token=cf_auth))
+
+    gemini_key = settings.gemini_api_key.strip()
+    if gemini_key and not gemini_key.startswith("your_"):
+        providers.append(
+            ImagenBackgroundGenerator(
+                api_key=gemini_key,
+                model=settings.gemini_image_model,
+            )
         )
-    return LocalAtmosphericBackgroundGenerator()
+
+    if not providers:
+        return LocalAtmosphericBackgroundGenerator()
+    if len(providers) == 1:
+        return providers[0]
+    return CompositeImageGenerator(providers)
