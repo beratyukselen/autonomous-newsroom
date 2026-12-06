@@ -3270,6 +3270,68 @@
       "instagram_media_id": "18129667006928387",
       "published_at": "2026-12-06T15:33:11.275978+00:00",
       "created_at": "2026-12-06T15:31:32.227019+00:00"
+    },
+    "e7abc400-7722-483b-9b7b-4676331308fc": {
+      "id": "e7abc400-7722-483b-9b7b-4676331308fc",
+      "cluster_id": "725229a9-ad78-4a58-b732-fca36cb6a5ea",
+      "category": "ASAYIS",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "13921dde-7b24-4119-85a3-a47226cc7ee8",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "ŞAHİNBEY / AYDINBABA",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "AYDINBABA MAHALLESİ'NDE",
+          "headline_accent": "KORKUTAN YANGIN!",
+          "subheadline": "Şahinbey ilçesinde bir evde çıkan yangın mahallede panik yarattı. İtfaiyenin hızlı müdahalesi faciayı önledi.",
+          "background_image": "state/media/backgrounds/bg_725229a9-ad78-4a58-b732-fca36cb6a5ea.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "Adres",
+              "body_text": "Aydınbaba Mahallesi 57015 nolu sokak"
+            },
+            {
+              "icon": "flame",
+              "highlight_title": "Durum",
+              "body_text": "İtfaiye ekiplerince kontrol altına alındı"
+            },
+            {
+              "icon": "info",
+              "highlight_title": "Soruşturma",
+              "body_text": "Yangının çıkış nedeni araştırılıyor"
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_725229a9-ad78-4a58-b732-fca36cb6a5ea.jpg",
+        "title": "Gaziantep'te yangın: Mahalleli korkulu anlar yaşadı - Gaziantep Haber",
+        "category": "ASAYIS",
+        "district": "Şahinbey",
+        "neighborhood": "Aydınbaba",
+        "urgency_score": 9,
+        "explore_score": 59.0,
+        "source_count": 1,
+        "has_real_media": false,
+        "rendered_paths": [
+          "state/media/sahinbey_725229a9.jpg"
+        ],
+        "source_urls": [
+          "https://www.memohaber.com/amp/gaziantepte-yangin-mahalleli-korkulu-anlar-yasadi-84236"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_725229a9.jpg",
+      "caption": "Gaziantep'in Şahinbey ilçesinde mahalle sakinlerine korku dolu anlar yaşatan yangın, itfaiyenin hızlı müdahalesiyle büyümeden söndürüldü. \n\nEvinizde veya mahallenizde olası bir tehlikeyi fark ettiğinizde ilk olarak hangi numarayı arıyorsunuz? Yorumlarda buluşalım 👇\n\n📰 Kaynak: Gaziantep Haber\n\n#Şahinbey #Gaziantep #Aydınbaba #SonDakika #GaziantepHaber #Yangın #İtfaiye #Asayiş #ŞahinbeySonDakika",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-06T17:31:22.682654+00:00"
     }
   },
   "seen_articles": {
@@ -3396,7 +3458,8 @@
     "51eda9d18f71b7d91e5e1bf1e80edc0e": "2026-12-06T15:31:34.126643+00:00",
     "2346d4171e6473573f05a9d9ff3356cd": "2026-12-06T15:31:34.126643+00:00",
     "69f1e7d5b5f93915feaf1a9ff659ccee": "2026-12-06T15:31:34.126643+00:00",
-    "e219064f352b77a71cdec8cf2f3dbdff": "2026-12-06T15:31:34.126643+00:00"
+    "e219064f352b77a71cdec8cf2f3dbdff": "2026-12-06T15:31:34.126643+00:00",
+    "364c06bca5ad395352a8c653a91d2701": "2026-12-06T17:31:23.812386+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
