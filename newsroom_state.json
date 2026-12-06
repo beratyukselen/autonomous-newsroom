@@ -3333,6 +3333,68 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-06T17:31:22.682654+00:00"
+    },
+    "f4347963-70b9-4275-b6ba-5121083b8528": {
+      "id": "f4347963-70b9-4275-b6ba-5121083b8528",
+      "cluster_id": "e818c0da-6e9c-4b09-aeb6-b5d3ddd55249",
+      "category": "HAVA",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "d618578d-8954-41c6-8d4b-06cf17e01512",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "GAZİANTEP'E KAR GELİYOR!",
+          "headline_accent": "METEOROLOJİDEN KRİTİK UYARI",
+          "subheadline": "Sıcaklıklar sert düşüyor! 7-11 Aralık tarihleri arasında Gaziantep'te yağmur, ayaz ve kar yağışı bekleniyor.",
+          "background_image": "https://cdn.olaymedya.com/news/149858.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "calendar",
+              "highlight_title": "Tarih Aralığı",
+              "body_text": "Uyarı 7 ile 11 Aralık tarihleri arasındaki dönemi kapsıyor."
+            },
+            {
+              "icon": "bolt",
+              "highlight_title": "Sert Düşüş",
+              "body_text": "Gaziantep genelinde hava sıcaklıklarında ani ve keskin bir düşüş yaşanacak."
+            },
+            {
+              "icon": "bell",
+              "highlight_title": "Beklenen Olaylar",
+              "body_text": "Yağmur, şiddetli ayaz ve lapa lapa kar yağışı ihtimaline karşı tedbirli olunmalı."
+            }
+          ]
+        },
+        "background_image": "https://cdn.olaymedya.com/news/149858.jpg",
+        "title": "Gaziantep'e lapa lapa kar yağacak! Meterolojiden Uyarı",
+        "category": "HAVA",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 9,
+        "explore_score": 65.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_e818c0da.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/gaziantephaberler-gaziantep/17425273/gaziantepe-lapa-lapa-kar-yagacak-meterolojiden-uyari"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_e818c0da.jpg",
+      "caption": "Gaziantep için kış alarmı verildi! ❄️ Meteoroloji uyardı, sıcaklıklar çakılıyor.\n\n7-11 Aralık tarihleri arasında ilimiz genelinde yağmur, şiddetli ayaz ve kar yağışı bekleniyor. Şahinbey'de hazırlıklar başlarken, siz kışa hazır mısınız? Kar yağışını özlediniz mi, yoksa soğuktan nefret mi ediyorsunuz? Yorumlarda buluşalım! 👇\n\n#Gaziantep #Şahinbey #SonDakika #HavaDurumu #KarYağışı #Meteoroloji #GaziantepHaber\n\n📰 Kaynak: Olay Medya\n\n#Gaziantep #Şahinbey #SonDakika #HavaDurumu #KarYağışı #Meteoroloji #GaziantepHaber #Güncel #Kış",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-06T18:08:01.266715+00:00"
     }
   },
   "seen_articles": {
@@ -3460,7 +3522,8 @@
     "2346d4171e6473573f05a9d9ff3356cd": "2026-12-06T15:31:34.126643+00:00",
     "69f1e7d5b5f93915feaf1a9ff659ccee": "2026-12-06T15:31:34.126643+00:00",
     "e219064f352b77a71cdec8cf2f3dbdff": "2026-12-06T15:31:34.126643+00:00",
-    "364c06bca5ad395352a8c653a91d2701": "2026-12-06T17:31:23.812386+00:00"
+    "364c06bca5ad395352a8c653a91d2701": "2026-12-06T17:31:23.812386+00:00",
+    "98ca67bc1d3c3d06d79442cff40034da": "2026-12-06T18:08:04.611494+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
