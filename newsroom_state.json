@@ -2906,6 +2906,69 @@
       "instagram_media_id": "18114368249576591",
       "published_at": "2026-12-06T09:32:27.811196+00:00",
       "created_at": "2026-12-06T09:31:34.857802+00:00"
+    },
+    "841e94bf-ea3c-4c78-9104-ecc2abeee393": {
+      "id": "841e94bf-ea3c-4c78-9104-ecc2abeee393",
+      "cluster_id": "824873b0-f13e-4b97-bd70-899646c70498",
+      "category": "BELEDIYE",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "OCEAN_CIVIC",
+        "trace_id": "b0087095-5eff-4b2b-9a9f-dec2d09ab233",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "OCEAN_CIVIC",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "3 BİN 414 SOSYAL KONUTUN",
+          "headline_accent": "KURASI ÇEKİLDİ!",
+          "subheadline": "Gaziantep'te binlerce ailenin ev sahibi olma hayali gerçeğe dönüşüyor. Hak sahiplerini belirleyecek kura töreni coşkuyla gerçekleştirildi.",
+          "background_image": "state/media/backgrounds/bg_824873b0-f13e-4b97-bd70-899646c70498.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "home",
+              "highlight_title": "Konut Sayısı",
+              "body_text": "Toplam 3 bin 414 sosyal konutun hak sahipleri kura ile belirlendi."
+            },
+            {
+              "icon": "calendar",
+              "highlight_title": "Tören Tarihi",
+              "body_text": "Gaziantep'te merakla beklenen kura çekilişi bugün tamamlandı."
+            },
+            {
+              "icon": "check",
+              "highlight_title": "Yeni Yuvalar",
+              "body_text": "Hak sahipleri evlerine kavuşmak için gün saymaya başladı."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_824873b0-f13e-4b97-bd70-899646c70498.jpg",
+        "title": "3 bin 414 sosyal konutun kurası çekildi - Gaziantep Sabah Gazetesi",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 7,
+        "explore_score": 55.0,
+        "source_count": 2,
+        "has_real_media": false,
+        "rendered_paths": [
+          "state/media/sahinbey_824873b0.jpg"
+        ],
+        "source_urls": [
+          "https://news.google.com/rss/articles/CBMihwFBVV95cUxNekJaSWJDaUFEeTY3ZmZmaVpsaTVqRG5naHM4dGppdXZpSHdWZ3FUQmNSaHF4cWVtRUdZWUdSamJOdWx3dWR3VWZqZUV2THZCblA5MlU3ZzFnWFZUQkU1TVJ4Tk85OVhIZ2x1bDg0emczWEFFdUhyczZjOW9qQ2tiZnNLY3ZjT2M?oc=5",
+          "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbGhPX3VHTGtsOS1lNk5GdUNsX1ZTQWZLOTFDQkFaNE9Sb0VVc0liSXBFNVFzckN0NUEtMVRUZXJ6RGhhOWFaa1RHOEpRNXR2Q0Zod3ZwM1A5ZlRzVnFIUzNGOU1wU3padUdVclNNNjhuWW9henhSTXRmdURCQUZHNVVoVk9uUVBWakU1Z0NHUE9iTGZlajBvd1NMLXFkT1g5NEI5QmlrNEzSAbgBQVVfeXFMT3paOFYtelJfVWhzbmE0MWw4T0VxbnB1LUxsLVkydHcwbU94N0RrTnNMbk1NVUFwQk5DcWwyckNLY0FwR3pERnlZNnNoa0dwODZuTWlGTjROLWlxQnZtNVZHTmNxOFJRRWhCZG5Vd2N6d1R4R2VuMWlrQ2lLRVlOM2NLQ1hFaUVnV1ozSmZSd09zc18yeUo1VDBNODVCNjNXWjlHTlZQV0JkOUZPdjJIT1h6QmQteDdIXw?oc=5"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_824873b0.jpg",
+      "caption": "Gaziantep'te ev sahibi olma hayali kuran binlerce vatandaş için mutlu son! 🏡 3 bin 414 sosyal konutun hak sahipleri noter huzurunda gerçekleştirilen kura töreniyle belirlendi. \n\nSiz bu projeler hakkında ne düşünüyorsunuz? Yeni yuvasına kavuşan tüm hemşehrilerimize hayırlı olsun dileklerinizi iletmeyi unutmayın! 👇\n\n📰 Kaynak: Gaziantep Sabah Gazetesi, Habername.com\n\n#Şahinbey #Gaziantep #SosyalKonut #KuraÇekimi #SonDakika #GaziantepHaber #ŞahinbeySonDakika",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-06T12:31:47.465621+00:00"
     }
   },
   "seen_articles": {
@@ -3022,7 +3085,9 @@
     "13450ccf5997b5b2e1740b47f57afd52": "2026-12-06T05:31:49.053000+00:00",
     "ab88b2e87ec4fa61fcad122583257d0d": "2026-12-06T09:29:26.572695+00:00",
     "3ba623c7aca6e63df02ad0665f41a9b1": "2026-12-06T09:29:26.572695+00:00",
-    "dfa9a7a11429d05f9ca7c7e47372e704": "2026-12-06T09:31:36.396530+00:00"
+    "dfa9a7a11429d05f9ca7c7e47372e704": "2026-12-06T09:31:36.396530+00:00",
+    "8a6ca091aa621689adc8964a8edf0eec": "2026-12-06T12:31:49.710028+00:00",
+    "6b6c0fa71ee0931dcf8c7128e3c23abe": "2026-12-06T12:31:49.710028+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
