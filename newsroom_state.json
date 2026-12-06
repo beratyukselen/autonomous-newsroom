@@ -2719,6 +2719,68 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-05T20:14:37.674731+00:00"
+    },
+    "b159e4eb-d925-45fc-a184-082bf9e37bfe": {
+      "id": "b159e4eb-d925-45fc-a184-082bf9e37bfe",
+      "cluster_id": "1058db27-6ca5-463d-be3b-8cdcacdb9ba8",
+      "category": "SPOR",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "EMERALD_GOOD",
+        "trace_id": "912e2cce-8f0a-4fcb-aa6d-bf0ebfc0dbf2",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "EMERALD_GOOD",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "GAZİANTEP FK",
+          "headline_accent": "TRANSFER BOMBALARI",
+          "subheadline": "Gaziantep FK'nın yeni transfer hamleleri ve son dakika spor gelişmeleri yankı uyandırmaya devam ediyor!",
+          "background_image": "state/media/backgrounds/bg_1058db27-6ca5-463d-be3b-8cdcacdb9ba8.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "bolt",
+              "highlight_title": "Son Dakika",
+              "body_text": "Gaziantep FK transfer gelişmeleri Fotomaç'ta."
+            },
+            {
+              "icon": "star",
+              "highlight_title": "Gündem",
+              "body_text": "Kırmızı-siyahlı ekipte yeni sezon hazırlıkları."
+            },
+            {
+              "icon": "info",
+              "highlight_title": "Taraftar",
+              "body_text": "Gözler yönetimin yapacağı yeni açıklamalarda."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_1058db27-6ca5-463d-be3b-8cdcacdb9ba8.jpg",
+        "title": "GAZİANTEP HABERLERİ – Gaziantep Transfer Haberleri, Son Dakika Gelişmeler - Fotomaç",
+        "category": "SPOR",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 6,
+        "explore_score": 38.0,
+        "source_count": 1,
+        "has_real_media": false,
+        "rendered_paths": [
+          "state/media/sahinbey_1058db27.jpg"
+        ],
+        "source_urls": [
+          "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1zNGhiTlNTckx1N0lKNkdqX1QxSjNRNW9KeU1lVzQ4aVJSdWNjOUw2TnA1LUJtdzdPbHIxYUM4WUhnd1h1djFkOU9SNkY?oc=5"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_1058db27.jpg",
+      "caption": "Gaziantep FK'da transfer hareketliliği devam ediyor! Kulübün son durumu ve transfer gelişmeleri taraftarları heyecanlandırıyor. Sizce takımımıza hangi bölgeye takviye yapılmalı? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: Fotomaç\n\n#GaziantepFK #Gaziantep #Şahinbey #Sondakika #SporHaberleri #Fotomaç #KırmızıSiyah #Transfer",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-06T05:31:47.852246+00:00"
     }
   },
   "seen_articles": {
@@ -2831,7 +2893,8 @@
     "7248818c32bb5b056e2ad31069709947": "2026-12-05T20:14:40.171414+00:00",
     "c0fef001c284d9894ec4855bc8c5e1a1": "2026-12-05T20:14:40.171414+00:00",
     "0b3bef4f9b348e47689c88917694593c": "2026-12-05T20:14:40.171414+00:00",
-    "4f044dc061be8142516b823e66f8c6bb": "2026-12-05T20:14:40.171414+00:00"
+    "4f044dc061be8142516b823e66f8c6bb": "2026-12-05T20:14:40.171414+00:00",
+    "13450ccf5997b5b2e1740b47f57afd52": "2026-12-06T05:31:49.053000+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
