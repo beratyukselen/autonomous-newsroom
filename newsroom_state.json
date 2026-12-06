@@ -3180,6 +3180,96 @@
       "instagram_media_id": "18124310704953747",
       "published_at": "2026-12-06T14:31:51.453931+00:00",
       "created_at": "2026-12-06T14:31:42.050919+00:00"
+    },
+    "d2ab1699-4bb1-4dbd-89a8-3fbf847d5329": {
+      "id": "d2ab1699-4bb1-4dbd-89a8-3fbf847d5329",
+      "cluster_id": "515aebdc-d077-4a34-ad51-2fef20edb69d",
+      "category": "VEFAT_TAZIYE",
+      "template_type": "MEMORIAL_CARD",
+      "template_payload": {
+        "theme": "NOIR_MEMORIAL",
+        "trace_id": "2191f759-0b83-467c-854d-46f417e68744",
+        "card_payload": {
+          "template_type": "MEMORIAL_CARD",
+          "theme": "NOIR_MEMORIAL",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "header_badge": "BAŞIMIZ SAĞ OLSUN",
+          "person_name": "GAZİANTEP'TE ACI VEDA:",
+          "person_subtitle": "106 YAŞINDAKİ FATMA NİNE HAYATINI KAYBETTİ",
+          "portrait_image": null,
+          "message_body": "Asırlık çınar Fatma nine yaşamını yitirdi, sevenlerini yasa boğdu.",
+          "funeral_info": "Gaziantep'te uzun ömrüyle çevresindekilerin sevgisini kazanan 106 yaşındaki Fatma nine hayatını kaybetti."
+        },
+        "title": "Gaziantep'te 106 yaşındaki kadın hayatını kaybetti - Habertürk",
+        "category": "VEFAT_TAZIYE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 4,
+        "explore_score": 40.0,
+        "source_count": 2,
+        "has_real_media": false,
+        "rendered_paths": [
+          "state/media/sahinbey_515aebdc.jpg"
+        ],
+        "source_urls": [
+          "https://news.google.com/rss/articles/CBMitwFBVV95cUxObGVYX2laaHkzNjhKUE8xNmpfTmJQNzZ4NzY1dFZ4WEpqVjVzb2FzY2lGNjZ3VnVhZFFxVlBOcjNWZ2FxTktFWlpudFFDWDI3N21DRHlISEV2MUt5bFlYUUFMZWxWeWdlV3JSd0thTlo5UV9keHpsLXRxdDF1ay0wX2hvdldWWVYtSDRfUi1RX2JadTlXRVp1NEF0Ykd6Z2c5S0Q2Tl9FREF2cWEtRGdWbkJPdUxUakU?oc=5",
+          "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSW1nSkVpRW03dTF2VjBPZFJDSWtkT1NOX2VESGVmNlBvRTR6bmhiLXNlWF9VY3hOU19XalFmS2ZZYUxweFlkSS1UOS1udHRlNklSOUhXRkdIWWNaX1NXWGZUdl82U3ZBTzVGRDVQZ0JycGMyZVR2MTVkSEJRZHA5N080SGZCMDlTN0ppb3loWWFiWjI2Z3ZtWmZmaFRTcGtLNVE?oc=5"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_515aebdc.jpg",
+      "caption": "Gaziantep'te asırlık çınar Fatma nine 106 yaşında hayata gözlerini yumdu. Ailesine ve tüm sevenlerine sabır ve başsağlığı diliyoruz.\n\nSizce uzun ve sağlıklı bir yaşamın sırrı nedir? Yorumlarda buluşalım.\n\n📰 Kaynak: Habertürk, Yeni Şafak\n\n#Gaziantep #Şahinbey #SonDakika #Vefat #Başsağlığı #FatmaNine #Haber #GaziantepHaber",
+      "approval_status": "REJECTED",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-06T15:31:22.938331+00:00"
+    },
+    "f87eeebb-50b8-4b52-8fb8-fd7c0c4e29f5": {
+      "id": "f87eeebb-50b8-4b52-8fb8-fd7c0c4e29f5",
+      "cluster_id": "84c6d44d-6628-44ae-b731-0a400df3f0df",
+      "category": "VEFAT_TAZIYE",
+      "template_type": "MEMORIAL_CARD",
+      "template_payload": {
+        "theme": "NOIR_MEMORIAL",
+        "trace_id": "7dd8ce33-3542-458f-8ecc-59e1dee9f06c",
+        "card_payload": {
+          "template_type": "MEMORIAL_CARD",
+          "theme": "NOIR_MEMORIAL",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / İSLAHİYE",
+          "logo_path": "assets/logo.jpg",
+          "header_badge": "BAŞIMIZ SAĞ OLSUN",
+          "person_name": "Kıbrıs Gazisi",
+          "person_subtitle": "Hüseyin Kırmacı Vefat Etti",
+          "portrait_image": null,
+          "message_body": "Gaziantep'in İslahiye ilçesinde yaşayan Kıbrıs gazisi Hüseyin Kırmacı 73 yaşında hayatını kaybetti.",
+          "funeral_info": "Gaziantep'in İslahiye ilçesinden acı haber geldi. Kıbrıs gazisi Hüseyin Kırmacı, 73 yaşında hayatını kaybetti."
+        },
+        "title": "Gaziantepli Kıbrıs gazisi 73 yaşında hayatını kaybetti",
+        "category": "VEFAT_TAZIYE",
+        "district": "İslahiye",
+        "neighborhood": null,
+        "urgency_score": 7,
+        "explore_score": 59.0,
+        "source_count": 2,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_84c6d44d.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/gaziantephaberler-gaziantep/17425272/gaziantepli-kibris-gazisi-73-yasinda-hayatini-kaybetti",
+          "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVXhsY3ZyOUZGQWVuZ0JBeEl4ZDVjbGV2VjBGMUtEc3R1c0F6YlFmTU5qb1ZZbGtWeWhVaC14NmdtQTV5VHdSWjJHNTlRZlFSNjhzR3VXaWl2c0NGQnlnT2Q1Sm5Kbk1QSmktUmFLZHM4TnAzVnY5SUJPMnBaV2E1LTB2VkF4YUhMcXVNTnBvbmZockN0NC1XYXBMZ2Y2OExuTW1GTXpEV1k3Z3pBQXZVSzZJOUZWTXVKLUxsUUQ1VnlzSTlNRUtkUU5Na3hXQnhMRUE?oc=5"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_84c6d44d.jpg",
+      "caption": "Vatanımız için canını hiçe sayan gazilerimizi unutmuyoruz. İslahiye'de yaşayan Kıbrıs gazimiz Hüseyin Kırmacı'ya Allah'tan rahmet, kederli ailesine ve yakınlarına sabırlar diliyoruz. Kahramanımızın ruhu şad olsun.\n\nSiz de şehitlerimizi ve gazilerimizi anmak için düşüncelerinizi yorumlarda paylaşabilirsiniz.\n\n📰 Kaynak: Olay Medya, Habertürk\n\n#Gaziantep #İslahiye #KıbrısGazisi #HüseyinKırmacı #SonDakika #Vefat #Başsağlığı #ŞahinbeySonDakika",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-06T15:31:32.227019+00:00"
     }
   },
   "seen_articles": {
@@ -3302,7 +3392,11 @@
     "4da02044e41f5878edc15db2fb665304": "2026-12-06T13:40:31.275640+00:00",
     "d8872243c81595a713dba2fb13a94464": "2026-12-06T13:40:31.275640+00:00",
     "5293f265dedd9e39a7343c6c3916239a": "2026-12-06T13:45:19.678600+00:00",
-    "cca8f80875f41c875c4c9500c140cf19": "2026-12-06T13:45:19.678600+00:00"
+    "cca8f80875f41c875c4c9500c140cf19": "2026-12-06T13:45:19.678600+00:00",
+    "51eda9d18f71b7d91e5e1bf1e80edc0e": "2026-12-06T15:31:34.126643+00:00",
+    "2346d4171e6473573f05a9d9ff3356cd": "2026-12-06T15:31:34.126643+00:00",
+    "69f1e7d5b5f93915feaf1a9ff659ccee": "2026-12-06T15:31:34.126643+00:00",
+    "e219064f352b77a71cdec8cf2f3dbdff": "2026-12-06T15:31:34.126643+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
