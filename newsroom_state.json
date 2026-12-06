@@ -2781,6 +2781,69 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-06T05:31:47.852246+00:00"
+    },
+    "0aa5c431-b3e7-4254-a06e-a1e4db3b641c": {
+      "id": "0aa5c431-b3e7-4254-a06e-a1e4db3b641c",
+      "cluster_id": "6da0c8d0-02af-4d94-881c-33b251d951cf",
+      "category": "ELEKTRIK",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "AMBER_UTILITY",
+        "trace_id": "c5fa062e-4d4e-4ec4-a6ef-abbc91787046",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "AMBER_UTILITY",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "ŞAHİNBEY'DE ELEKTRİK KESİNTİSİ",
+          "headline_white": "6 ARALIK 2026",
+          "headline_accent": "PLANLI ELEKTRİK KESİNTİSİ",
+          "subheadline": "Şebeke iyileştirme ve bakım çalışmaları nedeniyle Gaziantep genelinde ve Şahinbey'de elektrik kesintisi uygulanacak.",
+          "background_image": "https://www.gazianteppostasi.com/uploads/news/2026/12/6b142a336b786_1796483635.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "calendar",
+              "highlight_title": "Tarih",
+              "body_text": "6 Aralık 2026 tarihinde planlı olarak gerçekleştirilecektir."
+            },
+            {
+              "icon": "clock",
+              "highlight_title": "Saat Aralıkları",
+              "body_text": "Kesintiler 09:30 - 17:30 ve 10:15 - 18:00 saatleri arasında uygulanacaktır."
+            },
+            {
+              "icon": "bolt",
+              "highlight_title": "Neden",
+              "body_text": "Şebeke iyileştirme ve altyapı bakım çalışmaları yapılmaktadır."
+            }
+          ]
+        },
+        "background_image": "https://www.gazianteppostasi.com/uploads/news/2026/12/6b142a336b786_1796483635.jpg",
+        "title": "Gaziantep’te o bölgelerde alarm! İşte 6 Aralık 2026 tarihli elektrik kesintisinin detayları - Gaziantep Postası",
+        "category": "ELEKTRIK",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 72.0,
+        "source_count": 2,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_6da0c8d0.jpg"
+        ],
+        "source_urls": [
+          "https://www.gazianteppostasi.com/gundem/gaziantep-te-o-bolgelerde-alarm-i-ste-6-aralik-2026-tarihli-elektrik-kesintisinin-detaylari",
+          "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS1Qwcm5Sb2JPek9zZFlWRHp2LWZtT3A1R094VUN2clB0WXB2SUlrZlM5TU1kVksxT1ZtbWRlU1p4NmsxVEcxc2VFNjhia2wzaFpvV2ZsdXdvLXJDeXlaVHFVWHlMZ0pjTTRWOHA2NExZamJSTmE5cXBXY2pGMlhoTEZ2dWF0UFVFamxJZUxGQjFKR1FyY0lXSlRBVdIBoAFBVV95cUxPMWxWWlRHblVjTDVaS01LaHZjNnR4OHFFRzlEQ0dIR1JYZUs1NFdUVXB4T2pPekQ3SzJ1ZmpPN1JjeHdmNl9QMlZ4cUczNC1PSXhEU2FwdVl6SjFjSDNCd0NDM0RrLU5LVDc1U085eHR4ZkdMaGZVQ0JBZXBzS2swTDYwcDZyME9raEVTZl95U3BycExKNHRSOWRLeE9JWHZi?oc=5"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_6da0c8d0.jpg",
+      "caption": "Şahinbey ve çevre bölgelerde yaşanacak planlı elektrik kesintisine dikkat! 6 Aralık 2026 tarihinde şebeke iyileştirme çalışmaları nedeniyle bazı cadde ve sokaklarda enerji kesintisi uygulanacak. Hazırlığınızı yapın.\n\nSizin mahallenizde kesinti var mı? Tedbirinizi aldınız mı?\n\n📰 Kaynak: Gaziantep Postası, Gaziantep Oluşum Gazetesi\n\n#Gaziantep #Şahinbey #ElektrikKesintisi #SonDakika #GaziantepSonDakika #ŞahinbeySondakika #6Aralık2026",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-06T09:29:24.235742+00:00"
     }
   },
   "seen_articles": {
@@ -2894,7 +2957,9 @@
     "c0fef001c284d9894ec4855bc8c5e1a1": "2026-12-05T20:14:40.171414+00:00",
     "0b3bef4f9b348e47689c88917694593c": "2026-12-05T20:14:40.171414+00:00",
     "4f044dc061be8142516b823e66f8c6bb": "2026-12-05T20:14:40.171414+00:00",
-    "13450ccf5997b5b2e1740b47f57afd52": "2026-12-06T05:31:49.053000+00:00"
+    "13450ccf5997b5b2e1740b47f57afd52": "2026-12-06T05:31:49.053000+00:00",
+    "ab88b2e87ec4fa61fcad122583257d0d": "2026-12-06T09:29:26.572695+00:00",
+    "3ba623c7aca6e63df02ad0665f41a9b1": "2026-12-06T09:29:26.572695+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
