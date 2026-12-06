@@ -69,11 +69,18 @@ _CARD_MODEL_BY_TEMPLATE: dict[TemplateType, type[BaseCardPayload]] = {
 }
 
 _REGEN_ART_DIRECTOR_PROMPT = (
-    "Sen @sahinbeysondakika Instagram sayfasının Baş Editörüsün. "
-    "Aşağıdaki haber için ÖNCEKİNDEN FARKLI, daha vurucu yeni bir manşet, kısa alt başlık "
-    "ve 3 ikonlu özet kutusu üret. summary_boxes içindeki icon alanı yalnızca şu listeden "
-    "olabilir: pin, phone, clock, calendar, bolt, droplet, gavel, flame, hospital, user, "
-    "family, bell, quote, road, info, trophy, check, star."
+    "Sen @sahinbeysondakika Instagram sayfasının Baş Editörü ve Sanat Yönetmenisin. "
+    "Aşağıdaki haber için ÖNCEKİNDEN FARKLI, daha vurucu yeni bir manşet, kısa alt başlık, "
+    "3 ikonlu özet kutusu ve habere BİREBİR uygun, yazısız, sinematik İngilizce arka plan "
+    "fotoğrafı üretim promptu (`image_generation_prompt`) üret. "
+    "`image_generation_prompt` mutlaka haberdeki somut olayı (ör. yangın/itfaiye müdahalesi, "
+    "kar yağışı/kış sokağı, modern sosyal konut apartmanları, hastane acil girişi, trafik, "
+    "futbol sahası vb.) Gaziantep/Türkiye atmosferinde 35mm haber fotoğrafçılığı tarzında "
+    "İngilizce tarif etmeli ve 'photorealistic editorial photojournalism, natural lighting, "
+    "no text, no words, no logos, no watermark' ifadesini içermelidir. "
+    "summary_boxes içindeki icon alanı yalnızca şu listeden olabilir: pin, phone, clock, "
+    "calendar, bolt, droplet, gavel, flame, hospital, user, family, bell, quote, road, info, "
+    "trophy, check, star."
 )
 
 
@@ -453,88 +460,116 @@ class EditorialPublishingUseCase:
             else f"GAZİANTEP / {_tr_upper(district)}"
         )
 
-        # Build refreshed card DTO: prefer stored card_payload, otherwise synthesize variation
-        card_payload: BaseCardPayload | None = None
-        stored_card = meta.get("card_payload")
-        if isinstance(stored_card, dict):
-            model_cls = _CARD_MODEL_BY_TEMPLATE.get(post.template_type)
-            if model_cls is not None:
-                try:
-                    updated_dict = dict(stored_card)
-                    updated_dict["theme"] = next_theme.value
-                    card_payload = model_cls.model_validate(updated_dict)
-                except Exception:
-                    card_payload = None
-
-        background_image = str(meta.get("background_image", "")).strip()
-        if not background_image and isinstance(stored_card, dict):
-            background_image = str(
-                stored_card.get("background_image") or stored_card.get("cover_image") or ""
-            ).strip()
-        # If editor taps 🎨 Görseli Yenile on a draft using an external news photo (e.g. agency
-        # watermark), replace it with a freshly generated copyright-free AI/studio backdrop.
-        needs_fresh_ai_bg = not background_image or background_image.startswith(
-            ("http://", "https://")
+        # Optionally generate fresh headline + bespoke AI scene prompt via LLM first
+        is_memorial = (
+            category == EventCategory.VEFAT_TAZIYE
+            or post.template_type == TemplateType.MEMORIAL_CARD
         )
-        if needs_fresh_ai_bg and self.image_generator is not None:
-            bg_path = (
-                self.regen_output_dir / "backgrounds" / f"bg_{str(post.id)[:8]}_v{attempt}.jpg"
-            )
-            generated_bg = await self.image_generator.generate_background(
-                f"[CATEGORY:{category.value}] [VARIANT:{attempt}] "
-                f"Editorial documentary backdrop in Gaziantep Turkey, no text: {title}",
-                bg_path,
-            )
-            background_image = str(generated_bg)
-
-        # Optionally generate fresh headline variation via LLM for editorial news cards
         is_editorial_news = post.template_type in {
             TemplateType.BREAKING_NEWS,
             TemplateType.VIRAL_CAROUSEL,
             TemplateType.QUOTE_VOICE,
         }
+        art: ArtDirectionPackage | None = None
         if is_editorial_news and self.llm_client is not None:
             try:
                 llm_res = await self.llm_client.generate_structured(
                     system_prompt=_REGEN_ART_DIRECTOR_PROMPT,
                     user_prompt=(
                         f"BASLIK: {title}\n"
+                        f"KATEGORI: {category.value}\n"
+                        f"ILCE_MAHALLE: {location_badge}\n"
                         f"VARYASYON_NO: {attempt}\n"
-                        f"MEVCUT_ACIKLAMA: {post.caption[:600]}"
+                        f"MEVCUT_ACIKLAMA: {post.caption[:650]}"
                     ),
                     response_model=ArtDirectionPackage,
                 )
                 art = llm_res.parsed
-                use_carousel = attempt % 2 == 0 and category != EventCategory.VEFAT_TAZIYE
-                if use_carousel:
-                    card_payload = ViralCarouselPayload(
-                        theme=next_theme,
-                        brand_name=_tr_upper(self.profile.display_name),
-                        instagram_handle=self.profile.instagram_handle,
-                        location_badge=location_badge,
-                        cover_image=background_image or post.rendered_image_path,
-                        hook_headline=f"{art.headline_white} {art.headline_accent}".strip(),
-                        hook_subheadline=art.kicker,
-                        detail_lead=art.subheadline,
-                        detail_paragraphs=art.detail_paragraphs or [art.subheadline],
-                    )
-                else:
-                    card_payload = BreakingNewsCardPayload(
-                        theme=next_theme,
-                        brand_name=_tr_upper(self.profile.display_name),
-                        instagram_handle=self.profile.instagram_handle,
-                        location_badge=location_badge,
-                        kicker=art.kicker,
-                        headline_white=art.headline_white,
-                        headline_accent=art.headline_accent,
-                        subheadline=art.subheadline,
-                        background_image=background_image or post.rendered_image_path,
-                        summary_items=art.summary_boxes,
-                    )
             except Exception as exc:
                 logger.warning(
                     "publishing.regen_llm_fallback", post_id=str(post.id), error=str(exc)
                 )
+
+        stored_card = meta.get("card_payload")
+        background_image = str(meta.get("background_image", "")).strip()
+        if not background_image and isinstance(stored_card, dict):
+            background_image = str(
+                stored_card.get("background_image") or stored_card.get("cover_image") or ""
+            ).strip()
+
+        # Whenever the editor taps 🎨 Görseli Yenile on an editorial news post, ALWAYS generate a
+        # brand-new bespoke AI photograph matched to this exact news story (even if the previous
+        # draft already had a local or external image) so broken/off-topic photos are replaced.
+        should_generate_fresh_ai_bg = is_editorial_news and not is_memorial
+        if should_generate_fresh_ai_bg and self.image_generator is not None:
+            bg_path = (
+                self.regen_output_dir / "backgrounds" / f"bg_{str(post.id)[:8]}_v{attempt}.jpg"
+            )
+            ai_scene = (
+                art.image_generation_prompt.strip()
+                if art is not None and art.image_generation_prompt
+                else ""
+            )
+            if not ai_scene:
+                summary_snippet = post.caption.split("\n\n")[0].strip()[:200]
+                ai_scene = (
+                    f"Photorealistic 35mm documentary news photograph depicting the scene of: "
+                    f"{title}. Context: {summary_snippet}. Setting in Gaziantep Turkey, "
+                    f"cinematic natural newsroom lighting, variation angle {attempt}, "
+                    f"no text, no words, no logos, no watermark."
+                )
+            unique_seed = int(datetime.now(UTC).timestamp()) % 1_000_000 + attempt * 9_973
+            generated_bg = await self.image_generator.generate_background(
+                f"[CATEGORY:{category.value}] [VARIANT:{attempt}] [SEED:{unique_seed}] "
+                f"{ai_scene} | {title}",
+                bg_path,
+            )
+            background_image = str(generated_bg)
+
+        # Build refreshed card DTO: prefer freshly generated LLM art direction, otherwise update
+        # stored card_payload (CRITICAL: inject the newly generated `background_image` too!)
+        card_payload: BaseCardPayload | None = None
+        if art is not None:
+            use_carousel = attempt % 2 == 0 and not is_memorial
+            if use_carousel:
+                card_payload = ViralCarouselPayload(
+                    theme=next_theme,
+                    brand_name=_tr_upper(self.profile.display_name),
+                    instagram_handle=self.profile.instagram_handle,
+                    location_badge=location_badge,
+                    cover_image=background_image or post.rendered_image_path,
+                    hook_headline=f"{art.headline_white} {art.headline_accent}".strip(),
+                    hook_subheadline=art.kicker,
+                    detail_lead=art.subheadline,
+                    detail_paragraphs=art.detail_paragraphs or [art.subheadline],
+                )
+            else:
+                card_payload = BreakingNewsCardPayload(
+                    theme=next_theme,
+                    brand_name=_tr_upper(self.profile.display_name),
+                    instagram_handle=self.profile.instagram_handle,
+                    location_badge=location_badge,
+                    kicker=art.kicker,
+                    headline_white=art.headline_white,
+                    headline_accent=art.headline_accent,
+                    subheadline=art.subheadline,
+                    background_image=background_image or post.rendered_image_path,
+                    summary_items=art.summary_boxes,
+                )
+        elif isinstance(stored_card, dict):
+            model_cls = _CARD_MODEL_BY_TEMPLATE.get(post.template_type)
+            if model_cls is not None:
+                try:
+                    updated_dict = dict(stored_card)
+                    updated_dict["theme"] = next_theme.value
+                    if background_image:
+                        if "background_image" in updated_dict:
+                            updated_dict["background_image"] = background_image
+                        if "cover_image" in updated_dict:
+                            updated_dict["cover_image"] = background_image
+                    card_payload = model_cls.model_validate(updated_dict)
+                except Exception:
+                    card_payload = None
 
         if card_payload is None:
             words = title.split()

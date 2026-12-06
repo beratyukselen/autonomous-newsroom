@@ -160,6 +160,26 @@ class JsonFilePostRepository:
                 categories.append(EventCategory(str(raw_cat)))
         return source_keys, categories
 
+    def get_recent_post_titles(self, *, hours: int = 48) -> list[str]:
+        """Return titles of non-utility posts created in the last `hours` for cross-run dedup."""
+        cutoff = datetime.now(UTC) - timedelta(hours=hours)
+        posts: dict[str, dict[str, Any]] = self._data.get("posts", {})
+        titles: list[str] = []
+        for row in posts.values():
+            if row.get("template_type") in {
+                TemplateType.PHARMACY_DUTY.value,
+                TemplateType.POWER_OUTAGE.value,
+            }:
+                continue
+            ts = _parse_dt(row.get("created_at") or row.get("published_at"))
+            if ts is None or ts < cutoff:
+                continue
+            payload = row.get("template_payload") or {}
+            title = str(payload.get("title") or "").strip()
+            if title:
+                titles.append(title)
+        return titles
+
     def prune_old_records(
         self,
         *,

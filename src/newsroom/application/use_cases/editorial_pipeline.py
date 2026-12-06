@@ -19,6 +19,7 @@ from newsroom.domain.rules import (
     is_placeholder_or_logo_media,
 )
 from newsroom.infrastructure.ai.newsroom_graph import NewsroomMultiAgentGraph
+from newsroom.infrastructure.vision.photo_auditor import NewsPhotoAuditorPort
 
 
 @dataclass(frozen=True, slots=True)
@@ -44,9 +45,12 @@ class ProducePostFromClusterUseCase:
         self,
         graph: NewsroomMultiAgentGraph,
         renderer: CardRendererPort,
+        *,
+        photo_auditor: NewsPhotoAuditorPort | None = None,
     ) -> None:
         self.graph = graph
         self.renderer = renderer
+        self.photo_auditor = photo_auditor
 
     async def execute(
         self,
@@ -74,7 +78,18 @@ class ProducePostFromClusterUseCase:
                     article_text=article_text,
                 ):
                     continue
+                if (
+                    self.photo_auditor is not None
+                    and not await self.photo_auditor.is_clean_editorial_photo(
+                        url, headline=cluster.canonical_title
+                    )
+                ):
+                    continue
                 media_urls.append(url)
+                if len(media_urls) >= 2:
+                    break
+            if len(media_urls) >= 2:
+                break
 
         state = await self.graph.run(
             cluster_id=str(cluster.id),
