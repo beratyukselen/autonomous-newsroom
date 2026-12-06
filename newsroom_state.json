@@ -3277,36 +3277,36 @@
       "category": "ASAYIS",
       "template_type": "BREAKING_NEWS",
       "template_payload": {
-        "theme": "CRIMSON_ALERT",
+        "theme": "OCEAN_CIVIC",
         "trace_id": "13921dde-7b24-4119-85a3-a47226cc7ee8",
         "card_payload": {
           "template_type": "BREAKING_NEWS",
-          "theme": "CRIMSON_ALERT",
+          "theme": "OCEAN_CIVIC",
           "brand_name": "ŞAHİNBEY SON DAKİKA",
           "instagram_handle": "@sahinbeysondakika",
           "location_badge": "ŞAHİNBEY / AYDINBABA",
           "logo_path": "assets/logo.jpg",
           "kicker": "SON DAKİKA",
-          "headline_white": "AYDINBABA MAHALLESİ'NDE",
-          "headline_accent": "KORKUTAN YANGIN!",
-          "subheadline": "Şahinbey ilçesinde bir evde çıkan yangın mahallede panik yarattı. İtfaiyenin hızlı müdahalesi faciayı önledi.",
+          "headline_white": "ŞAHİNBEY'DE KORKUTAN",
+          "headline_accent": "ALEVLER!",
+          "subheadline": "Gaziantep'te bir mahallede çıkan yangın paniğe neden olurken, itfaiye ekiplerinin zamanında müdahalesi olası bir facianın önüne geçti.",
           "background_image": "state/media/backgrounds/bg_725229a9-ad78-4a58-b732-fca36cb6a5ea.jpg",
           "inset": null,
           "summary_items": [
             {
-              "icon": "pin",
-              "highlight_title": "Adres",
-              "body_text": "Aydınbaba Mahallesi 57015 nolu sokak"
-            },
-            {
               "icon": "flame",
-              "highlight_title": "Durum",
-              "body_text": "İtfaiye ekiplerince kontrol altına alındı"
+              "highlight_title": "ANİ YANGIN",
+              "body_text": "Kısa sürede büyüyen alevler mahalleyi sarstı."
             },
             {
-              "icon": "info",
-              "highlight_title": "Soruşturma",
-              "body_text": "Yangının çıkış nedeni araştırılıyor"
+              "icon": "bell",
+              "highlight_title": "HIZLI İHBAR",
+              "body_text": "Vatandaşların erken uyarısı faciayı önledi."
+            },
+            {
+              "icon": "check",
+              "highlight_title": "KONTROL ALTINDA",
+              "body_text": "İtfaiyenin müdahalesiyle yangın söndürüldü."
             }
           ]
         },
@@ -3320,13 +3320,14 @@
         "source_count": 1,
         "has_real_media": false,
         "rendered_paths": [
-          "state/media/sahinbey_725229a9.jpg"
+          "state/media/sahinbey_e7abc400_v1.jpg"
         ],
         "source_urls": [
           "https://www.memohaber.com/amp/gaziantepte-yangin-mahalleli-korkulu-anlar-yasadi-84236"
-        ]
+        ],
+        "regen_attempt": 1
       },
-      "rendered_image_path": "state/media/sahinbey_725229a9.jpg",
+      "rendered_image_path": "state/media/sahinbey_e7abc400_v1.jpg",
       "caption": "Gaziantep'in Şahinbey ilçesinde mahalle sakinlerine korku dolu anlar yaşatan yangın, itfaiyenin hızlı müdahalesiyle büyümeden söndürüldü. \n\nEvinizde veya mahallenizde olası bir tehlikeyi fark ettiğinizde ilk olarak hangi numarayı arıyorsunuz? Yorumlarda buluşalım 👇\n\n📰 Kaynak: Gaziantep Haber\n\n#Şahinbey #Gaziantep #Aydınbaba #SonDakika #GaziantepHaber #Yangın #İtfaiye #Asayiş #ŞahinbeySonDakika",
       "approval_status": "PENDING",
       "instagram_media_id": null,
