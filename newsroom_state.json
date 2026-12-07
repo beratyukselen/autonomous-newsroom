@@ -3823,6 +3823,52 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-07T13:25:47.893120+00:00"
+    },
+    "4b8c0d8c-37fc-4b41-8ba4-98577fe5864e": {
+      "id": "4b8c0d8c-37fc-4b41-8ba4-98577fe5864e",
+      "cluster_id": "51563ceb-715c-45bc-b142-ff8555730693",
+      "category": "BELEDIYE",
+      "template_type": "QUOTE_VOICE",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "1963dbdf-159b-4b68-9f02-9935df31409d",
+        "card_payload": {
+          "template_type": "QUOTE_VOICE",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "badge_label": "ŞAHİNBEY BELEDİYESİ",
+          "quote_text": "Halk sağlığı bizim kırmızı çizgimizdir; vatandaşımızın sofrasına uzanan hiçbir ihmale ve tarihi geçmiş ürün satışına asla müsamaha göstermeyeceğiz.",
+          "speaker_name": "Mehmet Tahmazoğlu",
+          "speaker_role": "Şahinbey Belediye Başkanı",
+          "background_image": "https://www.mersinhaber.com/cropp/1200x675/Depo/haber/870082/org/870082.webp",
+          "portrait_image": null,
+          "call_to_action": "Mahallenizdeki sorunları DM üzerinden bize iletebilirsiniz."
+        },
+        "background_image": "https://www.mersinhaber.com/cropp/1200x675/Depo/haber/870082/org/870082.webp",
+        "title": "Gaziantep Şahinbey'de GAP Gross Marketi Tarihi Geçmiş Ürünler Sebebiyle Kapatıldı - Mersin Haber",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 9,
+        "explore_score": 65.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_51563ceb.jpg"
+        ],
+        "source_urls": [
+          "https://www.mersinhaber.com/haber-gaziantep-sahinbeyde-gap-gross-marketi-tarihi-gecmis-urunler-sebebiyle-kapatildi/870082"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_51563ceb.jpg",
+      "caption": "Şahinbey Belediyesi'nden halk sağlığını tehdit eden işletmelere geçit yok! 🚨 Yapılan denetimlerde tarihi geçmiş ürünler satan GAP Gross marketinin faaliyetleri 3 gün süreyle durduruldu. Şahinbey Belediye Başkanı Mehmet Tahmazoğlu, vatandaşların güvenilir gıdaya ulaşması için denetimlerin kararlılıkla süreceğini belirtti.\n\nSizce halk sağlığını tehlikeye atan işletmelere uygulanan bu cezalar yeterli mi? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: Mersin Haber\n\n#Şahinbey #Gaziantep #MehmetTahmazoğlu #SonDakika #Zabıta #HalkSağlığı #Denetim #GaziantepSonDakika #ŞahinbeyBelediyesi",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-07T14:12:39.408189+00:00"
     }
   },
   "seen_articles": {
@@ -3987,7 +4033,12 @@
     "e13e88b4c4740b7d0c90c09f5f7b5078": "2026-12-07T12:37:28.045604+00:00",
     "b79bfc1b32351e8668ad492f659e04e1": "2026-12-07T12:37:28.045604+00:00",
     "154c4d69cd8cf19b7693d42c7cd24774": "2026-12-07T12:37:28.045604+00:00",
-    "3be8eb5be9c514d301ac28a9252089a1": "2026-12-07T12:47:27.762910+00:00"
+    "3be8eb5be9c514d301ac28a9252089a1": "2026-12-07T12:47:27.762910+00:00",
+    "b893621673022b0f2a6fd8e00b2c8479": "2026-12-07T14:12:41.056957+00:00",
+    "f51157cd0d22ac703eee433fa4e84c4a": "2026-12-07T14:12:41.056957+00:00",
+    "61ad340502a5c2ddb2e150bf3f6dc28e": "2026-12-07T14:12:41.056957+00:00",
+    "fb491dd6626b80c38654efc3949964df": "2026-12-07T14:12:41.056957+00:00",
+    "1983b2f9ea21683f6beae28497e06dfd": "2026-12-07T14:12:41.056957+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
