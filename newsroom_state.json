@@ -3581,6 +3581,69 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-07T08:37:31.893017+00:00"
+    },
+    "f5d184f4-3462-478a-8886-128bf0afc42d": {
+      "id": "f5d184f4-3462-478a-8886-128bf0afc42d",
+      "cluster_id": "2af3a581-3365-425f-b21e-04b59ae128ee",
+      "category": "ASAYIS",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "5ee573a2-7a8c-435f-b5d1-54faf9b36930",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "GAZİANTEP'TE SOBA KABUSU!",
+          "headline_accent": "6 KİŞİ ETKİLENDİ",
+          "subheadline": "Şahinbey ilçesinde sobadan sızan karbonmonoksit gazından zehirlenen vatandaşlar hastaneye kaldırıldı.",
+          "background_image": "state/media/backgrounds/bg_2af3a581-3365-425f-b21e-04b59ae128ee.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "BÖLGE",
+              "body_text": "Şahinbey ilçesi Muhacirosman Mahallesi."
+            },
+            {
+              "icon": "hospital",
+              "highlight_title": "DURUM",
+              "body_text": "Zehirlenen vatandaşlar tedavi altına alındı."
+            },
+            {
+              "icon": "info",
+              "highlight_title": "UYARI",
+              "body_text": "Lodos ve baca zehirlenmelerine karşı dikkat!"
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_2af3a581-3365-425f-b21e-04b59ae128ee.jpg",
+        "title": "Gaziantep'te soba zehirlenmesi: 6 kişi hastaneye kaldırıldı - Gaziantep Postası",
+        "category": "ASAYIS",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 72.0,
+        "source_count": 2,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_2af3a581.jpg"
+        ],
+        "source_urls": [
+          "https://www.gazianteppostasi.com/asayis/gaziantep-te-soba-zehirlenmesi-6-kisi-hastaneye-kaldirildi",
+          "https://news.google.com/rss/articles/CBMiowFBVV95cUxORlQ5VEFHTG52eXVDYkpjQ3dlMkc4TGRwN0psd21FY0FjdklaRHdnSVlnRGV0Sl9vMUN5NXBSSndaUmdZZ25TT2Ntdm1CVGZDZG95NkpTdUFBV0ZncUtXbEY5ZnF4ZWZHSjdyTGlCYi0yMWNDMnkwUkF2WGJCU3l6ZmR2YzNndHZTeTA2WjhXSk5IbHh6TVBWbEhsYzBCZkdYUWtv?oc=5"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_2af3a581.jpg",
+      "caption": "Gaziantep Şahinbey'den acil haber! Soba zehirlenmesi vakasıyla ilgili ekipler sevk edildi. Detaylar ve gelişmeler için takipte kalın. Siz bu konuda ne düşünüyorsunuz?\n\n📰 Kaynak: Gaziantep Postası\n\n#Gaziantep #Şahinbey #SonDakika #SobaZehirlenmesi #Haber #GaziantepHaber #Asayiş",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-07T09:32:06.707234+00:00"
     }
   },
   "seen_articles": {
@@ -3725,7 +3788,12 @@
     "f0977bf4d4ca18fa927b1e6c0c1da957": "2026-12-07T08:37:33.114391+00:00",
     "e74f6fc78f8f8cbf724d03c91466aaee": "2026-12-07T08:37:33.114391+00:00",
     "838cf67ae9ab86db4e135dc842ec9163": "2026-12-07T08:37:33.114391+00:00",
-    "2e3935df391e55bd0f16dc2b9a332c08": "2026-12-07T08:37:33.114391+00:00"
+    "2e3935df391e55bd0f16dc2b9a332c08": "2026-12-07T08:37:33.114391+00:00",
+    "775d13d29304efebae91b6e77fef305d": "2026-12-07T09:32:09.071932+00:00",
+    "8163fdce6df97e8edc226aa8e057f98b": "2026-12-07T09:32:09.071932+00:00",
+    "aceda7fe60b7fbd33e0ddd4eb59c51f6": "2026-12-07T09:32:09.071932+00:00",
+    "69ba1a3dbf4391a1d5955c8566e0ae65": "2026-12-07T09:32:09.071932+00:00",
+    "19eda1bae1e15bc7d352b65105704ac7": "2026-12-07T09:32:09.071932+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
