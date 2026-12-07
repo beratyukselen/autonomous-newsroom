@@ -3953,6 +3953,55 @@
       "instagram_media_id": "18035573762914628",
       "published_at": "2026-12-07T14:31:57.708375+00:00",
       "created_at": "2026-12-07T14:31:45.500735+00:00"
+    },
+    "16e91cc5-7fa1-4110-925e-572e8c5dd646": {
+      "id": "16e91cc5-7fa1-4110-925e-572e8c5dd646",
+      "cluster_id": "21de4a9f-66b6-4741-8218-9ef574fbd563",
+      "category": "VATANDAS_IHBAR",
+      "template_type": "VIRAL_CAROUSEL",
+      "template_payload": {
+        "theme": "EMERALD_GOOD",
+        "trace_id": "4fb98589-0926-490d-9c11-78710346ebe0",
+        "card_payload": {
+          "template_type": "VIRAL_CAROUSEL",
+          "theme": "EMERALD_GOOD",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "cover_image": "https://foto.sondakika.com/crop/550x345/webp/haber/2026/12/07/gaziantep-te-ogretmen-soluk-borusuna-misir-kacan-20500842_7188_sd.jpg",
+          "hook_headline": "MISIR NEFES KESTİ ÖĞRETMENİ HEIMLICH İLE KURTARDI!",
+          "hook_subheadline": "ŞAHİNBEY'DE KORKU DOLU ANLAR",
+          "detail_lead": "Şahinbey Emine Konukoğlu Anadolu Lisesinde soluk borusuna patlamış mısır kaçan 9. sınıf öğrencisi Zümra, matematik öğretmeninin Heimlich manevrasıyla hayata tutundu.",
+          "detail_paragraphs": [
+            "Gaziantep'in Şahinbey ilçesindeki Emine Konukoğlu Anadolu Lisesinde korku dolu anlar yaşandı. 9. sınıf öğrencisi Zümra Kındıra, teneffüs esnasında yediği patlamış mısırın soluk borusuna kaçması sonucu nefessiz kaldı.",
+            "Öğrencisinin fenalaştığını ve nefes alamadığını fark eden matematik öğretmeni Özgür Ersin Keskin, saniyeler içinde müdahale ederek Heimlich manevrası uyguladı. İki hamlede mısır tanesini çıkartan öğretmen, öğrencisini ölümden döndürdü.",
+            "Kahraman öğretmen Keskin, bu kritik müdahaleyi Milli Eğitim Müdürlüğü tarafından verilen ilk yardım eğitimi sayesinde gerçekleştirdiğini vurgulayarak ilk yardımın önemine dikkat çekti."
+          ]
+        },
+        "background_image": "https://foto.sondakika.com/crop/550x345/webp/haber/2026/12/07/gaziantep-te-ogretmen-soluk-borusuna-misir-kacan-20500842_7188_sd.jpg",
+        "title": "Bir avuç mısır az daha canından ediyordu! İmdadına öğretmeni yetişti",
+        "category": "VATANDAS_IHBAR",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 60.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_21de4a9f_01.jpg",
+          "state/media/sahinbey_21de4a9f_02.jpg"
+        ],
+        "source_urls": [
+          "https://www.sondakika.com/3-sayfa/haber-gaziantep-te-nefes-borusu-tikanan-ogrenciyi-20500843/"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_21de4a9f_01.jpg",
+      "caption": "🚨 Şahinbey'de nefes kesen anlar! Emine Konukoğlu Anadolu Lisesinde teneffüste patlamış mısır yiyen 9. sınıf öğrencisi Zümra Kındıra'nın soluk borusuna mısır kaçtı.\n\nÖğrencisinin tıkanıp nefessiz kaldığını gören matematik öğretmeni Özgür Ersin Keskin, soğukkanlılıkla Heimlich manevrası uyguladı. İki doğru hamleyle öğrencisini yeniden hayata bağlayan kahraman öğretmen, bu hayat kurtaran yöntemi MEB'in ilk yardım kursunda öğrendiğini belirtti.\n\nOkullarda ve günlük hayatta ilk yardım eğitiminin ne kadar hayati olduğunu bir kez daha gördük. Sizce her vatandaşın ilk yardım eğitimi alması zorunlu olmalı mı? Yorumlarda düşüncelerinizi paylaşın! 👇\n\n📰 Kaynak: SonDakika.com\n\n#gaziantep #sahinbey #sahinbeysondakika #gaziantephaber #heimlichmanevrasi #ilkyardim #kahramanogretmen #sondakikagaziantep",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-07T15:33:07.283142+00:00"
     }
   },
   "seen_articles": {
@@ -4122,7 +4171,17 @@
     "f51157cd0d22ac703eee433fa4e84c4a": "2026-12-07T14:12:41.056957+00:00",
     "61ad340502a5c2ddb2e150bf3f6dc28e": "2026-12-07T14:12:41.056957+00:00",
     "fb491dd6626b80c38654efc3949964df": "2026-12-07T14:12:41.056957+00:00",
-    "1983b2f9ea21683f6beae28497e06dfd": "2026-12-07T14:12:41.056957+00:00"
+    "1983b2f9ea21683f6beae28497e06dfd": "2026-12-07T14:12:41.056957+00:00",
+    "788ff40d4de3b1a6bb606cbc093e61f4": "2026-12-07T15:33:09.874728+00:00",
+    "9e4a295f0a84fae4ee5e387d15b4da48": "2026-12-07T15:33:09.874728+00:00",
+    "12fcf5048c46271a362b6ab4267c4faf": "2026-12-07T15:33:09.874728+00:00",
+    "f536ac76b38e05d91070961e4ebd3815": "2026-12-07T15:33:09.874728+00:00",
+    "1658b977a584f281658903d5ae44c097": "2026-12-07T15:33:09.874728+00:00",
+    "f641c5628c6151d2a1efe13d7b5152af": "2026-12-07T15:33:09.874728+00:00",
+    "04f779cf2a09b91372b3e551b37832e6": "2026-12-07T15:33:09.874728+00:00",
+    "22edcfc10f162a886c018319dfdeb91f": "2026-12-07T15:33:09.874728+00:00",
+    "47fa07cb61f4cfe79a49534340a78845": "2026-12-07T15:33:09.874728+00:00",
+    "14fd4a8314330653e924b18085303201": "2026-12-07T15:33:09.874728+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
