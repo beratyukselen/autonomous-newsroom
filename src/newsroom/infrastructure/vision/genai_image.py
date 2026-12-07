@@ -344,15 +344,15 @@ class CloudflareWorkersAIImageGenerator:
     async def try_generate(self, prompt: str, output_path: Path) -> Path | None:
         """Request a bespoke FLUX.1-schnell photograph; return Path or None on failure."""
         clean_prompt = strip_internal_prompt_tags(prompt)
-        seed = extract_prompt_seed(prompt)
         headers = {
             "X-Newsroom-Auth": self.auth_token,
             "Content-Type": "application/json",
         }
+        # Cloudflare Workers AI `@cf/black-forest-labs/flux-1-schnell` rejects extra keys like
+        # `seed` (error 5006), so only send supported `prompt` and `steps` fields.
         payload: dict[str, Any] = {
             "prompt": clean_prompt,
             "steps": self.steps,
-            "seed": seed,
         }
         try:
             async with httpx.AsyncClient(
@@ -374,7 +374,6 @@ class CloudflareWorkersAIImageGenerator:
             logger.info(
                 "vision.cloudflare_flux_generated",
                 output=str(saved),
-                seed=seed,
                 prompt_preview=clean_prompt[:90],
             )
             return saved
