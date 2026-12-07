@@ -3759,6 +3759,70 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-07T13:24:26.318540+00:00"
+    },
+    "c964daf7-2b80-4866-8536-b234e6a3d89a": {
+      "id": "c964daf7-2b80-4866-8536-b234e6a3d89a",
+      "cluster_id": "b662a62b-fe8f-48a7-bac1-a70f18e17534",
+      "category": "BELEDIYE",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "AMBER_UTILITY",
+        "trace_id": "2d48b52a-1151-42da-b5d3-c26f682a6543",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "AMBER_UTILITY",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "ULU ÇINARLAR DÖNDÜ",
+          "headline_white": "41 YILLIK EMEKTAR ÇİFTLER",
+          "headline_accent": "MEMLEKETE KAVUŞTU!",
+          "subheadline": "Gaziantep Büyükşehir Belediyesi'nin Umre projesi kapsamında kutsal topraklara gönderilen 7'nci kafile, ibadetlerini tamamlayarak Gaziantep Havalimanı'nda dualarla karşılandı.",
+          "background_image": "state/media/backgrounds/bg_d0e98543_v5.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "family",
+              "highlight_title": "41 Yıllık Evlilik",
+              "body_text": "Örnek emektar çiftler Mekke ve Medine'deki Umre görevlerini tamamladı."
+            },
+            {
+              "icon": "pin",
+              "highlight_title": "Sıcak Karşılama",
+              "body_text": "7'nci kafile Gaziantep Havalimanı'nda aileleri ve yetkililerce karşılandı."
+            },
+            {
+              "icon": "star",
+              "highlight_title": "Örnek Proje",
+              "body_text": "Büyükşehir Belediyesi'nin aile yapısını destekleyen hizmeti sürüyor."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_d0e98543_v5.jpg",
+        "title": "Gaziantep'te \"41 Yıllık Evli Ulu Çınarlarımızı Kutsal Topraklarla Buluşturuyoruz\" projesi sürüyor - Habertürk",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 5,
+        "explore_score": 45.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_d0e98543_v5.jpg"
+        ],
+        "source_urls": [
+          "https://yerel-haberler.haberturk.com/gaziantep-haberleri/gaziantepte-41-yillik-evli-ulu-cinarlarimizi-kutsal-topraklarla-bulusturuyoruz-projesi-119544436"
+        ],
+        "regen_attempt": 5,
+        "parent_post_id": "d0e98543-58a2-44bb-84a3-58ec9f535b26"
+      },
+      "rendered_image_path": "state/media/sahinbey_d0e98543_v5.jpg",
+      "caption": "Gaziantep Büyükşehir Belediyesi'nin evlilikte 41 yılını dolduran emektar çiftlere yönelik başlattığı 'Ulu Çınarlar Kutsal Topraklarda' projesinde mutlu sona erildi! 🤲✨\n\nKura ile belirlenen 7'nci kafilenin ilk iki grubu, Mekke ve Medine'deki kutsal görevlerini tamamlayarak Gaziantep'e döndü. Gaziantep Havalimanı'nda törenle karşılanan ulu çınarlarımız, dualarla memleketlerine kavuştu.\n\nBüyükşehir Belediyesi'nin aile kurumunu destekleyen bu projesi hakkında siz ne düşünüyorsunuz? Düşüncelerinizi yorumlarda paylaşın! 👇\n\n📰 Kaynak: Habertürk\n\n#Gaziantep #Sahinbey #GaziantepBüyükşehir #Umre #UluÇınarlar #GaziantepHaber #SonDakika #FatmaŞahin #GaziantepHavalimanı",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-07T13:25:47.893120+00:00"
     }
   },
   "seen_articles": {
