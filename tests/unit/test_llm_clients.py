@@ -74,15 +74,30 @@ async def test_mock_llm_client_handles_all_three_agent_schemas() -> None:
 
 
 def test_factories_select_cloud_or_local_adapters_from_settings() -> None:
-    offline = Settings(gemini_api_key="your_gemini_api_key_here", openai_api_key="")
+    offline = Settings(
+        gemini_api_key="your_gemini_api_key_here",
+        openai_api_key="",
+        cloudflare_image_url="",
+        cloudflare_image_secret="",
+    )
     assert isinstance(create_llm_client(offline), DeterministicMockLLMClient)
     assert isinstance(create_image_generator(offline), LocalAtmosphericBackgroundGenerator)
 
-    gemini = Settings(gemini_api_key="AIzaSyLiveKey999", openai_api_key="")
+    gemini = Settings(
+        gemini_api_key="AIzaSyLiveKey999",
+        openai_api_key="",
+        cloudflare_image_url="",
+        cloudflare_image_secret="",
+    )
     assert isinstance(create_llm_client(gemini), GeminiStructuredLLMClient)
     assert isinstance(create_image_generator(gemini), ImagenBackgroundGenerator)
 
-    openai = Settings(gemini_api_key="", openai_api_key="sk-live-key-999")
+    openai = Settings(
+        gemini_api_key="",
+        openai_api_key="sk-live-key-999",
+        cloudflare_image_url="",
+        cloudflare_image_secret="",
+    )
     assert isinstance(create_llm_client(openai), OpenAIStructuredLLMClient)
 
 

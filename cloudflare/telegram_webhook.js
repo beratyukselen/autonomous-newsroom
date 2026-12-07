@@ -105,10 +105,8 @@ async function handleGenerateImage(request, env) {
 
   const rawSteps = Number(body?.steps ?? 4);
   const steps = Number.isFinite(rawSteps) ? Math.min(8, Math.max(2, Math.round(rawSteps))) : 4;
+  // `@cf/black-forest-labs/flux-1-schnell` only accepts `{ prompt, steps }` (rejects extra keys)
   const aiInput = { prompt, steps };
-  if (Number.isInteger(body?.seed)) {
-    aiInput.seed = body.seed;
-  }
 
   try {
     const result = await env.AI.run("@cf/black-forest-labs/flux-1-schnell", aiInput);
