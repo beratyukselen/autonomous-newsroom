@@ -3644,6 +3644,56 @@
       "instagram_media_id": "18117532370151264",
       "published_at": "2026-12-07T09:37:25.590103+00:00",
       "created_at": "2026-12-07T09:32:06.707234+00:00"
+    },
+    "ba66ec98-f7b5-45a7-8b27-90db3deb8a0b": {
+      "id": "ba66ec98-f7b5-45a7-8b27-90db3deb8a0b",
+      "cluster_id": "b662a62b-fe8f-48a7-bac1-a70f18e17534",
+      "category": "BELEDIYE",
+      "template_type": "VIRAL_CAROUSEL",
+      "template_payload": {
+        "theme": "EMERALD_GOOD",
+        "trace_id": "2d48b52a-1151-42da-b5d3-c26f682a6543",
+        "card_payload": {
+          "template_type": "VIRAL_CAROUSEL",
+          "theme": "EMERALD_GOOD",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "cover_image": "state/media/backgrounds/bg_b662a62b-fe8f-48a7-bac1-a70f18e17534.jpg",
+          "hook_headline": "41 YILLIK ULU ÇINARLAR KUTSAL TOPRAKLARDAN DÖNDÜ",
+          "hook_subheadline": "SON DAKİKA",
+          "detail_lead": "Gaziantep Büyükşehir Belediyesi'nin evlilikte 41 yılını dolduran çiftlere özel başlattığı umre projesinde 7. kafilenin ilk iki grubu dualarla kente geri döndü.",
+          "detail_paragraphs": [
+            "Gaziantep Büyükşehir Belediyesi tarafından yürütülen '41 Yıllık Evli Ulu Çınarlarımızı Kutsal Topraklarla Buluşturuyoruz' projesi çerçevesinde kura ile belirlenerek umreye gönderilen 7'nci kafilenin ilk iki grubu Gaziantep'e döndü.",
+            "Mekke ve Medine'deki kutsal mekanlarda ibadetlerini tamamlayan emektar çiftleri Gaziantep Havalimanı'nda Büyükşehir Belediyesi Başkan Vekili Zehra Ünal ve Daire Başkanı Kübra Çinkılıç karşıladı.",
+            "Cumhurbaşkanı Recep Tayyip Erdoğan tarafından ilan edilen 'Aile ve Nüfus 10 Yılı' vizyonu kapsamında sürdürülen projeyle emektar çiftler kutsal toprakları ziyaret etme fırsatı buluyor.",
+            "Duygusal anların yaşandığı karşılamada yaşlı çiftler, organizasyonda emeği geçenlere ve Gaziantep Büyükşehir Belediye Başkanı Fatma Şahin'e teşekkürlerini iletti."
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_b662a62b-fe8f-48a7-bac1-a70f18e17534.jpg",
+        "title": "Gaziantep'te \"41 Yıllık Evli Ulu Çınarlarımızı Kutsal Topraklarla Buluşturuyoruz\" projesi sürüyor - Habertürk",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 5,
+        "explore_score": 45.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_b662a62b_01.jpg",
+          "state/media/sahinbey_b662a62b_02.jpg"
+        ],
+        "source_urls": [
+          "https://yerel-haberler.haberturk.com/gaziantep-haberleri/gaziantepte-41-yillik-evli-ulu-cinarlarimizi-kutsal-topraklarla-bulusturuyoruz-projesi-119544436"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_b662a62b_01.jpg",
+      "caption": "Gaziantep Büyükşehir Belediyesi'nin evlilikte 41 yılını dolduran emektar çiftlere yönelik başlattığı 'Ulu Çınarlar Kutsal Topraklarda' projesinde mutlu sona erildi! 🤲✨\n\nKura ile belirlenen 7'nci kafilenin ilk iki grubu, Mekke ve Medine'deki kutsal görevlerini tamamlayarak Gaziantep'e döndü. Gaziantep Havalimanı'nda törenle karşılanan ulu çınarlarımız, dualarla memleketlerine kavuştu.\n\nBüyükşehir Belediyesi'nin aile kurumunu destekleyen bu projesi hakkında siz ne düşünüyorsunuz? Düşüncelerinizi yorumlarda paylaşın! 👇\n\n📰 Kaynak: Habertürk\n\n#Gaziantep #Sahinbey #GaziantepBüyükşehir #Umre #UluÇınarlar #GaziantepHaber #SonDakika #FatmaŞahin #GaziantepHavalimanı",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-07T12:37:25.641583+00:00"
     }
   },
   "seen_articles": {
@@ -3793,7 +3843,21 @@
     "8163fdce6df97e8edc226aa8e057f98b": "2026-12-07T09:32:09.071932+00:00",
     "aceda7fe60b7fbd33e0ddd4eb59c51f6": "2026-12-07T09:32:09.071932+00:00",
     "69ba1a3dbf4391a1d5955c8566e0ae65": "2026-12-07T09:32:09.071932+00:00",
-    "19eda1bae1e15bc7d352b65105704ac7": "2026-12-07T09:32:09.071932+00:00"
+    "19eda1bae1e15bc7d352b65105704ac7": "2026-12-07T09:32:09.071932+00:00",
+    "bcb7aaa37bf986269abc8f58adf091d2": "2026-12-07T12:37:28.045604+00:00",
+    "bd1d1beadd594af36c6271f3c074e6ce": "2026-12-07T12:37:28.045604+00:00",
+    "703f0b7762e994ddb9aa4a8c2deba1e6": "2026-12-07T12:37:28.045604+00:00",
+    "dfa16bbca179d4200d797b0a891aaa16": "2026-12-07T12:37:28.045604+00:00",
+    "0885618f0349bbcac9ba175059b65fe1": "2026-12-07T12:37:28.045604+00:00",
+    "5ac8962fc8753bc0e78c25702f8ccb1e": "2026-12-07T12:37:28.045604+00:00",
+    "731dcd3529cf92b722eaabbae9283910": "2026-12-07T12:37:28.045604+00:00",
+    "4ea7e6f4a716f6a9ebda46b1e32b2a5f": "2026-12-07T12:37:28.045604+00:00",
+    "5d8e916cc84617116c0fb7f04b1d0966": "2026-12-07T12:37:28.045604+00:00",
+    "9e6463bc3f5fb86c914f23609ea0800d": "2026-12-07T12:37:28.045604+00:00",
+    "f9ab5c8583273216cc8145eca2bef123": "2026-12-07T12:37:28.045604+00:00",
+    "e13e88b4c4740b7d0c90c09f5f7b5078": "2026-12-07T12:37:28.045604+00:00",
+    "b79bfc1b32351e8668ad492f659e04e1": "2026-12-07T12:37:28.045604+00:00",
+    "154c4d69cd8cf19b7693d42c7cd24774": "2026-12-07T12:37:28.045604+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
