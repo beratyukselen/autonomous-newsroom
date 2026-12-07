@@ -3457,6 +3457,68 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-06T21:30:44.374702+00:00"
+    },
+    "26c80b06-8a05-4ec2-805b-6729fd4cf11f": {
+      "id": "26c80b06-8a05-4ec2-805b-6729fd4cf11f",
+      "cluster_id": "fd87ba1e-2c4f-4e71-bc81-04dee7eeebb9",
+      "category": "EKONOMI",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "AMBER_UTILITY",
+        "trace_id": "d64acfc6-92a3-4384-a2f6-bb67cc5df2d5",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "AMBER_UTILITY",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "ŞAHİNBEY / BEŞTEPE",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "EMEKLİ ZAMMINDA",
+          "headline_accent": "5'Lİ FORMÜL MASADA!",
+          "subheadline": "5 aylık enflasyon farkıyla %9,49 zam kesinleşti. En düşük emekli maaşı 25.787 TL'ye yükseliyor, refah payı düzenlemesi Meclis'e geliyor.",
+          "background_image": "https://iasbh.tmgrup.com.tr/1b113b/1200/675/0/0/1662/935?u=https://isbh.tmgrup.com.tr/sb/album/2026/12/06/emekli-zammi-son-dakika-emekliye-yuzde-949-zam-cepte-iste-ek-zam-icin-masadaki-senaryo-1796541209426.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "check",
+              "highlight_title": "%9,49 ZAM CEBTE",
+              "body_text": "5 aylık kümülatif enflasyon farkı kesinleşti."
+            },
+            {
+              "icon": "info",
+              "highlight_title": "EN DÜŞÜK MAAŞ",
+              "body_text": "23.552 TL olan taban maaş 25.787 TL'ye çıkacak."
+            },
+            {
+              "icon": "calendar",
+              "highlight_title": "MECLİS YOLUNDA",
+              "body_text": "Refah payı paketi Aralık ayı bitmeden Meclis'te."
+            }
+          ]
+        },
+        "background_image": "https://iasbh.tmgrup.com.tr/1b113b/1200/675/0/0/1662/935?u=https://isbh.tmgrup.com.tr/sb/album/2026/12/06/emekli-zammi-son-dakika-emekliye-yuzde-949-zam-cepte-iste-ek-zam-icin-masadaki-senaryo-1796541209426.jpg",
+        "title": "EMEKLİ ZAMMI SON DAKİKA! Emekliye çifte zam için 5’li formül! Yüzde 9,49 cepte, işte masadaki senaryolar - Sabah",
+        "category": "EKONOMI",
+        "district": "Şahinbey",
+        "neighborhood": "Beştepe",
+        "urgency_score": 9,
+        "explore_score": 71.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_fd87ba1e.jpg"
+        ],
+        "source_urls": [
+          "https://www.sabah.com.tr/trend/galeri/ekonomi/emekli-zammi-son-dakika-emekliye-cifte-zam-icin-5li-formul-yuzde-949-cepte-iste-masadaki-senaryolar"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_fd87ba1e.jpg",
+      "caption": "🚨 EMEKLİ ZAMMINDA YENİ GELİŞME!\n\nKasım ayı enflasyon rakamlarıyla birlikte SSK ve Bağ-Kur emeklilerinin 5 aylık zam oranı %9,49 olarak kesinleşti! 📊\n\nMasada ise emekliler için hazırlanan 5 farklı formül var. En düşük emekli maaşının 23.552 TL'den en az 25.787 TL'ye yükselmesi ve refah payı düzenlemesinin Aralık ayında Meclis'e sunulması bekleniyor.\n\nSizce emekli maaşlarına yapılması planlanan bu zam ve refah payı yeterli mi? Düşüncelerinizi yorumlarda paylaşın! 👇\n\n📰 Kaynak: Sabah\n\n#gaziantep #sahinbey #bestepe #emeklizammi #ekonomi #sondakika #sahinbeysondakika #enflasyon #emekli #maaşzammi",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-07T05:32:06.710534+00:00"
     }
   },
   "seen_articles": {
@@ -3592,7 +3654,8 @@
     "0a7ff9fdd2510af6485e759c860e99ba": "2026-12-06T21:30:44.382641+00:00",
     "6514813ec1508a7e1ba636d250a685bf": "2026-12-06T21:30:44.382641+00:00",
     "9edf2fae505de6b9dae03cf415d2211d": "2026-12-06T21:30:44.382641+00:00",
-    "6e14a340fc136a2b45590ed1a59ba10f": "2026-12-06T21:30:44.382641+00:00"
+    "6e14a340fc136a2b45590ed1a59ba10f": "2026-12-06T21:30:44.382641+00:00",
+    "30f2ea796a271f0c5726ad7b6a9a9ea8": "2026-12-07T05:32:08.617568+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
