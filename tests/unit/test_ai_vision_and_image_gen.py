@@ -92,7 +92,8 @@ async def test_cloudflare_flux_generator_sends_derived_auth_and_resizes_jpeg(
     assert captured_headers.get("x-newsroom-auth") == auth_token
     assert "[CATEGORY:" not in captured_body["prompt"]
     assert "Firefighters battling an apartment fire" in captured_body["prompt"]
-    assert captured_body["seed"] == 4242
+    assert captured_body["steps"] == 4
+    assert "seed" not in captured_body
 
     img = cv2.imread(str(out_path))
     assert img is not None
