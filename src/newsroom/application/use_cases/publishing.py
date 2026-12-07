@@ -149,6 +149,7 @@ class EditorialPublishingUseCase:
         self.llm_client = llm_client
         self.image_generator = image_generator
         self.regen_output_dir = regen_output_dir
+        self.last_regenerated_post_id: UUID | None = None
 
     def _today_start_utc(self, now_utc: datetime | None = None) -> datetime:
         """Compute midnight of the tenant's local timezone converted to UTC."""
@@ -402,11 +403,9 @@ class EditorialPublishingUseCase:
             )
 
         if action == "regen":
-            if post.instagram_media_id:
-                return (
-                    f"ℹ️ Bu gönderi zaten yayınlanmış (Media ID: "
-                    f"<code>{post.instagram_media_id}</code>), yenilenemez."
-                )
+            # Allow regenerating even after publishing (e.g. if the editor deleted an IG post and
+            # wants a fresh visual). Each regen spawns a new independent draft post_id so the new
+            # card can always be published cleanly without colliding with the earlier Media ID.
             if self.regenerate_hook is not None:
                 return await self.regenerate_hook(post_id)
             if self.renderer is not None:
@@ -418,7 +417,9 @@ class EditorialPublishingUseCase:
             if post.instagram_media_id:
                 return (
                     f"ℹ️ Bu gönderi zaten yayınlanmış (Media ID: "
-                    f"<code>{post.instagram_media_id}</code>)."
+                    f"<code>{post.instagram_media_id}</code>).\n"
+                    "Instagram'dan silip yeni bir görselle tekrar paylaşmak istiyorsan önce "
+                    "<b>🎨 Görseli Yenile</b> butonuna basıp yeni gelen karttan paylaşabilirsin."
                 )
             published = await self._publish_entity(post)
             mode_tag = " (DRY-RUN)" if published.dry_run else ""
@@ -576,7 +577,13 @@ class EditorialPublishingUseCase:
             split_at = max(1, len(words) // 2)
             hl_white = _tr_upper(" ".join(words[:split_at]))[:56]
             hl_accent = _tr_upper(" ".join(words[split_at:]) or "SON DAKİKA")[:56]
-            first_para = post.caption.split("\n\n")[0].strip()[:200] or title
+            raw_paras = [
+                p.strip()
+                for p in post.caption.split("\n\n")
+                if p.strip() and not p.strip().startswith("#") and not p.strip().startswith("📰")
+            ]
+            first_para = (raw_paras[0] if raw_paras else title)[:220]
+            body_paras = [p[:240] for p in raw_paras[1:4]] or [first_para]
             if attempt % 2 == 0 and category != EventCategory.VEFAT_TAZIYE:
                 card_payload = ViralCarouselPayload(
                     theme=next_theme,
@@ -587,10 +594,7 @@ class EditorialPublishingUseCase:
                     hook_headline=_tr_upper(title)[:90],
                     hook_subheadline="ŞAHİNBEY GÜNDEM",
                     detail_lead=first_para,
-                    detail_paragraphs=[p.strip() for p in post.caption.split("\n\n") if p.strip()][
-                        :4
-                    ]
-                    or [first_para],
+                    detail_paragraphs=body_paras,
                 )
             else:
                 card_payload = BreakingNewsCardPayload(
@@ -629,24 +633,34 @@ class EditorialPublishingUseCase:
             filename_prefix=prefix,
         )
         meta["regen_attempt"] = attempt
+        meta["parent_post_id"] = str(post.id)
         meta["theme"] = card_payload.theme.value
         meta["rendered_paths"] = [str(p) for p in new_paths]
         meta["card_payload"] = card_payload.model_dump(mode="json")
         if background_image:
             meta["background_image"] = background_image
 
-        await self.repository.update_rendered_media(
-            post.id,
-            rendered_image_path=str(new_paths[0]),
+        # Persist as a brand-new independent draft entity (`instagram_media_id=None`) so:
+        # 1) Previous card buttons remain bound to their exact images (immutable versioning).
+        # 2) Even if the editor published & deleted an earlier version on Instagram, the new
+        #    regenerated card can be published cleanly without hitting the duplicate-publish lock.
+        variant_entity = GeneratedPostEntity(
+            cluster_id=post.cluster_id,
             template_type=card_payload.template_type,
             template_payload=meta,
+            rendered_image_path=str(new_paths[0]),
+            caption=post.caption,
+            approval_status=ApprovalStatus.PENDING,
+            instagram_media_id=None,
+            published_at=None,
         )
-        await self.repository.update_approval_status(post.id, ApprovalStatus.PENDING)
+        saved_variant = await self.repository.create_post(variant_entity, category=category)
+        self.last_regenerated_post_id = saved_variant.id
 
         source_urls_raw = meta.get("source_urls")
         source_urls = [str(u) for u in source_urls_raw] if isinstance(source_urls_raw, list) else []
         review_req = EditorialReviewRequest(
-            post_id=post.id,
+            post_id=saved_variant.id,
             title=f"{title} (v{attempt})",
             category=category,
             district=district,
@@ -663,7 +677,7 @@ class EditorialPublishingUseCase:
             f"🎨 <b>Yeni görsel üretildi (v{attempt})!</b>\n"
             f"Şablon: <code>{card_payload.template_type.value}</code> | "
             f"Tema: <code>{card_payload.theme.value}</code>\n"
-            "Yeni taslak yukarıda 5 butonla onaya sunuldu."
+            "Yeni taslak bağımsız olarak yukarıda 5 butonla onaya sunuldu."
         )
 
     async def publish_due_scheduled_posts(

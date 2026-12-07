@@ -299,7 +299,9 @@ async def test_regen_replaces_external_news_photo_with_fresh_ai_backdrop(tmp_pat
         },
     )
     await workflow.handle_editor_action(out.post_id, "regen")
-    updated = await repo.get_post(out.post_id)
+    variant_id = workflow.last_regenerated_post_id
+    assert variant_id is not None and variant_id != out.post_id
+    updated = await repo.get_post(variant_id)
     assert updated is not None
     new_bg = str(updated.template_payload.get("background_image", ""))
     assert not new_bg.startswith("http")

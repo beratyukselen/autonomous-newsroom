@@ -256,8 +256,10 @@ async def test_regen_always_replaces_old_image_even_on_local_path_or_llm_fallbac
     assert "polluted_banner.jpg" not in rendered_v1.background_image
     assert "_v1.jpg" in rendered_v1.background_image
 
-    # 2nd regen on a post that ALREADY has a local background path: MUST generate a brand-new v2!
-    await workflow.handle_editor_action(out.post_id, "regen")
+    # 2nd regen from v1 (which ALREADY has a local background path): MUST generate a brand-new v2!
+    v1_post_id = workflow.last_regenerated_post_id
+    assert v1_post_id is not None and v1_post_id != out.post_id
+    await workflow.handle_editor_action(v1_post_id, "regen")
     assert len(img_gen.prompts) == 2
     rendered_v2 = renderer.payloads[-1]
     assert isinstance(rendered_v2, BreakingNewsCardPayload)
@@ -356,6 +358,22 @@ async def test_cross_run_48h_dedup_catches_rehashed_story_from_different_outlet(
             "Aydınbaba Mahallesi'nde korkutan ev yangını",
             [0.0, 1.0],
             recent_entries,
+        )
+        is False
+    )
+    # Calendar year `2026` alone with a generic word must NOT falsely collide unrelated stories
+    year_entries = [
+        (
+            "6 Aralık 2026 Gaziantep elektrik kesintisi",
+            mod._significant_title_tokens("6 Aralık 2026 Gaziantep elektrik kesintisi"),
+            [1.0, 0.0],
+        )
+    ]
+    assert (
+        mod._is_duplicate_of_recent_title(
+            "7 Aralık 2026 Gaziantep bütçe toplantısı",
+            [0.0, 1.0],
+            year_entries,
         )
         is False
     )

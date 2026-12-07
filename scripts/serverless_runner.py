@@ -149,8 +149,13 @@ def _is_duplicate_of_recent_title(
             union = cand_tokens | rec_tokens
             if len(shared) >= 3 and (len(shared) / len(union)) >= 0.45:
                 return True
-            # Also catch identical key numbers + topic (e.g. "3 bin 414 sosyal konut")
-            shared_nums = {t for t in shared if t.isdigit() and len(t) >= 2}
+            # Also catch identical distinctive stats + topic (e.g. "3 bin 414 sosyal konut"),
+            # while ignoring calendar years (2020-2035) and day numbers (1-31) that collide easily.
+            shared_nums = {
+                t
+                for t in shared
+                if t.isdigit() and len(t) >= 2 and not (2020 <= int(t) <= 2035) and int(t) > 31
+            }
             if shared_nums and len(shared) >= 2:
                 return True
     return False
@@ -161,7 +166,12 @@ def _export_jpegs(paths: list[Path]) -> list[Path]:
     return [ensure_jpeg_asset(p) for p in paths]
 
 
-async def cmd_news_slot(state_dir: Path, max_posts: int) -> None:
+async def cmd_news_slot(
+    state_dir: Path,
+    max_posts: int,
+    *,
+    notify_empty: bool = False,
+) -> None:
     """Scrape fresh Gaziantep/Şahinbey stories, deduplicate, pick top Explore, send to Telegram."""
     settings = get_settings()
     profile = settings.load_tenant_profile()
@@ -172,10 +182,13 @@ async def cmd_news_slot(state_dir: Path, max_posts: int) -> None:
     workflow = _build_workflow(settings, profile, repo, media_dir, force_hitl=True)
     stats = await repo.get_today_publish_stats(since_utc=workflow._today_start_utc())
     if stats.published_ai_today >= profile.publishing.max_daily_ai_posts:
-        print(
-            f"ℹ️ Günlük AI haber kotası doldu ({stats.published_ai_today}/"
-            f"{profile.publishing.max_daily_ai_posts}); yeni slot atlandı."
+        msg = (
+            f"ℹ️ Bugünkü günlük AI haber kotası doldu ({stats.published_ai_today}/"
+            f"{profile.publishing.max_daily_ai_posts}); yeni tarama atlandı."
         )
+        print(msg)
+        if notify_empty:
+            await workflow.reviewer.notify_status(msg)
         return
 
     scrapers = build_article_scrapers_for_profile(profile, max_items_per_source=6)
@@ -183,6 +196,12 @@ async def cmd_news_slot(state_dir: Path, max_posts: int) -> None:
     unseen_items = [item for item in raw_items if not repo.is_article_seen(item.external_id)]
     print(f"🕷️ {len(raw_items)} haber çekildi, {len(unseen_items)} yeni (görülmemiş) haber var.")
     if not unseen_items:
+        if notify_empty:
+            await workflow.reviewer.notify_status(
+                f"ℹ️ 16 kaynak tarandı ({len(raw_items)} haber kontrol edildi) ancak şu an "
+                "henüz işlenmemiş yeni bir Şahinbey/Gaziantep haberi düşmemiş. Biraz sonra "
+                "tekrar /haber yazabilirsin!"
+            )
         return
 
     recent_sources, recent_categories = repo.get_recent_editorial_history(limit=5)
@@ -237,6 +256,11 @@ async def cmd_news_slot(state_dir: Path, max_posts: int) -> None:
     if not candidates:
         print("ℹ️ Coğrafi filtreyi ve güncellik kapısını geçen yeni haber bulunamadı.")
         repo.mark_articles_seen([it.external_id for it in unseen_items])
+        if notify_empty:
+            await workflow.reviewer.notify_status(
+                f"ℹ️ 16 kaynak tarandı ({len(unseen_items)} yeni içerik incelendi) ancak "
+                "güncel ve Şahinbey/Gaziantep odağına uyan yeni bir haber bulunamadı."
+            )
         return
 
     embedder = create_embedding_provider(settings)
@@ -313,6 +337,12 @@ async def cmd_news_slot(state_dir: Path, max_posts: int) -> None:
     if not clusters:
         print("ℹ️ Son 48 saatlik tekrar filtresinden sonra yeni haber kalmadı.")
         repo.mark_articles_seen([*stale_ids, *cross_run_dup_ids])
+        if notify_empty:
+            await workflow.reviewer.notify_status(
+                "ℹ️ 16 kaynak tarandı; gelen yeni haberler son 48 saatte zaten işlenen "
+                "konuların tekrarı olduğu için elendi. Yeni gelişme düşer düşmez otomatik "
+                "gelecek veya biraz sonra tekrar /haber yazabilirsin!"
+            )
         return
 
     # Rank by viral Explore score + multi-source corroboration bonus (+14 per extra outlet)
@@ -476,6 +506,11 @@ async def cmd_news_slot(state_dir: Path, max_posts: int) -> None:
 
     repo.mark_articles_seen([*stale_ids, *cross_run_dup_ids, *seen_ids])
     repo.prune_old_records(keep_days=14, media_dir=media_dir)
+    if submitted == 0 and notify_empty:
+        await workflow.reviewer.notify_status(
+            "ℹ️ 16 kaynak tarandı; aday haberler güncellik/Keşfet kalite eşiğini "
+            "geçemediği için yeni taslak oluşturulmadı. Biraz sonra tekrar /haber yazabilirsin!"
+        )
 
 
 async def cmd_pharmacy(state_dir: Path) -> None:
@@ -740,7 +775,8 @@ async def cmd_handle_action(
         reply_html = await workflow.handle_editor_action(pid, typed_action)
         if action == "regen":
             # Ensure newly regenerated PNG(s) also have sibling JPEGs for GitHub CDN publishing
-            updated = await repo.get_post(pid)
+            target_pid = workflow.last_regenerated_post_id or pid
+            updated = await repo.get_post(target_pid)
             if updated is not None:
                 raw_paths = updated.template_payload.get("rendered_paths") or [
                     updated.rendered_image_path
@@ -748,7 +784,7 @@ async def cmd_handle_action(
                 jpgs = _export_jpegs([Path(str(p)) for p in raw_paths])
                 updated.template_payload["rendered_paths"] = [str(p) for p in jpgs]
                 await repo.update_rendered_media(
-                    pid,
+                    target_pid,
                     rendered_image_path=str(jpgs[0]),
                     template_type=updated.template_type,
                     template_payload=dict(updated.template_payload),
@@ -772,6 +808,7 @@ def main() -> None:
 
     p_news = sub.add_parser("news-slot")
     p_news.add_argument("--max-posts", type=int, default=1)
+    p_news.add_argument("--notify-empty", action="store_true")
 
     sub.add_parser("pharmacy")
     sub.add_parser("outages")
@@ -784,7 +821,13 @@ def main() -> None:
 
     args = parser.parse_args()
     if args.command == "news-slot":
-        asyncio.run(cmd_news_slot(args.state_dir, max_posts=args.max_posts))
+        asyncio.run(
+            cmd_news_slot(
+                args.state_dir,
+                max_posts=args.max_posts,
+                notify_empty=args.notify_empty,
+            )
+        )
     elif args.command == "pharmacy":
         asyncio.run(cmd_pharmacy(args.state_dir))
     elif args.command == "outages":

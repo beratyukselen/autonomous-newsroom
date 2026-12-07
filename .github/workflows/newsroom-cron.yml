@@ -88,14 +88,19 @@ jobs:
         env:
           INPUT_TASK: ${{ inputs.task }}
           DISPATCH_TASK: ${{ github.event.client_payload.task }}
+          DISPATCH_CRON: ${{ github.event.client_payload.cron }}
         run: |
           RAW_TASK="${INPUT_TASK:-$DISPATCH_TASK}"
           case "$RAW_TASK" in
             news-slot|pharmacy|outages|drain-queue) TASK="$RAW_TASK" ;;
             *)                                      TASK="news-slot" ;;
           esac
-          echo "Running serverless task: $TASK (event=${{ github.event_name }})"
-          uv run python scripts/serverless_runner.py --state-dir state "$TASK"
+          echo "Running serverless task: $TASK (event=${{ github.event_name }}, cron=$DISPATCH_CRON)"
+          if [ "$TASK" = "news-slot" ] && [ "$DISPATCH_CRON" = "telegram_manual" ]; then
+            uv run python scripts/serverless_runner.py --state-dir state news-slot --notify-empty
+          else
+            uv run python scripts/serverless_runner.py --state-dir state "$TASK"
+          fi
           if [ "$TASK" = "news-slot" ]; then
             uv run python scripts/serverless_runner.py --state-dir state drain-queue
           fi
