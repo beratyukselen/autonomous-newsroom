@@ -257,15 +257,36 @@ export default {
       return new Response("OK", { status: 200 });
     }
 
-    // 3. Handle Text Commands (`/start`, `/status`, `/haber`, `/cancel`) and Caption Edit Replies
+    // 3. Handle Text Commands (`/start`, `/status`, `/haber`, `/cancel`, `/id`) and Caption Edits
     if (update.message && typeof update.message.text === "string") {
       const chatId = String(update.message.chat?.id ?? "").trim();
+      const senderId = String(update.message.from?.id ?? "").trim();
+      const chatType = String(update.message.chat?.type ?? "private");
+      const isGroupChat = chatType === "group" || chatType === "supergroup";
+      const text = update.message.text.trim();
+      const cmd = text.split(/\s+/)[0].split("@")[0].toLowerCase();
+
+      // Safe helper so the authorized owner can fetch a new private group's chat ID via `/id`
+      if (
+        cmd === "/id" &&
+        authorizedChat &&
+        (chatId === authorizedChat || senderId === authorizedChat)
+      ) {
+        ctx.waitUntil(
+          sendTelegramMessage(
+            env.TELEGRAM_BOT_TOKEN,
+            chatId,
+            `🆔 Bu sohbetin Chat ID'si:\n${chatId}\n\n(Gönderen Kullanıcı ID: ${senderId})`,
+          ),
+        );
+        return new Response("OK", { status: 200 });
+      }
+
       if (!authorizedChat || chatId !== authorizedChat) {
         return new Response("OK", { status: 200 });
       }
 
-      const text = update.message.text.trim();
-      if (text === "/haber" || text === "/tara") {
+      if (cmd === "/haber" || cmd === "/tara") {
         ctx.waitUntil(
           dispatchGitHubEvent(env, "scheduled_newsroom_slot", {
             task: "news-slot",
@@ -284,16 +305,21 @@ export default {
       }
 
       let payload = null;
-      if (text === "/start" || text === "/status") {
+      if (cmd === "/start" || cmd === "/status") {
         payload = { action: "status", post_id: "", text_b64: "" };
-      } else if (text === "/cancel") {
+      } else if (cmd === "/cancel") {
         payload = { action: "cancel", post_id: "", text_b64: "" };
       } else if (!text.startsWith("/")) {
-        payload = {
-          action: "text_reply",
-          post_id: "",
-          text_b64: toBase64Utf8(text),
-        };
+        // In group chats, only forward direct replies to the bot as caption edits so co-editors
+        // can chat freely with each other without triggering GitHub Actions runs.
+        const isReplyToBot = Boolean(update.message.reply_to_message?.from?.is_bot);
+        if (!isGroupChat || isReplyToBot) {
+          payload = {
+            action: "text_reply",
+            post_id: "",
+            text_b64: toBase64Utf8(text),
+          };
+        }
       }
 
       if (payload) {

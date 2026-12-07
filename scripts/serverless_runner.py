@@ -697,10 +697,22 @@ async def cmd_handle_action(
     if action == "edit":
         pid = UUID(post_id_raw)
         repo.set_pending_edit(chat_id, pid)
-        await notifier.notify_status(
-            "✏️ Lütfen bu gönderi için yeni Instagram açıklamasını yazıp gönderin.\n"
-            "<i>İptal etmek için /cancel yazabilirsiniz.</i>"
+        edit_prompt = (
+            "✏️ Lütfen <b>bu mesajı yanıtlayarak</b> bu gönderi için yeni Instagram açıklamasını "
+            "yazıp gönderin.\n<i>İptal etmek için /cancel yazabilirsiniz.</i>"
         )
+        if isinstance(notifier, TelegramEditorNotifier):
+            from aiogram.types import ForceReply
+
+            await notifier.notify_status(
+                edit_prompt,
+                reply_markup=ForceReply(
+                    selective=False,
+                    input_field_placeholder="Yeni Instagram açıklamasını yazın...",
+                ),
+            )
+        else:
+            await notifier.notify_status(edit_prompt)
         return
 
     if action == "text_reply":

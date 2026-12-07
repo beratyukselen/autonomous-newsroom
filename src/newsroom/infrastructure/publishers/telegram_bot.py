@@ -22,6 +22,7 @@ from aiogram.filters import Command
 from aiogram.filters.callback_data import CallbackData
 from aiogram.types import (
     CallbackQuery,
+    ForceReply,
     FSInputFile,
     InlineKeyboardButton,
     InlineKeyboardMarkup,
@@ -318,9 +319,9 @@ class TelegramEditorNotifier:
         self,
         message: str,
         *,
-        reply_markup: InlineKeyboardMarkup | None = None,
+        reply_markup: InlineKeyboardMarkup | ForceReply | None = None,
     ) -> None:
-        """Send a plain/HTML status update (optionally with inline controls) to the editor chat."""
+        """Send a plain/HTML status update (optionally with inline controls or ForceReply)."""
         await self._execute_with_retry(
             "notify_status",
             lambda bot: bot.send_message(
