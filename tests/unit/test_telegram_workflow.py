@@ -262,7 +262,8 @@ async def test_editorial_workflow_hitl_actions_and_scheduled_queue_drain() -> No
     drain2 = await workflow.publish_due_scheduled_posts(now_utc=base_time + timedelta(minutes=130))
     assert drain2.published == 1
 
-    # Already-published post cannot be re-queued, rejected, edited, or regenerated
+    # Already-published post cannot be re-queued, rejected, or edited,
+    # while `regen` remains allowed so editor can republish a fresh visual after deleting on IG.
     requeue_msg = await workflow.handle_editor_action(out3.post_id, "queue")
     assert "zaten yayınlanmış" in requeue_msg
     reject_pub_msg = await workflow.handle_editor_action(out3.post_id, "reject")
@@ -270,7 +271,7 @@ async def test_editorial_workflow_hitl_actions_and_scheduled_queue_drain() -> No
     edit_pub_msg = await workflow.handle_editor_action(out3.post_id, "edit", new_caption="Yeni")
     assert "zaten yayınlanmış" in edit_pub_msg
     regen_pub_msg = await workflow.handle_editor_action(out3.post_id, "regen")
-    assert "zaten yayınlanmış" in regen_pub_msg
+    assert "Yeni görsel" in regen_pub_msg
 
     # Check Telegram /status summary formatting
     status_text = await workflow.format_daily_status_summary(
@@ -387,25 +388,39 @@ async def test_regen_button_builds_fresh_visual_variation_and_resends_to_telegra
     )
     assert len(reviewer.sent_requests) == 1
 
-    # 1st regen -> cycles theme CRIMSON_ALERT -> OCEAN_CIVIC, stays BREAKING_NEWS
+    # 1st regen -> cycles theme CRIMSON_ALERT -> OCEAN_CIVIC, spawns new independent v1 post_id
     msg_v1 = await workflow.handle_editor_action(out.post_id, "regen")
     assert "v1" in msg_v1
     assert "OCEAN_CIVIC" in msg_v1
     assert len(stub_renderer.rendered_payloads) == 1
     assert stub_renderer.rendered_payloads[0].theme == VisualTheme.OCEAN_CIVIC
     assert len(reviewer.sent_requests) == 2
+    v1_post_id = workflow.last_regenerated_post_id
+    assert v1_post_id is not None and v1_post_id != out.post_id
+    assert reviewer.sent_requests[-1].post_id == v1_post_id
 
-    # 2nd regen -> cycles OCEAN_CIVIC -> EMERALD_GOOD, switches to VIRAL_CAROUSEL
-    msg_v2 = await workflow.handle_editor_action(out.post_id, "regen")
+    # 2nd regen from v1 -> cycles OCEAN_CIVIC -> EMERALD_GOOD, switches to VIRAL_CAROUSEL (v2)
+    msg_v2 = await workflow.handle_editor_action(v1_post_id, "regen")
     assert "v2" in msg_v2
     assert "EMERALD_GOOD" in msg_v2
     assert stub_renderer.rendered_payloads[1].theme == VisualTheme.EMERALD_GOOD
     assert stub_renderer.rendered_payloads[1].template_type == TemplateType.VIRAL_CAROUSEL
     assert len(reviewer.sent_requests) == 3
+    v2_post_id = workflow.last_regenerated_post_id
+    assert v2_post_id is not None and v2_post_id != v1_post_id
 
-    updated = await repo.get_post(out.post_id)
-    assert updated is not None
-    assert "_v2.png" in updated.rendered_image_path
+    updated_v2 = await repo.get_post(v2_post_id)
+    assert updated_v2 is not None
+    assert "_v2.png" in updated_v2.rendered_image_path
+
+    # Publishing v0 and then publishing v2 MUST succeed cleanly (independent post_ids!)
+    pub_v0 = await workflow.handle_editor_action(out.post_id, "publish")
+    assert "Yayınlandı" in pub_v0
+    pub_v0_dup = await workflow.handle_editor_action(out.post_id, "publish")
+    assert "zaten yayınlanmış" in pub_v0_dup
+    assert "Görseli Yenile" in pub_v0_dup
+    pub_v2 = await workflow.handle_editor_action(v2_post_id, "publish")
+    assert "Yayınlandı" in pub_v2
 
 
 async def test_telegram_notifier_retries_transient_connection_reset_with_fresh_session(

@@ -115,43 +115,83 @@
     width: 1080px;
     height: 1350px;
     background: #030406;
-    padding: 88px 82px 68px 82px;
+    padding: 76px 78px 60px 78px;
     display: flex;
     flex-direction: column;
+    overflow: hidden;
   }
 
   .vc-detail-logo {
     display: flex;
     justify-content: center;
-    margin-bottom: 72px;
+    margin-bottom: 56px;
+    flex-shrink: 0;
   }
 
   .vc-detail-story {
     display: flex;
     flex-direction: column;
-    gap: 38px;
-    margin-top: 8px;
+    gap: 32px;
+    margin-top: 4px;
+    flex: 1 1 auto;
+    min-height: 0;
   }
 
   .vc-detail-lead {
     font-family: 'Inter', sans-serif;
-    font-size: 35px;
+    font-size: 34px;
     font-weight: 600;
-    line-height: 1.42;
+    line-height: 1.40;
     color: #FFFFFF;
   }
 
   .vc-detail-p {
     font-family: 'Inter', sans-serif;
-    font-size: 33px;
+    font-size: 31px;
     font-weight: 400;
-    line-height: 1.48;
+    line-height: 1.44;
     color: #E5E7EB;
+  }
+
+  .vc-detail-wrap.vc-density-compact {
+    padding: 64px 76px 54px 76px;
+  }
+  .vc-detail-wrap.vc-density-compact .vc-detail-logo {
+    margin-bottom: 40px;
+  }
+  .vc-detail-wrap.vc-density-compact .vc-detail-story {
+    gap: 24px;
+  }
+  .vc-detail-wrap.vc-density-compact .vc-detail-lead {
+    font-size: 29px;
+    line-height: 1.38;
+  }
+  .vc-detail-wrap.vc-density-compact .vc-detail-p {
+    font-size: 27px;
+    line-height: 1.42;
+  }
+
+  .vc-detail-wrap.vc-density-dense {
+    padding: 54px 72px 48px 72px;
+  }
+  .vc-detail-wrap.vc-density-dense .vc-detail-logo {
+    margin-bottom: 28px;
+  }
+  .vc-detail-wrap.vc-density-dense .vc-detail-story {
+    gap: 18px;
+  }
+  .vc-detail-wrap.vc-density-dense .vc-detail-lead {
+    font-size: 26px;
+    line-height: 1.35;
+  }
+  .vc-detail-wrap.vc-density-dense .vc-detail-p {
+    font-size: 24px;
+    line-height: 1.38;
   }
 
   .vc-detail-footer {
     margin-top: auto;
-    padding-top: 32px;
+    padding-top: 26px;
     border-top: 1px solid rgba(255, 255, 255, 0.12);
     display: flex;
     align-items: center;
@@ -160,6 +200,7 @@
     font-family: 'Montserrat', sans-serif;
     font-weight: 700;
     font-size: 20px;
+    flex-shrink: 0;
   }
 {% endblock %}
 
@@ -188,13 +229,15 @@
     </section>
   </div>
   {% else %}
-  <div class="vc-detail-wrap">
+  {% set total_chars = (card.detail_lead | length) + (card.detail_paragraphs | join('') | length) %}
+  {% set density_cls = "vc-density-dense" if total_chars > 680 else ("vc-density-compact" if total_chars > 460 else "") %}
+  <div class="vc-detail-wrap {{ density_cls }}">
     <div class="vc-counter-pos">
       {{ slide_counter_pill(slide_number, total_slides) }}
     </div>
 
     <div class="vc-detail-logo">
-      {{ brand_box_badge(card, height=132) }}
+      {{ brand_box_badge(card, height=104 if total_chars > 680 else 124) }}
     </div>
 
     <article class="vc-detail-story">
@@ -209,5 +252,32 @@
       <span>{{ card.location_badge or "GAZİANTEP / ŞAHİNBEY" }}</span>
     </footer>
   </div>
+  <script>
+    (() => {
+      const wrap = document.querySelector('.vc-detail-wrap');
+      const story = document.querySelector('.vc-detail-story');
+      const lead = document.querySelector('.vc-detail-lead');
+      const paras = Array.from(document.querySelectorAll('.vc-detail-p'));
+      const logo = document.querySelector('.vc-detail-logo');
+      if (!wrap || !story) return;
+
+      const fits = () => wrap.scrollHeight <= wrap.clientHeight && story.scrollHeight <= story.clientHeight + 2;
+      let leadSize = lead ? parseFloat(getComputedStyle(lead).fontSize) : 32;
+      let paraSize = paras.length ? parseFloat(getComputedStyle(paras[0]).fontSize) : 29;
+      let gap = parseFloat(getComputedStyle(story).rowGap || getComputedStyle(story).gap) || 26;
+      let logoMb = logo ? parseFloat(getComputedStyle(logo).marginBottom) : 44;
+
+      for (let i = 0; i < 24 && !fits(); i += 1) {
+        if (leadSize > 21) leadSize -= 1.5;
+        if (paraSize > 19) paraSize -= 1.5;
+        if (gap > 12) gap -= 2;
+        if (logoMb > 18) logoMb -= 4;
+        if (lead) lead.style.fontSize = `${leadSize}px`;
+        paras.forEach((p) => { p.style.fontSize = `${paraSize}px`; });
+        story.style.gap = `${gap}px`;
+        if (logo) logo.style.marginBottom = `${logoMb}px`;
+      }
+    })();
+  </script>
   {% endif %}
 {% endblock %}
