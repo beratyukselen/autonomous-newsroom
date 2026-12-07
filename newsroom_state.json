@@ -3519,6 +3519,68 @@
       "instagram_media_id": "18135333289881266",
       "published_at": "2026-12-07T08:35:51.608504+00:00",
       "created_at": "2026-12-07T05:32:06.710534+00:00"
+    },
+    "fb75d3d6-72cc-4cbf-93b5-0eb61c8198ef": {
+      "id": "fb75d3d6-72cc-4cbf-93b5-0eb61c8198ef",
+      "cluster_id": "31ef2077-e7ab-4500-99f9-c023e22f65fc",
+      "category": "ELEKTRIK",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "AMBER_UTILITY",
+        "trace_id": "ca05a18c-0f19-4047-8d4e-5b57c36e53df",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "AMBER_UTILITY",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "ŞAHİNBEY / BURÇ ESENTEPE",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "PLANLI / ARIZA KESİNTİSİ",
+          "headline_white": "ŞAHİNBEY'DE ELEKTRİK KESİNTİSİ",
+          "headline_accent": "TOROSLAR EDAŞ AÇIKLADI",
+          "subheadline": "Şahinbey ilçesine bağlı Burç Esentepe mahallesinde şebeke arızası nedeniyle elektrik kesintisi yaşanıyor.",
+          "background_image": "state/media/backgrounds/bg_31ef2077-e7ab-4500-99f9-c023e22f65fc.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "calendar",
+              "highlight_title": "Tarih",
+              "body_text": "07 Aralık 2026 Pazartesi"
+            },
+            {
+              "icon": "clock",
+              "highlight_title": "Başlangıç",
+              "body_text": "Saat 03:13 itibarıyla"
+            },
+            {
+              "icon": "pin",
+              "highlight_title": "Bölge",
+              "body_text": "Burç Esentepe Mahallesi"
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_31ef2077-e7ab-4500-99f9-c023e22f65fc.jpg",
+        "title": "Şahinbey 07 Aralık Pazartesi Tarihli Elektrik Kesintisi (Toroslar EDAŞ) - Güncel Kesintiler",
+        "category": "ELEKTRIK",
+        "district": "Şahinbey",
+        "neighborhood": "Burç Esentepe",
+        "urgency_score": 8,
+        "explore_score": 66.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_31ef2077.jpg"
+        ],
+        "source_urls": [
+          "https://guncelkesintiler.com/gaziantep/sahinbey/elektrik/sahinbey-07-aralik-pazartesi-tarihli-elektrik-kesintisi-toroslar-edas/"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_31ef2077.jpg",
+      "caption": "Şahinbey'de elektrik kesintisi! Toroslar EDAŞ ekipleri Burç Esentepe Mahallesi'nde yaşanan şebeke arızası için sahada çalışmalara devam ediyor. Enerjinin ne zaman geleceğini düşünüyorsunuz? Yorumlarda buluşalım! ⚡👇\n\n📰 Kaynak: Toroslar EDAŞ\n\n#Şahinbey #Gaziantep #ElektrikKesintisi #ToroslarEDAŞ #BurçEsentepe #SonDakika #GaziantepHaber",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-07T08:37:31.893017+00:00"
     }
   },
   "seen_articles": {
@@ -3655,7 +3717,15 @@
     "6514813ec1508a7e1ba636d250a685bf": "2026-12-06T21:30:44.382641+00:00",
     "9edf2fae505de6b9dae03cf415d2211d": "2026-12-06T21:30:44.382641+00:00",
     "6e14a340fc136a2b45590ed1a59ba10f": "2026-12-06T21:30:44.382641+00:00",
-    "30f2ea796a271f0c5726ad7b6a9a9ea8": "2026-12-07T05:32:08.617568+00:00"
+    "30f2ea796a271f0c5726ad7b6a9a9ea8": "2026-12-07T05:32:08.617568+00:00",
+    "73d0ff3acc1c7067e6ea922d6c5a760e": "2026-12-07T08:37:33.114391+00:00",
+    "f742c8172c8321e1d8933375cca3e294": "2026-12-07T08:37:33.114391+00:00",
+    "2941f70ca799e8cba40ab9992727bfaa": "2026-12-07T08:37:33.114391+00:00",
+    "204170cae747344ca5c717b145bdf7e1": "2026-12-07T08:37:33.114391+00:00",
+    "f0977bf4d4ca18fa927b1e6c0c1da957": "2026-12-07T08:37:33.114391+00:00",
+    "e74f6fc78f8f8cbf724d03c91466aaee": "2026-12-07T08:37:33.114391+00:00",
+    "838cf67ae9ab86db4e135dc842ec9163": "2026-12-07T08:37:33.114391+00:00",
+    "2e3935df391e55bd0f16dc2b9a332c08": "2026-12-07T08:37:33.114391+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
