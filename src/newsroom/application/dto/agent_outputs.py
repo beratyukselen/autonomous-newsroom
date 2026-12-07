@@ -101,7 +101,12 @@ class ArtDirectionPackage(BaseModel):
             )
 
         if classification.recommended_template == TemplateType.VIRAL_CAROUSEL:
-            paragraphs = self.detail_paragraphs or [self.subheadline]
+            cleaned_paras = [
+                p.strip()
+                for p in self.detail_paragraphs
+                if p.strip() and not p.strip().startswith("#") and not p.strip().startswith("📰")
+            ][:3]
+            paragraphs = cleaned_paras or [self.subheadline]
             return ViralCarouselPayload(
                 theme=classification.recommended_theme,
                 brand_name=brand_name,
