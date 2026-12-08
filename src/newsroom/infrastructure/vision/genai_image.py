@@ -394,9 +394,13 @@ class CloudflareWorkersAIImageGenerator:
 
 
 class ImagenBackgroundGenerator:
-    """Gemini native image generation REST adapter with 429 circuit-breaker & local fallback."""
+    """Gemini native image generation REST adapter with model failover & local fallback."""
 
     BASE_URL = "https://generativelanguage.googleapis.com/v1beta/models"
+    DEFAULT_FALLBACK_MODELS: tuple[str, ...] = (
+        "gemini-3.1-flash-lite-image",
+        "gemini-2.5-flash-image",
+    )
 
     def __init__(
         self,
@@ -404,21 +408,26 @@ class ImagenBackgroundGenerator:
         model: str = "gemini-3.1-flash-image",
         timeout_seconds: float = 45.0,
         transport: httpx.AsyncBaseTransport | None = None,
+        fallback_models: Sequence[str] | None = None,
     ) -> None:
         self.api_key = api_key
         self.model = model
         self.timeout_seconds = timeout_seconds
         self._transport = transport
+        fb = self.DEFAULT_FALLBACK_MODELS if fallback_models is None else tuple(fallback_models)
+        self._models: list[str] = [
+            model,
+            *[m for m in fb if m and m != model],
+        ]
         self._quota_exhausted = False
         self._fallback = LocalAtmosphericBackgroundGenerator()
 
     async def try_generate(self, prompt: str, output_path: Path) -> Path | None:
-        """Call Gemini image model; returns None (and trips circuit-breaker on 429) on failure."""
+        """Call Gemini image models with failover; returns None if all fail or quota is 0."""
         if self._quota_exhausted:
             return None
 
         clean_prompt = strip_internal_prompt_tags(prompt)
-        url = f"{self.BASE_URL}/{self.model}:generateContent"
         headers = {
             "x-goog-api-key": self.api_key,
             "Content-Type": "application/json",
@@ -428,29 +437,40 @@ class ImagenBackgroundGenerator:
             "generationConfig": {"responseModalities": ["IMAGE"]},
         }
 
-        try:
-            async with httpx.AsyncClient(
-                timeout=self.timeout_seconds,
-                transport=self._transport,
-            ) as client:
-                resp = await client.post(url, headers=headers, json=payload)
-                if resp.status_code == 429:
-                    self._quota_exhausted = True
-                resp.raise_for_status()
-                data = resp.json()
+        all_429 = True
+        async with httpx.AsyncClient(
+            timeout=self.timeout_seconds,
+            transport=self._transport,
+        ) as client:
+            for active_model in self._models:
+                url = f"{self.BASE_URL}/{active_model}:generateContent"
+                try:
+                    resp = await client.post(url, headers=headers, json=payload)
+                    if resp.status_code != 429:
+                        all_429 = False
+                    resp.raise_for_status()
+                    data = resp.json()
 
-            parts = data["candidates"][0]["content"]["parts"]
-            for part in parts:
-                inline = part.get("inlineData")
-                if inline and inline.get("data"):
-                    raw_bytes = base64.b64decode(str(inline["data"]))
-                    return _fit_image_bytes_to_jpeg(raw_bytes, output_path)
-        except (httpx.HTTPError, KeyError, IndexError, ValueError, RuntimeError) as exc:
-            logger.warning(
-                "vision.genai_background_fallback",
-                model=self.model,
-                error=str(exc)[:200],
-            )
+                    parts = data["candidates"][0]["content"]["parts"]
+                    for part in parts:
+                        inline = part.get("inlineData")
+                        if inline and inline.get("data"):
+                            raw_bytes = base64.b64decode(str(inline["data"]))
+                            saved = _fit_image_bytes_to_jpeg(raw_bytes, output_path)
+                            logger.info(
+                                "vision.gemini_image_generated",
+                                model=active_model,
+                                output=str(saved),
+                            )
+                            return saved
+                except (httpx.HTTPError, KeyError, IndexError, ValueError, RuntimeError) as exc:
+                    logger.warning(
+                        "vision.genai_background_fallback",
+                        model=active_model,
+                        error=str(exc)[:200],
+                    )
+        if all_429:
+            self._quota_exhausted = True
         return None
 
     async def generate_background(self, prompt: str, output_path: Path) -> Path:
@@ -462,7 +482,7 @@ class ImagenBackgroundGenerator:
 
 
 class CompositeImageGenerator:
-    """Cascades across live AI image providers (Cloudflare FLUX -> Gemini) with curated fallback."""
+    """Cascades across live AI image providers (Gemini Image -> optional CF) with local fallback."""
 
     def __init__(
         self,
@@ -483,16 +503,8 @@ class CompositeImageGenerator:
 
 
 def create_image_generator(settings: Settings) -> ImageGeneratorPort:
-    """Build cascading AI image generator: Cloudflare FLUX ($0) -> Gemini Image -> Local studio."""
+    """Build cascading AI image generator: Gemini Image (Primary) -> optional CF -> Local studio."""
     providers: list[CloudflareWorkersAIImageGenerator | ImagenBackgroundGenerator] = []
-
-    cf_url = settings.cloudflare_image_url.strip()
-    cf_auth = derive_cloudflare_image_auth_token(
-        settings.telegram_bot_token,
-        explicit_secret=settings.cloudflare_image_secret,
-    )
-    if cf_url and cf_auth:
-        providers.append(CloudflareWorkersAIImageGenerator(endpoint_url=cf_url, auth_token=cf_auth))
 
     gemini_key = settings.gemini_api_key.strip()
     if gemini_key and not gemini_key.startswith("your_"):
@@ -502,6 +514,14 @@ def create_image_generator(settings: Settings) -> ImageGeneratorPort:
                 model=settings.gemini_image_model,
             )
         )
+
+    cf_url = settings.cloudflare_image_url.strip()
+    cf_auth = derive_cloudflare_image_auth_token(
+        settings.telegram_bot_token,
+        explicit_secret=settings.cloudflare_image_secret,
+    )
+    if cf_url and cf_auth:
+        providers.append(CloudflareWorkersAIImageGenerator(endpoint_url=cf_url, auth_token=cf_auth))
 
     if not providers:
         return LocalAtmosphericBackgroundGenerator()
