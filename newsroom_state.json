@@ -4251,6 +4251,70 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-08T12:33:57.927363+00:00"
+    },
+    "23489ce6-5e01-4381-ab67-bee8e7ebb60d": {
+      "id": "23489ce6-5e01-4381-ab67-bee8e7ebb60d",
+      "cluster_id": "972d423c-26fa-4bf5-80c3-8846891c2378",
+      "category": "BELEDIYE",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "OCEAN_CIVIC",
+        "trace_id": "0f3e6024-0152-479d-8e7e-c6cf19e5fdf5",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "OCEAN_CIVIC",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "HALK SAĞLIĞINI TEHDİT EDEN",
+          "headline_accent": "MARKETE KAPATMA CEZASI!",
+          "subheadline": "Gaziantep'in Şahinbey ilçesinde yapılan denetimlerde halk sağlığını riske attığı tespit edilen bir markete mühür vurularak kapatma cezası uygulandı.",
+          "background_image": "state/media/backgrounds/bg_cc70b3ac_v1.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "ŞAHİNBEY",
+              "body_text": "İlçe genelinde market denetimi gerçekleştirildi."
+            },
+            {
+              "icon": "gavel",
+              "highlight_title": "CEZA UYGULANDI",
+              "body_text": "Sağlığı tehdit eden market mühürlendi."
+            },
+            {
+              "icon": "info",
+              "highlight_title": "DENETİMLER",
+              "body_text": "Halk sağlığı için incelemeler sürecek."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_cc70b3ac_v1.jpg",
+        "title": "Şahinbey’de halk sağlığıyla oynayan markete kapatma cezası! - Haber 342",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 48.0,
+        "source_count": 1,
+        "has_real_media": false,
+        "rendered_paths": [
+          "state/media/sahinbey_cc70b3ac_v1.jpg"
+        ],
+        "source_urls": [
+          "https://www.haber342.com/amp/haber/29295171/sahinbeyde-halk-sagligiyla-oynayan-markete-kapatma-cezasi?__cf_chl_rt_tk=CjQ6rzfq3aUFgP_URWW5qtJV-SOcEUyBF004fDQWyASMItMZ6k1zRr0eeSfD-evPbVSj_D5cA1yhi_oRafoCdMqgNnXrECjCZ12Zm_fPTpBPE58peRy58kBk9lYwd1w4x51LL8qGDT5VnYcs6yYyytJxaq_m34tPEjU"
+        ],
+        "regen_attempt": 1,
+        "parent_post_id": "cc70b3ac-8a35-4dbc-9f7b-3924ef7064bc"
+      },
+      "rendered_image_path": "state/media/sahinbey_cc70b3ac_v1.jpg",
+      "caption": "🚨 Şahinbey'de halk sağlığına geçit yok!\n\nŞahinbey ilçesinde gerçekleştirilen denetimlerde vatandaşların sağlığını tehlikeye attığı belirlenen bir markete mühür vurularak kapatma cezası uygulandı.\n\nEkiplerin ilçe genelinde gıda satışı yapan işletmelere yönelik sıkı denetimlerini sürdüreceği bildirildi.\n\n💬 Alışveriş yaptığınız marketlerde son kullanma tarihi ve hijyen kurallarına dikkat ediyor musunuz? Yorumlarda düşüncelerinizi paylaşın!\n\n📰 Kaynak: Haber 342\n\n#Gaziantep #Şahinbey #ŞahinbeyHaber #GaziantepHaber #SonDakikaGaziantep #HalkSağlığı #ZabıtaDenetimi #GaziantepSonDakika",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-08T12:38:47.636743+00:00"
     }
   },
   "seen_articles": {
