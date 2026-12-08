@@ -4002,6 +4002,68 @@
       "instagram_media_id": "17941730274128493",
       "published_at": "2026-12-07T15:37:24.058966+00:00",
       "created_at": "2026-12-07T15:33:07.283142+00:00"
+    },
+    "1f4189c0-2221-4317-9675-1b29f3bafa9b": {
+      "id": "1f4189c0-2221-4317-9675-1b29f3bafa9b",
+      "cluster_id": "e6d06162-e82a-4a2f-ac94-3b2d79fea637",
+      "category": "EKONOMI",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "c0da71f3-88c6-4fb3-a03f-ee9338fe1202",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "GAZİANTEP'TE ÇAY VE SİMİT",
+          "headline_accent": "BİLE HARAM OLDU!",
+          "subheadline": "Üretim maliyetleri ile satış fiyatları arasındaki uçurum büyüyor, fahiş artışlar cepleri yakıyor.",
+          "background_image": "state/media/backgrounds/bg_e6d06162-e82a-4a2f-ac94-3b2d79fea637.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "bolt",
+              "highlight_title": "Fahiş Artış",
+              "body_text": "Temel tüketim maddelerindeki fiyatlar tırmanıyor."
+            },
+            {
+              "icon": "info",
+              "highlight_title": "Maliyet Uçurumu",
+              "body_text": "Üretim maliyeti ile satış fiyatı arasında büyük fark var."
+            },
+            {
+              "icon": "check",
+              "highlight_title": "Kalem Kalem",
+              "body_text": "Simit, çay ve kahve fiyatları listelenerek inceleniyor."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_e6d06162-e82a-4a2f-ac94-3b2d79fea637.jpg",
+        "title": "Gaziantep'e Çay ve Simit Bile Haram!",
+        "category": "EKONOMI",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 9,
+        "explore_score": 65.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_e6d06162.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/ekonomi/17425305/gaziantepe-cay-ve-simit-bile-haram"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_e6d06162.jpg",
+      "caption": "Gaziantep'te çay, simit ve temel gıda ürünlerindeki fahiş fiyat artışları vatandaşın tepkisini çekiyor! Üretim maliyetleri ile satış fiyatları arasındaki bu büyük uçurumu nasıl değerlendiriyorsunuz? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: Olay Medya\n\n#Gaziantep #Şahinbey #SonDakika #Ekonomi #Simit #Çay #FiyatArtışı #GaziantepHaber #Haber #Gündem",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-08T05:32:06.473026+00:00"
     }
   },
   "seen_articles": {
@@ -4181,7 +4243,17 @@
     "04f779cf2a09b91372b3e551b37832e6": "2026-12-07T15:33:09.874728+00:00",
     "22edcfc10f162a886c018319dfdeb91f": "2026-12-07T15:33:09.874728+00:00",
     "47fa07cb61f4cfe79a49534340a78845": "2026-12-07T15:33:09.874728+00:00",
-    "14fd4a8314330653e924b18085303201": "2026-12-07T15:33:09.874728+00:00"
+    "14fd4a8314330653e924b18085303201": "2026-12-07T15:33:09.874728+00:00",
+    "d691d788b2b59d707ea5c5bd3c5484b4": "2026-12-08T05:32:07.790403+00:00",
+    "e17f1f6676f6557b4b66c10474a24a14": "2026-12-08T05:32:07.790403+00:00",
+    "c323fd2c67afa5e22cf4fdbcf0f82822": "2026-12-08T05:32:07.790403+00:00",
+    "15ed0a927c6fd12b6f021209e9917898": "2026-12-08T05:32:07.790403+00:00",
+    "918f24f1f5a55aca38d7eb7167b28670": "2026-12-08T05:32:07.790403+00:00",
+    "547caec9df3f6024c0ae254b690d1047": "2026-12-08T05:32:07.790403+00:00",
+    "19fcca2a5341e3c4bc32f13cdbfe4521": "2026-12-08T05:32:07.790403+00:00",
+    "a9bbd844c6628d58b4017c296d579a64": "2026-12-08T05:32:07.790403+00:00",
+    "e015c1e32ad4d0b26a2db35ec8f5e35f": "2026-12-08T05:32:07.790403+00:00",
+    "b727a87369adf1878b3954c107e9a0a3": "2026-12-08T05:32:07.790403+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
