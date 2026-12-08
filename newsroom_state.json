@@ -4123,9 +4123,9 @@
       },
       "rendered_image_path": "state/media/sahinbey_1daba323.jpg",
       "caption": "Gaziantep'in Şahinbey ilçesinde nefes kesen kovalamaca kaza ile bitti! Sanayi Mahallesi'nde hırsızlık şüphelilerini takip eden sivil polis aracı ile şüpheli otomobil kafa kafaya çarpıştı. Kazada 2'si polis memuru olmak üzere toplam 8 kişi yaralandı. Yaralılar hastaneye kaldırılırken olayla ilgili soruşturma başlatıldı.\n\nSizce şehir içi takip ve operasyonlarda bu tür kazaları önlemek için hangi güvenlik önlemleri alınmalı? Yorumlarda buluşalım 👇\n\n#Gaziantep #Şahinbey #SanayiMahallesi #SonDakika #Asayiş #Polis #Kaza #GaziantepHaber\n\n📰 Kaynak: Gaziantep Haber, Olay Medya\n\n#Gaziantep #Şahinbey #SanayiMahallesi #SonDakika #Asayiş #Polis #Kaza #GaziantepHaber #Haber #Gündem",
-      "approval_status": "SCHEDULED",
-      "instagram_media_id": null,
-      "published_at": null,
+      "approval_status": "APPROVED",
+      "instagram_media_id": "18124798883069432",
+      "published_at": "2026-12-08T12:34:14.370312+00:00",
       "created_at": "2026-12-08T09:31:21.319403+00:00"
     },
     "9098fca8-2ccd-49a0-a0c1-a59f79e7b5ad": {
@@ -4189,6 +4189,68 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-08T09:33:32.593609+00:00"
+    },
+    "cc70b3ac-8a35-4dbc-9f7b-3924ef7064bc": {
+      "id": "cc70b3ac-8a35-4dbc-9f7b-3924ef7064bc",
+      "cluster_id": "972d423c-26fa-4bf5-80c3-8846891c2378",
+      "category": "BELEDIYE",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "0f3e6024-0152-479d-8e7e-c6cf19e5fdf5",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "HALK SAĞLIĞINI TEHDİT EDEN",
+          "headline_accent": "MARKETE KAPATMA CEZASI!",
+          "subheadline": "Gaziantep'in Şahinbey ilçesinde yapılan denetimlerde halk sağlığını riske attığı tespit edilen bir markete mühür vurularak kapatma cezası uygulandı.",
+          "background_image": "state/media/backgrounds/bg_972d423c-26fa-4bf5-80c3-8846891c2378.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "ŞAHİNBEY",
+              "body_text": "İlçe genelinde market denetimi gerçekleştirildi."
+            },
+            {
+              "icon": "gavel",
+              "highlight_title": "CEZA UYGULANDI",
+              "body_text": "Sağlığı tehdit eden market mühürlendi."
+            },
+            {
+              "icon": "info",
+              "highlight_title": "DENETİMLER",
+              "body_text": "Halk sağlığı için incelemeler sürecek."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_972d423c-26fa-4bf5-80c3-8846891c2378.jpg",
+        "title": "Şahinbey’de halk sağlığıyla oynayan markete kapatma cezası! - Haber 342",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 48.0,
+        "source_count": 1,
+        "has_real_media": false,
+        "rendered_paths": [
+          "state/media/sahinbey_972d423c.jpg"
+        ],
+        "source_urls": [
+          "https://www.haber342.com/amp/haber/29295171/sahinbeyde-halk-sagligiyla-oynayan-markete-kapatma-cezasi?__cf_chl_rt_tk=CjQ6rzfq3aUFgP_URWW5qtJV-SOcEUyBF004fDQWyASMItMZ6k1zRr0eeSfD-evPbVSj_D5cA1yhi_oRafoCdMqgNnXrECjCZ12Zm_fPTpBPE58peRy58kBk9lYwd1w4x51LL8qGDT5VnYcs6yYyytJxaq_m34tPEjU"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_972d423c.jpg",
+      "caption": "🚨 Şahinbey'de halk sağlığına geçit yok!\n\nŞahinbey ilçesinde gerçekleştirilen denetimlerde vatandaşların sağlığını tehlikeye attığı belirlenen bir markete mühür vurularak kapatma cezası uygulandı.\n\nEkiplerin ilçe genelinde gıda satışı yapan işletmelere yönelik sıkı denetimlerini sürdüreceği bildirildi.\n\n💬 Alışveriş yaptığınız marketlerde son kullanma tarihi ve hijyen kurallarına dikkat ediyor musunuz? Yorumlarda düşüncelerinizi paylaşın!\n\n📰 Kaynak: Haber 342\n\n#Gaziantep #Şahinbey #ŞahinbeyHaber #GaziantepHaber #SonDakikaGaziantep #HalkSağlığı #ZabıtaDenetimi #GaziantepSonDakika",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-08T12:33:57.927363+00:00"
     }
   },
   "seen_articles": {
@@ -4386,7 +4448,17 @@
     "863676748e634f7807b58323ebb57646": "2026-12-08T09:31:23.065371+00:00",
     "64ff9ede078c08eb361bc70ded8191c0": "2026-12-08T09:31:23.065371+00:00",
     "9a10f5aef9f104d084dfa0c3e6c4d1eb": "2026-12-08T09:33:34.139711+00:00",
-    "7396c5da8f30528b2a027225020b477f": "2026-12-08T09:33:34.139711+00:00"
+    "7396c5da8f30528b2a027225020b477f": "2026-12-08T09:33:34.139711+00:00",
+    "738ca9dacd7b5c6c7ec70771e4c04271": "2026-12-08T12:33:59.711275+00:00",
+    "9b0478822ee13c246f732cd7a6a96fca": "2026-12-08T12:33:59.711275+00:00",
+    "74ea69c38fdec0ed46efc6d3ebfeed03": "2026-12-08T12:33:59.711275+00:00",
+    "47b411d8c8db6822c348f767d1ee50c9": "2026-12-08T12:33:59.711275+00:00",
+    "4414eaf7e3dc9d7c3e24f871000735f5": "2026-12-08T12:33:59.711275+00:00",
+    "5d9f6b20c08cc33e52fa0c750e7965a9": "2026-12-08T12:33:59.711275+00:00",
+    "9a0a9e7e338c91492352d5e20742f183": "2026-12-08T12:33:59.711275+00:00",
+    "04ce4df47f7e1d5ffa1deaf99dfd630f": "2026-12-08T12:33:59.711275+00:00",
+    "c6738a612db928b7e85f97930d85aa2e": "2026-12-08T12:33:59.711275+00:00",
+    "89c80fd4e40fecc7b8a11c91807ce675": "2026-12-08T12:33:59.711275+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
