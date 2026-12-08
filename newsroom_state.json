@@ -4064,6 +4064,69 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-08T05:32:06.473026+00:00"
+    },
+    "a5b6925e-90d0-4ea6-8c47-6f428ce9b2d3": {
+      "id": "a5b6925e-90d0-4ea6-8c47-6f428ce9b2d3",
+      "cluster_id": "1daba323-4fb3-4c1f-af20-aa6d48699b1e",
+      "category": "ASAYIS",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "e527b367-6ceb-41f4-9887-a747f5a87cd8",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "ŞAHİNBEY / SANAYİ MAHALLESİ",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "POLİS ARACI İLE ŞÜPHELİ OTOMOBİL",
+          "headline_accent": "Kafa Kafaya Çarpıştı: 8 Yaralı!",
+          "subheadline": "Gaziantep Şahinbey'de hırsızlık şüphelilerini kovalayan sivil polis aracı kaza yaptı, 2'si polis 8 kişi yaralandı.",
+          "background_image": "state/media/backgrounds/bg_1daba323-4fb3-4c1f-af20-aa6d48699b1e.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "road",
+              "highlight_title": "Sanayi Mahallesi",
+              "body_text": "Sabah erken saatlerde meydana geldi."
+            },
+            {
+              "icon": "hospital",
+              "highlight_title": "8 Yaralı",
+              "body_text": "2'si polis memuru hastanelere kaldırıldı."
+            },
+            {
+              "icon": "gavel",
+              "highlight_title": "Geniş Çaplı Soruşturma",
+              "body_text": "Olayla ilgili soruşturma başlatıldı."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_1daba323-4fb3-4c1f-af20-aa6d48699b1e.jpg",
+        "title": "Gaziantep’te Hırsızlık Şüphelileriyle Polis Aracı Kafa Kafaya Çarpıştı! 8 yaralı - Gaziantep Haber",
+        "category": "ASAYIS",
+        "district": "Şahinbey",
+        "neighborhood": "Sanayi Mahallesi",
+        "urgency_score": 9,
+        "explore_score": 83.0,
+        "source_count": 2,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_1daba323.jpg"
+        ],
+        "source_urls": [
+          "https://www.memohaber.com/amp/gaziantepte-hirsizlik-suphelileriyle-polis-araci-kafa-kafaya-carpisti-8-yarali-84255",
+          "https://www.olaymedya.com/asayis/17425312/gaziantepte-hirsizlik-kovalamacasi-kanli-bitti-ikisi-polis-8-yarali"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_1daba323.jpg",
+      "caption": "Gaziantep'in Şahinbey ilçesinde nefes kesen kovalamaca kaza ile bitti! Sanayi Mahallesi'nde hırsızlık şüphelilerini takip eden sivil polis aracı ile şüpheli otomobil kafa kafaya çarpıştı. Kazada 2'si polis memuru olmak üzere toplam 8 kişi yaralandı. Yaralılar hastaneye kaldırılırken olayla ilgili soruşturma başlatıldı.\n\nSizce şehir içi takip ve operasyonlarda bu tür kazaları önlemek için hangi güvenlik önlemleri alınmalı? Yorumlarda buluşalım 👇\n\n#Gaziantep #Şahinbey #SanayiMahallesi #SonDakika #Asayiş #Polis #Kaza #GaziantepHaber\n\n📰 Kaynak: Gaziantep Haber, Olay Medya\n\n#Gaziantep #Şahinbey #SanayiMahallesi #SonDakika #Asayiş #Polis #Kaza #GaziantepHaber #Haber #Gündem",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-08T09:31:21.319403+00:00"
     }
   },
   "seen_articles": {
@@ -4253,7 +4316,13 @@
     "19fcca2a5341e3c4bc32f13cdbfe4521": "2026-12-08T05:32:07.790403+00:00",
     "a9bbd844c6628d58b4017c296d579a64": "2026-12-08T05:32:07.790403+00:00",
     "e015c1e32ad4d0b26a2db35ec8f5e35f": "2026-12-08T05:32:07.790403+00:00",
-    "b727a87369adf1878b3954c107e9a0a3": "2026-12-08T05:32:07.790403+00:00"
+    "b727a87369adf1878b3954c107e9a0a3": "2026-12-08T05:32:07.790403+00:00",
+    "6cfde743b9495858e76153c3efe2ffc6": "2026-12-08T09:31:23.065371+00:00",
+    "70142f9aa8d1b2df8cd2c726eb579187": "2026-12-08T09:31:23.065371+00:00",
+    "9055a6a961060abccd77e62206b67068": "2026-12-08T09:31:23.065371+00:00",
+    "8370fcccb823e3b5e853f2da8279ef34": "2026-12-08T09:31:23.065371+00:00",
+    "863676748e634f7807b58323ebb57646": "2026-12-08T09:31:23.065371+00:00",
+    "64ff9ede078c08eb361bc70ded8191c0": "2026-12-08T09:31:23.065371+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
