@@ -4127,6 +4127,68 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-08T09:31:21.319403+00:00"
+    },
+    "9098fca8-2ccd-49a0-a0c1-a59f79e7b5ad": {
+      "id": "9098fca8-2ccd-49a0-a0c1-a59f79e7b5ad",
+      "cluster_id": "e42abfbf-fd21-4693-8b82-78478b4a702b",
+      "category": "BELEDIYE",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "OCEAN_CIVIC",
+        "trace_id": "219f17cf-cc68-4ba0-a0a7-a7d4e678dd84",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "OCEAN_CIVIC",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "GÜNCEL REHBER",
+          "headline_white": "GAZİANTEP'TE SEMT PAZARLARI",
+          "headline_accent": "Hangi Gün Nerede Kuruluyor?",
+          "subheadline": "Şahinbey ve Şehitkamil ilçelerinde mahalle mahalle güncel semt pazarı takvimi açıklandı.",
+          "background_image": "https://cdn.olaymedya.com/news/149904.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "calendar",
+              "highlight_title": "GÜNCEL LİSTE",
+              "body_text": "Hangi pazarın hangi gün kurulduğu duyuruldu."
+            },
+            {
+              "icon": "pin",
+              "highlight_title": "İLÇE DAĞILIMI",
+              "body_text": "Şahinbey ve Şehitkamil'deki tüm noktalar belirlendi."
+            },
+            {
+              "icon": "info",
+              "highlight_title": "ADRES REHBERİ",
+              "body_text": "Mahalle bazlı pazar yerlerine kolayca ulaşın."
+            }
+          ]
+        },
+        "background_image": "https://cdn.olaymedya.com/news/149904.jpg",
+        "title": "Gaziantep'te Semt Pazarları Hangi Gün, Nerede Kuruluyor?",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 6,
+        "explore_score": 50.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_e42abfbf.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/gaziantephaberler-gaziantep/17425317/gaziantepte-semt-pazarlari-hangi-gun-nerede-kuruluyor"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_e42abfbf.jpg",
+      "caption": "Gaziantep'te semt pazarlarının gün ve adres listesi açıklandı! Şahinbey ve Şehitkamil'de hangi pazar hangi gün kuruluyor? Tüm detaylar rehberimizde.\n\nSiz alışverişlerinizde semt pazarlarını mı yoksa marketleri mi tercih ediyorsunuz? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: Olay Medya\n\n#Gaziantep #Şahinbey #Şehitkamil #SemtPazarı #GaziantepPazar #ŞahinbeyBelediyesi #GüncelRehber #Haber #SonDakika #GaziantepYaşam",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-08T09:33:32.593609+00:00"
     }
   },
   "seen_articles": {
@@ -4322,7 +4384,9 @@
     "9055a6a961060abccd77e62206b67068": "2026-12-08T09:31:23.065371+00:00",
     "8370fcccb823e3b5e853f2da8279ef34": "2026-12-08T09:31:23.065371+00:00",
     "863676748e634f7807b58323ebb57646": "2026-12-08T09:31:23.065371+00:00",
-    "64ff9ede078c08eb361bc70ded8191c0": "2026-12-08T09:31:23.065371+00:00"
+    "64ff9ede078c08eb361bc70ded8191c0": "2026-12-08T09:31:23.065371+00:00",
+    "9a10f5aef9f104d084dfa0c3e6c4d1eb": "2026-12-08T09:33:34.139711+00:00",
+    "7396c5da8f30528b2a027225020b477f": "2026-12-08T09:33:34.139711+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
