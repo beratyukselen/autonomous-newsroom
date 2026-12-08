@@ -387,3 +387,42 @@ def test_strip_internal_prompt_tags_keeps_clean_english_scene_prompt() -> None:
     assert cleaned.startswith("Dramatic 35mm news photo")
     assert "[CATEGORY:" not in cleaned
     assert "Aydınbaba" not in cleaned
+
+
+async def test_gemini_image_generator_fails_over_across_image_models_and_resizes(
+    tmp_path: Path,
+) -> None:
+    tried: list[str] = []
+    sample_b64 = __import__("base64").b64encode(_sample_jpeg_bytes(640, 640)).decode("ascii")
+
+    def _handler(request: httpx.Request) -> httpx.Response:
+        model_name = request.url.path.split("/models/")[1].split(":")[0]
+        tried.append(model_name)
+        if model_name == "gemini-3.1-flash-image":
+            return httpx.Response(503, json={"error": "overloaded"})
+        return httpx.Response(
+            200,
+            json={
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {"inlineData": {"mimeType": "image/jpeg", "data": sample_b64}}
+                            ]
+                        }
+                    }
+                ]
+            },
+        )
+
+    gen = ImagenBackgroundGenerator(
+        api_key="test-key",
+        model="gemini-3.1-flash-image",
+        transport=httpx.MockTransport(_handler),
+    )
+    out = tmp_path / "gemini_bg.jpg"
+    saved = await gen.generate_background("Firefighters in Gaziantep, no text", out)
+    assert saved == out and out.exists()
+    assert tried == ["gemini-3.1-flash-image", "gemini-3.1-flash-lite-image"]
+    img = cv2.imread(str(out))
+    assert img is not None and img.shape[:2] == (900, 1080)
