@@ -4399,6 +4399,68 @@
       "instagram_media_id": "18121787269901002",
       "published_at": "2026-12-08T14:31:50.294775+00:00",
       "created_at": "2026-12-08T14:31:42.215084+00:00"
+    },
+    "1393dfc7-3e27-4541-b067-125d25529b48": {
+      "id": "1393dfc7-3e27-4541-b067-125d25529b48",
+      "cluster_id": "72bb0fb5-c977-45fb-a26a-48d193eec755",
+      "category": "ELEKTRIK",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "AMBER_UTILITY",
+        "trace_id": "a98d99ff-1ee9-4750-8502-f29331795635",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "AMBER_UTILITY",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "NURDAĞI / İÇERİ̇SU",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "NURDAĞI'NDA KESİNTİ",
+          "headline_white": "NURDAĞI'NDA DİKKAT",
+          "headline_accent": "ELEKTRİKLER KESİLECEK",
+          "subheadline": "10 Aralık Perşembe günü Nurdağı'nda şebeke iyileştirme çalışmaları nedeniyle planlı elektrik kesintisi uygulanacak.",
+          "background_image": "state/media/backgrounds/bg_72bb0fb5-c977-45fb-a26a-48d193eec755.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "clock",
+              "highlight_title": "SAAT ARALIĞI",
+              "body_text": "10:00 - 12:30 (2.5 Saat)"
+            },
+            {
+              "icon": "pin",
+              "highlight_title": "ETKİLENEN BÖLGE",
+              "body_text": "İçerisu & Salmanobası İçerisu"
+            },
+            {
+              "icon": "bolt",
+              "highlight_title": "KESİNTİ NEDENİ",
+              "body_text": "Şebeke İyileştirme Çalışması"
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_72bb0fb5-c977-45fb-a26a-48d193eec755.jpg",
+        "title": "Nurdağı Gaziantep 10-12-2026 Elektrik Kesintisi Hakkında Detaylar - Güncel Kesintiler",
+        "category": "ELEKTRIK",
+        "district": "Nurdağı",
+        "neighborhood": "İçeri̇su",
+        "urgency_score": 8,
+        "explore_score": 58.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_72bb0fb5.jpg"
+        ],
+        "source_urls": [
+          "https://guncelkesintiler.com/gaziantep/nurdagi/elektrik/nurdagi-gaziantep-10-12-2026-elektrik-kesintisi-hakkinda-detaylar/"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_72bb0fb5.jpg",
+      "caption": "⚡ Nurdağı'nda Yaşayanların Dikkatine!\n\nToroslar EDAŞ tarafından paylaşılan verilere göre, 10 Aralık 2026 tarihinde Nurdağı ilçemizde şebeke iyileştirme çalışmaları sebebiyle planlı elektrik kesintisi yaşanacaktır.\n\n📍 Etkilenen Yerler: İçerisu ve Salmanobası İçerisu Mahalleleri\n⏰ Kesinti Süresi: 10:00 - 12:30 (Yaklaşık 2.5 saat)\n🔧 Çalışma Nedeni: Şebeke iyileştirme\n\nCihazlarınızın zarar görmemesi için kesinti öncesinde gerekli önlemleri almayı unutmayın.\n\nBulunduğunuz mahallede son zamanlarda elektrik kesintileri sıklaştı mı? Görüşlerinizi yorumlarda paylaşın!\n\n📰 Kaynak: Toroslar EDAŞ\n\n#gaziantep #nurdağı #nurdagielektrik #elektrikkesintisi #gaziantephaber #sahinbeysondakika #toroslaredaş",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-08T15:35:10.940374+00:00"
     }
   },
   "seen_articles": {
@@ -4606,7 +4668,13 @@
     "9a0a9e7e338c91492352d5e20742f183": "2026-12-08T12:33:59.711275+00:00",
     "04ce4df47f7e1d5ffa1deaf99dfd630f": "2026-12-08T12:33:59.711275+00:00",
     "c6738a612db928b7e85f97930d85aa2e": "2026-12-08T12:33:59.711275+00:00",
-    "89c80fd4e40fecc7b8a11c91807ce675": "2026-12-08T12:33:59.711275+00:00"
+    "89c80fd4e40fecc7b8a11c91807ce675": "2026-12-08T12:33:59.711275+00:00",
+    "9b50763e4dedd95fea85a7e55335418e": "2026-12-08T15:35:12.979083+00:00",
+    "fb7fdcd10f67bd8205c3e8fbacba54c8": "2026-12-08T15:35:12.979083+00:00",
+    "87266f156e486fb8772f7e5239935e4c": "2026-12-08T15:35:12.979083+00:00",
+    "17ed43ef960e2f507f1f2c8ad7b9269d": "2026-12-08T15:35:12.979083+00:00",
+    "8618315f0af671035a29c31e49b44f9a": "2026-12-08T15:35:12.979083+00:00",
+    "d9ea6c5046a3fab4bdf6ea9420365bbc": "2026-12-08T15:35:12.979083+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
