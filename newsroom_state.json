@@ -4735,6 +4735,180 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-09T18:02:17.831780+00:00"
+    },
+    "ea73ab7f-7248-4b61-b171-63b2b7b80e76": {
+      "id": "ea73ab7f-7248-4b61-b171-63b2b7b80e76",
+      "cluster_id": "1474d1ee-a9a9-41d7-8d03-88af3d401bfb",
+      "category": "BELEDIYE",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "OCEAN_CIVIC",
+        "trace_id": "a644df0a-d54e-4903-a35e-821d6a2b3448",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "OCEAN_CIVIC",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "MÜBAREK GECE",
+          "headline_white": "ŞAHİNBEY'DEN KANDİL",
+          "headline_accent": "MESAJI",
+          "subheadline": "Başkan Mehmet Tahmazoğlu ve Başkan Fatma Şahin'den Regaip Kandili kutlaması.",
+          "background_image": "https://foto.sondakika.com/crop/550x345/webp/haber/2026/12/09/sahinbey-belediye-baskani-tahmazoglu-regaip-20508072_sd.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "bell",
+              "highlight_title": "Üç Aylar",
+              "body_text": "Manevi iklimin müjdecisi üç ayların başlangıcı."
+            },
+            {
+              "icon": "star",
+              "highlight_title": "Kandil Mesajı",
+              "body_text": "İslam alemine hayır, huzur ve barış dileği."
+            },
+            {
+              "icon": "check",
+              "highlight_title": "Birlik ve Beraberlik",
+              "body_text": "Manevi yenilenme ve dayanışma vurgusu."
+            }
+          ]
+        },
+        "background_image": "https://foto.sondakika.com/crop/550x345/webp/haber/2026/12/09/sahinbey-belediye-baskani-tahmazoglu-regaip-20508072_sd.jpg",
+        "title": "Şahinbey Belediye Başkanı Tahmazoğlu, Regaip Kandili mesajını paylaştı",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 3,
+        "explore_score": 47.0,
+        "source_count": 2,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_1474d1ee.jpg"
+        ],
+        "source_urls": [
+          "https://www.sondakika.com/yerel/haber-sahinbey-belediye-baskani-tahmazoglu-regaip-20508072/",
+          "https://www.olaymedya.com/yasam/17425355/sahin-regaip-kandili-manevi-yenilenme-ve-iyiligi-paylasmak-icin-kiymetli-bir"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_1474d1ee.jpg",
+      "caption": "Şahinbey Belediye Başkanı Mehmet Tahmazoğlu ve Gaziantep Büyükşehir Belediye Başkanı Fatma Şahin'den Regaip Kandili mesajı! Mübarek üç ayların ve bu özel gecenin tüm İslam alemine huzur getirmesini diliyoruz. \n\nSiz bu mübarek geceyi nasıl değerlendiriyorsunuz? Dualarınızda kimler var?\n\n📰 Kaynak: SonDakika.com, Olay Medya\n\n#Şahinbey #Gaziantep #MehmetTahmazoğlu #FatmaŞahin #RegaipKandili #ÜçAylar #Kandil #SonDakika #GaziantepSonDakika",
+      "approval_status": "REJECTED",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-09T18:21:06.293543+00:00"
+    },
+    "48c1721c-745d-4703-a241-add8513611b8": {
+      "id": "48c1721c-745d-4703-a241-add8513611b8",
+      "cluster_id": "69c84ab1-d00a-4450-9d65-4da5bb470b6d",
+      "category": "BELEDIYE",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "OCEAN_CIVIC",
+        "trace_id": "a012560b-efc9-4a9c-abd9-c34fcf639979",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "OCEAN_CIVIC",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "ÜÇ AYLAR VE REGAİB KANDİLİ",
+          "headline_accent": "BAŞKAN TAHMAZOĞLU'NDAN KUTLAMA MESAJI",
+          "subheadline": "Şahinbey Belediye Başkanı Mehmet Tahmazoğlu, mübarek üç ayların ve Regaib Kandili'nin tüm İslam âlemine huzur ve rahmet getirmesini diledi.",
+          "background_image": "https://www.sahinbey.bel.tr/upload/tr/resim/haberyonetimi/09122026155617_1095_582_id_11081.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "bell",
+              "highlight_title": "Kandil Mesajı",
+              "body_text": "Mübarek üç ayların başlangıcı ve Regaib Kandili dolayısıyla özel kutlama yayımlandı."
+            },
+            {
+              "icon": "calendar",
+              "highlight_title": "Rahmet İklimi",
+              "body_text": "Recep, Şaban ve Ramazan aylarının manevi iklimine vurgu yapıldı."
+            },
+            {
+              "icon": "user",
+              "highlight_title": "Başkan'dan Kutlama",
+              "body_text": "Başkan Mehmet Tahmazoğlu tüm hemşerilerinin ve İslam âleminin kandilini kutladı."
+            }
+          ]
+        },
+        "background_image": "https://www.sahinbey.bel.tr/upload/tr/resim/haberyonetimi/09122026155617_1095_582_id_11081.jpg",
+        "title": "Başkanımızdan Üç Aylar Ve Regaib Kandili Mesajı",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 3,
+        "explore_score": 35.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_69c84ab1.jpg"
+        ],
+        "source_urls": [
+          "https://www.sahinbey.bel.tr/haber/1/11081/baskanimizdan-uc-aylar-ve-regaib-kandili-mesaji.aspx"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_69c84ab1.jpg",
+      "caption": "Şahinbey Belediye Başkanı Mehmet Tahmazoğlu, mübarek üç ayların başlangıcı ve Regaib Kandili dolayısıyla bir kutlama mesajı yayımladı. Başkan Tahmazoğlu, bu müstesna günlerin tüm İslam âlemine rahmet, huzur ve bereket getirmesini diledi. \n\nSiz bu mübarek aylarda hangi dualarda bulunuyorsunuz? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: Şahinbey Belediyesi\n\n#Şahinbey #Gaziantep #MehmetTahmazoğlu #RegaibKandili #ÜçAylar #Kandil #SonDakika",
+      "approval_status": "REJECTED",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-09T18:21:21.094267+00:00"
+    },
+    "e6b4ddc3-be17-4ff2-92e4-7d1ceda6d9c4": {
+      "id": "e6b4ddc3-be17-4ff2-92e4-7d1ceda6d9c4",
+      "cluster_id": "e0929d77-8c89-467d-ae15-3899cfbb4542",
+      "category": "BELEDIYE",
+      "template_type": "VIRAL_CAROUSEL",
+      "template_payload": {
+        "theme": "OCEAN_CIVIC",
+        "trace_id": "74f8f71d-77dd-46d9-919e-49ef208a602c",
+        "card_payload": {
+          "template_type": "VIRAL_CAROUSEL",
+          "theme": "OCEAN_CIVIC",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "cover_image": "https://www.sahinbey.bel.tr/upload/tr/resim/haberyonetimi/09122026155048_1095_582_id_11080.jpeg",
+          "hook_headline": "SIFIR ATIK FESTİVALİ BAŞLADI",
+          "hook_subheadline": "ŞAHİNBEY'DEN ÖNCÜ HAMLE",
+          "detail_lead": "Geleceğimiz için geri dönüşüm bilinci Şahinbey'de büyüyor!",
+          "detail_paragraphs": [
+            "Şahinbey Belediyesi ve Doğal Hayatı Koruma Vakfı iş birliğiyle hayata geçirilen Sıfır Atık Festivali, Şahinbey Belediyesi Kongre Merkezi'nde kapılarını açtı.",
+            "İlkokul, ortaokul ve lise öğrencilerinin katılımıyla gerçekleşen etkinliklerde çocuklara çevre bilinci eğlenceli aktivitelerle aktarılıyor.",
+            "5 gün sürecek olan organizasyonda öğrenciler VR deneyimi, planetaryum gösterimleri, akıl oyunları ve atölye çalışmalarına katılıyor."
+          ]
+        },
+        "background_image": "https://www.sahinbey.bel.tr/upload/tr/resim/haberyonetimi/09122026155048_1095_582_id_11080.jpeg",
+        "title": "Belediyemizden Sıfır Atık Festivali",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 6,
+        "explore_score": 50.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_e0929d77_01.jpg",
+          "state/media/sahinbey_e0929d77_02.jpg"
+        ],
+        "source_urls": [
+          "https://www.sahinbey.bel.tr/haber/1/11080/belediyemizden-sifir-atik-festivali.aspx"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_e0929d77_01.jpg",
+      "caption": "Geleceğimize sahip çıkıyoruz! 🌍 Şahinbey Belediyesi Kongre Merkezi'nde kapılarını açan Sıfır Atık Festivali'nde binlerce öğrencimiz geri dönüşüm ve çevre bilinciyle buluşuyor. VR deneyimlerinden planetaryuma kadar dolu dolu geçen bu festival hakkında siz ne düşünüyorsunuz? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: Şahinbey Belediyesi\n\n#Şahinbey #SıfırAtık #Gaziantep #GeriDönüşüm #Çevre #Eğitim #ŞahinbeyBelediyesi #SonDakika",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-09T18:21:37.040813+00:00"
     }
   },
   "seen_articles": {
@@ -4951,7 +5125,11 @@
     "d9ea6c5046a3fab4bdf6ea9420365bbc": "2026-12-08T15:35:12.979083+00:00",
     "f5070ee877e997d271e8fdba71a7b0b8": "2026-12-09T17:57:41.352922+00:00",
     "c6d803d0be14f99175b5dac61790c282": "2026-12-09T17:57:41.352922+00:00",
-    "c4cae51a26d43cf95877ea954b90eb07": "2026-12-09T17:57:41.352922+00:00"
+    "c4cae51a26d43cf95877ea954b90eb07": "2026-12-09T17:57:41.352922+00:00",
+    "46abf12e0cea742ab184b826ac4a0fcc": "2026-12-09T18:21:39.625701+00:00",
+    "612343318d0ea110d7fc78259232ff0d": "2026-12-09T18:21:39.625701+00:00",
+    "c413aa52e85a4576cd7da480b10041e7": "2026-12-09T18:21:39.625701+00:00",
+    "f9e651914871935963aee63bb9feb436": "2026-12-09T18:21:39.625701+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
