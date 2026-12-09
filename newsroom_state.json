@@ -4521,9 +4521,9 @@
       },
       "rendered_image_path": "state/media/sahinbey_23489ce6_v2.jpg",
       "caption": "🚨 Şahinbey'de halk sağlığına geçit yok!\n\nŞahinbey ilçesinde gerçekleştirilen denetimlerde vatandaşların sağlığını tehlikeye attığı belirlenen bir markete mühür vurularak kapatma cezası uygulandı.\n\nEkiplerin ilçe genelinde gıda satışı yapan işletmelere yönelik sıkı denetimlerini sürdüreceği bildirildi.\n\n💬 Alışveriş yaptığınız marketlerde son kullanma tarihi ve hijyen kurallarına dikkat ediyor musunuz? Yorumlarda düşüncelerinizi paylaşın!\n\n📰 Kaynak: Haber 342\n\n#Gaziantep #Şahinbey #ŞahinbeyHaber #GaziantepHaber #SonDakikaGaziantep #HalkSağlığı #ZabıtaDenetimi #GaziantepSonDakika",
-      "approval_status": "SCHEDULED",
-      "instagram_media_id": null,
-      "published_at": null,
+      "approval_status": "APPROVED",
+      "instagram_media_id": "17970476559212222",
+      "published_at": "2026-12-09T17:57:55.583794+00:00",
       "created_at": "2026-12-09T00:00:33.547461+00:00"
     },
     "fd670237-9064-4258-9801-fe11e21f30be": {
@@ -4609,6 +4609,68 @@
       "instagram_media_id": "18662320207006612",
       "published_at": "2026-12-09T14:31:52.694031+00:00",
       "created_at": "2026-12-09T14:31:42.597520+00:00"
+    },
+    "958f1732-6519-4e29-8504-6a4d07f581b4": {
+      "id": "958f1732-6519-4e29-8504-6a4d07f581b4",
+      "cluster_id": "ea3f446d-c20b-484d-88f1-5aa25463435d",
+      "category": "ASAYIS",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "7e6b72bf-24d7-40b0-b2b2-f988ba9bd0b2",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / NURDAĞI",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "NURDAĞI'NDA NEFES KESEN KOVALAMACA",
+          "headline_accent": "27 YIL HAPİS CEZASIYLA YAKALANDI!",
+          "subheadline": "Gaziantep Nurdağı otoyolunda polisin 'dur' ihtarına uymeyarak kaçan zanlı, jandarma ekiplerinin film sahnelerini aratmayan takibiyle kıskıvrak yakalandı.",
+          "background_image": "https://cdn.olaymedya.com/news/149941.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "road",
+              "highlight_title": "Olay Yeri",
+              "body_text": "Gaziantep Nurdağı otoyolu uygulama noktası."
+            },
+            {
+              "icon": "check",
+              "highlight_title": "Suç Kaydı",
+              "body_text": "Şahsın dosyasında 27 ayrı suç kaydı çıktı."
+            },
+            {
+              "icon": "gavel",
+              "highlight_title": "Kesinleşmiş Ceza",
+              "body_text": "27 yıl 6 ay 3 gün hapis cezasıyla tutuklandı."
+            }
+          ]
+        },
+        "background_image": "https://cdn.olaymedya.com/news/149941.jpg",
+        "title": "Gaziantep'te yol kontrolünden kaçtı, 27 suç kaydı ortaya çıktı",
+        "category": "ASAYIS",
+        "district": "Nurdağı",
+        "neighborhood": null,
+        "urgency_score": 9,
+        "explore_score": 57.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_ea3f446d.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/asayis/17425354/gaziantepte-yol-kontrolunden-kacti-27-suc-kaydi-ortaya-cikti"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_ea3f446d.jpg",
+      "caption": "Gaziantep Nurdağı'nda yol kontrolünden kaçan firari, jandarma ekiplerinin nefes kesen operasyonuyla yakalandı! 27 ayrı suç kaydı ve 27 yıl kesinleşmiş hapis cezası bulunan şahıs cezaevine gönderildi. Güvenlik güçlerimizin bu başarılı operasyonu hakkında ne düşünüyorsunuz? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: Olay Medya\n\n#Gaziantep #Nurdağı #SonDakika #Asayiş #Jandarma #Operasyon #GaziantepSonDakika #ŞahinbeySonDakika #Haber #Gündem",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-09T17:57:39.526085+00:00"
     }
   },
   "seen_articles": {
@@ -4822,7 +4884,10 @@
     "87266f156e486fb8772f7e5239935e4c": "2026-12-08T15:35:12.979083+00:00",
     "17ed43ef960e2f507f1f2c8ad7b9269d": "2026-12-08T15:35:12.979083+00:00",
     "8618315f0af671035a29c31e49b44f9a": "2026-12-08T15:35:12.979083+00:00",
-    "d9ea6c5046a3fab4bdf6ea9420365bbc": "2026-12-08T15:35:12.979083+00:00"
+    "d9ea6c5046a3fab4bdf6ea9420365bbc": "2026-12-08T15:35:12.979083+00:00",
+    "f5070ee877e997d271e8fdba71a7b0b8": "2026-12-09T17:57:41.352922+00:00",
+    "c6d803d0be14f99175b5dac61790c282": "2026-12-09T17:57:41.352922+00:00",
+    "c4cae51a26d43cf95877ea954b90eb07": "2026-12-09T17:57:41.352922+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
