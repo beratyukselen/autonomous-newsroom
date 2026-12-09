@@ -4909,6 +4909,58 @@
       "instagram_media_id": "18020749973987153",
       "published_at": "2026-12-09T18:23:08.959463+00:00",
       "created_at": "2026-12-09T18:21:37.040813+00:00"
+    },
+    "efed3503-b510-4f52-a114-6a989c7645ea": {
+      "id": "efed3503-b510-4f52-a114-6a989c7645ea",
+      "cluster_id": "b662a62b-fe8f-48a7-bac1-a70f18e17534",
+      "category": "BELEDIYE",
+      "template_type": "VIRAL_CAROUSEL",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "2d48b52a-1151-42da-b5d3-c26f682a6543",
+        "card_payload": {
+          "template_type": "VIRAL_CAROUSEL",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "cover_image": "state/media/backgrounds/bg_c964daf7_v6.jpg",
+          "hook_headline": "41 Yıllık Hayal Gerçek Oldu",
+          "hook_subheadline": "KUTSAL YOLCULUK",
+          "detail_lead": "Gaziantep'te evlilikte 41 yılı geride bırakan emektar çiftler, Ulu Çınarlar Kutsal Topraklarda projesiyle umre vazifesini tamamlayıp dualarla kente döndü.",
+          "detail_paragraphs": [
+            "Gaziantep'te aile kurumunu güçlendirmek ve vefa duygusunu pekiştirmek amacıyla hayata geçirilen 'Ulu Çınarlar Kutsal Topraklarda' projesi büyük bir manevi mutlulukla devam ediyor.",
+            "Evliliklerinde 41 yılı geride bırakan kıdemli çiftlerin kura ile belirlendiği projede, 7'nci kafilenin ilk iki grubu kutsal topraklardaki ibadetlerini eksiksiz yerine getirdi.",
+            "Mekke ve Medine'de unutulmaz bir manevi iklim yaşayan ulu çınarlar, uçakla Gaziantep Havalimanı'na iniş yaptı.",
+            "Havalimanında düzenlenen karşılama töreninde ailelerin ve yetkililerin yaşadığı coşku ve duygusal anlar kameralara yansıdı."
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_c964daf7_v6.jpg",
+        "title": "Gaziantep'te \"41 Yıllık Evli Ulu Çınarlarımızı Kutsal Topraklarla Buluşturuyoruz\" projesi sürüyor - Habertürk",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 5,
+        "explore_score": 45.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_c964daf7_v6_01.jpg",
+          "state/media/sahinbey_c964daf7_v6_02.jpg"
+        ],
+        "source_urls": [
+          "https://yerel-haberler.haberturk.com/gaziantep-haberleri/gaziantepte-41-yillik-evli-ulu-cinarlarimizi-kutsal-topraklarla-bulusturuyoruz-projesi-119544436"
+        ],
+        "regen_attempt": 6,
+        "parent_post_id": "c964daf7-2b80-4866-8536-b234e6a3d89a"
+      },
+      "rendered_image_path": "state/media/sahinbey_c964daf7_v6_01.jpg",
+      "caption": "Gaziantep Büyükşehir Belediyesi'nin evlilikte 41 yılını dolduran emektar çiftlere yönelik başlattığı 'Ulu Çınarlar Kutsal Topraklarda' projesinde mutlu sona erildi! 🤲✨\n\nKura ile belirlenen 7'nci kafilenin ilk iki grubu, Mekke ve Medine'deki kutsal görevlerini tamamlayarak Gaziantep'e döndü. Gaziantep Havalimanı'nda törenle karşılanan ulu çınarlarımız, dualarla memleketlerine kavuştu.\n\nBüyükşehir Belediyesi'nin aile kurumunu destekleyen bu projesi hakkında siz ne düşünüyorsunuz? Düşüncelerinizi yorumlarda paylaşın! 👇\n\n📰 Kaynak: Habertürk\n\n#Gaziantep #Sahinbey #GaziantepBüyükşehir #Umre #UluÇınarlar #GaziantepHaber #SonDakika #FatmaŞahin #GaziantepHavalimanı",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-09T18:24:04.075495+00:00"
     }
   },
   "seen_articles": {
