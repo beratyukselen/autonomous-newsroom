@@ -4525,6 +4525,90 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-09T00:00:33.547461+00:00"
+    },
+    "fd670237-9064-4258-9801-fe11e21f30be": {
+      "id": "fd670237-9064-4258-9801-fe11e21f30be",
+      "cluster_id": "056e06c3-9b53-4361-9da0-5a4de999e033",
+      "category": "ECZANE",
+      "template_type": "PHARMACY_DUTY",
+      "template_payload": {
+        "card_payload": {
+          "template_type": "PHARMACY_DUTY",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "city_badge": "GAZİANTEP",
+          "district_title": "ŞAHİNBEY",
+          "slogan": "Sağlığınız Her Zaman Önceliğimiz",
+          "duty_start_label": "9 ARALIK 2026 ÇARŞAMBA AKŞAMINDAN",
+          "duty_end_label": "10 ARALIK 2026 PERŞEMBE SABAHINA KADAR",
+          "background_image": null,
+          "pharmacies": [
+            {
+              "name": "SÜMEYYE POLAT ECZANESİ",
+              "address": "Eyüpoğlu Mahallesi Dr.Rauf Yılmazer Caddesi No:8A (Sevgi Hastanesi Yanı -Şahinbey Diş Hastane Karşısı)",
+              "phone": "0 (553) 765-40-18"
+            },
+            {
+              "name": "Ü. ÖZDEN ECZANESİ",
+              "address": "75.YIL MAH. 140. CAD. 86052. SOK. NO:11 (YEŞİLEVLER CAMİ YANI, ALLEBEN ROTARY SAĞLIK OCAĞI KARŞISI)",
+              "phone": "0 (342) 360-55-25"
+            },
+            {
+              "name": "İHSAN ECZANESİ",
+              "address": "OCAKLAR MAHALLESİ 97181 SOK.12/A (Ocaklar Karakolu Arkası)",
+              "phone": "0 (531) 772-44-79"
+            },
+            {
+              "name": "YETİŞKİN ECZANESİ",
+              "address": "Binevler mahallesi 14 nolu cadde no 29/A Şahinbey (Binevler sağlık Ocağı karşısı)",
+              "phone": "0 (545) 593-00-89"
+            },
+            {
+              "name": "İSTİKLAL ECZANESİ",
+              "address": "ibni Sina Mahallesi 400 Nolu nO:81/CH (Şehir Hastanesi Karşısı)",
+              "phone": "0 (554) 342-37-27"
+            },
+            {
+              "name": "ZEUGMA ECZANESİ",
+              "address": "GÜNEYKENT MAHALLESİ 102208 NOLU CADDE NO:1 (Defalife Hastanesi Yanı)",
+              "phone": "0 (545) 377-77-27"
+            },
+            {
+              "name": "ÖZGEM ECZANESİ",
+              "address": "Yeditepe mahallesi 85280 nolu cadde no 17/c winmar arkası",
+              "phone": "0 (342) 503-44-00"
+            },
+            {
+              "name": "BELGİN ECZANESI",
+              "address": "Karataş Mah.400 nolu cad.no:32A/111-112 Şahinbey/Gaziantep (Bağlarbaşı sağlık ocağı karşısı Barbaros Camii Karşısı Winmar Market Çarprazı)",
+              "phone": "0 (342) 323-00-35"
+            }
+          ]
+        },
+        "title": "9 ARALIK 2026 ÇARŞAMBA AKŞAMINDAN — Şahinbey Nöbetçi Eczaneler",
+        "category": "ECZANE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 60.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_pharmacy_20261209_1731.jpg"
+        ],
+        "source_urls": [
+          "https://www.gaziantepeo.org.tr/nobetci-eczaneler"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_pharmacy_20261209_1731.jpg",
+      "caption": "💊 9 ARALIK 2026 ÇARŞAMBA AKŞAMINDAN — Gaziantep Şahinbey Nöbetçi Eczaneleri\n\nŞahinbey ilçemizde bugün nöbetçi olan 8 eczanenin güncel adres ve telefon bilgileri görselde yer almaktadır. 🏥\n\nAcil şifalar dileriz. İhtiyacı olabilecek sevdiklerinizle paylaşmayı ve kaydetmeyi unutmayın! 👇\n\n📰 Kaynak: Gaziantep Eczacı Odası\n\n#şahinbey #gaziantep #nöbetçieczane #şahinbeynöbetçieczane #sahinbeysondakika",
+      "approval_status": "AUTO_APPROVED",
+      "instagram_media_id": "18662320207006612",
+      "published_at": "2026-12-09T14:31:52.694031+00:00",
+      "created_at": "2026-12-09T14:31:42.597520+00:00"
     }
   },
   "seen_articles": {
@@ -4748,7 +4832,8 @@
     "pharmacy:20261205": "b6a3bdf9-0978-4f97-a5aa-de3a783539f1",
     "pharmacy:20261206": "f62d327b-532d-493a-a945-d63148c120c8",
     "pharmacy:20261207": "470e2d7b-cc8b-4c76-b2ce-e1bda8a5da89",
-    "pharmacy:20261208": "50e411ad-74fa-4d39-a0ba-1ed5d1c24a0e"
+    "pharmacy:20261208": "50e411ad-74fa-4d39-a0ba-1ed5d1c24a0e",
+    "pharmacy:20261209": "fd670237-9064-4258-9801-fe11e21f30be"
   },
   "pending_edits": {}
 }
