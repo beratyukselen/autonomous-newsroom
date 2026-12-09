@@ -79,10 +79,15 @@ jobs:
           path: ~/.cache/ms-playwright
           key: playwright-${{ runner.os }}-${{ hashFiles('uv.lock') }}
 
-      - name: Install Playwright Chromium & Turkish fonts
+      - name: Ensure Playwright Chromium is ready (skip slow apt when preinstalled)
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-core fonts-dejavu-core
-          uv run playwright install --with-deps chromium
+          if [ "${{ steps.playwright-cache.outputs.cache-hit }}" != "true" ]; then
+            uv run playwright install chromium
+          fi
+          if ! uv run python -c "from playwright.sync_api import sync_playwright; pw = sync_playwright().start(); b = pw.chromium.launch(headless=True); b.close(); pw.stop()"; then
+            echo "Missing Chromium shared libs; installing deps with 90s cap..."
+            timeout 90 uv run playwright install-deps chromium
+          fi
 
       - name: Execute scheduled or manual serverless task
         env:
