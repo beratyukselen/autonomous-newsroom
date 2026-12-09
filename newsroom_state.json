@@ -4671,6 +4671,70 @@
       "instagram_media_id": "18118255595037175",
       "published_at": "2026-12-09T17:59:12.567027+00:00",
       "created_at": "2026-12-09T17:57:39.526085+00:00"
+    },
+    "630198f2-e18a-4a8b-9ed4-89d1025bd290": {
+      "id": "630198f2-e18a-4a8b-9ed4-89d1025bd290",
+      "cluster_id": "ea3f446d-c20b-484d-88f1-5aa25463435d",
+      "category": "ASAYIS",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "OCEAN_CIVIC",
+        "trace_id": "7e6b72bf-24d7-40b0-b2b2-f988ba9bd0b2",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "OCEAN_CIVIC",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / NURDAĞI",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "NURDAĞI'NDA FİRARİ OPERASYONU",
+          "headline_white": "KONTROLDEN KAÇTI",
+          "headline_accent": "27 YIL CEZASI ÇIKTI!",
+          "subheadline": "Nurdağı'nda jandarmanın dur ihtarına uymayıp kaçan şahsın 27 ayrı suçtan kaydı ve 27 yıl kesinleşmiş hapis cezası olduğu belirlendi. Yakalanan firari cezaevine gönderildi.",
+          "background_image": "state/media/backgrounds/bg_958f1732_v1.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "road",
+              "highlight_title": "YOL KONTROLÜ",
+              "body_text": "Nurdağı'nda ekiplerin 'dur' ihtarına uymayarak kaçmaya çalıştı."
+            },
+            {
+              "icon": "gavel",
+              "highlight_title": "27 YIL HAPİS",
+              "body_text": "27 ayrı suç kaydı ve kesinleşmiş ağır hapis cezası tespit edildi."
+            },
+            {
+              "icon": "check",
+              "highlight_title": "TUTUKLANDI",
+              "body_text": "Jandarma takibiyle yakalanan şahıs adli makamlarca cezaevine gönderildi."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_958f1732_v1.jpg",
+        "title": "Gaziantep'te yol kontrolünden kaçtı, 27 suç kaydı ortaya çıktı",
+        "category": "ASAYIS",
+        "district": "Nurdağı",
+        "neighborhood": null,
+        "urgency_score": 9,
+        "explore_score": 57.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_958f1732_v1.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/asayis/17425354/gaziantepte-yol-kontrolunden-kacti-27-suc-kaydi-ortaya-cikti"
+        ],
+        "regen_attempt": 1,
+        "parent_post_id": "958f1732-6519-4e29-8504-6a4d07f581b4"
+      },
+      "rendered_image_path": "state/media/sahinbey_958f1732_v1.jpg",
+      "caption": "Gaziantep Nurdağı'nda yol kontrolünden kaçan firari, jandarma ekiplerinin nefes kesen operasyonuyla yakalandı! 27 ayrı suç kaydı ve 27 yıl kesinleşmiş hapis cezası bulunan şahıs cezaevine gönderildi. Güvenlik güçlerimizin bu başarılı operasyonu hakkında ne düşünüyorsunuz? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: Olay Medya\n\n#Gaziantep #Nurdağı #SonDakika #Asayiş #Jandarma #Operasyon #GaziantepSonDakika #ŞahinbeySonDakika #Haber #Gündem",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-09T18:02:17.831780+00:00"
     }
   },
   "seen_articles": {
