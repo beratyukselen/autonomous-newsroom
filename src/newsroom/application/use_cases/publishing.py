@@ -73,6 +73,8 @@ _REGEN_ART_DIRECTOR_PROMPT = (
     "Aşağıdaki haber için ÖNCEKİNDEN FARKLI, daha vurucu yeni bir manşet, kısa alt başlık, "
     "3 ikonlu özet kutusu ve habere BİREBİR uygun, yazısız, sinematik İngilizce arka plan "
     "fotoğrafı üretim promptu (`image_generation_prompt`) üret. "
+    "5N1K KURALI: Mevcut açıklamada geçen somut adres, mahalle, cadde, saat, kurum/işletme adı "
+    "ve tarih bilgilerini özet kutularında ve slayt detaylarında mutlaka koru. "
     "`image_generation_prompt` mutlaka haberdeki somut olayı (ör. yangın/itfaiye müdahalesi, "
     "kar yağışı/kış sokağı, modern sosyal konut apartmanları, hastane acil girişi, trafik, "
     "futbol sahası vb.) Gaziantep/Türkiye atmosferinde 35mm haber fotoğrafçılığı tarzında "
