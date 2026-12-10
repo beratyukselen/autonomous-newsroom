@@ -5186,6 +5186,68 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-10T09:31:51.565476+00:00"
+    },
+    "905843b2-85a2-4dcc-be2b-cfb96d76ebc8": {
+      "id": "905843b2-85a2-4dcc-be2b-cfb96d76ebc8",
+      "cluster_id": "2bd36740-0798-4479-a590-8c002945c1c3",
+      "category": "ASAYIS",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "95a0a6c6-7a26-4238-9416-6f2a2de48c41",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "BANA ABİ DİYECEKSİNİZ",
+          "headline_accent": "CİNAYETİNDE HAKİM KARŞISI",
+          "subheadline": "Gaziantep'in Şahinbey ilçesinde 'bana abi diyeceksiniz' tartışmasında İzzettin Balaban'ı öldürüp Kerem A.'yı yaralayan tutuklu sanık mahkemede hesap verdi.",
+          "background_image": "https://cdn.olaymedya.com/news/149962.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "OLAY YERİ",
+              "body_text": "Gaziantep Şahinbey ilçesinde meydana geldi."
+            },
+            {
+              "icon": "gavel",
+              "highlight_title": "MAHKEME",
+              "body_text": "Tutuklu sanık hakim karşısına çıkarıldı."
+            },
+            {
+              "icon": "info",
+              "highlight_title": "KURBANLAR",
+              "body_text": "İzzettin Balaban hayatını kaybetti, Kerem A. yaralandı."
+            }
+          ]
+        },
+        "background_image": "https://cdn.olaymedya.com/news/149962.jpg",
+        "title": "Gaziantep'te \"Bana abi diyeceksiniz\" cinayeti!",
+        "category": "ASAYIS",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 9,
+        "explore_score": 65.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_2bd36740.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/asayis/17425373/gaziantepte-bana-abi-diyeceksiniz-cinayeti"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_2bd36740.jpg",
+      "caption": "Gaziantep'in Şahinbey ilçesinde 'Bana abi diyeceksiniz' tartışmasıyla başlayan ve İzzettin Balaban'ın hayatını kaybetmesi, Kerem A.'nın ise yaralanmasıyla sonuçlanan olayla ilgili tutuklu sanık hakim karşısına çıktı. Yargı süreci devam ederken mahkeme salonunda yaşananlar dikkat çekti.\n\nSizce bu tür trajik tartışmaların önüne geçmek için hangi adımlar atılmalı? Yorumlarda buluşalım.\n\n#Gaziantep #Şahinbey #SonDakika #Asayiş #Haber\n\n📰 Kaynak: Olay Medya\n\n#Gaziantep #Şahinbey #Asayiş #SonDakika #Haber #GaziantepHaber #Mahkeme #Gündem",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-10T12:31:06.690776+00:00"
     }
   },
   "seen_articles": {
@@ -5414,7 +5476,12 @@
     "fed1c3964e8773c61e5da30cde8e8410": "2026-12-10T09:31:54.131531+00:00",
     "ed30ab414b0225e110af3445dba3b96f": "2026-12-10T09:31:54.131531+00:00",
     "b9f6393667031521770c5950bb3dc471": "2026-12-10T09:31:54.131531+00:00",
-    "e8181f85a3ce570a9ee59c59c884b8d7": "2026-12-10T09:31:54.131531+00:00"
+    "e8181f85a3ce570a9ee59c59c884b8d7": "2026-12-10T09:31:54.131531+00:00",
+    "af49291438e3f3ec950eae605d37dacc": "2026-12-10T12:31:08.437231+00:00",
+    "11e1de914cb69c2cf0eeb7e48f7407e4": "2026-12-10T12:31:08.437231+00:00",
+    "417c6fa674342a6058f803c2b2274f62": "2026-12-10T12:31:08.437231+00:00",
+    "8e7334909bed9bfb75f622edd122c37f": "2026-12-10T12:31:08.437231+00:00",
+    "00a7e8af1ac1f7f5deb8a4e7ede2e167": "2026-12-10T12:31:08.437231+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
