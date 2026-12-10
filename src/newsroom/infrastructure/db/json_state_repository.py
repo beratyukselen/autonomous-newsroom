@@ -180,6 +180,34 @@ class JsonFilePostRepository:
                 titles.append(title)
         return titles
 
+    def get_recent_post_fingerprints(self, *, hours: int = 48) -> list[str]:
+        """Return `title + lead summary` strings for 48h cross-outlet semantic dedup."""
+        cutoff = datetime.now(UTC) - timedelta(hours=hours)
+        posts: dict[str, dict[str, Any]] = self._data.get("posts", {})
+        fingerprints: list[str] = []
+        for row in posts.values():
+            if row.get("template_type") in {
+                TemplateType.PHARMACY_DUTY.value,
+                TemplateType.POWER_OUTAGE.value,
+            }:
+                continue
+            ts = _parse_dt(row.get("created_at") or row.get("published_at"))
+            if ts is None or ts < cutoff:
+                continue
+            payload = row.get("template_payload") or {}
+            title = str(payload.get("title") or "").strip()
+            raw_caption = str(row.get("caption") or "").strip()
+            lead_parts = [
+                p.strip()
+                for p in raw_caption.split("\n\n")
+                if p.strip() and not p.strip().startswith(("#", "📰"))
+            ]
+            lead_snippet = lead_parts[0][:220] if lead_parts else ""
+            combined = f"{title}. {lead_snippet}".strip(". ") if title else lead_snippet
+            if combined:
+                fingerprints.append(combined)
+        return fingerprints
+
     def prune_old_records(
         self,
         *,
@@ -191,6 +219,7 @@ class JsonFilePostRepository:
         posts: dict[str, dict[str, Any]] = self._data.setdefault("posts", {})
         kept: dict[str, dict[str, Any]] = {}
         active_files: set[str] = set()
+        active_bg_files: set[str] = set()
         removed = 0
 
         for pid, row in posts.items():
@@ -207,16 +236,30 @@ class JsonFilePostRepository:
                 if isinstance(p, str):
                     active_files.add(Path(p).name)
                     active_files.add(Path(p).with_suffix(".jpg").name)
+            bg_path = payload.get("background_image")
+            if (
+                isinstance(bg_path, str)
+                and bg_path
+                and not bg_path.startswith(("http://", "https://"))
+            ):
+                active_bg_files.add(Path(bg_path).name)
 
         self._data["posts"] = kept
         self._save()
 
         if media_dir is not None and media_dir.exists():
             for child in media_dir.iterdir():
-                if child.is_file() and child.name not in active_files:
+                if child.is_file() and child.name != ".gitkeep" and child.name not in active_files:
                     mtime = datetime.fromtimestamp(child.stat().st_mtime, tz=UTC)
                     if mtime < cutoff:
                         child.unlink(missing_ok=True)
+            bg_dir = media_dir / "backgrounds"
+            if bg_dir.is_dir():
+                for child in bg_dir.iterdir():
+                    if child.is_file() and child.name not in active_bg_files:
+                        mtime = datetime.fromtimestamp(child.stat().st_mtime, tz=UTC)
+                        if mtime < cutoff:
+                            child.unlink(missing_ok=True)
         return removed
 
     # ------------------------------------------------------------------

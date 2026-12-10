@@ -49,11 +49,14 @@ def _extract_json_block(raw_text: str) -> str:
             idx = brace_pos + 1
 
     if objects:
-        # Filter out echoed JSON schemas (`$defs` or `properties` + `type`) and prefer top-level
+        # Filter out echoed JSON schemas (`$defs`, `properties` + `type`, or `description` +
+        # `required` / `title` schema headers) and prefer the final real data object.
         non_schema = [
             (obj, raw)
             for obj, raw in objects
-            if "$defs" not in obj and not ("properties" in obj and "type" in obj)
+            if "$defs" not in obj
+            and not ("properties" in obj and ("type" in obj or "required" in obj))
+            and not ("description" in obj and "title" in obj and "properties" in obj)
         ]
         pool = non_schema or objects
         return pool[-1][1]
@@ -68,12 +71,12 @@ class GeminiStructuredLLMClient:
     def __init__(
         self,
         api_key: str,
-        model: str = "gemini-3.5-flash-lite",
+        model: str = "gemini-3.7-flash",
         *,
         fallback_models: Sequence[str] = (
-            "gemini-3.7-flash",
             "gemini-3.8-flash",
             "gemini-3.5-flash",
+            "gemini-3.5-flash-lite",
         ),
         timeout_seconds: float = 25.0,
         max_retries: int = 1,
@@ -102,7 +105,9 @@ class GeminiStructuredLLMClient:
         schema_json = json.dumps(response_model.model_json_schema(), ensure_ascii=False)
         full_system = (
             f"{system_prompt}\n\n"
-            f"Yanıtını SADECE aşağıdaki JSON şemasına %100 uygun geçerli JSON olarak üret:\n"
+            f"Yanıtını SADECE aşağıdaki JSON şemasına %100 uygun GERÇEK VERİ JSON nesnesi "
+            f"olarak üret (ASLA JSON şema tanımının kendisini veya `properties`/`description` "
+            f"alanlarını geri döndürme):\n"
             f"{schema_json}"
         )
         headers = {

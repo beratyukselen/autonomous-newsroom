@@ -131,8 +131,8 @@ class GeminiNewsPhotoAuditor:
 
 
 def create_photo_auditor(settings: Settings) -> NewsPhotoAuditorPort | None:
-    """Return Gemini Vision auditor when GEMINI_API_KEY is configured, else None."""
+    """Return fast Gemini Flash-Lite Vision auditor when GEMINI_API_KEY is configured."""
     key = settings.gemini_api_key.strip()
     if key and not key.startswith("your_"):
-        return GeminiNewsPhotoAuditor(api_key=key, model=settings.gemini_model)
+        return GeminiNewsPhotoAuditor(api_key=key)
     return None
