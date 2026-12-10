@@ -219,6 +219,11 @@ sources:
     base_url: "https://news.google.com/rss/search?q=Gaziantep+son+dakika+when:1d&hl=tr&gl=TR&ceid=TR:tr"
     trust_score: 84
     is_active: true
+  - name: "Google News RSS — Gaziantep Yerel Basın (27, Pusula, Telgraf, Doğuş, Güneş)"
+    source_type: "RSS"
+    base_url: "https://news.google.com/rss/search?q=(site:gaziantep27.net+OR+site:gazianteppusula.com+OR+site:telgraf.net+OR+site:gaziantepdogus.com+OR+site:gaziantepgunes.com)+when:1d&hl=tr&gl=TR&ceid=TR:tr"
+    trust_score: 88
+    is_active: true
   - name: "SonDakika.com Şahinbey"
     source_type: "SCRAPER"
     scraper_kind: "HTML_LISTING"

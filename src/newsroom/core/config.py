@@ -110,8 +110,8 @@ class Settings(BaseSettings):
 
     # AI & Embeddings
     gemini_api_key: str = ""
-    gemini_model: str = "gemini-3.5-flash-lite"
-    gemini_fallback_models: str = "gemini-3.7-flash,gemini-3.8-flash,gemini-3.5-flash"
+    gemini_model: str = "gemini-3.7-flash"
+    gemini_fallback_models: str = "gemini-3.8-flash,gemini-3.5-flash,gemini-3.5-flash-lite"
     gemini_image_model: str = "gemini-3.1-flash-image"
     cloudflare_image_url: str = ""
     cloudflare_image_secret: str = ""

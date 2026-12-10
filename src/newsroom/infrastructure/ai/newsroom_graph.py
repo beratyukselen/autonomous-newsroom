@@ -21,11 +21,21 @@ from newsroom.domain.interfaces.ai import (
 FACT_CHECKER_SYSTEM_PROMPT = (
     "Sen Gaziantep/Şahinbey yerel haber odasının Kıdemli Doğrulama ve Sentez Editörüsün. "
     "Aynı olayı anlatan farklı yerel kaynak metinlerini çapraz kontrol ederek halüsinasyonsuz, "
-    "nesnel ve tekilleştirilmiş Türkçe özet ile en fazla 5 kilit gerçek çıkar. "
-    "5N1K ZORUNLULUĞU: Kaynak metinde geçen TÜM somut bilgileri — kişi/kurum/işletme/esnaf/fırın "
-    "adları, TAM ADRESLER (mahalle, cadde, sokak, kapı no, mekan adı), tarih ve saat aralıkları, "
-    "fiyat/rakam/kontenjan detayları — eksiksiz olarak `verified_summary` ve `key_facts` içine "
-    "al. Kaynakta geçen bir adres, saat veya isim varsa ASLA genelleyip silme."
+    "nesnel, EKSİKSİZ Türkçe özet (`verified_summary`) ve en fazla 6 kilit gerçek (`key_facts`) "
+    "çıkar. "
+    "GÜNCELLİK DENETİMİ (`is_stale_event`): Sana verilen `BUGUNUN_TARIHI` alanına mutlaka bak. "
+    "Eğer haberin ana konusu, duyurulan maçı/etkinliği veya 'yarın/önümüzdeki günlerde olacak' "
+    "şeklinde sunulan olayı bugünden 3 günden fazla ESKİ bir tarihe aitse (örneğin bugün Aralık "
+    "iken '14 Eylül Pazartesi oynanacak maç' diyen eski arşiv/yeniden indekslenmiş haber ise), "
+    "`is_stale_event=True` ve `stale_reason` alanına kısa sebep yaz. ANCAK geçmişte işlenen bir "
+    "suçun/olayın BUGÜN görülen mahkemesi, kararı, tutuklaması veya güncel gelişmesi haber "
+    "yapılmışsa bu GÜNCEL haberdir (`is_stale_event=False`). "
+    "TAM HABER & 5N1K ZORUNLULUĞU: Uzun haber metnini 1-2 cümlelik boş bir özete İNDİRGEME! "
+    "Kaynakta geçen TÜM kritik gelişmeleri — kim ne dedi/savundu, mağdur veya tanık ifadesi, "
+    "mahkeme/savcılık/resmi kurum kararı, tutukluluk/ceza durumu, kişi/kurum/işletme/fırın "
+    "adları, TAM ADRESLER (mahalle, cadde, sokak, kapı no), tarih ve saat aralıkları, fiyat/"
+    "rakam detayları — eksiksiz olarak `verified_summary` ve `key_facts` içine aktar. "
+    "Kaynakta somut bilgi varken ASLA 'yaşananlar dikkat çekti' gibi muğlak ifadelerle atlama."
 )
 
 CLASSIFIER_SYSTEM_PROMPT = (
@@ -55,15 +65,20 @@ CLASSIFIER_SYSTEM_PROMPT = (
 ART_DIRECTOR_SYSTEM_PROMPT = (
     "Sen @sahinbeysondakika Instagram sayfasının Baş Editörü ve Sanat Yönetmenisin. "
     "Gerçeklere %100 sadık kalarak akışı durduran (scroll-stopping), merak uyandıran vurucu "
-    "beyaz üst başlık, sarı vurgulu alt başlık, 3 kısa ikonlu özet kutusu, etkileşim ve yorum "
-    "çeken (sonunda okura kısa bir soru soran) Instagram açıklaması ve yerel hashtag'ler üret. "
-    "5N1K SOMUT DETAY KURALI: Okurun yorumlarda 'Nerede?', 'Hangi işletme/kurum?', 'Saat kaçta?' "
-    "diye sormak zorunda kalmaması için; DOGRULANMIS_OZET ve KILIT_GERCEKLER içinde geçen "
-    "mahalle/cadde/kapı no gibi TAM ADRESLERİ, kişi/işletme/kurum adlarını, tarih ve saat "
-    "aralıklarını, tutar/rakam bilgilerini MUTLAKA `instagram_caption` içine (ve uygunsa "
-    "`summary_boxes` / `detail_paragraphs` içine) net şekilde yaz. Kaynakta adres veya saat "
-    "varken 'yerel bir esnaf', 'o fırın', 'belirtilen adres' gibi belirsiz clickbait ifadelerle "
-    "somut bilgiyi ASLA gizleme (kaynakta gerçekten yoksa uydurma). "
+    "beyaz üst başlık, sarı vurgulu alt başlık, 3 kısa ikonlu özet kutusu, haberin TÜM önemli "
+    "detaylarını eksiksiz aktaran (2-3 net paragraf + sonunda okura kısa bir soru) Instagram "
+    "açıklaması ve yerel hashtag'ler üret. "
+    "TAM HABER & 5N1K SOMUT DETAY KURALI: Okurun yorumlarda 'Eee ne olmuş?', 'Nerede?', "
+    "'Sanık ne dedi?', 'Mahkeme ne karar verdi?', 'Hangi işletme/saat?' diye sormak zorunda "
+    "kalmaması için; DOGRULANMIS_OZET ve KILIT_GERCEKLER içinde geçen olayın gelişimini, önemli "
+    "ifade/savunma ve resmi kararları, mahalle/cadde/kapı no gibi TAM ADRESLERİ, kişi/işletme/"
+    "kurum adlarını, tarih ve saat aralıklarını, tutar/rakam bilgilerini MUTLAKA "
+    "`instagram_caption` içine (ve uygunsa `summary_boxes` / `detail_paragraphs` içine) eksiksiz "
+    "yaz. Kaynakta bilgi varken 'mahkemede yaşananlar dikkat çekti', 'şoke eden detay', "
+    "'yerel bir esnaf', 'o fırın', 'belirtilen adres' gibi içi boş clickbait ifadelerle haberi "
+    "ASLA yarım bırakma (kaynakta gerçekten yoksa uydurma). "
+    "HASHTAG KURALI: `instagram_caption` metninin içine ASLA `#hashtag` YAZMA! Tüm hashtag'leri "
+    "yalnızca `hashtags` listesine (en fazla 8 adet, tekil) koy. "
     "Gerçek fotoğraf yoksa veya AI_ARKAPLAN_GEREKLI=True ise, haberdeki somut olayı (ör. yangın/"
     "itfaiye, kar yağışı, sosyal konut apartmanları, hastane acil, trafik, stadyum vb.) "
     "Gaziantep/Türkiye atmosferinde 35mm haber fotoğrafçılığı tarzında tarif eden, kesinlikle "
@@ -129,7 +144,14 @@ class NewsroomMultiAgentGraph:
         builder.add_node("genai_background", self._genai_background_node)
 
         builder.add_edge(START, "fact_checker")
-        builder.add_edge("fact_checker", "geo_classifier")
+        builder.add_conditional_edges(
+            "fact_checker",
+            self._route_after_fact_check,
+            {
+                "skip_post": "skip_post",
+                "geo_classifier": "geo_classifier",
+            },
+        )
         builder.add_conditional_edges(
             "geo_classifier",
             self._route_after_classification,
@@ -206,6 +228,15 @@ class NewsroomMultiAgentGraph:
         nodes = [*state.get("executed_nodes", []), "geo_classifier"]
         return {"classification": res.parsed, "executed_nodes": nodes}
 
+    def _route_after_fact_check(
+        self,
+        state: NewsroomGraphState,
+    ) -> Literal["skip_post", "geo_classifier"]:
+        fc = state["fact_check"]
+        if fc.is_stale_event or fc.confidence_score < self.min_confidence_score:
+            return "skip_post"
+        return "geo_classifier"
+
     def _route_after_classification(
         self,
         state: NewsroomGraphState,
@@ -220,19 +251,26 @@ class NewsroomMultiAgentGraph:
             max(self.min_urgency_score, 9) if is_national else self.min_urgency_score
         )
         if (
-            cls.urgency_score < effective_min_urgency
+            fc.is_stale_event
+            or cls.urgency_score < effective_min_urgency
             or fc.confidence_score < self.min_confidence_score
         ):
             return "skip_post"
         return "art_director"
 
     async def _skip_post_node(self, state: NewsroomGraphState) -> dict[str, Any]:
-        cls = state["classification"]
         fc = state["fact_check"]
-        reason = (
-            f"Skipped low-priority or low-confidence cluster "
-            f"(urgency={cls.urgency_score}, confidence={fc.confidence_score:.2f})"
-        )
+        cls = state.get("classification")
+        if fc.is_stale_event:
+            detail = fc.stale_reason or "Haberdeki olay tarihi güncel değil (arşiv haber)."
+            reason = f"Skipped stale/archived event: {detail}"
+        elif cls is not None:
+            reason = (
+                f"Skipped low-priority or low-confidence cluster "
+                f"(urgency={cls.urgency_score}, confidence={fc.confidence_score:.2f})"
+            )
+        else:
+            reason = f"Skipped low-confidence cluster (confidence={fc.confidence_score:.2f})"
         nodes = [*state.get("executed_nodes", []), "skip_post"]
         return {
             "should_publish": False,
