@@ -5124,6 +5124,68 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-10T05:31:27.875360+00:00"
+    },
+    "66743ecd-4c03-445e-b886-760c8209a9da": {
+      "id": "66743ecd-4c03-445e-b886-760c8209a9da",
+      "cluster_id": "2e676c52-6ef9-48f9-8a95-0b6f0cd25c8a",
+      "category": "BELEDIYE",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "414765c6-b4fd-4e8c-a973-057030c2e971",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "ŞAHİNBEY'DE DENETİM",
+          "headline_white": "TARİHİ GEÇMİŞ ÜRÜN KULLANAN",
+          "headline_accent": "GÜZELLİK MERKEZİ KAPATILDI!",
+          "subheadline": "Şahinbey Belediyesi zabıta ekipleri, denetimler sırasında son kullanma tarihi geçmiş ürünler tespit ettiği güzellik merkezini 3 gün süreyle mühürledi.",
+          "background_image": "https://www.mersinhaber.com/cropp/1200x675/Depo/haber/872791/org/872791.webp",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "info",
+              "highlight_title": "Uygunsuz Ürün",
+              "body_text": "Merkezde son kullanma tarihi geçmiş bakım ürünleri tespit edildi."
+            },
+            {
+              "icon": "gavel",
+              "highlight_title": "3 Gün Kapatma",
+              "body_text": "Halk sağlığını riske atan işletmeye 3 gün kapatma cezası uygulandı."
+            },
+            {
+              "icon": "check",
+              "highlight_title": "7/24 Denetim",
+              "body_text": "Başkan Tahmazoğlu kurallara uymayanlara taviz verilmeyeceğini açıkladı."
+            }
+          ]
+        },
+        "background_image": "https://www.mersinhaber.com/cropp/1200x675/Depo/haber/872791/org/872791.webp",
+        "title": "Gaziantep Şahinbey'de Son Kullanma Tarihi Geçmiş Ürünler Kullanan Güzellik Merkezi 3 Gün Kapandı - Mersin Haber",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 60.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_2e676c52.jpg"
+        ],
+        "source_urls": [
+          "https://www.mersinhaber.com/haber-gaziantep-sahinbeyde-son-kullanma-tarihi-gecmis-urunler-kullanan-guzellik-merkezi-3-gun-kapandi/872791"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_2e676c52.jpg",
+      "caption": "Gaziantep Şahinbey’de halk sağlığını hiçe sayan işletmeye geçit verilmedi! 🚨\n\nŞahinbey Belediyesi zabıta ekiplerinin ilçe genelinde 7/24 sürdürdüğü denetimler sırasında bir güzellik merkezinde son kullanma tarihi geçmiş ürünler kullanıldığı tespit edildi.\n\nHalk sağlığını doğrudan tehdit eden söz konusu işletme, ekipler tarafından 3 gün süreyle kapatılarak mühürlendi. Şahinbey Belediye Başkanı Mehmet Tahmazoğlu, vatandaşların sağlığıyla oynayan işletmelere kesinlikle müsamaha gösterilmeyeceğini belirterek denetimlerin aralıksız süreceğini bildirdi.\n\nGüzellik merkezleri ve kuaförlerdeki denetimler hakkında siz ne düşünüyorsunuz? Hizmet alırken ürünlerin son kullanma tarihini kontrol ediyor musunuz?\n\n📰 Kaynak: Mersin Haber\n\n#Gaziantep #Şahinbey #ŞahinbeyBelediyesi #MehmetTahmazoğlu #ZabıtaDenetimi #HalkSağlığı #GüzellikMerkezi #GaziantepHaber #SonDakika",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-10T09:31:51.565476+00:00"
     }
   },
   "seen_articles": {
@@ -5348,7 +5410,11 @@
     "b7d85d7f31a8a2d0b956d7cd94151eb1": "2026-12-09T18:30:55.575221+00:00",
     "7598f83851e6acb5bebb16debb5aa656": "2026-12-09T18:30:55.575221+00:00",
     "0fbe1e637358bceb0c098bf94531d85e": "2026-12-10T05:31:30.385691+00:00",
-    "2c5dfea0d0cda92911525d62ffb18a00": "2026-12-10T05:31:30.385691+00:00"
+    "2c5dfea0d0cda92911525d62ffb18a00": "2026-12-10T05:31:30.385691+00:00",
+    "fed1c3964e8773c61e5da30cde8e8410": "2026-12-10T09:31:54.131531+00:00",
+    "ed30ab414b0225e110af3445dba3b96f": "2026-12-10T09:31:54.131531+00:00",
+    "b9f6393667031521770c5950bb3dc471": "2026-12-10T09:31:54.131531+00:00",
+    "e8181f85a3ce570a9ee59c59c884b8d7": "2026-12-10T09:31:54.131531+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
