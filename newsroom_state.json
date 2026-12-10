@@ -5457,6 +5457,52 @@
       "instagram_media_id": "18649438351034899",
       "published_at": "2026-12-10T14:31:44.213179+00:00",
       "created_at": "2026-12-10T14:31:35.270383+00:00"
+    },
+    "fd7779a4-2473-4350-b67b-bb6d116046b2": {
+      "id": "fd7779a4-2473-4350-b67b-bb6d116046b2",
+      "cluster_id": "71f74b90-3f79-41f6-b33e-3242c6895669",
+      "category": "EKONOMI",
+      "template_type": "QUOTE_VOICE",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "e59a06ab-c60a-4676-9da3-ad08dbf9adb8",
+        "card_payload": {
+          "template_type": "QUOTE_VOICE",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "badge_label": "İŞ DÜNYASINDA TEPKİ",
+          "quote_text": "\"İşletmelerimiz kime, ne kadar ödeme yapacağını bilmiyor. Hukuki yaptırım tehditleri yerine tek ve merkezi bir sistem kurulmalı!\"",
+          "speaker_name": "Tuncay Yıldırım",
+          "speaker_role": "Gaziantep Ticaret Odası Başkanı",
+          "background_image": "https://cdn.olaymedya.com/news/149966.jpg",
+          "portrait_image": null,
+          "call_to_action": "Mahallenizdeki sorunları DM üzerinden bize iletebilirsiniz."
+        },
+        "background_image": "https://cdn.olaymedya.com/news/149966.jpg",
+        "title": "Gaziantep İş Dünyasından Müzik Lisansı İsyanı!",
+        "category": "EKONOMI",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 60.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_71f74b90.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/gundem/17425377/gaziantep-is-dunyasindan-muzik-lisansi-isyani"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_71f74b90.jpg",
+      "caption": "Gaziantep Ticaret Odası (GTO) Başkanı Tuncay Yıldırım, şehirde umuma açık alanlarda müzik yayını yapan kafe, restoran ve işletmelere yönelik müzik lisansı sözleşmesi ve ücret talepli ziyaretlerin iş dünyasında ciddi bir huzursuzluk yarattığını duyurdu. Eser sahiplerinin haklarına saygı duyduklarını vurgulayan Yıldırım, farklı meslek birlikleri adına gelen avukat ve saha temsilcilerinin ardı ardına işletmeleri hukuki yaptırım tehditleriyle karşı karşıya bıraktığını belirtti.\n\nYıldırım, işletmelerin hangi müzik kullanımı için kime, ne kadar ve hangi kriterlere göre ödeme yapacaklarını bilmediklerini, bu belirsizliğin artan maliyetler ortamında nakit akışı baskısını daha da büyüttüğünü ifade etti. Münferit denetimler yerine şeffaf ve standart bir sistem kurulmasını isteyen GTO, lisans ücretlerinin işletmelerin faaliyet türü ve ölçeği dikkate alınarak belirlenmesini önerdi.\n\nBaşta Kültür ve Turizm Bakanlığı olmak üzere yetkili kurumlara çağrıda bulunan Yıldırım, Türkiye genelinde tüm lisanslama süreçlerinin tek bir merkezi platform üzerinden yürütülmesi gerektiğini kaydetti.\n\nSizce işletmeler için müzik lisanslama süreci tek bir merkezden ve standart tarifeyle mi yönetilmeli? Yorumlarda düşüncelerinizi paylaşın.\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #gto #tuncayyildirim #gaziantepticaretodası #muziklisansi #gaziantepesnaf #sahinbey #ekonomi",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-10T15:13:31.795896+00:00"
     }
   },
   "seen_articles": {
@@ -5695,7 +5741,13 @@
     "76862f4f74e70c1aec40b7e280b19a6f": "2026-12-10T14:19:24.784610+00:00",
     "42834af1e99ab4c6c4517925654c26e6": "2026-12-10T14:19:24.784610+00:00",
     "ae741433664421bbe4947f367e7c3945": "2026-12-10T14:19:24.784610+00:00",
-    "650c9a5a5681c2319c14ca7adf9dda59": "2026-12-10T14:19:24.784610+00:00"
+    "650c9a5a5681c2319c14ca7adf9dda59": "2026-12-10T14:19:24.784610+00:00",
+    "954512172b1a537b590cf8156b211840": "2026-12-10T15:13:34.397723+00:00",
+    "40e629b4875f9f07593fe827363ad6a0": "2026-12-10T15:13:34.397723+00:00",
+    "ae0e43a87031f1890f34cb882bf21926": "2026-12-10T15:13:34.397723+00:00",
+    "64776773aa89933ce9faf37fa3462485": "2026-12-10T15:13:34.397723+00:00",
+    "c96fe472bc3756504f3ed3f0f376f2aa": "2026-12-10T15:13:34.397723+00:00",
+    "b7587aea82fc37ee0b542927afb38be8": "2026-12-10T15:13:34.397723+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
