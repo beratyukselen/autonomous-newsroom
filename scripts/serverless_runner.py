@@ -3,8 +3,10 @@
 import argparse
 import asyncio
 import base64
+import contextlib
 import html
 import re
+from collections.abc import Awaitable, Callable, Mapping
 from datetime import datetime
 from pathlib import Path
 from typing import cast
@@ -24,6 +26,7 @@ from newsroom.core.config import Settings, TenantProfile, get_settings
 from newsroom.core.logging import configure_logging
 from newsroom.domain.entities import EventClusterEntity, RawArticleEntity
 from newsroom.domain.enums import ApprovalStatus, EventCategory, TemplateType
+from newsroom.domain.interfaces.scrapers import ScrapedArticleData
 from newsroom.domain.rules import (
     EditorialCandidate,
     compute_explore_score,
@@ -161,9 +164,136 @@ def _is_duplicate_of_recent_title(
     return False
 
 
-def _export_jpegs(paths: list[Path]) -> list[Path]:
-    """Ensure sibling sRGB JPEG files exist for Meta Graph API CDN publishing."""
-    return [ensure_jpeg_asset(p) for p in paths]
+def _trim_at_sentence_boundary(text: str, max_chars: int = 4000) -> str:
+    """Trim long article body cleanly on a sentence or paragraph boundary."""
+    cleaned = text.strip()
+    if len(cleaned) <= max_chars:
+        return cleaned
+    window = cleaned[:max_chars]
+    min_keep = int(max_chars * 0.70)
+    best_cut = max(
+        window.rfind("\n"),
+        window.rfind(". "),
+        window.rfind("! "),
+        window.rfind("? "),
+    )
+    if best_cut >= min_keep:
+        return window[: best_cut + 1].strip()
+    return window.rstrip()
+
+
+def _export_jpegs(paths: list[Path], *, remove_source_png: bool = True) -> list[Path]:
+    """Ensure sibling sRGB JPEG files exist for Meta Graph API CDN publishing.
+
+    Removes redundant intermediate `.png` files once their `.jpg` twin is verified so the
+    `serverless-state` git branch stays lightweight.
+    """
+    exported: list[Path] = []
+    for src in paths:
+        jpg = ensure_jpeg_asset(src)
+        exported.append(jpg)
+        if remove_source_png and src.suffix.lower() == ".png" and jpg != src and jpg.exists():
+            src.unlink(missing_ok=True)
+    return exported
+
+
+async def enrich_and_verify_cluster_articles(
+    articles: list[RawArticleEntity],
+    raw_by_ext_id: Mapping[str, ScrapedArticleData],
+    *,
+    http: ResilientHttpClient,
+    max_age_hours: float,
+    local_tz: ZoneInfo,
+    gnews_resolver: Callable[[str], Awaitable[tuple[str, str] | None]] = (
+        resolve_google_news_article
+    ),
+) -> list[RawArticleEntity]:
+    """Fetch real publisher HTML for cluster articles, enrich full prose, and enforce freshness.
+
+    Always verifies the real publisher's `datePublished` metadata whenever detail HTML is
+    available (even if Google News RSS or a listing attached a newer re-crawled `pubDate`),
+    and fetches full article prose so RSS one-sentence teasers never starve the AI agents.
+    """
+    verified_articles: list[RawArticleEntity] = []
+    for idx, article in enumerate(articles):
+        matched_raw = raw_by_ext_id.get(article.external_id)
+        if matched_raw is None:
+            verified_articles.append(article)
+            continue
+
+        needs_date_check = not matched_raw.has_verified_published_at
+        is_gnews = "news.google.com" in matched_raw.url.lower()
+        # Always fetch the lead article (idx == 0) to verify real publisher datePublished & full
+        # body; also enrich up to 2 corroborating articles when their prose or photo is short.
+        should_fetch_detail = idx == 0 or (
+            idx < 3
+            and (
+                needs_date_check
+                or is_gnews
+                or not article.media_urls
+                or len(article.content) < 1200
+            )
+        )
+        if not should_fetch_detail:
+            verified_articles.append(article)
+            continue
+
+        detail_html = ""
+        effective_url = matched_raw.url
+        try:
+            if is_gnews:
+                resolved = await gnews_resolver(matched_raw.url)
+                if resolved is not None:
+                    effective_url, detail_html = resolved
+                    article.url = effective_url
+            else:
+                enc = "iso-8859-9" if "sahinbey.bel.tr" in matched_raw.url else None
+                detail_html = await http.get_text(matched_raw.url, force_encoding=enc)
+        except RuntimeError:
+            detail_html = ""
+
+        if detail_html:
+            imgs, body = extract_opengraph_and_body(detail_html, base_url=effective_url)
+            for img in imgs:
+                if img not in article.media_urls and not is_placeholder_or_logo_media(img):
+                    article.media_urls.append(img)
+            if len(body) > len(article.content):
+                article.content = _trim_at_sentence_boundary(body, max_chars=4000)
+
+            # Mandatory real-publisher freshness verification regardless of RSS pubDate!
+            verified_dt = extract_published_at_from_html(
+                detail_html,
+                media_urls=article.media_urls,
+            )
+            if verified_dt is not None:
+                if not is_article_fresh(verified_dt, max_age_hours=max_age_hours):
+                    date_str = verified_dt.astimezone(local_tz).strftime("%d.%m.%Y %H:%M")
+                    print(
+                        f"⏭️ Eski haber elendi ({date_str} > {int(max_age_hours)}s): "
+                        f"{article.title[:55]}"
+                    )
+                    continue
+                article.published_at = verified_dt
+            elif needs_date_check:
+                print(f"⏭️ Yayın tarihi doğrulanamadığı için atlandı: {article.title[:55]}")
+                continue
+        else:
+            if needs_date_check:
+                print(
+                    f"⏭️ Detay sayfası okunamadığı için tarih doğrulanamadı, atlandı: "
+                    f"{article.title[:55]}"
+                )
+                continue
+            if is_gnews and len(article.content) < 250:
+                print(
+                    f"⏭️ Google News hedef sayfası doğrulanamadığı için atlandı: "
+                    f"{article.title[:55]}"
+                )
+                continue
+
+        verified_articles.append(article)
+
+    return verified_articles
 
 
 async def cmd_news_slot(
@@ -192,14 +322,15 @@ async def cmd_news_slot(
         return
 
     scrapers = build_article_scrapers_for_profile(profile, max_items_per_source=6)
+    source_count_label = f"{len(scrapers)} kaynak"
     raw_items = await MultiSourceIngestionOrchestrator(scrapers).collect_all()
     unseen_items = [item for item in raw_items if not repo.is_article_seen(item.external_id)]
     print(f"🕷️ {len(raw_items)} haber çekildi, {len(unseen_items)} yeni (görülmemiş) haber var.")
     if not unseen_items:
         if notify_empty:
             await workflow.reviewer.notify_status(
-                f"ℹ️ 16 kaynak tarandı ({len(raw_items)} haber kontrol edildi) ancak şu an "
-                "henüz işlenmemiş yeni bir Şahinbey/Gaziantep haberi düşmemiş. Biraz sonra "
+                f"ℹ️ {source_count_label} tarandı ({len(raw_items)} haber kontrol edildi) ancak "
+                "şu an henüz işlenmemiş yeni bir Şahinbey/Gaziantep haberi düşmemiş. Biraz sonra "
                 "tekrar /haber yazabilirsin!"
             )
         return
@@ -258,28 +389,28 @@ async def cmd_news_slot(
         repo.mark_articles_seen([it.external_id for it in unseen_items])
         if notify_empty:
             await workflow.reviewer.notify_status(
-                f"ℹ️ 16 kaynak tarandı ({len(unseen_items)} yeni içerik incelendi) ancak "
-                "güncel ve Şahinbey/Gaziantep odağına uyan yeni bir haber bulunamadı."
+                f"ℹ️ {source_count_label} tarandı ({len(unseen_items)} yeni içerik incelendi) "
+                "ancak güncel ve Şahinbey/Gaziantep odağına uyan yeni bir haber bulunamadı."
             )
         return
 
     embedder = create_embedding_provider(settings)
     threshold = profile.deduplication.similarity_threshold
     top_candidates = candidates[:20]
-    recent_titles = repo.get_recent_post_titles(hours=48)
+    recent_fingerprints = repo.get_recent_post_fingerprints(hours=48)
     all_texts = [
         *(
             prepare_article_embedding_text(item.title, item.content)
             for _, _, item in top_candidates
         ),
-        *recent_titles,
+        *recent_fingerprints,
     ]
     all_vectors = await asyncio.gather(*(embedder.embed_text(txt) for txt in all_texts))
     vectors = all_vectors[: len(top_candidates)]
     recent_vectors = all_vectors[len(top_candidates) :]
     recent_entries = [
-        (title, _significant_title_tokens(title), vec)
-        for title, vec in zip(recent_titles, recent_vectors, strict=True)
+        (fp, _significant_title_tokens(fp), vec)
+        for fp, vec in zip(recent_fingerprints, recent_vectors, strict=True)
     ]
 
     clusters: list[tuple[EventClusterEntity, list[RawArticleEntity], list[float], float]] = []
@@ -339,8 +470,8 @@ async def cmd_news_slot(
         repo.mark_articles_seen([*stale_ids, *cross_run_dup_ids])
         if notify_empty:
             await workflow.reviewer.notify_status(
-                "ℹ️ 16 kaynak tarandı; gelen yeni haberler son 48 saatte zaten işlenen "
-                "konuların tekrarı olduğu için elendi. Yeni gelişme düşer düşmez otomatik "
+                f"ℹ️ {source_count_label} tarandı; gelen yeni haberler son 48 saatte zaten "
+                "işlenen konuların tekrarı olduğu için elendi. Yeni gelişme düşer düşmez otomatik "
                 "gelecek veya biraz sonra tekrar /haber yazabilirsin!"
             )
         return
@@ -360,6 +491,7 @@ async def cmd_news_slot(
         llm_client=create_llm_client(settings),
         image_generator=create_image_generator(settings),
         tracer=create_llmops_tracer(settings),
+        min_urgency_score=profile.publishing.min_explore_urgency,
     )
     producer = ProducePostFromClusterUseCase(
         graph=graph,
@@ -367,76 +499,24 @@ async def cmd_news_slot(
         photo_auditor=create_photo_auditor(settings),
     )
 
+    raw_by_ext_id = {it.external_id: it for _, _, it in candidates}
     submitted = 0
     seen_ids: list[str] = []
     for cluster, articles, _, _ in clusters:
         if submitted >= max_posts:
             break
-        lead = articles[0]
         seen_ids.extend(a.external_id for a in articles)
-        matched_raw = next(
-            (it for _, _, it in candidates if it.external_id == lead.external_id),
-            None,
+        # Stage 2 Mandatory Full-Text Enrichment & Real-Publisher Freshness Verification
+        verified_articles = await enrich_and_verify_cluster_articles(
+            articles,
+            raw_by_ext_id,
+            http=http,
+            max_age_hours=max_age_hours,
+            local_tz=local_tz,
         )
-        # Stage 2 Mandatory Freshness Gate & Real-Publisher Photo Enrichment
-        needs_date_check = matched_raw is not None and not matched_raw.has_verified_published_at
-        is_gnews = matched_raw is not None and "news.google.com" in matched_raw.url.lower()
-        if matched_raw and (
-            needs_date_check or is_gnews or not lead.media_urls or len(lead.content) < 120
-        ):
-            try:
-                detail_html = ""
-                effective_url = matched_raw.url
-                if is_gnews:
-                    # Resolve Google News JS redirect via Playwright so we get the REAL publisher
-                    # photo & body instead of Google News's giant `G` wrapper icon!
-                    resolved = await resolve_google_news_article(matched_raw.url)
-                    if resolved is not None:
-                        effective_url, detail_html = resolved
-                        lead.url = effective_url
-                else:
-                    enc = "iso-8859-9" if "sahinbey.bel.tr" in matched_raw.url else None
-                    detail_html = await http.get_text(matched_raw.url, force_encoding=enc)
-
-                if detail_html:
-                    imgs, body = extract_opengraph_and_body(detail_html, base_url=effective_url)
-                    for img in imgs:
-                        if img not in lead.media_urls and not is_placeholder_or_logo_media(img):
-                            lead.media_urls.append(img)
-                    if len(body) > len(lead.content):
-                        lead.content = body[:1800]
-                    if needs_date_check:
-                        verified_dt = extract_published_at_from_html(
-                            detail_html,
-                            media_urls=lead.media_urls,
-                        )
-                        if verified_dt is None:
-                            print(
-                                f"⏭️ Yayın tarihi doğrulanamadığı için atlandı: "
-                                f"{cluster.canonical_title[:55]}"
-                            )
-                            continue
-                        if not is_article_fresh(verified_dt, max_age_hours=max_age_hours):
-                            date_str = verified_dt.astimezone(local_tz).strftime("%d.%m.%Y %H:%M")
-                            print(
-                                f"⏭️ Eski haber elendi ({date_str} > {int(max_age_hours)}s): "
-                                f"{cluster.canonical_title[:55]}"
-                            )
-                            continue
-                        lead.published_at = verified_dt
-                elif needs_date_check:
-                    print(
-                        f"⏭️ Yayın tarihi doğrulanamadığı için atlandı: "
-                        f"{cluster.canonical_title[:55]}"
-                    )
-                    continue
-            except RuntimeError:
-                if needs_date_check:
-                    print(
-                        f"⏭️ Detay sayfası okunamadığı için tarih doğrulanamadı, atlandı: "
-                        f"{cluster.canonical_title[:55]}"
-                    )
-                    continue
+        if not verified_articles:
+            continue
+        articles = verified_articles
 
         try:
             pkg = await producer.execute(
@@ -508,7 +588,7 @@ async def cmd_news_slot(
     repo.prune_old_records(keep_days=14, media_dir=media_dir)
     if submitted == 0 and notify_empty:
         await workflow.reviewer.notify_status(
-            "ℹ️ 16 kaynak tarandı; aday haberler güncellik/Keşfet kalite eşiğini "
+            f"ℹ️ {source_count_label} tarandı; aday haberler güncellik/Keşfet kalite eşiğini "
             "geçemediği için yeni taslak oluşturulmadı. Biraz sonra tekrar /haber yazabilirsin!"
         )
 
@@ -772,7 +852,27 @@ async def cmd_handle_action(
     if action in {"publish", "queue", "regen", "reject"}:
         pid = UUID(post_id_raw)
         typed_action = cast("EditorActionName", action)
-        reply_html = await workflow.handle_editor_action(pid, typed_action)
+        try:
+            reply_html = await workflow.handle_editor_action(pid, typed_action)
+        except Exception as exc:
+            err_text = str(exc)
+            token_hint = (
+                "\n\n🔑 <i>Instagram erişim token'ı geçersiz veya süresi dolmuş görünüyor. "
+                "Meta Developer panelinden yenileyip GitHub Secret "
+                "<code>INSTAGRAM_ACCESS_TOKEN</code> değerini güncellemelisin.</i>"
+                if (
+                    "OAuthException" in err_text
+                    or '"code":190' in err_text
+                    or "access token" in err_text.lower()
+                )
+                else ""
+            )
+            with contextlib.suppress(Exception):
+                await notifier.notify_status(
+                    f"⚠️ <b>İşlem başarısız oldu ({html.escape(action)}):</b>\n"
+                    f"<code>{html.escape(err_text[:350])}</code>{token_hint}"
+                )
+            raise
         if action == "regen":
             # Ensure newly regenerated PNG(s) also have sibling JPEGs for GitHub CDN publishing
             target_pid = workflow.last_regenerated_post_id or pid

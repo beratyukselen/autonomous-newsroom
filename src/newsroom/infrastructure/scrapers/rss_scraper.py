@@ -2,16 +2,19 @@
 
 import asyncio
 import hashlib
+import html as html_lib
+import json
 import re
 import xml.etree.ElementTree as ET
 from collections.abc import Sequence
 from datetime import UTC, datetime
 from email.utils import parsedate_to_datetime
+from typing import Any
 from urllib.parse import urljoin
 from zoneinfo import ZoneInfo
 
 import structlog
-from bs4 import BeautifulSoup
+from bs4 import BeautifulSoup, Tag
 
 from newsroom.domain.interfaces.scrapers import ArticleFeedScraperPort, ScrapedArticleData
 from newsroom.domain.rules import is_placeholder_or_logo_media
@@ -66,6 +69,139 @@ _TR_MONTH_DATE_RE = re.compile(
 _TR_DOTTED_DATE_RE = re.compile(
     r"\b(\d{1,2})\.(\d{1,2})\.(20\d{2})(?:\s*[-–—]\s*(\d{1,2}):(\d{2}))?\b"
 )
+
+_ARTICLE_LD_TYPES: frozenset[str] = frozenset(
+    {
+        "newsarticle",
+        "article",
+        "reportagenewsarticle",
+        "blogposting",
+        "liveblogposting",
+    }
+)
+
+_BOILERPLATE_PHRASES: tuple[str, ...] = (
+    "izin alınmadan",
+    "iktibas edilemez",
+    "izinsiz olarak kopyalanamaz",
+    "tüm hakları saklıdır",
+    "çerez politikası",
+    "çerezleri kullanıyoruz",
+    "kvkk",
+    "aydınlatma metni",
+    "bizi takip edin",
+    "google news'te takip",
+    "google haberler'de takip",
+    "whatsapp ihbar hattı",
+    "son dakika haberler, köşe yazıları",
+    "abone ol",
+)
+
+_BOT_CHALLENGE_MARKERS: tuple[str, ...] = (
+    "just a moment...",
+    "attention required! | cloudflare",
+    "cf-browser-verification",
+    "checking your browser before accessing",
+    "enable javascript and cookies to continue",
+    "access denied",
+    "403 forbidden",
+)
+
+
+def _iter_jsonld_nodes(payload: Any) -> list[dict[str, Any]]:
+    """Flatten nested JSON-LD dicts, lists, and `@graph` arrays into a list of node dicts."""
+    nodes: list[dict[str, Any]] = []
+    if isinstance(payload, dict):
+        nodes.append(payload)
+        graph = payload.get("@graph")
+        if isinstance(graph, list):
+            for child in graph:
+                nodes.extend(_iter_jsonld_nodes(child))
+    elif isinstance(payload, list):
+        for item in payload:
+            nodes.extend(_iter_jsonld_nodes(item))
+    return nodes
+
+
+def _node_type_set(node: dict[str, Any]) -> set[str]:
+    raw_type = node.get("@type")
+    if isinstance(raw_type, str):
+        return {raw_type.lower()}
+    if isinstance(raw_type, list):
+        return {str(t).lower() for t in raw_type}
+    return set()
+
+
+def _extract_jsonld_metadata(soup: BeautifulSoup) -> tuple[datetime | None, str]:
+    """Extract `(datePublished, articleBody)` from structured JSON-LD scripts if present."""
+    article_dt: datetime | None = None
+    fallback_dt: datetime | None = None
+    best_body = ""
+
+    for script in soup.find_all("script", type=re.compile(r"ld\+json", re.IGNORECASE)):
+        raw_text = (script.string or script.get_text() or "").strip()
+        if not raw_text:
+            continue
+        try:
+            parsed = json.loads(raw_text)
+        except json.JSONDecodeError:
+            continue
+
+        for node in _iter_jsonld_nodes(parsed):
+            types = _node_type_set(node)
+            is_article = bool(types & _ARTICLE_LD_TYPES)
+
+            for date_key in ("datePublished", "dateCreated"):
+                raw_dt = node.get(date_key)
+                if isinstance(raw_dt, str):
+                    dt = _parse_pub_date_strict(raw_dt)
+                    if dt is not None:
+                        if is_article and article_dt is None:
+                            article_dt = dt
+                        elif fallback_dt is None:
+                            fallback_dt = dt
+                        break
+
+            raw_body = node.get("articleBody")
+            if isinstance(raw_body, str):
+                unescaped = html_lib.unescape(raw_body)
+                if "<" in unescaped and ">" in unescaped:
+                    unescaped = BeautifulSoup(unescaped, "html.parser").get_text(" ", strip=True)
+                cleaned_body = re.sub(r"\s+", " ", unescaped).strip()
+                if len(cleaned_body) > len(best_body):
+                    best_body = cleaned_body
+
+    return article_dt or fallback_dt, best_body
+
+
+def _is_boilerplate_paragraph(text: str) -> bool:
+    """Return True for Turkish legal/cookie/subscription footer noise paragraphs."""
+    lowered = text.replace("İ", "i").replace("I", "ı").lower()
+    return any(phrase in lowered for phrase in _BOILERPLATE_PHRASES)
+
+
+def _is_bot_challenge_html(html: str) -> bool:
+    """Return True if HTML looks like a Cloudflare/WAF block or empty stub page."""
+    if not html or len(html) < 250:
+        return True
+    sample = html[:6000].lower()
+    if any(marker in sample for marker in _BOT_CHALLENGE_MARKERS):
+        return True
+    return "<title>403" in sample or "<title>404" in sample
+
+
+def _collect_clean_paragraphs(container: Tag) -> list[str]:
+    """Extract deduplicated clean prose paragraphs from a DOM container."""
+    paragraphs: list[str] = []
+    seen: set[str] = set()
+    for p in container.find_all("p"):
+        txt = re.sub(r"\s+", " ", p.get_text(" ", strip=True)).strip()
+        if len(txt) < 35 or _is_boilerplate_paragraph(txt):
+            continue
+        if txt not in seen:
+            seen.add(txt)
+            paragraphs.append(txt)
+    return paragraphs
 
 
 def _strip_html_and_collect_images(raw_html: str, base_url: str = "") -> tuple[str, list[str]]:
@@ -155,13 +291,24 @@ def extract_published_at_from_html(
             if parsed is not None:
                 return parsed
 
-    # 2. JSON-LD `"datePublished"` / `"dateCreated"` (Habertürk, DHA, SonDakika, Haberler)
+    # 2. Structured JSON-LD `datePublished` / `dateCreated` (prioritizing NewsArticle nodes)
+    ld_dt, _ = _extract_jsonld_metadata(soup)
+    if ld_dt is not None:
+        return ld_dt
+
+    # 2b. Regex fallback for malformed JSON-LD blocks (Habertürk, DHA, SonDakika, etc.)
     for match in _LD_DATE_PUBLISHED_RE.finditer(html):
         parsed = _parse_pub_date_strict(match.group(1))
         if parsed is not None:
             return parsed
 
-    # 3. `<time datetime="...">`
+    # 3. `<time datetime="...">` (prefer article/main scope before whole page)
+    primary_scope = soup.select_one("article") or soup.select_one("main")
+    if primary_scope is not None:
+        for time_tag in primary_scope.find_all("time", datetime=True):
+            parsed = _parse_pub_date_strict(str(time_tag.get("datetime", "")))
+            if parsed is not None:
+                return parsed
     for time_tag in soup.find_all("time", datetime=True):
         parsed = _parse_pub_date_strict(str(time_tag.get("datetime", "")))
         if parsed is not None:
@@ -218,7 +365,12 @@ def extract_published_at_from_html(
 
 
 def extract_opengraph_and_body(html: str, base_url: str = "") -> tuple[list[str], str]:
-    """Extract `og:image`/`twitter:image` media URLs and main article paragraphs from HTML."""
+    """Extract `og:image`/`twitter:image` media URLs and clean full article prose from HTML.
+
+    Cascades from `<article>` -> `<main>` -> `<body>` (plus JSON-LD `articleBody` fallback)
+    so sites with tiny sidebar `<article>` stubs never starve the editorial AI of body text,
+    while stripping navigation, footers, scripts, and Turkish copyright/cookie boilerplate.
+    """
     soup = BeautifulSoup(html, "html.parser")
     media_urls: list[str] = []
 
@@ -235,15 +387,41 @@ def extract_opengraph_and_body(html: str, base_url: str = "") -> tuple[list[str]
                 if resolved not in media_urls and not is_placeholder_or_logo_media(resolved):
                     media_urls.append(resolved)
 
-    container = soup.select_one("article") or soup.select_one("main") or soup.body
-    paragraphs: list[str] = []
-    if container is not None:
-        for p in container.find_all("p"):
-            txt = re.sub(r"\s+", " ", p.get_text(" ", strip=True)).strip()
-            if len(txt) >= 35:
-                paragraphs.append(txt)
+    _, ld_body = _extract_jsonld_metadata(soup)
 
-    return media_urls, "\n\n".join(paragraphs)
+    # Remove non-article structural chrome before harvesting `<p>` elements
+    for noise_tag in soup.find_all(
+        ["script", "style", "nav", "footer", "aside", "form", "noscript"]
+    ):
+        noise_tag.decompose()
+
+    best_p_body = ""
+    candidate_containers: list[Tag] = []
+    articles = soup.find_all("article")
+    if articles:
+        # Pick the article container with the most visible text (skip tiny sidebar cards)
+        largest_article = max(articles, key=lambda el: len(el.get_text(" ", strip=True)))
+        candidate_containers.append(largest_article)
+    main_el = soup.select_one("main")
+    if main_el is not None:
+        candidate_containers.append(main_el)
+    if soup.body is not None:
+        candidate_containers.append(soup.body)
+
+    for container in candidate_containers:
+        paragraphs = _collect_clean_paragraphs(container)
+        joined = "\n\n".join(paragraphs)
+        if len(joined) > len(best_p_body):
+            best_p_body = joined
+        if len(best_p_body) >= 220:
+            break
+
+    if ld_body and (len(best_p_body) < 180 or len(ld_body) > len(best_p_body) + 200):
+        final_body = ld_body
+    else:
+        final_body = best_p_body
+
+    return media_urls, final_body
 
 
 async def resolve_google_news_article(
@@ -253,8 +431,8 @@ async def resolve_google_news_article(
 ) -> tuple[str, str] | None:
     """Follow a Google News JS redirect with headless Chromium to reach the real publisher page.
 
-    Returns `(final_publisher_url, html_content)` when redirection leaves `news.google.com`,
-    otherwise returns `None` so callers never accidentally parse Google's own wrapper page.
+    Returns `(final_publisher_url, html_content)` when redirection leaves `news.google.com` and
+    loads a valid non-challenge publisher document; otherwise returns `None`.
     """
     if "news.google.com" not in url.lower():
         return None
@@ -264,8 +442,14 @@ async def resolve_google_news_article(
         async with async_playwright() as pw:
             browser = await pw.chromium.launch(headless=True)
             try:
-                page = await browser.new_page()
-                await page.goto(url, wait_until="domcontentloaded", timeout=timeout_ms)
+                page = await browser.new_page(
+                    user_agent=(
+                        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
+                        "AppleWebKit/537.36 (KHTML, like Gecko) "
+                        "Chrome/131.0.0.0 Safari/537.36"
+                    )
+                )
+                response = await page.goto(url, wait_until="domcontentloaded", timeout=timeout_ms)
                 for _ in range(15):
                     if "news.google.com" not in page.url.lower():
                         break
@@ -274,8 +458,19 @@ async def resolve_google_news_article(
                 if "news.google.com" in final_url.lower():
                     return None
                 # Give publisher meta tags a brief moment to settle after redirect
-                await page.wait_for_timeout(500)
-                return final_url, await page.content()
+                await page.wait_for_timeout(600)
+                if response is not None and response.status >= 400 and response.url == final_url:
+                    logger.warning(
+                        "scraper.gnews_publisher_http_error",
+                        url=final_url[:90],
+                        status=response.status,
+                    )
+                    return None
+                content = await page.content()
+                if _is_bot_challenge_html(content):
+                    logger.warning("scraper.gnews_publisher_blocked", url=final_url[:90])
+                    return None
+                return final_url, content
             finally:
                 await browser.close()
     except Exception as exc:

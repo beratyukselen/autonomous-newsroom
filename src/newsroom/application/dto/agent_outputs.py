@@ -1,5 +1,7 @@
 """Pydantic structured output contracts for the 3-Agent LangGraph Newsroom pipeline."""
 
+import re
+
 from pydantic import BaseModel, Field
 
 from newsroom.application.dto.visual_cards import (
@@ -17,19 +19,31 @@ _TR_UPPER_MAP = str.maketrans(
 )
 
 
+_TR_LOWER_MAP = str.maketrans(
+    {"İ": "i", "I": "ı", "Ğ": "ğ", "Ü": "ü", "Ş": "ş", "Ö": "ö", "Ç": "ç"}
+)
+_HASHTAG_TOKEN_RE = re.compile(r"#[A-Za-zÇĞİÖŞÜçğıöşü0-9_]+")
+
+
 def _tr_upper(text: str) -> str:
     return text.translate(_TR_UPPER_MAP).upper()
 
 
+def _tr_lower(text: str) -> str:
+    return text.translate(_TR_LOWER_MAP).lower()
+
+
 class FactCheckSynthesis(BaseModel):
-    """Agent 1 output: Multi-source verified summary and conflict detection."""
+    """Agent 1 output: Multi-source verified summary, freshness check, and conflict detection."""
 
     verified_summary: str = Field(min_length=10)
-    key_facts: list[str] = Field(min_length=1, max_length=5)
+    key_facts: list[str] = Field(min_length=1, max_length=6)
     source_count: int = Field(ge=1)
     confidence_score: float = Field(ge=0.0, le=1.0)
     has_conflict: bool = False
     conflict_notes: str | None = None
+    is_stale_event: bool = False
+    stale_reason: str | None = None
 
 
 class EditorialClassification(BaseModel):
@@ -60,11 +74,44 @@ class ArtDirectionPackage(BaseModel):
     hashtags: list[str] = Field(default_factory=list, max_length=12)
 
     def full_caption_with_hashtags(self) -> str:
-        """Render final Instagram caption appended with space-separated hashtags."""
-        if not self.hashtags:
-            return self.instagram_caption.strip()
-        tags = " ".join(tag if tag.startswith("#") else f"#{tag}" for tag in self.hashtags)
-        return f"{self.instagram_caption.strip()}\n\n{tags}"
+        """Render final Instagram caption with exactly one deduplicated trailing hashtag block.
+
+        Strips any trailing hashtag-only lines the LLM may have placed inside `instagram_caption`
+        and merges them with `self.hashtags` so captions never render duplicate hashtag sections.
+        """
+        lines = self.instagram_caption.strip().splitlines()
+        extracted_inline_tags: list[str] = []
+        while lines:
+            tail = lines[-1].strip()
+            if not tail:
+                lines.pop()
+                continue
+            tokens = tail.split()
+            if tokens and all(tok.startswith("#") for tok in tokens):
+                extracted_inline_tags.extend(_HASHTAG_TOKEN_RE.findall(tail))
+                lines.pop()
+                continue
+            break
+
+        clean_body = "\n".join(lines).strip() or self.instagram_caption.strip()
+
+        merged_tags: list[str] = []
+        seen_keys: set[str] = set()
+        for raw_tag in [*self.hashtags, *extracted_inline_tags]:
+            cleaned_tag = raw_tag.strip()
+            if not cleaned_tag:
+                continue
+            formatted = cleaned_tag if cleaned_tag.startswith("#") else f"#{cleaned_tag}"
+            key = _tr_lower(formatted)
+            if key not in seen_keys:
+                seen_keys.add(key)
+                merged_tags.append(formatted)
+            if len(merged_tags) >= 10:
+                break
+
+        if not merged_tags:
+            return clean_body
+        return f"{clean_body}\n\n{' '.join(merged_tags)}"
 
     def to_card_payload(
         self,
