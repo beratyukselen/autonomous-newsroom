@@ -5182,9 +5182,9 @@
       },
       "rendered_image_path": "state/media/sahinbey_2e676c52.jpg",
       "caption": "Gaziantep Şahinbey’de halk sağlığını hiçe sayan işletmeye geçit verilmedi! 🚨\n\nŞahinbey Belediyesi zabıta ekiplerinin ilçe genelinde 7/24 sürdürdüğü denetimler sırasında bir güzellik merkezinde son kullanma tarihi geçmiş ürünler kullanıldığı tespit edildi.\n\nHalk sağlığını doğrudan tehdit eden söz konusu işletme, ekipler tarafından 3 gün süreyle kapatılarak mühürlendi. Şahinbey Belediye Başkanı Mehmet Tahmazoğlu, vatandaşların sağlığıyla oynayan işletmelere kesinlikle müsamaha gösterilmeyeceğini belirterek denetimlerin aralıksız süreceğini bildirdi.\n\nGüzellik merkezleri ve kuaförlerdeki denetimler hakkında siz ne düşünüyorsunuz? Hizmet alırken ürünlerin son kullanma tarihini kontrol ediyor musunuz?\n\n📰 Kaynak: Mersin Haber\n\n#Gaziantep #Şahinbey #ŞahinbeyBelediyesi #MehmetTahmazoğlu #ZabıtaDenetimi #HalkSağlığı #GüzellikMerkezi #GaziantepHaber #SonDakika",
-      "approval_status": "SCHEDULED",
-      "instagram_media_id": null,
-      "published_at": null,
+      "approval_status": "APPROVED",
+      "instagram_media_id": "18115618988203743",
+      "published_at": "2026-12-10T14:19:38.738522+00:00",
       "created_at": "2026-12-10T09:31:51.565476+00:00"
     },
     "905843b2-85a2-4dcc-be2b-cfb96d76ebc8": {
@@ -5248,6 +5248,131 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-10T12:31:06.690776+00:00"
+    },
+    "6ca3e400-077c-4c05-b0fe-e3462a722e28": {
+      "id": "6ca3e400-077c-4c05-b0fe-e3462a722e28",
+      "cluster_id": "9bd5b62d-f9e7-40d1-abbd-ba3467f12623",
+      "category": "BELEDIYE",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "OCEAN_CIVIC",
+        "trace_id": "86478794-ad3a-4b9c-894b-894e0a8b976d",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "OCEAN_CIVIC",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / SON DAKİKA",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "ANAHTAR PARTİ GAZİANTEP'TE",
+          "headline_accent": "MEHMET EMİN İNCE DÖNEMİ",
+          "subheadline": "Kurucu Başkan Murat Üzümcü'nün istifası sonrası Ankara'da 20 adayın mülakata alındığı süreç tamamlandı; yeni İl Başkanı Mehmet Emin İnce oldu.",
+          "background_image": "state/media/backgrounds/bg_9bd5b62d-f9e7-40d1-abbd-ba3467f12623.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "user",
+              "highlight_title": "YENİ İL BAŞKANI",
+              "body_text": "Mehmet Emin İnce atandı"
+            },
+            {
+              "icon": "info",
+              "highlight_title": "20 ADAY YARIŞTI",
+              "body_text": "Genel merkezde mülakat yapıldı"
+            },
+            {
+              "icon": "check",
+              "highlight_title": "MEVCUT GÖREVİ",
+              "body_text": "Ayakkabıcılar Odası Başkanı"
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_9bd5b62d-f9e7-40d1-abbd-ba3467f12623.jpg",
+        "title": "Anahtar Parti Gaziantep’te Yeni Dönem! İl Başkanı Mehmet Emin İnce Oldu - Narkoz Haber",
+        "category": "BELEDIYE",
+        "district": "Gaziantep",
+        "neighborhood": null,
+        "urgency_score": 4,
+        "explore_score": 44.0,
+        "source_count": 2,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_9bd5b62d.jpg"
+        ],
+        "source_urls": [
+          "https://www.narkozhaber.com/anahtar-parti-gaziantepte-yeni-donem-il-baskani-mehmet-emin-ince-oldu/",
+          "https://www.olaymedya.com/siyaset/17425374/gaziantepte-surpriz-atama-anahtar-partinin-yeni-il-baskani-belli-oldu"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_9bd5b62d.jpg",
+      "caption": "🚨 Anahtar Parti Gaziantep Teşkilatı'nda yeni dönem resmen başladı!\n\nKurucu İl Başkanı Murat Üzümcü'nün istifasının ardından genel merkez tarafından yürütülen istişare ve mülakat süreci tamamlandı. Ankara genel merkezine davet edilen yaklaşık 20 aday arasından yapılan değerlendirme sonucunda, Anahtar Parti Gaziantep İl Başkanlığı görevine Mehmet Emin İnce atandı.\n\nKentte esnaf ve sivil toplum çevrelerinde aktif rol üstlenen Mehmet Emin İnce; halen Gaziantep Ayakkabıcılar Odası Başkanlığı, Anadolu Aslanları İş Adamları Derneği (ASKON) Gaziantep Şubesi Teşkilat Başkanlığı ve Gaziantep Lisesi Mezunları Vakfı Kurucu Başkanlığı görevlerini sürdürüyor.\n\n👇 Sizce Mehmet Emin İnce'nin il başkanlığı Gaziantep yerel siyasetine nasıl bir hareketlilik getirir? Yorumlarda buluşalım!\n\n📰 Kaynak: Narkoz Haber, Olay Medya\n\n#Gaziantep #AnahtarParti #MehmetEminİnce #GaziantepSiyaset #GaziantepHaber #SonDakika #Şahinbey #Şehitkamil",
+      "approval_status": "REJECTED",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-10T14:18:35.542618+00:00"
+    },
+    "468bec9e-f45f-4b6a-9647-10f9992cad33": {
+      "id": "468bec9e-f45f-4b6a-9647-10f9992cad33",
+      "cluster_id": "3fa98b16-3e3a-424d-af68-a7d21a16c192",
+      "category": "SPOR",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "1bc3c28a-6cef-4752-bb9a-70c2d06d6cfc",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞEHİTKAMİL",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "FENERBAHÇE MAÇI ÖNCESİ",
+          "headline_white": "GAZİANTEP FK'DAN",
+          "headline_accent": "DİKKAT ÇEKEN FORMA KARARI!",
+          "subheadline": "Süper Lig'in 5. haftasında Fenerbahçe'yi ağırlayacak olan Gaziantep FK, göğüs sponsoru bulunamadığı için sahaya 'Spor Şehri Gaziantep' yazısıyla çıkacak.",
+          "background_image": "https://image.gazetevatan.com/i/gazetevatan/75/1200x0/6aa560fa86060e9ec636f95d.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "trophy",
+              "highlight_title": "Özel Forma Göğsü",
+              "body_text": "Göğüs sponsoru olmayan kulüp, 'Spor Şehri Gaziantep' yazısıyla mücadele edecek."
+            },
+            {
+              "icon": "calendar",
+              "highlight_title": "14 Eylül Pazartesi 20.00",
+              "body_text": "Dev maç Şehitkamil'deki Gaziantep Büyükşehir Stadyumu'nda oynanacak."
+            },
+            {
+              "icon": "gavel",
+              "highlight_title": "Hakem Mehmet Türkmen",
+              "body_text": "Mücadelede yardımcılıkları Süleyman Özay ve Suat Güz üstlenecek."
+            }
+          ]
+        },
+        "background_image": "https://image.gazetevatan.com/i/gazetevatan/75/1200x0/6aa560fa86060e9ec636f95d.jpg",
+        "title": "Gaziantep FK, Fenerbahçe maçı öncesi kararı verdi - Gazete Vatan",
+        "category": "SPOR",
+        "district": "Şehitkamil",
+        "neighborhood": null,
+        "urgency_score": 7,
+        "explore_score": 47.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_3fa98b16.jpg"
+        ],
+        "source_urls": [
+          "https://www.gazetevatan.com/sehirler/gaziantep/gaziantep-fk-fenerbahce-maci-oncesi-karari-verdi-2406687"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_3fa98b16.jpg",
+      "caption": "🔴⚫ Gaziantep FK'dan Fenerbahçe maçı öncesi anlamlı forma kararı!\n\nTrendyol Süper Lig’in 5. haftasında Gaziantep FK, 14 Eylül Pazartesi günü saat 20.00’de Şehitkamil’deki Gaziantep Büyükşehir Stadyumu’nda Fenerbahçe'yi konuk edecek. Hakem Mehmet Türkmen'in yöneteceği dev randevu öncesinde kırmızı-siyahlı yönetim flaş bir adım attı.\n\nForma göğüs sponsoru bulunamayan Gaziantep FK, sahaya göğsünde 'Spor Şehri Gaziantep' yazısıyla çıkacak.\n\nSizce Gaziantep FK bu zorlu maçtan puan ya da puanlarla ayrılabilecek mi? Skor tahmininiz nedir? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: Gazete Vatan\n\n#GaziantepFK #Gaziantep #Fenerbahçe #SüperLig #Şehitkamil #SporŞehriGaziantep #GaziantepHaber #GaziantepBüyükşehirStadyumu",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-10T14:19:01.420302+00:00"
     }
   },
   "seen_articles": {
@@ -5481,7 +5606,12 @@
     "11e1de914cb69c2cf0eeb7e48f7407e4": "2026-12-10T12:31:08.437231+00:00",
     "417c6fa674342a6058f803c2b2274f62": "2026-12-10T12:31:08.437231+00:00",
     "8e7334909bed9bfb75f622edd122c37f": "2026-12-10T12:31:08.437231+00:00",
-    "00a7e8af1ac1f7f5deb8a4e7ede2e167": "2026-12-10T12:31:08.437231+00:00"
+    "00a7e8af1ac1f7f5deb8a4e7ede2e167": "2026-12-10T12:31:08.437231+00:00",
+    "9fb9a67b8cafa00d8d0da81f043addd1": "2026-12-10T14:19:24.784610+00:00",
+    "76862f4f74e70c1aec40b7e280b19a6f": "2026-12-10T14:19:24.784610+00:00",
+    "42834af1e99ab4c6c4517925654c26e6": "2026-12-10T14:19:24.784610+00:00",
+    "ae741433664421bbe4947f367e7c3945": "2026-12-10T14:19:24.784610+00:00",
+    "650c9a5a5681c2319c14ca7adf9dda59": "2026-12-10T14:19:24.784610+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
