@@ -5627,6 +5627,68 @@
       "instagram_media_id": "18135724516887154",
       "published_at": "2026-12-11T06:05:28.074350+00:00",
       "created_at": "2026-12-11T05:31:31.058334+00:00"
+    },
+    "7fedaac7-eef8-4b98-bed3-e287267a12d4": {
+      "id": "7fedaac7-eef8-4b98-bed3-e287267a12d4",
+      "cluster_id": "7277c3b5-a21a-4f82-b0f0-805c1c9d3b4e",
+      "category": "ASAYIS",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "69a089ca-ee5c-4284-b0cf-0bec8c27c713",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ARABAN",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "ARABAN ZİRAAT ODASI'NA",
+          "headline_accent": "ŞAFAK OPERASYONU",
+          "subheadline": "Çiftçi Kayıt Sistemi (ÇKS) üzerinden usulsüzlük ve yolsuzluk iddiasıyla Oda Başkanı Hasan Altun, oğlu, çalışanlar ve muhtarlar gözaltına alındı.",
+          "background_image": "state/media/backgrounds/bg_7277c3b5-a21a-4f82-b0f0-805c1c9d3b4e.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "gavel",
+              "highlight_title": "Başkan ve Muhtarlar",
+              "body_text": "Ziraat Odası Başkanı Hasan Altun, oğlu, personel ve muhtarlar gözaltında."
+            },
+            {
+              "icon": "info",
+              "highlight_title": "ÇKS Yolsuzluğu",
+              "body_text": "Tarımsal destekleme sistemi ÇKS üzerinden usulsüz işlem yapıldığı iddia ediliyor."
+            },
+            {
+              "icon": "clock",
+              "highlight_title": "Sorgu Sürüyor",
+              "body_text": "Sağlık kontrolünden geçirilen şüphelilerin ifade işlemleri devam ediyor."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_7277c3b5-a21a-4f82-b0f0-805c1c9d3b4e.jpg",
+        "title": "SON DAKİKA | Gaziantep'te Başkan ve Muhtarlar Gözaltına Alındı",
+        "category": "ASAYIS",
+        "district": "Araban",
+        "neighborhood": null,
+        "urgency_score": 9,
+        "explore_score": 57.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_7277c3b5.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/gaziantephaberler-gaziantep/17425397/son-dakika-gaziantepte-baskan-ve-muhtarlar-gozaltina-alindi"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_7277c3b5.jpg",
+      "caption": "Gaziantep'in Araban ilçesinde sabah saatlerinde güvenlik güçleri tarafından geniş çaplı yolsuzluk ve usulsüzlük operasyonu düzenlendi. Operasyon kapsamında Araban Ziraat Odası Başkanı Hasan Altun, oğlu, bazı oda çalışanları ve ilçedeki muhtarlar gözaltına alındı.\n\nYürütülen soruşturmanın, üreticilerin tarımsal desteklemelerden faydalanmak için kayıt yaptırdığı Çiftçi Kayıt Sistemi (ÇKS) üzerinden yapılan usulsüz işlemler ve yolsuzluk iddialarıyla ilgili olduğu öğrenildi.\n\nSağlık kontrolünden geçirilen şüphelilerin emniyetteki ifade ve sorgu işlemleri devam ediyor. Siz bu operasyon ve tarımsal destekleme denetimleri hakkında ne düşünüyorsunuz?\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #araban #sondakika #ziraatodası #hasanaltun #çks #gaziantephaber #asayis",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-11T09:31:48.637449+00:00"
     }
   },
   "seen_articles": {
@@ -5890,7 +5952,10 @@
     "6105521c292009f582d8c1c3f9649e7e": "2026-12-11T05:31:33.021253+00:00",
     "42a7a338e4c18f40229389afba516a19": "2026-12-11T05:31:33.021253+00:00",
     "c1a5ca0d50f61379cd417ac93e64f067": "2026-12-11T05:31:33.021253+00:00",
-    "ebf36a8cb97610ebdc0ba800ef6ff851": "2026-12-11T05:31:33.021253+00:00"
+    "ebf36a8cb97610ebdc0ba800ef6ff851": "2026-12-11T05:31:33.021253+00:00",
+    "ba1aaeaac1136daebd3a10e7d9786b5b": "2026-12-11T09:31:50.607150+00:00",
+    "d66c18fd4ef499872dcffc5753d46b11": "2026-12-11T09:31:50.607150+00:00",
+    "2d27aab56184348d2cad0c3af1fb9d1c": "2026-12-11T09:31:50.607150+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
