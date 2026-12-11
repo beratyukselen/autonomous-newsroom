@@ -5689,6 +5689,68 @@
       "instagram_media_id": "17899608729428614",
       "published_at": "2026-12-11T10:07:02.594984+00:00",
       "created_at": "2026-12-11T09:31:48.637449+00:00"
+    },
+    "c2e27499-d683-45f5-9064-2c010d6b73d8": {
+      "id": "c2e27499-d683-45f5-9064-2c010d6b73d8",
+      "cluster_id": "c2be451e-84d4-4299-915f-eea2050a157e",
+      "category": "HAVA",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "1e0cfe64-bb1c-4d0a-9809-ad7dd8ba02f5",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / SON DAKİKA",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "VALİLİK / SON DAKİKA",
+          "headline_white": "GAZİANTEP'TE OKULLAR",
+          "headline_accent": "TATİL EDİLDİ Mİ?",
+          "subheadline": "11 Aralık Cuma günü beklenen kar yağışı sonrası gözler valiliğe çevrildi: Gaziantep'te tatil kararı bulunmuyor, eğitim normal seyrinde sürüyor.",
+          "background_image": "state/media/backgrounds/bg_c2be451e-84d4-4299-915f-eea2050a157e.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "info",
+              "highlight_title": "RESMİ KARAR YOK",
+              "body_text": "Gaziantep Valiliği tarafından eğitime ara verildiğine dair açıklama yapılmadı."
+            },
+            {
+              "icon": "bell",
+              "highlight_title": "EĞİTİM SÜRÜYOR",
+              "body_text": "Aksi yönde yeni bir resmi duyuru gelene kadar dersler planlandığı gibi devam edecek."
+            },
+            {
+              "icon": "calendar",
+              "highlight_title": "DİĞER İLLER",
+              "body_text": "Ankara, Eskişehir, Kütahya ve Van dahil 6 ilde kar tatili kararı alındı."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_c2be451e-84d4-4299-915f-eea2050a157e.jpg",
+        "title": "GAZİANTEP'TE OKULLAR TATİL Mİ? Gaziantep Valiliği Son Dakika Açıklaması Var Mı? 11 Aralık Gaziantep Okul Kar Tatili Durumu - CNN Türk",
+        "category": "HAVA",
+        "district": "Gaziantep",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 52.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_c2be451e.jpg"
+        ],
+        "source_urls": [
+          "https://www.cnnturk.com/turkiye/galeri/gaziantepte-okullar-tatil-mi-gaziantep-valiligi-son-dakika-aciklamasi-var-mi-11-aralik-gaziantep-okul-kar-tatili-durumu-3505353"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_c2be451e.jpg",
+      "caption": "Gaziantep'te 11 Aralık Cuma günü beklenen kar yağışı, soğuk hava ve buzlanma riski nedeniyle binlerce öğrenci ve veli kar tatili açıklamalarına kilitlendi. Ankara, Eskişehir, Kütahya, Kastamonu, Sinop ve Van'da olumsuz hava koşulları nedeniyle eğitime ara verilirken, Gaziantep için de beklenti arttı.\n\nGaziantep Valiliği tarafından 11 Aralık Cuma günü okulların tatil edildiğine dair şu ana kadar herhangi bir resmi karar veya duyuru yayımlanmadı. Kent genelindeki ilk, orta ve lise kademelerindeki tüm eğitim kurumlarında eğitim ve öğretim normal seyrinde devam ediyor. Yeni ve resmi bir duyuru gelmediği sürece okullarda ders başı yapılacak.\n\nSizce kış şartlarında Gaziantep'te okullar tedbir amaçlı tatil edilmeli mi, mahallenizde hava durumu şu an nasıl?\n\n📰 Kaynak: CNN Türk\n\n#Gaziantep #GaziantepHaber #KarTatili #GaziantepValiliği #GaziantepOkul #Şahinbey #Şehitkamil #SondakikaGaziantep",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-11T12:31:46.459785+00:00"
     }
   },
   "seen_articles": {
@@ -5955,7 +6017,12 @@
     "ebf36a8cb97610ebdc0ba800ef6ff851": "2026-12-11T05:31:33.021253+00:00",
     "ba1aaeaac1136daebd3a10e7d9786b5b": "2026-12-11T09:31:50.607150+00:00",
     "d66c18fd4ef499872dcffc5753d46b11": "2026-12-11T09:31:50.607150+00:00",
-    "2d27aab56184348d2cad0c3af1fb9d1c": "2026-12-11T09:31:50.607150+00:00"
+    "2d27aab56184348d2cad0c3af1fb9d1c": "2026-12-11T09:31:50.607150+00:00",
+    "0ac0f24c16415179ad6dfdcfe2fb3ca1": "2026-12-11T12:31:48.381585+00:00",
+    "150db3d1c1d96399b33ee6d621bd55ed": "2026-12-11T12:31:48.381585+00:00",
+    "c270721683ee56734c8767cf5978e8e9": "2026-12-11T12:31:48.381585+00:00",
+    "6b267d14b8e00ce93271abce2fb6b4d3": "2026-12-11T12:31:48.381585+00:00",
+    "221ae85cd8fd906f17dc193e36e73db1": "2026-12-11T12:31:48.381585+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
