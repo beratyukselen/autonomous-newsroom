@@ -5565,6 +5565,68 @@
       "instagram_media_id": "18116103023226523",
       "published_at": "2026-12-10T15:57:28.411476+00:00",
       "created_at": "2026-12-10T15:31:40.744124+00:00"
+    },
+    "ba251e0f-1b03-42ac-a748-74bc298e92e5": {
+      "id": "ba251e0f-1b03-42ac-a748-74bc298e92e5",
+      "cluster_id": "606dfd34-8655-4d27-851b-cce73a23055b",
+      "category": "SU_KESINTISI",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "AMBER_UTILITY",
+        "trace_id": "65f5c39c-954a-436c-9c87-da5f1c6c02c0",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "AMBER_UTILITY",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "ŞAHİNBEY / OSMANLI",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "GASKİ DUYURDU",
+          "headline_white": "Şebeke Arızası Nedeniyle",
+          "headline_accent": "Sular Kesildi!",
+          "subheadline": "GASKİ arıza takip sisteminde Şahinbey Osmanlı Mahallesi ile Araban Yukarıyufkalı Mahallesi'nde su kesintisi bildirildi; suyun verileceği kesin saat henüz açıklanmadı.",
+          "background_image": "state/media/backgrounds/bg_606dfd34-8655-4d27-851b-cce73a23055b.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "Etkilenen Bölgeler",
+              "body_text": "Şahinbey Osmanlı ve Araban Yukarıyufkalı Mahalleleri"
+            },
+            {
+              "icon": "droplet",
+              "highlight_title": "Arıza Durumu",
+              "body_text": "Planlı değil, şebeke arızası kaynaklı kesinti yaşanıyor"
+            },
+            {
+              "icon": "clock",
+              "highlight_title": "Dönüş Saati",
+              "body_text": "Ekipler sahada ancak tahmini bitiş saati henüz belirsiz"
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_606dfd34-8655-4d27-851b-cce73a23055b.jpg",
+        "title": "Gaziantep’te su kesintisi: Şahinbey Osmanlı’da dönüş saati henüz açıklanmadı - dokuzeylul.com",
+        "category": "SU_KESINTISI",
+        "district": "Şahinbey",
+        "neighborhood": "Osmanlı",
+        "urgency_score": 8,
+        "explore_score": 66.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_606dfd34.jpg"
+        ],
+        "source_urls": [
+          "https://dokuzeylul.com/gaziantepte-su-kesintisi-sahinbey-osmanlida-donus-saati-henuz-aciklanmadi"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_606dfd34.jpg",
+      "caption": "Gaziantep Su ve Kanalizasyon İdaresi’nin (GASKİ) arıza takip ekranında yer alan güncel verilere göre, Şahinbey ve Araban ilçelerinde şebeke arızası kaynaklı su kesintileri yaşanıyor. Yapılan duyuruya göre kesintiler planlı bir bakım çalışması olmayıp ani gelişen altyapı arızalarından kaynaklanıyor.\n\nSistem kayıtlarında Şahinbey ilçesi Osmanlı Mahallesi için arıza ihbarının 10 Aralık Perşembe günü saat 17.58’de, Araban ilçesi Yukarıyufkalı Mahallesi için ise 9 Aralık Çarşamba günü saat 15.40’ta oluşturulduğu görüldü. Her iki mahallede de GASKİ saha ekiplerinin onarım müdahalesi devam ederken, şebekeye suyun yeniden verileceği tahmini saat henüz netlik kazanmadı.\n\nYetkililer kesintilerin ilçe genelini kapsamadığını hatırlatarak, vatandaşların kendi sokak ve hanelerindeki son durumu ALO 185 arıza hattı üzerinden sorgulayabileceğini bildirdi.\n\nOsmanlı Mahallesi veya çevresinde oturuyorsanız evinizde sular akıyor mu, son durum nedir?\n\n📰 Kaynak: dokuzeylul.com\n\n#gaziantep #şahinbey #osmanlımahallesi #gaski #sukesintisi #araban #gaziantephaber #sondakika",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-11T05:31:31.058334+00:00"
     }
   },
   "seen_articles": {
@@ -5823,7 +5885,12 @@
     "e96ac6f3b71baf62bce82c03414d3ede": "2026-12-10T17:32:00.856212+00:00",
     "84f1f8ad5b5cf3bcf6a290f7e4e5647f": "2026-12-10T17:32:00.856212+00:00",
     "98576770cd925230f324bd5efdc22c09": "2026-12-10T17:32:00.856212+00:00",
-    "dc587e82c0c20b1456e2fd56143fa700": "2026-12-10T17:32:00.856212+00:00"
+    "dc587e82c0c20b1456e2fd56143fa700": "2026-12-10T17:32:00.856212+00:00",
+    "5410f5ec0cb41edf7e617c6c76c3cc8f": "2026-12-11T05:31:33.021253+00:00",
+    "6105521c292009f582d8c1c3f9649e7e": "2026-12-11T05:31:33.021253+00:00",
+    "42a7a338e4c18f40229389afba516a19": "2026-12-11T05:31:33.021253+00:00",
+    "c1a5ca0d50f61379cd417ac93e64f067": "2026-12-11T05:31:33.021253+00:00",
+    "ebf36a8cb97610ebdc0ba800ef6ff851": "2026-12-11T05:31:33.021253+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
