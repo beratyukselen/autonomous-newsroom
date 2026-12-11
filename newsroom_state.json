@@ -5897,6 +5897,68 @@
       "instagram_media_id": "17960103264313635",
       "published_at": "2026-12-11T15:33:06.635882+00:00",
       "created_at": "2026-12-11T15:31:54.434239+00:00"
+    },
+    "033180ac-03fe-43ca-b9d7-197f4778fbe6": {
+      "id": "033180ac-03fe-43ca-b9d7-197f4778fbe6",
+      "cluster_id": "d4d486c0-1673-474a-95ba-865a30b99898",
+      "category": "BELEDIYE",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "OCEAN_CIVIC",
+        "trace_id": "92f2382c-7692-4125-8c2c-5c096ac0422b",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "OCEAN_CIVIC",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "ŞAHİNBEY'DE TEYAKKUZ",
+          "headline_white": "KAR YAĞIŞINA KARŞI",
+          "headline_accent": "24 SAAT KESİNTİSİZ MESAİ",
+          "subheadline": "Şahinbey Belediyesi, yoğun kar yağışı sonrası yolların açık kalması ve ulaşımın aksamaması için ilçe genelinde 24 saat esasıyla kar küreme ve tuzlama çalışması başlattı.",
+          "background_image": "https://foto.sondakika.com/crop/550x345/webp/haber/2026/12/11/sahinbey-belediyesi-karla-mucadele-calismalar-20516154_sd.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "clock",
+              "highlight_title": "24 Saat Esası",
+              "body_text": "Ekipler sahada teyakkuz halinde kar küreme ve tuzlama yapıyor."
+            },
+            {
+              "icon": "hospital",
+              "highlight_title": "Öncelikli Güzergahlar",
+              "body_text": "Hastane, okul, kamu kurumları ve toplu taşıma hatları açık tutuluyor."
+            },
+            {
+              "icon": "road",
+              "highlight_title": "Ulaşım Güvenliği",
+              "body_text": "Araç ve yaya trafiğinin olumsuz etkilenmemesi için tedbirler devrede."
+            }
+          ]
+        },
+        "background_image": "https://foto.sondakika.com/crop/550x345/webp/haber/2026/12/11/sahinbey-belediyesi-karla-mucadele-calismalar-20516154_sd.jpg",
+        "title": "Şahinbey Belediyesi karla mücadele çalışmalarını 24 saat esasına göre sürdürüyor",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 60.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_d4d486c0.jpg"
+        ],
+        "source_urls": [
+          "https://www.sondakika.com/yerel/haber-sahinbey-belediyesi-karla-mucadele-calismalarini-20516154/"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_d4d486c0.jpg",
+      "caption": "Gaziantep'te etkisini artıran yoğun kar yağışının ardından Şahinbey Belediyesi ekipleri ilçe genelinde 24 saat esasına dayalı karla mücadele çalışması başlattı. Vatandaşların günlük hayatının olumsuz etkilenmemesi ve ulaşım güvenliğinin sağlanması amacıyla kar küreme ve tuzlama çalışmaları aralıksız sürdürülüyor.\n\nYürütülen çalışmalarda acil ulaşımın aksamaması için hastaneler, eğitim kurumları, kamu binaları ve toplu taşıma hatlarına öncelik tanınıyor. Ana arterler başta olmak üzere kritik noktalarda don ve buzlanma riskine karşı tedbirler artırıldı.\n\nÇalışmaları değerlendiren Şahinbey Belediye Başkanı Mehmet Tahmazoğlu, kar küreme ve tuzlama araçlarıyla ekiplerin sahada teyakkuz halinde olduğunu belirterek hem yaya hem de araç trafiğinin aksamaması adına mücadelenin kesintisiz süreceğini kaydetti.\n\nBulunduğunuz mahallede yolların durumu nasıl, belediye ekiplerinin çalışmalarını gözlemlediniz mi?\n\n📰 Kaynak: SonDakika.com\n\n#sahinbey #gaziantep #karlamucadele #mehmettahmazoglu #gaziantephaber #sondakika #belediye #kar",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-11T17:31:28.543756+00:00"
     }
   },
   "seen_articles": {
@@ -6171,7 +6233,10 @@
     "221ae85cd8fd906f17dc193e36e73db1": "2026-12-11T12:31:48.381585+00:00",
     "9d421d591ccad194c0c60993f837502d": "2026-12-11T15:31:56.686291+00:00",
     "34ac2bb2399d80f934b107a084893b6a": "2026-12-11T15:31:56.686291+00:00",
-    "e9c51157008ff7705d6307bd54910480": "2026-12-11T15:31:56.686291+00:00"
+    "e9c51157008ff7705d6307bd54910480": "2026-12-11T15:31:56.686291+00:00",
+    "2ca95e6003410988328f15c86296bc48": "2026-12-11T17:31:31.845729+00:00",
+    "fb75f1f5e744a4d01d65d435d705b02c": "2026-12-11T17:31:31.845729+00:00",
+    "a2d4405cf90eef054a6e9e95bbeef193": "2026-12-11T17:31:31.845729+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
