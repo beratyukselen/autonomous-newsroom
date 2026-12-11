@@ -5835,6 +5835,68 @@
       "instagram_media_id": "18116906708166848",
       "published_at": "2026-12-11T14:31:35.305445+00:00",
       "created_at": "2026-12-11T14:31:24.740315+00:00"
+    },
+    "afb1e0de-52cc-4624-94c9-6628810132af": {
+      "id": "afb1e0de-52cc-4624-94c9-6628810132af",
+      "cluster_id": "a1952b26-9d9a-4059-8007-6d4122d5a907",
+      "category": "ASAYIS",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "c5db0fa1-183a-4913-a8af-ac1b012f9b9b",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "GAZİANTEP'TE SAHTE İÇKİ DARBESİ:",
+          "headline_accent": "1 ŞÜPHELİ TUTUKLANDI!",
+          "subheadline": "Cumhuriyet Başsavcılığı koordinesinde düzenlenen operasyonda 423 litre alkol ve ruhsatsız tabanca ele geçirildi; yakalanan zanlı cezaevine gönderildi.",
+          "background_image": "https://www.canligaste.com/haber-gorsel/2026/12/gaziantep-te-sahte-icki-operasyonunda-1-supheli-tutuklandi-969742.webp",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "droplet",
+              "highlight_title": "ELE GEÇİRİLEN",
+              "body_text": "280 litre etil alkol ve 143 litre sahte içki"
+            },
+            {
+              "icon": "info",
+              "highlight_title": "SİLAH VE DÜZENEK",
+              "body_text": "1 adet ruhsatsız tabanca ve üretim malzemeleri"
+            },
+            {
+              "icon": "gavel",
+              "highlight_title": "ADLİ KARAR",
+              "body_text": "Nöbetçi hakimlikçe tutuklanarak cezaevine yollandı"
+            }
+          ]
+        },
+        "background_image": "https://www.canligaste.com/haber-gorsel/2026/12/gaziantep-te-sahte-icki-operasyonunda-1-supheli-tutuklandi-969742.webp",
+        "title": "Gaziantep'te sahte içki operasyonunda 1 şüpheli tutuklandı - Habertürk",
+        "category": "ASAYIS",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 60.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_a1952b26.jpg"
+        ],
+        "source_urls": [
+          "https://www.canligaste.com/gaziantep-te-sahte-icki-operasyonunda-1-tutuklama/969742/"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_a1952b26.jpg",
+      "caption": "Gaziantep İl Emniyet Müdürlüğü ekipleri, Cumhuriyet Başsavcılığı koordinesinde sahte içki imalatı ve satışına yönelik kritik bir operasyona imza attı. Belirlenen adrese düzenlenen eş zamanlı baskında piyasaya sürülmeye hazır yüzlerce litre kaçak ürün ele geçirildi.\n\nAramalarda 280 litre etil alkol, 143 litre sahte alkol, alkol yapımında kullanılan çeşitli üretim malzemeleri ve 1 adet ruhsatsız tabanca muhafaza altına alındı. Emniyetteki sorgusunun ardından adliyeye sevk edilen 1 şüpheli, çıkarıldığı nöbetçi sulh ceza hakimliğince tutuklanarak cezaevine gönderildi.\n\nİnsan sağlığını hiçe sayarak merdiven altı üretim yapanlara karşı yürütülen bu denetim ve operasyonlar hakkında siz ne düşünüyorsunuz?\n\n📰 Kaynak: Canlı Gaste\n\n#gaziantep #sahinbey #asayis #sondakika #sahteicki #polis #emniyet #operasyon",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-11T15:31:54.434239+00:00"
     }
   },
   "seen_articles": {
@@ -6106,7 +6168,10 @@
     "150db3d1c1d96399b33ee6d621bd55ed": "2026-12-11T12:31:48.381585+00:00",
     "c270721683ee56734c8767cf5978e8e9": "2026-12-11T12:31:48.381585+00:00",
     "6b267d14b8e00ce93271abce2fb6b4d3": "2026-12-11T12:31:48.381585+00:00",
-    "221ae85cd8fd906f17dc193e36e73db1": "2026-12-11T12:31:48.381585+00:00"
+    "221ae85cd8fd906f17dc193e36e73db1": "2026-12-11T12:31:48.381585+00:00",
+    "9d421d591ccad194c0c60993f837502d": "2026-12-11T15:31:56.686291+00:00",
+    "34ac2bb2399d80f934b107a084893b6a": "2026-12-11T15:31:56.686291+00:00",
+    "e9c51157008ff7705d6307bd54910480": "2026-12-11T15:31:56.686291+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
