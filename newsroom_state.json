@@ -6083,6 +6083,68 @@
       "instagram_media_id": "18206137966377463",
       "published_at": "2026-12-12T09:46:01.012822+00:00",
       "created_at": "2026-12-12T09:31:33.416646+00:00"
+    },
+    "7395aecd-1711-4bfb-b4ac-56479bc4a81c": {
+      "id": "7395aecd-1711-4bfb-b4ac-56479bc4a81c",
+      "cluster_id": "e063b82e-7e78-416f-8a51-f4101507aa8c",
+      "category": "VATANDAS_IHBAR",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "522a4042-3c31-436c-92bf-20d41622ea2d",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "KARKAMIŞ / ÇARŞI",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "KARKAMIŞ'TA SOKAK KÖPEKLERİ",
+          "headline_accent": "4 YAVRU KEDİYİ PARÇALADI",
+          "subheadline": "Çarşı Mahallesi'nde kedi kulübesine gece saldıran 3 başıboş köpek, 4 yavru kediyi telef etti. Dehşet anları güvenlik kamerasına yansıdı.",
+          "background_image": "state/media/backgrounds/bg_e063b82e-7e78-416f-8a51-f4101507aa8c.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "Olay Yeri",
+              "body_text": "Karkamış Çarşı Mahallesi"
+            },
+            {
+              "icon": "bell",
+              "highlight_title": "Kamerada",
+              "body_text": "3 köpek kulübeye saldırdı"
+            },
+            {
+              "icon": "info",
+              "highlight_title": "İnceleme",
+              "body_text": "Yetkililer tahkikat başlattı"
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_e063b82e-7e78-416f-8a51-f4101507aa8c.jpg",
+        "title": "Gaziantep’te kedi katliamı: Başıboş köpekler 4 yavru kediyi parçaladı",
+        "category": "VATANDAS_IHBAR",
+        "district": "Karkamış",
+        "neighborhood": "Çarşı",
+        "urgency_score": 8,
+        "explore_score": 58.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_e063b82e.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/gaziantephaberler-gaziantep/17425433/gaziantepte-kedi-katliami-basibos-kopekler-4-yavru-kediyi"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_e063b82e.jpg",
+      "caption": "Gaziantep’in Karkamış ilçesi Çarşı Mahallesi’nde yürekleri sızlatan bir olay yaşandı. Mahalle sakinlerinden Celal Döner tarafından sokaktaki kedilerin kış şartlarından korunması amacıyla kurulan kulübeye, gece saatlerinde 3 başıboş sokak köpeği saldırdı.\n\nKulübede bulunan 4 yavru kedi köpekler tarafından parçalanarak telef edildi. Olay anı çevredeki bir güvenlik kamerasına yansırken, yavru kedileri besleyen Celal Döner mahallede son bir aydır başıboş köpek popülasyonunun hızla arttığını, köpeklerin halen sokaklarda dolaştığını ve çevreye tehlike saçtığını belirterek duruma tepki gösterdi.\n\nYaşanan acı olayın ardından yetkili birimler tarafından bölgede resmi inceleme başlatıldı.\n\nSokak hayvanlarının güvenliği ve başıboş köpek sorunu hakkında siz ne düşünüyorsunuz?\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #karkamış #sondakika #gaziantephaber #karkamışhaber #sokakhayvanları #asayiş #sahinbeysondakika",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-12T12:31:51.300065+00:00"
     }
   },
   "seen_articles": {
@@ -6379,7 +6441,9 @@
     "123aa030df9211ebd12f89d931421997": "2026-12-12T09:31:35.327276+00:00",
     "eeca6f75beb26a40294d90740c60ce41": "2026-12-12T09:31:35.327276+00:00",
     "dcd9f959becf2cf604df3c7a184a8043": "2026-12-12T09:31:35.327276+00:00",
-    "dd85b653c05ed9e776e836d063033077": "2026-12-12T09:31:35.327276+00:00"
+    "dd85b653c05ed9e776e836d063033077": "2026-12-12T09:31:35.327276+00:00",
+    "5abe21e3534ac2d9a662274f7fe3d9c6": "2026-12-12T12:31:55.867125+00:00",
+    "d5274aae2565ac6f8f6e379c608f9230": "2026-12-12T12:31:55.867125+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
