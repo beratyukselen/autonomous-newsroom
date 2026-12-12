@@ -5959,6 +5959,68 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-11T17:31:28.543756+00:00"
+    },
+    "f977dd28-d64f-4663-9288-3897a0b53608": {
+      "id": "f977dd28-d64f-4663-9288-3897a0b53608",
+      "cluster_id": "b3a562e0-f626-470f-ae17-b1ad39078f24",
+      "category": "ASAYIS",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "a5591f12-056b-4ef1-8e56-218f36b2aa42",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "EKİP OTOSUNA ÇARPAN",
+          "headline_accent": "7 ZANLI TUTUKLANDI!",
+          "subheadline": "Trafo hırsızlığına karışan 7 şüpheli polisle yaşanan kovalamacada ekip otosuna çarptı; yaralanan 2 polis tedaviye alınırken çete üyeleri cezaevine gönderildi.",
+          "background_image": "https://cdn.olaymedya.com/news/150015.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "bolt",
+              "highlight_title": "10 AYRI SUÇ",
+              "body_text": "Elektrik trafolarından hırsızlık yapan çetenin 10 olaya karıştığı tespit edildi."
+            },
+            {
+              "icon": "hospital",
+              "highlight_title": "2 POLİS YARALI",
+              "body_text": "Kovalamacada ekip otosuna çarpan araçtaki polislerin durumu iyi."
+            },
+            {
+              "icon": "gavel",
+              "highlight_title": "TAMAMI CEZAEVİNDE",
+              "body_text": "Gözaltına alınan 7 şüphelinin tamamı mahkemece tutuklandı."
+            }
+          ]
+        },
+        "background_image": "https://cdn.olaymedya.com/news/150015.jpg",
+        "title": "Gaziantep'te Polisleri Yaralamışlardı! Dev Çete Yakalandı",
+        "category": "ASAYIS",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 9,
+        "explore_score": 65.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_b3a562e0.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/asayis/17425418/gaziantepte-polisleri-yaralamislardi-dev-cete-yakalandi"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_b3a562e0.jpg",
+      "caption": "Gaziantep'te elektrik trafolarını hedef alan ve 10 farklı hırsızlık olayına karıştığı belirlenen hırsızlık şebekesine yönelik operasyonda sıcak anlar yaşandı. Asayiş Şube Müdürlüğü ekiplerinin takibe aldığı şüpheliler kaçmaya çalıştı.\n\nYaşanan kovalamaca sırasında zanlıların içinde bulunduğu araç, polis ekip otosuna çarparak durabildi. Çarpışmanın etkisiyle ekip otosundaki 2 polis memuru yaralandı. Hastaneye kaldırılan kahraman polislerimizin sağlık durumlarının iyi olduğu bildirildi.\n\nAraçta bulunan 7 zanlı, çaldıkları trafo malzemeleriyle birlikte suçüstü yakalandı. Emniyetteki sorgularının ardından geniş güvenlik önlemleri altında adliyeye sevk edilen 7 şüphelinin tamamı nöbetçi mahkemece tutuklanarak cezaevine gönderildi.\n\nSizce suçlulara verilen cezalar caydırıcı mı? Yorumlarda buluşalım.\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #sahinbey #asayis #sondakika #polis #operasyon #tutuklama #gaziantephaber",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-12T05:31:23.552050+00:00"
     }
   },
   "seen_articles": {
@@ -6236,7 +6298,21 @@
     "e9c51157008ff7705d6307bd54910480": "2026-12-11T15:31:56.686291+00:00",
     "2ca95e6003410988328f15c86296bc48": "2026-12-11T17:31:31.845729+00:00",
     "fb75f1f5e744a4d01d65d435d705b02c": "2026-12-11T17:31:31.845729+00:00",
-    "a2d4405cf90eef054a6e9e95bbeef193": "2026-12-11T17:31:31.845729+00:00"
+    "a2d4405cf90eef054a6e9e95bbeef193": "2026-12-11T17:31:31.845729+00:00",
+    "c604381343e4f7ac19a62966d3f1adc4": "2026-12-12T05:31:25.451207+00:00",
+    "d2d6238ec87c249862c0844d2603ec71": "2026-12-12T05:31:25.451207+00:00",
+    "4facd3627a03f225deaaa99b18671c51": "2026-12-12T05:31:25.451207+00:00",
+    "1c5f0da3bcc3900016eefe2b988b6e94": "2026-12-12T05:31:25.451207+00:00",
+    "3714bcb3783f97eb3fa3ad4f3bcce5e7": "2026-12-12T05:31:25.451207+00:00",
+    "df8a64654d136f92c7353ac714bda4fa": "2026-12-12T05:31:25.451207+00:00",
+    "c41ab7a852ca539b21985b5e2423d673": "2026-12-12T05:31:25.451207+00:00",
+    "cc0684ff96890839562606d670394e96": "2026-12-12T05:31:25.451207+00:00",
+    "63c91eee79b3a0ba4b181cdd0c19f928": "2026-12-12T05:31:25.451207+00:00",
+    "acdcfa00bf33d075dc214864c3594595": "2026-12-12T05:31:25.451207+00:00",
+    "e4183b4d39a05ed9a6820773415056ae": "2026-12-12T05:31:25.451207+00:00",
+    "6d0a13faeee88487516d1b161bbbe844": "2026-12-12T05:31:25.451207+00:00",
+    "e0fdd7c0e4cad591e2144511572f9c14": "2026-12-12T05:31:25.451207+00:00",
+    "49d7c6cbdf4a1abe118671a7f8a24ecf": "2026-12-12T05:31:25.451207+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
