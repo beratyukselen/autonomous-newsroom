@@ -6291,6 +6291,68 @@
       "instagram_media_id": "18001246899110888",
       "published_at": "2026-12-12T15:52:00.839606+00:00",
       "created_at": "2026-12-12T15:31:48.153655+00:00"
+    },
+    "1fd4987d-b336-4389-baa6-e4e81b626efb": {
+      "id": "1fd4987d-b336-4389-baa6-e4e81b626efb",
+      "cluster_id": "4b0a84b1-1e5c-453a-8cf7-d046d9faf65a",
+      "category": "EKONOMI",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "EMERALD_GOOD",
+        "trace_id": "7d5fca09-2d28-42a7-9f33-374fceb17fb5",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "EMERALD_GOOD",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "EKONOMİ / MÜJDE",
+          "headline_white": "DOĞAL GAZ FATURA DESTEĞİNE",
+          "headline_accent": "YÜZDE 160 ZAM YAPILDI",
+          "subheadline": "Aile ve Sosyal Hizmetler Bakanlığı duyurdu: Gaziantep'te ihtiyaç sahibi hanelere aylık 1.140 TL'ye kadar doğal gaz tüketim desteği sağlanacak.",
+          "background_image": "https://cdn.olaymedya.com/news/150039.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "flame",
+              "highlight_title": "490 - 1.140 TL",
+              "body_text": "Aylık destek tabanı 490 TL'ye, tavan tutar ise 1.140 TL'ye çıkarıldı."
+            },
+            {
+              "icon": "user",
+              "highlight_title": "600 BİN HANE",
+              "body_text": "Bütçe 3,9 milyar TL'ye yükseltilerek 600 bin haneye ulaşılacak."
+            },
+            {
+              "icon": "check",
+              "highlight_title": "BAŞVURU YOLU",
+              "body_text": "Başvurular e-Devlet kapısı ve ilçe SYDV'leri üzerinden alınıyor."
+            }
+          ]
+        },
+        "background_image": "https://cdn.olaymedya.com/news/150039.jpg",
+        "title": "Gaziantep'e Doğalgaz Faturası Müjdesi: 1140 liraya kadar",
+        "category": "EKONOMI",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 60.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_4b0a84b1.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/ekonomi/17425439/gaziantepe-dogalgaz-faturasi-mujdesi-1140-liraya-kadar"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_4b0a84b1.jpg",
+      "caption": "Gaziantep genelindeki dar gelirli aileleri yakından ilgilendiren destek tutarlarında büyük artışa gidildi. Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, ihtiyaç sahibi hanelere yönelik Düzenli Doğal Gaz Tüketim Desteği ödemelerinin yüzde 160 oranında artırıldığını duyurdu.\n\nYapılan yeni düzenlemeyle birlikte aylık doğalgaz faturası yardım tutarı en düşük 490 TL, en yüksek ise 1.140 TL olarak güncellendi. Bakanlık, 2026 yılında 1,2 milyar lira olan bütçeyi 2027 yılında 3,9 milyar liraya yükselterek Türkiye genelinde 600 bin hak sahibi haneye kış aylarında nefes aldırmayı amaçlıyor.\n\nDestekten yararlanmak isteyen Gaziantepli ve Şahinbeyli vatandaşlar, başvurularını e-Devlet kapısı üzerinden veya ikamet ettikleri ilçenin Sosyal Yardımlaşma ve Dayanışma Vakıfları (SYDV) aracılığıyla şahsen tamamlayabilecek.\n\nSizce kış aylarında verilen bu yeni fatura desteği haneler için yeterli olacak mı?\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #sahinbey #dogalgazdestegi #ailevesosyalhizmetler #sondakika #gaziantephaber #edevlet #sosyalyardim",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-12T17:32:13.717696+00:00"
     }
   },
   "seen_articles": {
@@ -6591,7 +6653,19 @@
     "5abe21e3534ac2d9a662274f7fe3d9c6": "2026-12-12T12:31:55.867125+00:00",
     "d5274aae2565ac6f8f6e379c608f9230": "2026-12-12T12:31:55.867125+00:00",
     "7c0d441352bf04f20494e24e020f4bec": "2026-12-12T15:31:51.019229+00:00",
-    "480a638c964db20d745610e9d797a75a": "2026-12-12T15:31:51.019229+00:00"
+    "480a638c964db20d745610e9d797a75a": "2026-12-12T15:31:51.019229+00:00",
+    "9cda6a567dfdfc8b1e55a94ef624e572": "2026-12-12T17:32:16.260964+00:00",
+    "5a82eead392091e4206421f44baa86a4": "2026-12-12T17:32:16.260964+00:00",
+    "856e7a9916844b065910a0b2f7608482": "2026-12-12T17:32:16.260964+00:00",
+    "66a3027cf42a65bcc4a16a22e7587d2c": "2026-12-12T17:32:16.260964+00:00",
+    "598deeac08335e986918fa8c1e0cbe81": "2026-12-12T17:32:16.260964+00:00",
+    "3bf0bb4a631c0c50349d0e0521e6208d": "2026-12-12T17:32:16.260964+00:00",
+    "ddd0bd393fabf548ca5f0e3e3cc1fb93": "2026-12-12T17:32:16.260964+00:00",
+    "b4b47856a9a32f97fd3fecf7606ec836": "2026-12-12T17:32:16.260964+00:00",
+    "4f6d4c38a03a5e1e8a0809ebab461911": "2026-12-12T17:32:16.260964+00:00",
+    "be3a51f3a913611db349b69211ff0b63": "2026-12-12T17:32:16.260964+00:00",
+    "5457a161148756bf61586c6d3f165831": "2026-12-12T17:32:16.260964+00:00",
+    "9c449d110178e0a9de98dbf95e2738b8": "2026-12-12T17:32:16.260964+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
