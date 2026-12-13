@@ -6353,6 +6353,68 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-12T17:32:13.717696+00:00"
+    },
+    "ceb0ceb2-c148-4fac-a83d-e2dfba3d373b": {
+      "id": "ceb0ceb2-c148-4fac-a83d-e2dfba3d373b",
+      "cluster_id": "6b793f08-835f-4cc2-a9b7-1d19550fee48",
+      "category": "ELEKTRIK",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "AMBER_UTILITY",
+        "trace_id": "988a7f3c-906b-4e28-9251-3fcd1677da2b",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "AMBER_UTILITY",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "GAZİANTEP'TE KESİNTİ",
+          "headline_white": "5 İLÇEDE 8 SAAT",
+          "headline_accent": "ELEKTRİK KESİNTİSİ!",
+          "subheadline": "Şahinbey dahil 5 ilçede uygulanan 8 saatlik planlı kesinti, kombileri devre dışı bıraktı; dondurucu kış gününde vatandaşlar tepki gösterdi.",
+          "background_image": "https://cdn.olaymedya.com/news/150044.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "5 İlçe Etkilendi",
+              "body_text": "Şahinbey, Şehitkamil, Nizip, Nurdağı ve Oğuzeli"
+            },
+            {
+              "icon": "clock",
+              "highlight_title": "8 Saat Sürdü",
+              "body_text": "09.00 - 17.30 arası bakım çalışmaları yapıldı"
+            },
+            {
+              "icon": "bolt",
+              "highlight_title": "Kombiler Çalışmadı",
+              "body_text": "Isınma sorunu yaşayan halk denetim çağrısı yaptı"
+            }
+          ]
+        },
+        "background_image": "https://cdn.olaymedya.com/news/150044.jpg",
+        "title": "Gaziantep’te 8 Saatlik Elektrik Kesintisi - Akdeniz Gazetesi",
+        "category": "ELEKTRIK",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 9,
+        "explore_score": 65.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_6b793f08.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/gundem/17425444/gaziantepte-8-saattir-elektrik-kesintisi-donuyoruz"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_6b793f08.jpg",
+      "caption": "Gaziantep genelinde kış ortasında uygulanan uzun süreli planlı elektrik kesintileri vatandaşları canından bezdirdi. 12 Aralık Cumartesi günü Şahinbey, Şehitkamil, Nizip, Nurdağı ve Oğuzeli ilçelerinde şebeke iyileştirme ve bakım çalışmaları gerekçesiyle geniş kapsamlı elektrik kesintisi uygulandı.\n\nSabah 09.00-09.30 saatlerinde başlayıp bazı bölgelerde akşam 17.00-17.30'a kadar yaklaşık 8 saat boyunca devam eden kesintiler nedeniyle elektrikle çalışan doğalgaz kombileri devre dışı kaldı. Soğuk kış gününde evlerini ısıtamayan ve gün boyu mağduriyet yaşayan ilçe sakinleri, duruma sert tepki gösterdi.\n\nAltyapı eksikliklerinin dondurucu soğuklarda mağduriyete yol açtığını belirten vatandaşlar, dağıtım şirketinin denetlenmesi ve kalıcı çözümler üretilmesi amacıyla Gaziantep milletvekillerini ve yetkili kurumları acil göreve çağırdı.\n\nSizin mahallenizde kesinti yaşandı mı, kış aylarındaki bu uzun süreli bakım çalışmaları hakkında ne düşünüyorsunuz?\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #sahinbey #sehitkamil #nizip #nurdagi #oguzeli #elektrikkesintisi #sondakikagaziantep",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-13T05:31:40.318804+00:00"
     }
   },
   "seen_articles": {
@@ -6665,7 +6727,10 @@
     "4f6d4c38a03a5e1e8a0809ebab461911": "2026-12-12T17:32:16.260964+00:00",
     "be3a51f3a913611db349b69211ff0b63": "2026-12-12T17:32:16.260964+00:00",
     "5457a161148756bf61586c6d3f165831": "2026-12-12T17:32:16.260964+00:00",
-    "9c449d110178e0a9de98dbf95e2738b8": "2026-12-12T17:32:16.260964+00:00"
+    "9c449d110178e0a9de98dbf95e2738b8": "2026-12-12T17:32:16.260964+00:00",
+    "c32b017b71b6a85b3f660650fb95680e": "2026-12-13T05:31:42.388059+00:00",
+    "b6aaba91dd5917ba3aae39fd975db4b1": "2026-12-13T05:31:42.388059+00:00",
+    "425bd90ee0fd4e694ab4d28c3b65154b": "2026-12-13T05:31:42.388059+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
