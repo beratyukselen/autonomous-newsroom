@@ -6415,6 +6415,68 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-13T05:31:40.318804+00:00"
+    },
+    "9a1f0fb0-3695-4308-8161-f0715ce4ef83": {
+      "id": "9a1f0fb0-3695-4308-8161-f0715ce4ef83",
+      "cluster_id": "75fcaf51-a7d4-4201-bd88-646ced1b9272",
+      "category": "ECZANE",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "EMERALD_GOOD",
+        "trace_id": "19759441-2166-4a0f-955f-1aae6f78bc3d",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "EMERALD_GOOD",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "NÖBETÇİ ECZANELER",
+          "headline_white": "13 ARALIK GECESİ",
+          "headline_accent": "AÇIK ECZANELER LİSTESİ",
+          "subheadline": "Gaziantep ve Kilis genelinde bu gece acil ilaç ihtiyacını karşılayacak nöbetçi eczaneler açıklandı.",
+          "background_image": "https://gazeteeksprescom.teimg.com/crop/1280x720/gazeteekspres-com/uploads/2025/01/eczane-1.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "hospital",
+              "highlight_title": "Şahinbey (8 Eczane)",
+              "body_text": "Bozdoğanlar Şıhcan, Bülbülzade, Kaya, Nermin, Yeşildoğa, İdil, Yeni Kozanlı, Fahreddin."
+            },
+            {
+              "icon": "hospital",
+              "highlight_title": "Şehitkamil (7 Eczane)",
+              "body_text": "Günaydın, İstasyon Kibar, Koru, Efe Bozkurt, Şahinler, Nur, İbrahim Halil Ak."
+            },
+            {
+              "icon": "pin",
+              "highlight_title": "Diğer İlçeler & Kilis",
+              "body_text": "Nizip Fatih, Oğuzeli Sağlık, Yavuzeli Kündeş, İslahiye Nur, Kilis Belgin & Gamze."
+            }
+          ]
+        },
+        "background_image": "https://gazeteeksprescom.teimg.com/crop/1280x720/gazeteekspres-com/uploads/2025/01/eczane-1.jpg",
+        "title": "Gaziantep'te 13 Aralık'ta hangi eczaneler nöbetçi? - Gaziantep Ekspres Gazetesi",
+        "category": "ECZANE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 60.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_75fcaf51.jpg"
+        ],
+        "source_urls": [
+          "https://www.gazeteekspres.com/gaziantepte-13-aralikta-hangi-eczaneler-nobetci"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_75fcaf51.jpg",
+      "caption": "Gaziantep ve Kilis genelinde 13 Aralık 2026 gecesi boyunca acil ilaç gereksinimi duyan vatandaşlar için nöbetçi eczaneler belirlendi.\n\nAçıklanan resmi nöbet listesine göre Şahinbey ilçesinde Bozdoğanlar Şıhcan Halk, Bülbülzade, Kaya, Nermin, Yeşildoğa, İdil, Yeni Kozanlı ve Fahreddin eczaneleri gece boyu açık olacak. Şehitkamil ilçesinde ise Günaydın, İstasyon Kibar, Koru, Efe Bozkurt, Şahinler, Nur ve İbrahim Halil Ak eczaneleri nöbet tutacak.\n\nTaşra ilçelerinde ise Nizip'te Fatih Eczanesi, Oğuzeli'nde Sağlık Eczanesi, Yavuzeli'nde Kündeş Eczanesi, İslahiye'de Nur Eczanesi, Araban'da Muhtar Eczanesi ve Nurdağı'nda Özlem Aksu Eczanesi hizmet verirken; Kilis Merkez'de ise Belgin ve Gamze eczaneleri nöbetçi olarak görev yapacak. İhtiyaç anında mağduriyet yaşamamak adına yola çıkmadan önce eczanenizle iletişime geçmeyi unutmayın.\n\nBu gece nöbetçi eczane arayan yakınlarınız var mı?\n\n📰 Kaynak: Gaziantep Ekspres Gazetesi\n\n#gaziantepeczane #nobetcieczane #sahinbey #sehitkamil #gaziantep #kilis #sondakikagaziantep #gaziantephaber",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-13T09:31:30.072724+00:00"
     }
   },
   "seen_articles": {
@@ -6730,7 +6792,11 @@
     "9c449d110178e0a9de98dbf95e2738b8": "2026-12-12T17:32:16.260964+00:00",
     "c32b017b71b6a85b3f660650fb95680e": "2026-12-13T05:31:42.388059+00:00",
     "b6aaba91dd5917ba3aae39fd975db4b1": "2026-12-13T05:31:42.388059+00:00",
-    "425bd90ee0fd4e694ab4d28c3b65154b": "2026-12-13T05:31:42.388059+00:00"
+    "425bd90ee0fd4e694ab4d28c3b65154b": "2026-12-13T05:31:42.388059+00:00",
+    "0148843867b3839074f3d0de7233e0e3": "2026-12-13T09:31:35.185585+00:00",
+    "9991ce4fcddebc33cf6310bc3f6daf53": "2026-12-13T09:31:35.185585+00:00",
+    "7d26134969b957d11a67cdfde1630c34": "2026-12-13T09:31:35.185585+00:00",
+    "67fce08f20ed6d1d8510e09fa3ea9c2e": "2026-12-13T09:31:35.185585+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
