@@ -6611,6 +6611,69 @@
       "instagram_media_id": "17982227358152611",
       "published_at": "2026-12-13T14:31:33.694839+00:00",
       "created_at": "2026-12-13T14:31:24.015000+00:00"
+    },
+    "c3afa664-96dc-407d-942e-a3ac05d5dff3": {
+      "id": "c3afa664-96dc-407d-942e-a3ac05d5dff3",
+      "cluster_id": "6b7866ca-c9e0-4bb5-802a-7fab2b33f4bd",
+      "category": "TRAFIK",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "f736fe4a-9381-468f-8459-91e865899de5",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "ŞEHİTKAMİL / SANAYİ MAHALLESİ",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "MEZARLIK KAVŞAĞI'NDA",
+          "headline_accent": "FECİ KAZA: 5 YARALI",
+          "subheadline": "Şehit Ömer Halisdemir Bulvarı'nda meydana gelen kazada 5 kişi yaralandı; 1 kişinin durumunun ağır olduğu bildirildi.",
+          "background_image": "state/media/backgrounds/bg_6b7866ca-c9e0-4bb5-802a-7fab2b33f4bd.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "Kaza Yeri",
+              "body_text": "Sanayi Mahallesi, Mezarlık Kavşağı"
+            },
+            {
+              "icon": "hospital",
+              "highlight_title": "Sağlık Durumu",
+              "body_text": "5 yaralıdan 1'inin hayati tehlikesi sürüyor"
+            },
+            {
+              "icon": "info",
+              "highlight_title": "Ekipler Sevk Edildi",
+              "body_text": "Polis, UMKE ve sağlık ekipleri müdahale etti"
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_6b7866ca-c9e0-4bb5-802a-7fab2b33f4bd.jpg",
+        "title": "Gaziantep'te trafik kazası Biri ağır 5 yaralı - Gaziantep Haber",
+        "category": "TRAFIK",
+        "district": "Şehitkamil",
+        "neighborhood": "Sanayi Mahallesi",
+        "urgency_score": 8,
+        "explore_score": 70.0,
+        "source_count": 2,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_6b7866ca.jpg"
+        ],
+        "source_urls": [
+          "https://www.memohaber.com/haber/gaziantepte-trafik-kazasi-biri-agir-5-yarali-84350",
+          "https://www.olaymedya.com/asayis/17425452/gaziantepte-mezarlik-kavsaginda-feci-kaza-5-yarali-birinin-durumu-agir"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_6b7866ca.jpg",
+      "caption": "Gaziantep'in Şehitkamil ilçesine bağlı Sanayi Mahallesi'nde kaza paniği yaşandı. Şehit Ömer Halisdemir Bulvarı üzerindeki Mezarlık Kavşağı'nda meydana gelen trafik kazasında ilk belirlemelere göre 5 kişi yaralandı.\n\nÇevredeki vatandaşların 112 Acil Çağrı Merkezi'ne yaptığı ihbar üzerine bölgeye çok sayıda polis, UMKE ve 112 Acil Sağlık ekibi sevk edildi. Kavşakta güvenlik önlemleri alınarak trafik akışı kontrollü sağlanırken, sağlık görevlileri yaralılara olay yerinde acil müdahalede bulundu. Ambulanslarla çevredeki hastanelere sevk edilen 5 yaralıdan 1'inin durumunun ağır olduğu ve hayati tehlikesinin devam ettiği bildirildi.\n\nPolis ekiplerinin kaza yerindeki incelemelerinin ardından olayla ilgili resmi soruşturma başlatıldı.\n\nSizce Mezarlık Kavşağı'ndaki trafik düzeni ve hız denetimleri yeterli mi?\n\n📰 Kaynak: Gaziantep Haber, Olay Medya\n\n#Gaziantep #GaziantepHaber #Şehitkamil #TrafikKazası #SonDakika #Asayiş #SanayiMahallesi",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-13T15:31:33.567746+00:00"
     }
   },
   "seen_articles": {
@@ -6934,7 +6997,9 @@
     "8ff238f53170473814f1154db88a6b76": "2026-12-13T12:31:35.381855+00:00",
     "ad8dc666036db92601702fd30e9f4c55": "2026-12-13T12:31:35.381855+00:00",
     "0366699b43634fc0cd145c9ce5c4d02d": "2026-12-13T12:31:35.381855+00:00",
-    "450289f89ba5e28104f6b62d8f22c2a4": "2026-12-13T12:31:35.381855+00:00"
+    "450289f89ba5e28104f6b62d8f22c2a4": "2026-12-13T12:31:35.381855+00:00",
+    "fa8a137d98ec2eb933761abe0629ac52": "2026-12-13T15:31:35.616505+00:00",
+    "c5c35d6de9441cee0d83c514a6d95901": "2026-12-13T15:31:35.616505+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
