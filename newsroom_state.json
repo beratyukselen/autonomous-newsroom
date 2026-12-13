@@ -6477,6 +6477,56 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-13T09:31:30.072724+00:00"
+    },
+    "0cf50a9c-4f19-4474-ac5b-ae62778d6965": {
+      "id": "0cf50a9c-4f19-4474-ac5b-ae62778d6965",
+      "cluster_id": "62f08241-1f25-4007-a32c-b49f148199be",
+      "category": "VATANDAS_IHBAR",
+      "template_type": "VIRAL_CAROUSEL",
+      "template_payload": {
+        "theme": "EMERALD_GOOD",
+        "trace_id": "c35414ca-5632-4da8-938a-4afc1e5b647e",
+        "card_payload": {
+          "template_type": "VIRAL_CAROUSEL",
+          "theme": "EMERALD_GOOD",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / SON DAKİKA",
+          "logo_path": "assets/logo.jpg",
+          "cover_image": "state/media/backgrounds/bg_62f08241-1f25-4007-a32c-b49f148199be.jpg",
+          "hook_headline": "DAMAT ŞAKA YAPTI, GELİN TARAFI ALTIN TAKTI!",
+          "hook_subheadline": "KINA GECESİNDE SÜRPRİZ",
+          "detail_lead": "Kına gecesinde latife amacıyla altın yüzük isteyen 22 yaşındaki damat Mehmet Hüviyetli'ye gelin ailesi gerçek altın kına yüzüğü takarak sürpriz yaptı.",
+          "detail_paragraphs": [
+            "Kilis'te yaşayan 22 yaşındaki Mehmet Hüviyetli, Gaziantep'te gerçekleşen kına gecesinde adet gereği eşinin ailesinden şaka yollu altın kına yüzüğü talep etti.",
+            "Damadın şakasına kayıtsız kalmayan gelin tarafı, kına merasimi sırasında damada gerçekten altın kına yüzüğü hediye ederek salondakilere büyük bir sürpriz yaşattı.",
+            "O anlara ait görüntülerin sosyal medyada yüz binlerce izlenmeye ulaşması üzerine açıklama yapan Hüviyetli, evlilik sürecinde yüksek beklentilerin tarafları yıprattığını belirterek anlayış ve saygının her şeyden önemli olduğunu vurguladı."
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_62f08241-1f25-4007-a32c-b49f148199be.jpg",
+        "title": "Gaziantep'te Damada Altın Kına Yüzüğü Sürprizi: Şaka Gerçek Oldu",
+        "category": "VATANDAS_IHBAR",
+        "district": "Gaziantep",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 64.0,
+        "source_count": 2,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_62f08241_01.jpg",
+          "state/media/sahinbey_62f08241_02.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/gundem/17425454/gaziantepte-damada-altin-kina-yuzugu-surprizi-saka-gercek-oldu",
+          "https://yerel-haberler.haberturk.com/kilis-haberleri/gaziantepte-damada-altin-kina-yuzugu-surprizi-119550640"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_62f08241_01.jpg",
+      "caption": "Kilis'te ikamet eden 22 yaşındaki damat Mehmet Hüviyetli, Gaziantep'te düzenlenen kına gecesinde geleneklere neşeli bir dokunuş yaparak eşinin ailesinden latife amacıyla altın kına yüzüğü istedi. Damadın bu şakasını ciddiye alan gelin tarafı, kına yakıldığı esnada kendisine gerçek altın kına yüzüğü hediye ederek unutulmaz bir sürprize imza attı.\n\nSalonda tebessümle karşılanan o anların sosyal medyada paylaşılmasıyla birlikte görüntüler yüz binlerce kullanıcı tarafından izlenerek viral oldu. Yaşanan jestin kendisine verilen değeri gösterdiğini belirterek gelin ailesine teşekkür eden damat Mehmet Hüviyetli, evlilik arifesindeki genç çiftlere de tavsiyelerde bulundu.\n\nSosyal medyanın dayattığı lüks taleplerin ve aşırı beklentilerin ilişkileri yıprattığına dikkat çeken Hüviyetli; evlilik yolunda en kıymetli unsurun gösteriş değil, tarafların birbirini maddi ve manevi olarak yormadan karşılıklı saygı ve anlayış göstermesi olduğunu ifade etti.\n\nSizce evlilik sürecinde adetler mi ön planda olmalı, yoksa tarafların birbirini yormaması mı? Yorumlarda buluşalım.\n\n📰 Kaynak: Olay Medya, Habertürk\n\n#gaziantep #kilis #kınagecesi #düğün #damat #viralvideo #sondakika #sahinbey",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-13T12:31:33.394838+00:00"
     }
   },
   "seen_articles": {
@@ -6796,7 +6846,11 @@
     "0148843867b3839074f3d0de7233e0e3": "2026-12-13T09:31:35.185585+00:00",
     "9991ce4fcddebc33cf6310bc3f6daf53": "2026-12-13T09:31:35.185585+00:00",
     "7d26134969b957d11a67cdfde1630c34": "2026-12-13T09:31:35.185585+00:00",
-    "67fce08f20ed6d1d8510e09fa3ea9c2e": "2026-12-13T09:31:35.185585+00:00"
+    "67fce08f20ed6d1d8510e09fa3ea9c2e": "2026-12-13T09:31:35.185585+00:00",
+    "8ff238f53170473814f1154db88a6b76": "2026-12-13T12:31:35.381855+00:00",
+    "ad8dc666036db92601702fd30e9f4c55": "2026-12-13T12:31:35.381855+00:00",
+    "0366699b43634fc0cd145c9ce5c4d02d": "2026-12-13T12:31:35.381855+00:00",
+    "450289f89ba5e28104f6b62d8f22c2a4": "2026-12-13T12:31:35.381855+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
