@@ -6906,6 +6906,90 @@
       "instagram_media_id": "18164338888512049",
       "published_at": "2026-12-14T12:38:40.720495+00:00",
       "created_at": "2026-12-14T12:31:31.861963+00:00"
+    },
+    "84b3c5ea-4245-464f-a36d-8455d66b3a7b": {
+      "id": "84b3c5ea-4245-464f-a36d-8455d66b3a7b",
+      "cluster_id": "9503a6b7-bfe0-49f8-8399-0531d7153c46",
+      "category": "ECZANE",
+      "template_type": "PHARMACY_DUTY",
+      "template_payload": {
+        "card_payload": {
+          "template_type": "PHARMACY_DUTY",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "city_badge": "GAZİANTEP",
+          "district_title": "ŞAHİNBEY",
+          "slogan": "Sağlığınız Her Zaman Önceliğimiz",
+          "duty_start_label": "14 ARALIK 2026 PAZARTESİ AKŞAMINDAN",
+          "duty_end_label": "15 ARALIK 2026 SALI SABAHINA KADAR",
+          "background_image": null,
+          "pharmacies": [
+            {
+              "name": "EKREM ECZANESİ",
+              "address": "Ünaldı Mah. Hasip Dürri Cad. No:2/A (Bacımoğlu-Uzunçarşı-Kebap Civarı Halı Perde Hanı Karşısı)",
+              "phone": "0 (342) 225-82-82"
+            },
+            {
+              "name": "YÖRE ECZANESİ",
+              "address": "Gümüştekin Mahallesi Kuyucak Caddesi No:79/A (CUMHURİYET ASM KARŞISI HOŞGÖR İ.Ö.O YANI 19 MAYIS LİSESİ CİVARI))",
+              "phone": "0 (342) 251-68-00"
+            },
+            {
+              "name": "LIMON ECZANESI",
+              "address": "KIBRIS MAH. ÖZDEMİRBEY CAD. AKASYA KONUTLARI B BLOK NO:26/BC (DÜZTEPE YAŞAM HASTANESİ ÇAPRAZI)",
+              "phone": "0 (507) 663-66-33"
+            },
+            {
+              "name": "BİNEVLER ÇİĞDEM ECZANESİ",
+              "address": "23 NISAN MAH. ÜNIVERSITE BLV. 223/C (ŞAHİNBEY POLİS MERKEZİ YANI)",
+              "phone": "0 (342) 336-08-17"
+            },
+            {
+              "name": "OKAN ECZANESİ",
+              "address": "İbn-i Sina Mahallesi 400 Nolu Cadde No:81/CC (Şehir Hastanesi Acil Karşısı, İbn-i Sina Tramvay Durağı Önü)",
+              "phone": "0 (530) 761-80-27"
+            },
+            {
+              "name": "SAGLIK ECZANESİ",
+              "address": "Beştepe Mahallesi Gaziantep Onkoloji Hastanesi Yanı",
+              "phone": "0 (342) 472-00-64"
+            },
+            {
+              "name": "ZUHAL CENGİZ ECZANESİ",
+              "address": "GAZİANTEP ÜNİVERSİTE HASTANESİ POLİKLİNİKLER KARŞISI 15 Temmuz Mahallesi 148255 Nolu Cadde No:6/F",
+              "phone": "0 (536) 770-87-00"
+            },
+            {
+              "name": "YAVUZ ECZANESİ",
+              "address": "KARATAŞ MH 103418 NOLU CD (Barbaros Ersaatçi Cami Arkası-Bağlarbaşı ASM Karşısı-Karataş 1 Tramvay Durağı Yakını)",
+              "phone": "0 (549) 377-20-30"
+            }
+          ]
+        },
+        "title": "14 ARALIK 2026 PAZARTESİ AKŞAMINDAN — Şahinbey Nöbetçi Eczaneler",
+        "category": "ECZANE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 60.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_pharmacy_20261214_1731.jpg"
+        ],
+        "source_urls": [
+          "https://www.gaziantepeo.org.tr/nobetci-eczaneler"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_pharmacy_20261214_1731.jpg",
+      "caption": "💊 14 ARALIK 2026 PAZARTESİ AKŞAMINDAN — Gaziantep Şahinbey Nöbetçi Eczaneleri\n\nŞahinbey ilçemizde bugün nöbetçi olan 8 eczanenin güncel adres ve telefon bilgileri görselde yer almaktadır. 🏥\n\nAcil şifalar dileriz. İhtiyacı olabilecek sevdiklerinizle paylaşmayı ve kaydetmeyi unutmayın! 👇\n\n📰 Kaynak: Gaziantep Eczacı Odası\n\n#şahinbey #gaziantep #nöbetçieczane #şahinbeynöbetçieczane #sahinbeysondakika",
+      "approval_status": "AUTO_APPROVED",
+      "instagram_media_id": "17966852412035358",
+      "published_at": "2026-12-14T14:31:31.095079+00:00",
+      "created_at": "2026-12-14T14:31:23.191523+00:00"
     }
   },
   "seen_articles": {
@@ -7267,7 +7351,8 @@
     "pharmacy:20261210": "df7957e8-b4cd-4a8f-8bcf-65b227c90c83",
     "pharmacy:20261211": "b9c53f9b-2395-4036-896e-991a681abe49",
     "pharmacy:20261212": "62e6a28c-820e-4132-a9b9-c5f100bb4538",
-    "pharmacy:20261213": "34a13e03-a4fd-4e86-996f-60dab68075d6"
+    "pharmacy:20261213": "34a13e03-a4fd-4e86-996f-60dab68075d6",
+    "pharmacy:20261214": "84b3c5ea-4245-464f-a36d-8455d66b3a7b"
   },
   "pending_edits": {}
 }
