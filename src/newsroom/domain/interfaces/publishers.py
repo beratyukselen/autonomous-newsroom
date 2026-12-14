@@ -73,6 +73,10 @@ class InstagramPublisherPort(Protocol):
         """Dispatch automatically to single-image or carousel publishing."""
         ...
 
+    async def publish_story(self, image_url: str) -> PublishedMediaResult:
+        """Publish a 9:16 (1080x1920) JPEG Instagram Story via `media_type=STORIES`."""
+        ...
+
 
 class EditorialReviewPort(Protocol):
     """Port for delivering draft visual cards to a human editor (Telegram HITL)."""

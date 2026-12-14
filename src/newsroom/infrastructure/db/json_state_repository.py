@@ -236,6 +236,9 @@ class JsonFilePostRepository:
                 if isinstance(p, str):
                     active_files.add(Path(p).name)
                     active_files.add(Path(p).with_suffix(".jpg").name)
+            story_path = payload.get("story_image_path")
+            if isinstance(story_path, str) and story_path:
+                active_files.add(Path(story_path).name)
             bg_path = payload.get("background_image")
             if (
                 isinstance(bg_path, str)

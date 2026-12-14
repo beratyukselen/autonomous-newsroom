@@ -127,3 +127,28 @@ class JinjaSlideCompiler:
             },
         )
         return [single_html]
+
+    def compile_story_reshare(
+        self,
+        *,
+        post_image: Path | str,
+        instagram_handle: str,
+        brand_name: str,
+        location_badge: str | None = None,
+        slide_count: int = 1,
+        logo_path: str = "assets/logo.jpg",
+    ) -> str:
+        """Compile a 1080x1920 (9:16) native-style Instagram Story reshare frame HTML."""
+        handle_clean = instagram_handle.strip().lstrip("@") or "sahinbeysondakika"
+        return self._render_template(
+            "story_reshare.html",
+            {
+                "post_image": str(post_image),
+                "instagram_handle": instagram_handle,
+                "handle_clean": handle_clean,
+                "brand_name": brand_name,
+                "location_badge": location_badge,
+                "slide_count": max(1, slide_count),
+                "logo_path": logo_path,
+            },
+        )

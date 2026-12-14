@@ -325,6 +325,44 @@ class MetaInstagramGraphPublisher:
             return await self.publish_single(urls[0], caption)
         return await self.publish_carousel(urls, caption)
 
+    async def publish_story(self, image_url: str) -> PublishedMediaResult:
+        """Publish a 9:16 JPEG Instagram Story via `media_type=STORIES` 2-step container API."""
+        cleaned_url = image_url.strip()
+        if not cleaned_url:
+            msg = "A public HTTPS JPEG URL is required to publish an Instagram Story."
+            raise ValueError(msg)
+
+        async with self._build_client() as client:
+            container = await self._post_json(
+                client,
+                f"{self.business_account_id}/media",
+                {"media_type": "STORIES", "image_url": cleaned_url},
+            )
+            creation_id = str(container["id"])
+            await self._wait_for_container_ready(client, creation_id)
+
+            published = await self._post_json(
+                client,
+                f"{self.business_account_id}/media_publish",
+                {"creation_id": creation_id},
+            )
+            media_id = str(published["id"])
+            permalink = await self._fetch_permalink(client, media_id)
+
+        logger.info(
+            "instagram.published_story",
+            media_id=media_id,
+            permalink=permalink,
+        )
+        return PublishedMediaResult(
+            media_id=media_id,
+            is_carousel=False,
+            slide_count=1,
+            dry_run=False,
+            permalink=permalink,
+            published_at=datetime.now(UTC),
+        )
+
 
 class DryRunInstagramPublisher:
     """Safe offline/local Instagram publisher used when Meta credentials are not configured."""
@@ -387,6 +425,32 @@ class DryRunInstagramPublisher:
             slide_count=len(urls),
             dry_run=True,
             permalink=f"https://instagram.com/p/{media_id}",
+            published_at=now,
+        )
+
+    async def publish_story(self, image_url: str) -> PublishedMediaResult:
+        """Simulate Instagram Story publishing safely without external API calls."""
+        cleaned_url = image_url.strip()
+        if not cleaned_url:
+            msg = "A public HTTPS JPEG URL is required to publish an Instagram Story."
+            raise ValueError(msg)
+
+        media_id = self._make_dryrun_id([cleaned_url], "STORIES")
+        now = datetime.now(UTC)
+        record = {
+            "media_id": media_id,
+            "image_url": cleaned_url,
+            "is_story": True,
+            "published_at": now.isoformat(),
+        }
+        self.published_history.append(record)
+        logger.info("instagram.dry_run_story_published", media_id=media_id)
+        return PublishedMediaResult(
+            media_id=media_id,
+            is_carousel=False,
+            slide_count=1,
+            dry_run=True,
+            permalink=f"https://instagram.com/stories/sahinbeysondakika/{media_id}/",
             published_at=now,
         )
 
