@@ -7052,6 +7052,68 @@
       "instagram_media_id": "18150787744598853",
       "published_at": "2026-12-14T15:32:39.758770+00:00",
       "created_at": "2026-12-14T15:31:38.794344+00:00"
+    },
+    "f52fdaa8-2b7e-4d9c-8a0d-cbdcddc9132d": {
+      "id": "f52fdaa8-2b7e-4d9c-8a0d-cbdcddc9132d",
+      "cluster_id": "417bbb99-7c0e-477a-8b68-ee549e49a67b",
+      "category": "BELEDIYE",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "OCEAN_CIVIC",
+        "trace_id": "8becfca3-ea0f-471f-bc58-d100cc5fa811",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "OCEAN_CIVIC",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "BELEDİYE EKİPLERİ SAHADA",
+          "headline_white": "YOĞUN KAR YAĞIŞINA",
+          "headline_accent": "ANINDA MÜDAHALE",
+          "subheadline": "Ekipler, etkili olan kar yağışının ardından yolların açık kalması ve ulaşımda aksama yaşanmaması amacıyla karla mücadele çalışmalarına anında başladı.",
+          "background_image": "https://www.sahinbey.bel.tr/upload/tr/resim/haberyonetimi/14122026150336_1095_582_id_11083.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "road",
+              "highlight_title": "Kar Temizliği",
+              "body_text": "Yolların kapanmaması için anında müdahale edildi."
+            },
+            {
+              "icon": "bell",
+              "highlight_title": "Hızlı Müdahale",
+              "body_text": "Yağışla birlikte ekipler hızla sahaya yönlendirildi."
+            },
+            {
+              "icon": "info",
+              "highlight_title": "Teyakkuz Hali",
+              "body_text": "Olası aksaklıklara karşı çalışmalar aralıksız sürüyor."
+            }
+          ]
+        },
+        "background_image": "https://www.sahinbey.bel.tr/upload/tr/resim/haberyonetimi/14122026150336_1095_582_id_11083.jpg",
+        "title": "Belediyemizden Kara Anında Müdahale",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 6,
+        "explore_score": 50.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_417bbb99.jpg"
+        ],
+        "source_urls": [
+          "https://www.sahinbey.bel.tr/haber/1/11083/belediyemizden-kara-aninda-mudahale.aspx"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_417bbb99.jpg",
+      "caption": "Bölgemizde etkisini gösteren kar yağışının ardından belediye ekipleri teyakkuza geçti. Karla mücadele ekipleri, yolların açık kalması ve ulaşımın aksamaması için sahada anında müdahalede bulundu.\n\nYetkililer tarafından yapılan duyuruda, kar yağışına karşı gerekli çalışmaların ivedilikle başlatıldığı ve saha denetimlerinin sürdüğü bildirildi.\n\nSizin mahallenizde veya sokağınızda durum nasıl, kar temizleme çalışmaları ulaştı mı?\n\n📰 Kaynak: Şahinbey Belediyesi\n\n#gaziantep #sahinbey #gaziantepkar #karlamucadele #sondakikagaziantep #gaziantephaber",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-14T17:31:41.274714+00:00"
     }
   },
   "seen_articles": {
@@ -7401,7 +7463,11 @@
     "7380b6342d6f410c2689a34f0ae8a462": "2026-12-14T12:31:33.832460+00:00",
     "4f8fa0bff51d899dc7781df2eb69b7f8": "2026-12-14T15:31:41.098086+00:00",
     "872528c22418722d37ab853d731309e3": "2026-12-14T15:31:41.098086+00:00",
-    "ba597baed7bd15cf307eb056bb7267e8": "2026-12-14T15:31:41.098086+00:00"
+    "ba597baed7bd15cf307eb056bb7267e8": "2026-12-14T15:31:41.098086+00:00",
+    "772f3320a73027964f680b711d90c399": "2026-12-14T17:31:42.670131+00:00",
+    "90454359b6c9e17596ea20ae8b6129d4": "2026-12-14T17:31:42.670131+00:00",
+    "6606b3da047a267b23b4553674ef26ef": "2026-12-14T17:31:42.670131+00:00",
+    "cd8cb8f824cde16b40f214cfb91239b6": "2026-12-14T17:31:42.670131+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
