@@ -326,7 +326,7 @@
 
         <div class="new-post-chip">
           <span class="new-post-dot"></span>
-          <span>{{ "KAYDIRMALI GÖNDERİ" if slide_count > 1 else "SON DAKİKA" }}</span>
+          <span>{{ footer_chip or ("KAYDIRMALI GÖNDERİ" if slide_count > 1 else "SON DAKİKA") }}</span>
         </div>
       </footer>
     </section>
@@ -336,7 +336,7 @@
         <line x1="12" y1="19" x2="12" y2="5" />
         <polyline points="5 12 12 5 19 12" />
       </svg>
-      <span class="cta-text">YENİ GÖNDERİ <span class="cta-accent">•</span> DETAYLAR PROFİLDE</span>
+      <span class="cta-text">{{ cta_primary or "YENİ GÖNDERİ" }} <span class="cta-accent">•</span> {{ cta_secondary or "DETAYLAR PROFİLDE" }}</span>
     </div>
   </main>
 </body>

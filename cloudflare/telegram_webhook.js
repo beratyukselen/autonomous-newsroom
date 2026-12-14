@@ -23,9 +23,10 @@
  *                                `TELEGRAM_BOT_TOKEN`, so zero extra secrets are required!)
  *
  * Cloudflare Cron Triggers (UTC -> Istanbul = UTC+3):
+ *   - "45 4 * * *"             -> 07:45 Istanbul (morning-brief: Gaziantep weather+FX+fuel Story)
  *   - "0 5 * * *"              -> 08:00 Istanbul (outages: GASKİ water outage auto-publish)
  *   - "30 5,9,12,15,17 * * *"  -> 08:30, 12:30, 15:30, 18:30, 20:30 Istanbul (news-slot)
- *   - "30 14 * * *"            -> 17:30 Istanbul (pharmacy: Şahinbey on-duty pharmacies)
+ *   - "30 14 * * *"            -> 17:30 Istanbul (pharmacy: Şahinbey on-duty pharmacies + Story)
  */
 
 const ACK_LABELS = {
@@ -38,6 +39,7 @@ const ACK_LABELS = {
 };
 
 const CRON_TASK_MAP = {
+  "45 4 * * *": "morning-brief",
   "0 5 * * *": "outages",
   "30 14 * * *": "pharmacy",
   "30 5,9,12,15,17 * * *": "news-slot",
@@ -282,6 +284,24 @@ export default {
       }
 
       if (!authorizedChat || chatId !== authorizedChat) {
+        return new Response("OK", { status: 200 });
+      }
+
+      if (cmd === "/gunaydin" || cmd === "/sabah") {
+        ctx.waitUntil(
+          dispatchGitHubEvent(env, "scheduled_newsroom_slot", {
+            task: "morning-brief",
+            cron: "telegram_manual",
+            triggered_at: new Date().toISOString(),
+          }),
+        );
+        ctx.waitUntil(
+          sendTelegramMessage(
+            env.TELEGRAM_BOT_TOKEN,
+            authorizedChat,
+            "☀️ Gaziantep Günaydın sabah hikayesi hazırlanıp yayınlanıyor (~25 sn)...",
+          ),
+        );
         return new Response("OK", { status: 200 });
       }
 

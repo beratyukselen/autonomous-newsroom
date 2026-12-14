@@ -7,6 +7,7 @@ GITHUB_REPO = "beratyukselen/autonomous-newsroom"
 
 [triggers]
 crons = [
+  "45 4 * * *",
   "0 5 * * *",
   "30 5,9,12,15,17 * * *",
   "30 14 * * *",

@@ -10,10 +10,13 @@ from newsroom.application.dto.visual_cards import (
     BaseCardPayload,
     BreakingNewsCardPayload,
     ComparisonCardPayload,
+    FuelPriceItem,
     IconSummaryItem,
     ImpactSummaryItem,
     InsetMedia,
+    MarketMetricItem,
     MemorialCardPayload,
+    MorningBriefPayload,
     OutageBlockItem,
     PharmacyDutyPayload,
     PharmacyItem,
@@ -22,6 +25,7 @@ from newsroom.application.dto.visual_cards import (
     ThemePalette,
     UtilityOutagePayload,
     ViralCarouselPayload,
+    WeatherDaySummary,
 )
 
 __all__ = [
@@ -32,10 +36,13 @@ __all__ = [
     "ComparisonCardPayload",
     "EditorialClassification",
     "FactCheckSynthesis",
+    "FuelPriceItem",
     "IconSummaryItem",
     "ImpactSummaryItem",
     "InsetMedia",
+    "MarketMetricItem",
     "MemorialCardPayload",
+    "MorningBriefPayload",
     "OutageBlockItem",
     "PharmacyDutyPayload",
     "PharmacyItem",
@@ -44,4 +51,5 @@ __all__ = [
     "ThemePalette",
     "UtilityOutagePayload",
     "ViralCarouselPayload",
+    "WeatherDaySummary",
 ]
