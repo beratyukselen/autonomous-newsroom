@@ -9,6 +9,7 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 from newsroom.application.dto.visual_cards import (
     BaseCardPayload,
+    MorningBriefPayload,
     UtilityOutagePayload,
     ViralCarouselPayload,
 )
@@ -137,6 +138,9 @@ class JinjaSlideCompiler:
         location_badge: str | None = None,
         slide_count: int = 1,
         logo_path: str = "assets/logo.jpg",
+        cta_primary: str | None = None,
+        cta_secondary: str | None = None,
+        footer_chip: str | None = None,
     ) -> str:
         """Compile a 1080x1920 (9:16) native-style Instagram Story reshare frame HTML."""
         handle_clean = instagram_handle.strip().lstrip("@") or "sahinbeysondakika"
@@ -150,5 +154,12 @@ class JinjaSlideCompiler:
                 "location_badge": location_badge,
                 "slide_count": max(1, slide_count),
                 "logo_path": logo_path,
+                "cta_primary": cta_primary,
+                "cta_secondary": cta_secondary,
+                "footer_chip": footer_chip,
             },
         )
+
+    def compile_morning_brief_story(self, payload: MorningBriefPayload) -> str:
+        """Compile a 1080x1920 (9:16) Gaziantep daily morning briefing Story HTML."""
+        return self._render_template("morning_brief_story.html", {"brief": payload})

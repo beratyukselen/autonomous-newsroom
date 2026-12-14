@@ -24,7 +24,7 @@ from newsroom.application.use_cases import (
 )
 from newsroom.core.config import Settings, TenantProfile, get_settings
 from newsroom.core.logging import configure_logging
-from newsroom.domain.entities import EventClusterEntity, RawArticleEntity
+from newsroom.domain.entities import EventClusterEntity, GeneratedPostEntity, RawArticleEntity
 from newsroom.domain.enums import ApprovalStatus, EventCategory, TemplateType
 from newsroom.domain.interfaces.scrapers import ScrapedArticleData
 from newsroom.domain.rules import (
@@ -47,17 +47,20 @@ from newsroom.infrastructure.ai import (
 )
 from newsroom.infrastructure.db import JsonFilePostRepository
 from newsroom.infrastructure.publishers import (
+    DryRunInstagramPublisher,
     EditorActionName,
     TelegramEditorNotifier,
     build_editor_keyboard,
     create_instagram_publisher,
     create_telegram_notifier,
     ensure_jpeg_asset,
+    resolve_public_media_urls,
     sync_media_to_git_cdn,
 )
 from newsroom.infrastructure.renderer import PlaywrightCardRenderer
 from newsroom.infrastructure.scrapers import (
     GaskiWaterOutageScraper,
+    GaziantepMorningBriefScraper,
     GaziantepPharmacyScraper,
     MultiSourceIngestionOrchestrator,
     ResilientHttpClient,
@@ -678,8 +681,121 @@ async def cmd_pharmacy(state_dir: Path) -> None:
             f"💊 Nöbetçi eczane kartı otomatik yayınlandı: "
             f"media_id={outcome.published_result.media_id}"
         )
+        # Also auto-publish the daily Pharmacy Duty card to 9:16 Instagram Story
+        try:
+            story_reply = await workflow.handle_editor_action(outcome.post_id, "publish_story")
+            await workflow.reviewer.notify_status(story_reply)
+            print("📲 Nöbetçi eczane kartı otomatik olarak Instagram Hikayesinde de paylaşıldı.")
+        except Exception as exc:
+            logger.warning("pharmacy.auto_story_failed", error=str(exc)[:220])
+            with contextlib.suppress(Exception):
+                await workflow.reviewer.notify_status(
+                    "⚠️ <b>Nöbetçi Eczane akışta yayınlandı ancak otomatik hikaye "
+                    f"paylaşılamadı:</b>\n<code>{html.escape(str(exc)[:260])}</code>"
+                )
     else:
         print(f"💊 Nöbetçi eczane kartı Telegram'a gönderildi: post_id={outcome.post_id}")
+
+
+async def cmd_morning_brief(state_dir: Path) -> None:
+    """Render & auto-publish daily 9:16 Gaziantep Morning Brief Story (Weather+FX+Fuel)."""
+    settings = get_settings()
+    profile = settings.load_tenant_profile()
+    now_local = datetime.now(ZoneInfo(profile.timezone))
+    date_slug = now_local.strftime("%Y%m%d")
+    marker = f"morning_brief:{date_slug}"
+
+    media_dir = state_dir / "media"
+    media_dir.mkdir(parents=True, exist_ok=True)
+    repo = JsonFilePostRepository(state_dir / "newsroom_state.json")
+    if repo.is_daily_marker_published(marker):
+        print(f"ℹ️ Bugünkü Günaydın Şahinbey hikayesi zaten yayınlanmış ({marker}).")
+        return
+
+    coords = profile.region.center_coordinates
+    scraper = GaziantepMorningBriefScraper()
+    notifier = create_telegram_notifier(settings)
+    try:
+        brief = await scraper.fetch_morning_brief(
+            city=profile.region.city,
+            district=profile.region.primary_district,
+            latitude=coords.latitude,
+            longitude=coords.longitude,
+            brand_name=profile.display_name,
+            instagram_handle=profile.instagram_handle,
+        )
+    except Exception as exc:
+        logger.warning("morning_brief.fetch_failed", error=str(exc)[:220])
+        print(f"⚠️ Sabah bülteni verileri alınamadı, tarama atlandı: {exc}")
+        return
+
+    story_png = media_dir / f"{profile.profile_id}_morning_{date_slug}.png"
+    await PlaywrightCardRenderer().render_morning_brief_story(brief, story_png)
+    story_jpg = _export_jpegs([story_png])[0]
+
+    publisher = create_instagram_publisher(settings)
+    allow_fallback = isinstance(publisher, DryRunInstagramPublisher)
+    try:
+        if not allow_fallback:
+            await sync_media_to_git_cdn(
+                state_dir=state_dir,
+                media_paths=[story_jpg],
+                public_media_base_url=settings.public_media_base_url,
+            )
+        story_urls = resolve_public_media_urls(
+            [story_jpg],
+            settings.public_media_base_url,
+            allow_local_fallback=allow_fallback,
+            convert_local_png_to_jpeg=False,
+        )
+        story_res = await publisher.publish_story(story_urls[0])
+    except Exception as exc:
+        with contextlib.suppress(Exception):
+            await notifier.notify_status(
+                "⚠️ <b>Günaydın Şahinbey otomatik hikayesi başarısız oldu:</b>\n"
+                f"<code>{html.escape(str(exc)[:300])}</code>"
+            )
+        raise
+
+    entity = GeneratedPostEntity(
+        cluster_id=uuid4(),
+        template_type=TemplateType.BREAKING_NEWS,
+        template_payload={
+            "title": f"{brief.date_label} — {brief.greeting}",
+            "is_story_only": True,
+            "utility_kind": "MORNING_BRIEF",
+            "rendered_paths": [str(story_jpg)],
+            "story_image_path": str(story_jpg),
+            "story_media_id": story_res.media_id,
+        },
+        rendered_image_path=str(story_jpg),
+        caption=f"{brief.greeting} — {brief.date_label}",
+        approval_status=ApprovalStatus.AUTO_APPROVED,
+        instagram_media_id=story_res.media_id,
+        published_at=story_res.published_at,
+    )
+    saved = await repo.create_post(entity, category=EventCategory.HAVA)
+    repo.set_daily_marker(marker, str(saved.id))
+
+    summary_bits: list[str] = []
+    if brief.current_temp is not None:
+        summary_bits.append(f"🌡️ {brief.current_temp}°C ({brief.current_condition})")
+    usd = next((m.value_formatted for m in brief.markets if m.code == "USD"), None)
+    gold = next((m.value_formatted for m in brief.markets if m.code == "GA"), None)
+    if usd:
+        summary_bits.append(f"💵 {usd}")
+    if gold:
+        summary_bits.append(f"🪙 {gold}")
+    if brief.fuels:
+        summary_bits.append(f"⛽ {brief.fuels[0].price_formatted}")
+    summary_line = "\n" + " | ".join(summary_bits) if summary_bits else ""
+    mode_tag = " [DRY-RUN]" if story_res.dry_run else ""
+
+    await notifier.notify_status(
+        f"☀️ <b>Günaydın Şahinbey Hikayesi Otomatik Yayınlandı{mode_tag}!</b>{summary_line}\n"
+        f"🆔 Hikaye ID: <code>{story_res.media_id}</code>"
+    )
+    print(f"☀️ Günaydın Şahinbey hikayesi yayınlandı: media_id={story_res.media_id}")
 
 
 async def cmd_outages(state_dir: Path) -> None:
@@ -925,6 +1041,7 @@ def main() -> None:
 
     sub.add_parser("pharmacy")
     sub.add_parser("outages")
+    sub.add_parser("morning-brief")
     sub.add_parser("drain-queue")
 
     p_act = sub.add_parser("handle-action")
@@ -945,6 +1062,8 @@ def main() -> None:
         asyncio.run(cmd_pharmacy(args.state_dir))
     elif args.command == "outages":
         asyncio.run(cmd_outages(args.state_dir))
+    elif args.command == "morning-brief":
+        asyncio.run(cmd_morning_brief(args.state_dir))
     elif args.command == "drain-queue":
         asyncio.run(cmd_drain_queue(args.state_dir))
     elif args.command == "handle-action":

@@ -5,7 +5,7 @@ from pathlib import Path
 import structlog
 from playwright.async_api import async_playwright
 
-from newsroom.application.dto.visual_cards import BaseCardPayload
+from newsroom.application.dto.visual_cards import BaseCardPayload, MorningBriefPayload
 from newsroom.infrastructure.renderer.jinja_compiler import JinjaSlideCompiler
 
 logger = structlog.get_logger(__name__)
@@ -107,6 +107,9 @@ class PlaywrightCardRenderer:
         location_badge: str | None = None,
         slide_count: int = 1,
         logo_path: str = "assets/logo.jpg",
+        cta_primary: str | None = None,
+        cta_secondary: str | None = None,
+        footer_chip: str | None = None,
     ) -> Path:
         """Render a 1080x1920 (9:16) Instagram Story card wrapping a published feed image."""
         story_html = self.compiler.compile_story_reshare(
@@ -116,7 +119,22 @@ class PlaywrightCardRenderer:
             location_badge=location_badge,
             slide_count=slide_count,
             logo_path=logo_path,
+            cta_primary=cta_primary,
+            cta_secondary=cta_secondary,
+            footer_chip=footer_chip,
         )
+        return await self._capture_story_html(story_html, output_path)
+
+    async def render_morning_brief_story(
+        self,
+        payload: MorningBriefPayload,
+        output_path: Path,
+    ) -> Path:
+        """Render a 1080x1920 (9:16) Gaziantep Morning Brief Story PNG."""
+        story_html = self.compiler.compile_morning_brief_story(payload)
+        return await self._capture_story_html(story_html, output_path)
+
+    async def _capture_story_html(self, story_html: str, output_path: Path) -> Path:
         output_path.parent.mkdir(parents=True, exist_ok=True)
 
         async with async_playwright() as pw:

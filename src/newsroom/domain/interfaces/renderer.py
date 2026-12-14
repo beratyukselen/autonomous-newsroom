@@ -32,6 +32,9 @@ class StoryRendererPort(Protocol):
         location_badge: str | None = None,
         slide_count: int = 1,
         logo_path: str = "assets/logo.jpg",
+        cta_primary: str | None = None,
+        cta_secondary: str | None = None,
+        footer_chip: str | None = None,
     ) -> Path:
         """Render a 1080x1920 Story PNG wrapping a published feed card."""
         ...

@@ -134,10 +134,11 @@ class JsonFilePostRepository:
         posts: dict[str, dict[str, Any]] = self._data.get("posts", {})
         rows: list[tuple[datetime, dict[str, Any]]] = []
         for row in posts.values():
+            payload_meta = row.get("template_payload") or {}
             if row.get("template_type") in {
                 TemplateType.PHARMACY_DUTY.value,
                 TemplateType.POWER_OUTAGE.value,
-            }:
+            } or payload_meta.get("is_story_only"):
                 continue
             if row.get("approval_status") == ApprovalStatus.REJECTED.value:
                 continue
@@ -166,10 +167,11 @@ class JsonFilePostRepository:
         posts: dict[str, dict[str, Any]] = self._data.get("posts", {})
         titles: list[str] = []
         for row in posts.values():
+            payload_meta = row.get("template_payload") or {}
             if row.get("template_type") in {
                 TemplateType.PHARMACY_DUTY.value,
                 TemplateType.POWER_OUTAGE.value,
-            }:
+            } or payload_meta.get("is_story_only"):
                 continue
             ts = _parse_dt(row.get("created_at") or row.get("published_at"))
             if ts is None or ts < cutoff:
@@ -186,10 +188,11 @@ class JsonFilePostRepository:
         posts: dict[str, dict[str, Any]] = self._data.get("posts", {})
         fingerprints: list[str] = []
         for row in posts.values():
+            payload_meta = row.get("template_payload") or {}
             if row.get("template_type") in {
                 TemplateType.PHARMACY_DUTY.value,
                 TemplateType.POWER_OUTAGE.value,
-            }:
+            } or payload_meta.get("is_story_only"):
                 continue
             ts = _parse_dt(row.get("created_at") or row.get("published_at"))
             if ts is None or ts < cutoff:
@@ -437,7 +440,9 @@ class JsonFilePostRepository:
                 cat == EventCategory.ECZANE
             ):
                 pharmacy_count += 1
-            elif row.get("template_type") == TemplateType.POWER_OUTAGE.value:
+            elif row.get("template_type") == TemplateType.POWER_OUTAGE.value or (
+                (row.get("template_payload") or {}).get("is_story_only")
+            ):
                 continue
             else:
                 if last_published_at is None:

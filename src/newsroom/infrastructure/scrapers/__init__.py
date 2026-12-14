@@ -7,6 +7,9 @@ from newsroom.infrastructure.scrapers.http_client import (
     normalize_gaziantep_phone,
     tr_upper,
 )
+from newsroom.infrastructure.scrapers.morning_brief_scraper import (
+    GaziantepMorningBriefScraper,
+)
 from newsroom.infrastructure.scrapers.municipality_scraper import (
     SahinbeyMunicipalityScraper,
 )
@@ -26,6 +29,7 @@ from newsroom.infrastructure.scrapers.rss_scraper import (
 
 __all__ = [
     "GaskiWaterOutageScraper",
+    "GaziantepMorningBriefScraper",
     "GaziantepPharmacyScraper",
     "HtmlListingScraper",
     "MultiSourceIngestionOrchestrator",

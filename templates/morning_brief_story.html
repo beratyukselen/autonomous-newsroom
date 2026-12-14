@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1080, initial-scale=1.0" />
+  <title>{{ brief.greeting }} — {{ brief.brand_name }}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=Montserrat:wght@700;800;900&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      background: #070B14;
+      color: #FFFFFF;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .mb-canvas {
+      position: relative;
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 205px 54px 225px 54px;
+      gap: 28px;
+    }
+
+    .mb-backdrop {
+      position: absolute;
+      inset: -40px;
+      z-index: 1;
+    }
+
+    .mb-backdrop img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: blur(28px) brightness(0.36) saturate(1.25);
+      transform: scale(1.06);
+    }
+
+    .mb-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      background:
+        radial-gradient(circle at 82% 14%, rgba(251, 191, 36, 0.24) 0%, transparent 45%),
+        radial-gradient(circle at 18% 88%, rgba(220, 20, 30, 0.24) 0%, transparent 48%),
+        linear-gradient(
+          180deg,
+          rgba(7, 11, 20, 0.72) 0%,
+          rgba(9, 14, 26, 0.58) 38%,
+          rgba(7, 11, 20, 0.84) 100%
+        );
+    }
+
+    .mb-layer {
+      position: relative;
+      z-index: 10;
+    }
+
+    /* Header */
+    .mb-header {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      padding-bottom: 24px;
+      border-bottom: 1.5px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .mb-logo-ring {
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      padding: 4px;
+      background: linear-gradient(135deg, #FBBF24 0%, #E50914 100%);
+      box-shadow: 0 14px 36px rgba(229, 9, 20, 0.35);
+      flex-shrink: 0;
+    }
+
+    .mb-logo-inner {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      background: #08090C;
+      border: 3px solid #0B1120;
+      padding: 6px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .mb-logo-inner img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    .mb-header-text {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .mb-kicker {
+      align-self: flex-start;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 16px;
+      border-radius: 999px;
+      background: rgba(251, 191, 36, 0.16);
+      border: 1.5px solid rgba(251, 191, 36, 0.48);
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 16px;
+      letter-spacing: 0.08em;
+      color: #FDE68A;
+      text-transform: uppercase;
+    }
+
+    .mb-title {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      font-size: 48px;
+      line-height: 1.04;
+      letter-spacing: -0.02em;
+      text-transform: uppercase;
+      color: #FFFFFF;
+      text-shadow: 0 6px 24px rgba(0, 0, 0, 0.65);
+    }
+
+    .mb-date {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 20px;
+      letter-spacing: 0.07em;
+      color: #CBD5E1;
+      text-transform: uppercase;
+    }
+
+    /* Section wrapper */
+    .mb-content {
+      display: flex;
+      flex-direction: column;
+      gap: 26px;
+      flex: 1 1 auto;
+      justify-content: center;
+    }
+
+    .mb-section-label {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 18px;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: #CBD5E1;
+      margin-bottom: 12px;
+    }
+
+    .mb-dot-sky {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #38BDF8;
+      box-shadow: 0 0 12px #38BDF8;
+    }
+
+    .mb-dot-gold {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #FBBF24;
+      box-shadow: 0 0 12px #FBBF24;
+    }
+
+    .mb-dot-red {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #EF4444;
+      box-shadow: 0 0 12px #EF4444;
+    }
+
+    /* Weather Hero Glass Card */
+    .mb-weather-card {
+      background: rgba(15, 23, 42, 0.72);
+      border: 1.5px solid rgba(255, 255, 255, 0.16);
+      border-radius: 30px;
+      padding: 28px 32px;
+      box-shadow: 0 24px 56px rgba(0, 0, 0, 0.45);
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .mb-weather-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .mb-weather-now {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
+
+    .mb-temp-hero {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      font-size: 92px;
+      line-height: 0.95;
+      letter-spacing: -0.04em;
+      color: #FFFFFF;
+    }
+
+    .mb-weather-meta {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      text-align: right;
+      gap: 8px;
+    }
+
+    .mb-cond-text {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 29px;
+      color: #F8FAFC;
+    }
+
+    .mb-weather-pills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 8px;
+    }
+
+    .mb-stat-pill {
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      font-size: 16px;
+      font-weight: 700;
+      color: #E2E8F0;
+    }
+
+    .mb-forecast-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .mb-forecast-item {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 20px;
+      padding: 14px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .mb-fc-left {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .mb-fc-day {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 18px;
+      color: #F1F5F9;
+    }
+
+    .mb-fc-rain {
+      font-size: 15px;
+      font-weight: 600;
+      color: #7DD3FC;
+    }
+
+    .mb-fc-right {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 4px;
+    }
+
+    .mb-fc-temps {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 21px;
+      color: #FFFFFF;
+    }
+
+    .mb-fc-temps span {
+      color: #94A3B8;
+      font-weight: 700;
+      font-size: 18px;
+    }
+
+    /* Markets 2x2 Grid */
+    .mb-markets-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .mb-market-card {
+      background: rgba(15, 23, 42, 0.72);
+      border: 1.5px solid rgba(255, 255, 255, 0.14);
+      border-radius: 24px;
+      padding: 22px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.36);
+    }
+
+    .mb-market-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .mb-market-id {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .mb-market-badge {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      font-size: 19px;
+      flex-shrink: 0;
+    }
+
+    .badge-USD { background: rgba(16, 185, 129, 0.22); color: #34D399; border: 1px solid rgba(52, 211, 153, 0.45); }
+    .badge-EUR { background: rgba(56, 189, 248, 0.22); color: #38BDF8; border: 1px solid rgba(56, 189, 248, 0.45); }
+    .badge-GA, .badge-ÇA { background: rgba(251, 191, 36, 0.22); color: #FBBF24; border: 1px solid rgba(251, 191, 36, 0.45); }
+
+    .mb-market-name {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 20px;
+      color: #E2E8F0;
+      letter-spacing: 0.02em;
+    }
+
+    .mb-change-pill {
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 15px;
+    }
+
+    .trend-up { background: rgba(16, 185, 129, 0.2); color: #34D399; }
+    .trend-down { background: rgba(239, 68, 68, 0.2); color: #F87171; }
+    .trend-flat { background: rgba(148, 163, 184, 0.2); color: #CBD5E1; }
+
+    .mb-market-value {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      font-size: 44px;
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+      color: #FFFFFF;
+    }
+
+    /* Fuel Strip */
+    .mb-fuel-grid {
+      display: grid;
+      gap: 16px;
+    }
+    .fuel-cols-1 { grid-template-columns: 1fr; }
+    .fuel-cols-2 { grid-template-columns: repeat(2, 1fr); }
+    .fuel-cols-3 { grid-template-columns: repeat(3, 1fr); }
+
+    .mb-fuel-card {
+      background: rgba(15, 23, 42, 0.72);
+      border: 1.5px solid rgba(255, 255, 255, 0.14);
+      border-top: 3px solid #E50914;
+      border-radius: 22px;
+      padding: 20px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      box-shadow: 0 18px 36px rgba(0, 0, 0, 0.34);
+    }
+
+    .mb-fuel-label {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 17px;
+      letter-spacing: 0.06em;
+      color: #FCA5A5;
+      text-transform: uppercase;
+    }
+
+    .mb-fuel-price {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      font-size: 36px;
+      color: #FFFFFF;
+      letter-spacing: -0.02em;
+    }
+
+    /* Footer */
+    .mb-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px 28px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.78);
+      border: 1.5px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .mb-footer-handle {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      font-size: 21px;
+      color: #FFFFFF;
+      letter-spacing: 0.02em;
+    }
+
+    .mb-footer-wish {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 18px;
+      color: #FDE68A;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+  </style>
+</head>
+<body>
+  {% macro weather_svg(icon_key, size=88) %}
+    {% if icon_key == "sun" %}
+    <svg width="{{ size }}" height="{{ size }}" viewBox="0 0 64 64" fill="none">
+      <circle cx="32" cy="32" r="14" fill="#FBBF24" />
+      <g stroke="#FDE047" stroke-width="4" stroke-linecap="round">
+        <line x1="32" y1="6" x2="32" y2="12" /><line x1="32" y1="52" x2="32" y2="58" />
+        <line x1="6" y1="32" x2="12" y2="32" /><line x1="52" y1="32" x2="58" y2="32" />
+        <line x1="13.6" y1="13.6" x2="17.9" y2="17.9" /><line x1="46.1" y1="46.1" x2="50.4" y2="50.4" />
+        <line x1="50.4" y1="13.6" x2="46.1" y2="17.9" /><line x1="17.9" y1="46.1" x2="13.6" y2="50.4" />
+      </g>
+    </svg>
+    {% elif icon_key == "rain" %}
+    <svg width="{{ size }}" height="{{ size }}" viewBox="0 0 64 64" fill="none">
+      <path d="M18 39H47C52.5 39 57 34.8 57 29.5C57 24.5 53 20.4 48 20.1C46.5 13.7 40.7 9 33.8 9C25.8 9 19.3 15.3 19 23.2C13.9 23.8 10 28.1 10 33.3C10 36.5 13.5 39 18 39Z" fill="#CBD5E1" />
+      <g stroke="#38BDF8" stroke-width="4" stroke-linecap="round">
+        <line x1="22" y1="46" x2="19" y2="55" /><line x1="33" y1="46" x2="30" y2="55" /><line x1="44" y1="46" x2="41" y2="55" />
+      </g>
+    </svg>
+    {% elif icon_key == "snow" %}
+    <svg width="{{ size }}" height="{{ size }}" viewBox="0 0 64 64" fill="none">
+      <path d="M18 38H47C52.5 38 57 33.8 57 28.5C57 23.5 53 19.4 48 19.1C46.5 12.7 40.7 8 33.8 8C25.8 8 19.3 14.3 19 22.2C13.9 22.8 10 27.1 10 32.3C10 35.5 13.5 38 18 38Z" fill="#E2E8F0" />
+      <circle cx="22" cy="49" r="3.5" fill="#BAE6FD" /><circle cx="33" cy="53" r="3.5" fill="#BAE6FD" /><circle cx="44" cy="49" r="3.5" fill="#BAE6FD" />
+    </svg>
+    {% elif icon_key == "storm" %}
+    <svg width="{{ size }}" height="{{ size }}" viewBox="0 0 64 64" fill="none">
+      <path d="M18 37H47C52.5 37 57 32.8 57 27.5C57 22.5 53 18.4 48 18.1C46.5 11.7 40.7 7 33.8 7C25.8 7 19.3 13.3 19 21.2C13.9 21.8 10 26.1 10 31.3C10 34.5 13.5 37 18 37Z" fill="#94A3B8" />
+      <polygon points="34,37 25,51 33,51 30,61 42,46 34,46" fill="#FACC15" />
+    </svg>
+    {% elif icon_key == "cloud" or icon_key == "fog" %}
+    <svg width="{{ size }}" height="{{ size }}" viewBox="0 0 64 64" fill="none">
+      <path d="M17 44H47C52.5 44 57 39.8 57 34.5C57 29.5 53 25.4 48 25.1C46.5 18.7 40.7 14 33.8 14C25.8 14 19.3 20.3 19 28.2C13.9 28.8 10 33.1 10 38.3C10 41.5 13.5 44 17 44Z" fill="#CBD5E1" />
+    </svg>
+    {% else %}
+    <svg width="{{ size }}" height="{{ size }}" viewBox="0 0 64 64" fill="none">
+      <circle cx="24" cy="24" r="11" fill="#FBBF24" />
+      <path d="M22 46H49C54 46 58 42.3 58 37.5C58 33 54.4 29.3 50 29C48.6 23.3 43.4 19 37.2 19C30 19 24.1 24.7 23.8 31.8C19.2 32.3 15.8 36.2 15.8 40.8C15.8 43.8 18.6 46 22 46Z" fill="#E2E8F0" />
+    </svg>
+    {% endif %}
+  {% endmacro %}
+
+  <main class="mb-canvas">
+    {% if brief.background_image %}
+    <div class="mb-backdrop">
+      <img src="{{ brief.background_image | media_src }}" alt="Gaziantep Sabah" />
+    </div>
+    {% endif %}
+    <div class="mb-overlay"></div>
+
+    <header class="mb-layer mb-header">
+      <div class="mb-logo-ring">
+        <div class="mb-logo-inner">
+          <img src="{{ brief.logo_path | media_src }}" alt="{{ brief.brand_name }}" />
+        </div>
+      </div>
+      <div class="mb-header-text">
+        <span class="mb-kicker">SABAH BÜLTENİ • {{ brief.city }}</span>
+        <h1 class="mb-title">{{ brief.greeting }}</h1>
+        <span class="mb-date">{{ brief.date_label }}</span>
+      </div>
+    </header>
+
+    <section class="mb-layer mb-content">
+      {% if brief.current_temp is not none %}
+      <div>
+        <div class="mb-section-label">
+          <span class="mb-dot-sky"></span>
+          <span>{{ brief.district }} HAVA DURUMU</span>
+        </div>
+        <div class="mb-weather-card">
+          <div class="mb-weather-top">
+            <div class="mb-weather-now">
+              {{ weather_svg(brief.current_icon, size=94) }}
+              <div class="mb-temp-hero">{{ brief.current_temp }}°</div>
+            </div>
+            <div class="mb-weather-meta">
+              <div class="mb-cond-text">{{ brief.current_condition }}</div>
+              <div class="mb-weather-pills">
+                {% if brief.today_min is not none and brief.today_max is not none %}
+                <span class="mb-stat-pill">En Düşük {{ brief.today_min }}° / En Yüksek {{ brief.today_max }}°</span>
+                {% endif %}
+                {% if brief.feels_like is not none %}
+                <span class="mb-stat-pill">Hissedilen {{ brief.feels_like }}°</span>
+                {% endif %}
+                {% if brief.today_rain_prob is not none %}
+                <span class="mb-stat-pill">Yağış %{{ brief.today_rain_prob }}</span>
+                {% endif %}
+                {% if brief.humidity is not none %}
+                <span class="mb-stat-pill">Nem %{{ brief.humidity }}</span>
+                {% endif %}
+              </div>
+            </div>
+          </div>
+
+          {% if brief.forecast_days %}
+          <div class="mb-forecast-row">
+            {% for day in brief.forecast_days[:3] %}
+            <div class="mb-forecast-item">
+              <div class="mb-fc-left">
+                <span class="mb-fc-day">{{ day.day_label }}</span>
+                <span class="mb-fc-rain">Yağış %{{ day.rain_prob }}</span>
+              </div>
+              <div class="mb-fc-right">
+                {{ weather_svg(day.icon_key, size=40) }}
+                <div class="mb-fc-temps">{{ day.temp_max }}° <span>/ {{ day.temp_min }}°</span></div>
+              </div>
+            </div>
+            {% endfor %}
+          </div>
+          {% endif %}
+        </div>
+      </div>
+      {% endif %}
+
+      {% if brief.markets %}
+      <div>
+        <div class="mb-section-label">
+          <span class="mb-dot-gold"></span>
+          <span>ALTIN &amp; DÖVİZ PİYASASI</span>
+        </div>
+        <div class="mb-markets-grid">
+          {% for item in brief.markets[:4] %}
+          <div class="mb-market-card">
+            <div class="mb-market-top">
+              <div class="mb-market-id">
+                <span class="mb-market-badge badge-{{ item.code }}">
+                  {% if item.code == "USD" %}${% elif item.code == "EUR" %}€{% else %}{{ item.code }}{% endif %}
+                </span>
+                <span class="mb-market-name">{{ item.label }}</span>
+              </div>
+              {% if item.change_label %}
+              <span class="mb-change-pill trend-{{ item.trend }}">{{ item.change_label }}</span>
+              {% endif %}
+            </div>
+            <div class="mb-market-value">{{ item.value_formatted }}</div>
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+      {% endif %}
+
+      {% if brief.fuels %}
+      <div>
+        <div class="mb-section-label">
+          <span class="mb-dot-red"></span>
+          <span>{{ brief.district }} AKARYAKIT (LT)</span>
+        </div>
+        <div class="mb-fuel-grid fuel-cols-{{ brief.fuels[:3] | length }}">
+          {% for fuel in brief.fuels[:3] %}
+          <div class="mb-fuel-card">
+            <span class="mb-fuel-label">{{ fuel.label }}</span>
+            <span class="mb-fuel-price">{{ fuel.price_formatted }}</span>
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+      {% endif %}
+    </section>
+
+    <footer class="mb-layer mb-footer">
+      <span class="mb-footer-handle">{{ brief.instagram_handle }}</span>
+      <span class="mb-footer-wish">{{ brief.footer_note }}</span>
+    </footer>
+  </main>
+</body>
+</html>
