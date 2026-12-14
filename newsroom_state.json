@@ -6844,6 +6844,68 @@
       "instagram_media_id": "18028451255931035",
       "published_at": "2026-12-14T09:32:31.781395+00:00",
       "created_at": "2026-12-14T09:31:35.824014+00:00"
+    },
+    "6d23789c-a702-4bc4-b694-a600757cbf79": {
+      "id": "6d23789c-a702-4bc4-b694-a600757cbf79",
+      "cluster_id": "4ddc6c6b-e148-43ed-87df-e6225bf2f35c",
+      "category": "BELEDIYE",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "OCEAN_CIVIC",
+        "trace_id": "690c7737-9567-4eea-bc99-ecea20595471",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "OCEAN_CIVIC",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "ŞAHİNBEY'E DEV YATIRIM",
+          "headline_white": "GENÇLERE 6 BİN 200 M²",
+          "headline_accent": "DEV KÜTÜPHANE GELİYOR",
+          "subheadline": "Şahinbey Belediyesi'nden gençlerin eğitimine dev destek: 1.000 kişilik kapasitesi, 6 ayrı salonu ve kitap kafesiyle modern gençlik kütüphanesi yükseliyor.",
+          "background_image": "state/media/backgrounds/bg_4ddc6c6b-e148-43ed-87df-e6225bf2f35c.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "6.200 M² ALAN",
+              "body_text": "Geniş ve modern kompleks"
+            },
+            {
+              "icon": "user",
+              "highlight_title": "1.000 KİŞİLİK",
+              "body_text": "Aynı anda çalışma imkanı"
+            },
+            {
+              "icon": "star",
+              "highlight_title": "6 SALON VE KAFE",
+              "body_text": "Bireysel ve grup alanları"
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_4ddc6c6b-e148-43ed-87df-e6225bf2f35c.jpg",
+        "title": "Belediyemizden Gençlere 6 Bin 200 Metrekarelik Dev Kütüphane",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 7,
+        "explore_score": 55.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_4ddc6c6b.jpg"
+        ],
+        "source_urls": [
+          "https://www.iha.com.tr/gaziantep-haberleri/sahinbey-belediyesinden-genclere-6-bin-200-metrekarelik-dev-kutuphane-531195793"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_4ddc6c6b.jpg",
+      "caption": "Şahinbey Belediyesi, gençlerin eğitim ve araştırma olanaklarını güçlendirmek amacıyla dev bir yatırımı hayata geçiriyor.\n\nToplam 6 bin 200 metrekarelik geniş bir alana kurulacak olan 'Şahinbey Gençlik Kütüphanesi', aynı anda 1.000 kişiye hizmet verebilecek devasa bir kapasiteye sahip olacak. Tesis bünyesinde bireysel ve grup çalışmalarına özel olarak tasarlanmış 6 ayrı çalışma salonu ile öğrencilerin mola verebileceği modern bir kitap kafe bulunacak.\n\nProjeye ilişkin açıklamada bulunan Şahinbey Belediye Başkanı Mehmet Tahmazoğlu, ilçedeki eğitim altyapısını daha da yukarı taşıyacak bu merkezin gençlere konforlu bir ders çalışma ortamı sunacağını ifade etti.\n\nSizce ilçemizde gençlerin en çok ihtiyaç duyduğu benzeri sosyal ve eğitim alanları hangileri?\n\n📰 Kaynak: İHA\n\n#sahinbey #gaziantep #mehmettahmazoglu #kutuphane #egitim #genclik #sahinbeybelediyesi #sondakika",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-14T12:31:31.861963+00:00"
     }
   },
   "seen_articles": {
@@ -7183,7 +7245,14 @@
     "b0684fcd33dcced8d02b033638e7a4be": "2026-12-14T09:31:38.513245+00:00",
     "77bf2a3c1cce6e24769e151e53a3af75": "2026-12-14T09:31:38.513245+00:00",
     "9ca36718198a93660ed7accc4f8cb6ae": "2026-12-14T09:31:38.513245+00:00",
-    "11924025e6c73b167136e15d5502d9f4": "2026-12-14T09:31:38.513245+00:00"
+    "11924025e6c73b167136e15d5502d9f4": "2026-12-14T09:31:38.513245+00:00",
+    "0cf6f86cf14c2adc6f27be031a4e7ea9": "2026-12-14T12:31:33.832460+00:00",
+    "5d29e9c823f90c12d77556a7cf581a46": "2026-12-14T12:31:33.832460+00:00",
+    "9706c8519734f104243ff12c3f186665": "2026-12-14T12:31:33.832460+00:00",
+    "ac9bf85433e02b91e4c332152cdaf83a": "2026-12-14T12:31:33.832460+00:00",
+    "1793053a063d810fe71d227e7cc3ae8c": "2026-12-14T12:31:33.832460+00:00",
+    "689253e2cc6ddd7e8e33765b68038231": "2026-12-14T12:31:33.832460+00:00",
+    "7380b6342d6f410c2689a34f0ae8a462": "2026-12-14T12:31:33.832460+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
