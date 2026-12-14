@@ -7114,6 +7114,71 @@
       "instagram_media_id": "18113852558337465",
       "published_at": "2026-12-14T17:34:17.313373+00:00",
       "created_at": "2026-12-14T17:31:41.274714+00:00"
+    },
+    "6e4cb8c1-b588-49cc-abba-3ba4df4a04c7": {
+      "id": "6e4cb8c1-b588-49cc-abba-3ba4df4a04c7",
+      "cluster_id": "5439cb56-fdc7-4bba-bd48-5abf0f36b3ff",
+      "category": "SPOR",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "266f798f-3622-487a-a165-0d2b38b9b085",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SÜPER LİG 15. HAFTA",
+          "headline_white": "GAZİANTEP FK SAHASINDA YIKILDI:",
+          "headline_accent": "BEŞİKTAŞ'A 3-1 MAĞLUP OLDU",
+          "subheadline": "Kırmızı-siyahlılar, evinde Beşiktaş'a 3-1 boyun eğerek ligde üst üste 10. mağlubiyetini aldı ve 8 puanda kalarak kötü gidişatını durduramadı.",
+          "background_image": "https://habereksprescomtr.teimg.com/crop/1280x720/haberekspres-com-tr/uploads/2026/12/6b203b909a7be0d9c9faa9bf.webp",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "trophy",
+              "highlight_title": "Maç Sonucu",
+              "body_text": "Gaziantep FK 1 - 3 Beşiktaş"
+            },
+            {
+              "icon": "info",
+              "highlight_title": "Gol Dakikaları",
+              "body_text": "Oh (73', 77'), Hansen (86'), Vlahovic (90+2')"
+            },
+            {
+              "icon": "calendar",
+              "highlight_title": "10 Maçtır Mağlup",
+              "body_text": "Gaziantep FK 8 puanda kaldı"
+            }
+          ]
+        },
+        "background_image": "https://habereksprescomtr.teimg.com/crop/1280x720/haberekspres-com-tr/uploads/2026/12/6b203b909a7be0d9c9faa9bf.webp",
+        "title": "Gaziantep FK 1-3 Beşiktaş - Haber Ekspres",
+        "category": "SPOR",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 7,
+        "explore_score": 79.0,
+        "source_count": 4,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_5439cb56.jpg"
+        ],
+        "source_urls": [
+          "https://www.haberekspres.com.tr/gaziantep-fk-1-3-besiktas",
+          "https://yerel-haberler.haberturk.com/gaziantep-haberleri/gaziantep-fk-besiktas-1-3-119552035",
+          "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SbGU3UmNNYThLbDk1NmYtTktTRGhLSUt0VmFQaDhId0l3UHVOTjNJQ3dNNks3TnlRY1I4S0NxaGVPQkYtY2gwT0x4UG1xanR4TkhDRzhyOHNnQnRuaVdubkpXLUl6UdIBbkFVX3lxTE4yU1M5ZFNWVXdhQ3IzajhYV2dYOVB4Rk5qMmJKQWhmUGQ2ek83anozTzNKazh6TE1Lczhucm1LbWdPUEtqMTVJRzdQckpLOGl4c3Q5NlpQOWxiZG5UNE9aLUd6OXZDdnVPOWExczdR?oc=5",
+          "https://news.google.com/rss/articles/CBMie0FVX3lxTFBvMjhWaXZ6czZYN1kwMENJRk9RNV9pb2VTRmZ2TFdzV1AzcGNyekFnLTNPc3UwdUxWeWhGZ21hM3c2NDR4eEFPamlMT1Q1OVJNTGZCY0RLcUpPelVEeTNsYzJJalpzZkt2ekhYVmtkUExZRUhxV18tWnVHOA?oc=5"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_5439cb56.jpg",
+      "caption": "Süper Lig'in 15. haftasında Gaziantep FK, sahasında Beşiktaş ile karşılaştı. Hakem Mehmet Türkmen'in yönettiği ve ilk yarısı 0-0 eşitlikle tamamlanan mücadelede kırmızı-siyahlı ekip sahadan 3-1 mağlup ayrıldı.\n\nKarşılaşmanın ikinci yarısında Beşiktaş adına 68. dakikada oyuna giren Oh, 73 ve 77. dakikalarda bulduğu gollerle skoru 2-0'a getirdi. Gaziantep FK 86. dakikada Hansen'in kaydettiği golle umutlansa da uzatma dakikalarında (90+2) Vlahovic'in golüne engel olamadı. Maçta Abena ve Orkun Kökçü sarı kart gördü.\n\nBu mağlubiyetle birlikte ligde üst üste 10. yenilgisini alan Gaziantep FK 8 puanda kalarak küme düşme hattından kurtulamadı; puanını 32'ye çıkaran Beşiktaş ise zirve yarışını sürdürdü. Kırmızı-siyahlılar önümüzdeki hafta Samsunspor deplasmanında galibiyet arayacak.\n\nSizce Gaziantep FK bu kötü gidişata nasıl son verebilir?\n\n📰 Kaynak: Haber Ekspres, Habertürk, beinsports.com.tr\n\n#GaziantepFK #Gaziantep #Beşiktaş #SüperLig #Şahinbey #GaziantepHaber #Futbol",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-14T22:41:36.127919+00:00"
     }
   },
   "seen_articles": {
@@ -7467,7 +7532,15 @@
     "772f3320a73027964f680b711d90c399": "2026-12-14T17:31:42.670131+00:00",
     "90454359b6c9e17596ea20ae8b6129d4": "2026-12-14T17:31:42.670131+00:00",
     "6606b3da047a267b23b4553674ef26ef": "2026-12-14T17:31:42.670131+00:00",
-    "cd8cb8f824cde16b40f214cfb91239b6": "2026-12-14T17:31:42.670131+00:00"
+    "cd8cb8f824cde16b40f214cfb91239b6": "2026-12-14T17:31:42.670131+00:00",
+    "5a79d1590ba972d05ab7bb71f7c64d03": "2026-12-14T22:41:38.443843+00:00",
+    "35b09842bb3742280d635376cd2af546": "2026-12-14T22:41:38.443843+00:00",
+    "2764225e9c1390212e1eacf12b5f1e82": "2026-12-14T22:41:38.443843+00:00",
+    "e59a79ea86e5cdda6826397a989f2947": "2026-12-14T22:41:38.443843+00:00",
+    "f0b92d6d48398a6a83d732a14b8c2fd7": "2026-12-14T22:41:38.443843+00:00",
+    "2d0d44753935c9f66ad2849444d8a0de": "2026-12-14T22:41:38.443843+00:00",
+    "b8d6f3acda2c12ef45c7e4cbdc7a1d39": "2026-12-14T22:41:38.443843+00:00",
+    "04788e19a6b648dcc97d3553816403c6": "2026-12-14T22:41:38.443843+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
