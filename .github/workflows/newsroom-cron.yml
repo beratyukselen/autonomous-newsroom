@@ -15,6 +15,7 @@ on:
           - news-slot
           - pharmacy
           - outages
+          - morning-brief
           - drain-queue
 
 permissions:
@@ -97,14 +98,17 @@ jobs:
         run: |
           RAW_TASK="${INPUT_TASK:-$DISPATCH_TASK}"
           case "$RAW_TASK" in
-            news-slot|pharmacy|outages|drain-queue) TASK="$RAW_TASK" ;;
-            *)                                      TASK="news-slot" ;;
+            news-slot|pharmacy|outages|morning-brief|drain-queue) TASK="$RAW_TASK" ;;
+            *)                                                    TASK="news-slot" ;;
           esac
           echo "Running serverless task: $TASK (event=${{ github.event_name }}, cron=$DISPATCH_CRON)"
           if [ "$TASK" = "news-slot" ] && [ "$DISPATCH_CRON" = "telegram_manual" ]; then
             uv run python scripts/serverless_runner.py --state-dir state news-slot --notify-empty
           else
             uv run python scripts/serverless_runner.py --state-dir state "$TASK"
+          fi
+          if [ "$TASK" = "outages" ]; then
+            uv run python scripts/serverless_runner.py --state-dir state morning-brief
           fi
           if [ "$TASK" = "news-slot" ]; then
             uv run python scripts/serverless_runner.py --state-dir state drain-queue

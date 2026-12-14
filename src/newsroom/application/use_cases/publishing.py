@@ -254,6 +254,18 @@ class EditorialPublishingUseCase:
                 else f"{self.profile.profile_id}_{str(post.id)[:8]}"
             )
             story_png = self.regen_output_dir / f"{stem}_story.png"
+            cta_primary: str | None = None
+            cta_secondary: str | None = None
+            footer_chip: str | None = None
+            if post.template_type == TemplateType.PHARMACY_DUTY:
+                cta_primary = "NÖBETÇİ ECZANELER"
+                cta_secondary = "KAYDET & PAYLAŞ"
+                footer_chip = "NÖBETÇİ ECZANE"
+            elif post.template_type == TemplateType.POWER_OUTAGE:
+                cta_primary = "KESİNTİ DUYURUSU"
+                cta_secondary = "DETAYLAR PROFİLDE"
+                footer_chip = "KESİNTİ BİLGİSİ"
+
             rendered_png = await self.story_renderer.render_story_reshare(
                 post_image=cover_src,
                 output_path=story_png,
@@ -261,6 +273,9 @@ class EditorialPublishingUseCase:
                 brand_name=_tr_upper(self.profile.display_name),
                 location_badge=location_badge,
                 slide_count=slide_count,
+                cta_primary=cta_primary,
+                cta_secondary=cta_secondary,
+                footer_chip=footer_chip,
             )
             story_jpg = ensure_jpeg_asset(rendered_png)
             if (

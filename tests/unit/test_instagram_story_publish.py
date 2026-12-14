@@ -54,6 +54,9 @@ class _StubStoryRenderer:
         location_badge: str | None = None,
         slide_count: int = 1,
         logo_path: str = "assets/logo.jpg",
+        cta_primary: str | None = None,
+        cta_secondary: str | None = None,
+        footer_chip: str | None = None,
     ) -> Path:
         self.calls.append(
             {
@@ -64,6 +67,9 @@ class _StubStoryRenderer:
                 "location_badge": location_badge,
                 "slide_count": slide_count,
                 "logo_path": logo_path,
+                "cta_primary": cta_primary,
+                "cta_secondary": cta_secondary,
+                "footer_chip": footer_chip,
             }
         )
         return _write_tiny_image(output_path, ext=".png")

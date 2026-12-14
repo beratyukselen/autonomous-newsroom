@@ -267,3 +267,75 @@ class MemorialCardPayload(BaseCardPayload):
     portrait_image: str | None = None
     message_body: str = Field(min_length=5)
     funeral_info: str | None = None
+
+
+# ----------------------------------------------------------------------------
+# 8. Daily Morning Brief 9:16 Story (Hava Durumu + Döviz/Altın + Akaryakıt)
+# ----------------------------------------------------------------------------
+
+
+class WeatherDaySummary(BaseModel):
+    """Single day entry in the 3-day morning weather forecast strip."""
+
+    day_label: str
+    icon_key: str = "partly_cloudy"
+    condition_label: str
+    temp_min: int
+    temp_max: int
+    rain_prob: int = 0
+
+
+class MarketMetricItem(BaseModel):
+    """Single live financial metric card (USD, EUR, Gram Altın, Çeyrek Altın)."""
+
+    code: str
+    label: str
+    value_formatted: str
+    change_pct: float | None = None
+
+    @property
+    def change_label(self) -> str | None:
+        if self.change_pct is None:
+            return None
+        sign = "+" if self.change_pct > 0 else ""
+        return f"{sign}{self.change_pct:.2f}%".replace(".", ",")
+
+    @property
+    def trend(self) -> Literal["up", "down", "flat"]:
+        if self.change_pct is None or abs(self.change_pct) < 0.005:
+            return "flat"
+        return "up" if self.change_pct > 0 else "down"
+
+
+class FuelPriceItem(BaseModel):
+    """Single Şahinbey pump fuel price entry (Benzin, Motorin, LPG)."""
+
+    label: str
+    price_formatted: str
+    unit: str = "₺/LT"
+
+
+class MorningBriefPayload(BaseModel):
+    """Payload for the 1080x1920 (9:16) automated daily Gaziantep morning Story card."""
+
+    brand_name: str = "ŞAHİNBEY SON DAKİKA"
+    instagram_handle: str = "@sahinbeysondakika"
+    logo_path: str = "assets/logo.jpg"
+    city: str = "GAZİANTEP"
+    district: str = "ŞAHİNBEY"
+    greeting: str = "GÜNAYDIN ŞAHİNBEY"
+    date_label: str
+    current_temp: int | None = None
+    feels_like: int | None = None
+    humidity: int | None = None
+    wind_kmh: int | None = None
+    current_condition: str = ""
+    current_icon: str = "partly_cloudy"
+    today_min: int | None = None
+    today_max: int | None = None
+    today_rain_prob: int | None = None
+    forecast_days: list[WeatherDaySummary] = Field(default_factory=list)
+    markets: list[MarketMetricItem] = Field(default_factory=list)
+    fuels: list[FuelPriceItem] = Field(default_factory=list)
+    background_image: str | None = None
+    footer_note: str = "HAYIRLI SABAHLAR • GÜNCEL VERİLER"
