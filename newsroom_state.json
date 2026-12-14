@@ -6782,6 +6782,68 @@
       "instagram_media_id": "17897168676685116",
       "published_at": "2026-12-14T08:25:31.589110+00:00",
       "created_at": "2026-12-14T05:31:44.447330+00:00"
+    },
+    "9d8a678c-47de-47a4-b8da-c144d070f7d1": {
+      "id": "9d8a678c-47de-47a4-b8da-c144d070f7d1",
+      "cluster_id": "0e334dd0-fb7d-422f-9780-1d4900a8b4c7",
+      "category": "HAVA",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "AMBER_UTILITY",
+        "trace_id": "d0b275e8-5763-4617-a0a1-fba571225e60",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "AMBER_UTILITY",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / SON DAKİKA",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "METEOROLOJİ UYARDI",
+          "headline_white": "GAZİANTEP VE ÇEVRESİNDE",
+          "headline_accent": "YAĞIŞ ALARMI VERİLDİ",
+          "subheadline": "Meteoroloji Genel Müdürlüğü, Gaziantep, Kilis ve Adıyaman genelinde yağışlı havanın etkili olacağını duyurarak buzlanma ve don uyarısı yaptı.",
+          "background_image": "state/media/backgrounds/bg_0e334dd0-fb7d-422f-9780-1d4900a8b4c7.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "droplet",
+              "highlight_title": "Bölgesel Yağış",
+              "body_text": "Gaziantep, Kilis ve Adıyaman hattında gün boyu yağış bekleniyor."
+            },
+            {
+              "icon": "road",
+              "highlight_title": "Buzlanma ve Don",
+              "body_text": "Sabah ve gece saatlerinde iç kesimlerde don ve sis riski bulunuyor."
+            },
+            {
+              "icon": "info",
+              "highlight_title": "Hava Sıcaklığı",
+              "body_text": "Kuzey ve iç kesimlerde sıcaklıklar mevsim normallerinin altında."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_0e334dd0-fb7d-422f-9780-1d4900a8b4c7.jpg",
+        "title": "Gaziantep ve yurtta yağışlı gün: İç kesimlerde kar, kıyılarda sağanak uyarısı",
+        "category": "HAVA",
+        "district": "Gaziantep",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 52.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_0e334dd0.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/yasam/17425467/gaziantep-ve-yurtta-yagisli-gun-ic-kesimlerde-kar-kiyilarda-saganak-uyarisi"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_0e334dd0.jpg",
+      "caption": "Meteoroloji Genel Müdürlüğü, Gaziantep ve bölge illeri için yeni hava durumu raporunu yayımladı. Yapılan son değerlendirmelere göre Gaziantep, Kilis ve Adıyaman genelinde yağışlı hava dalgası etkisini gösteriyor. Yağışların Akdeniz kıyılarında gök gürültülü sağanak, iç ve yüksek rakımlı noktalarda ise karla karışık yağmur ve kar şeklinde olacağı tahmin ediliyor.\n\nHava sıcaklıklarının kuzey ve iç kesimlerde mevsim normallerinin altında, diğer bölgelerde ise normaller civarında seyredeceği kaydedildi. Meteoroloji yetkilileri, özellikle sabahın ilk saatleri ve gece boyunca iç kesimlerde oluşabilecek don, buzlanma, pus ve sis hadiselerine karşı sürücülerin takip mesafesini korumaları ve tedbirli olmaları çağrısında bulundu.\n\nSiz bugün bulunduğunuz mahallede yağış veya soğuk havayı hissettiniz mi? Yollardaki durumu nasıl değerlendiriyorsunuz?\n\n📰 Kaynak: Olay Medya\n\n#Gaziantep #GaziantepHaber #HavaDurumu #Meteoroloji #GaziantepSondakika #Şahinbey #Şehitkamil #Kilis",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-14T09:31:35.824014+00:00"
     }
   },
   "seen_articles": {
@@ -7117,7 +7179,11 @@
     "77850e87fcb95bb161dd93116e02fda3": "2026-12-14T05:31:46.378478+00:00",
     "4f3225430f4f7f34adf5ffe618f3bddb": "2026-12-14T05:31:46.378478+00:00",
     "240af5a2ddb9159713914f4410509e0c": "2026-12-14T05:31:46.378478+00:00",
-    "dde2c69d45064277b8e88662ab1d30bd": "2026-12-14T05:31:46.378478+00:00"
+    "dde2c69d45064277b8e88662ab1d30bd": "2026-12-14T05:31:46.378478+00:00",
+    "b0684fcd33dcced8d02b033638e7a4be": "2026-12-14T09:31:38.513245+00:00",
+    "77bf2a3c1cce6e24769e151e53a3af75": "2026-12-14T09:31:38.513245+00:00",
+    "9ca36718198a93660ed7accc4f8cb6ae": "2026-12-14T09:31:38.513245+00:00",
+    "11924025e6c73b167136e15d5502d9f4": "2026-12-14T09:31:38.513245+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
