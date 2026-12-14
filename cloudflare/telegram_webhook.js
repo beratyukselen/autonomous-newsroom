@@ -30,6 +30,7 @@
 
 const ACK_LABELS = {
   publish: "🚀 Instagram'da yayınlanıyor (~20 sn)...",
+  publish_story: "📲 Gönderi + Hikaye yayınlanıyor (~30 sn)...",
   regen: "🎨 Habere özel yeni AI görsel üretiliyor (~20 sn)...",
   queue: "⏰ Sıraya ekleniyor...",
   edit: "✏️ Yeni açıklamayı metin olarak gönderin.",

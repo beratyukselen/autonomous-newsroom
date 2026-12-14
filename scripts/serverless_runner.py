@@ -6,7 +6,7 @@ import base64
 import contextlib
 import html
 import re
-from collections.abc import Awaitable, Callable, Mapping
+from collections.abc import Awaitable, Callable, Mapping, Sequence
 from datetime import datetime
 from pathlib import Path
 from typing import cast
@@ -76,17 +76,30 @@ def _build_workflow(
     repo: JsonFilePostRepository,
     media_dir: Path,
     *,
+    state_dir: Path | None = None,
     force_hitl: bool = False,
 ) -> EditorialPublishingUseCase:
     if force_hitl:
         profile.publishing.auto_approve_templates = []
+    effective_state_dir = state_dir or media_dir.parent
+
+    async def _sync_cdn(paths: Sequence[Path]) -> list[str]:
+        return await sync_media_to_git_cdn(
+            state_dir=effective_state_dir,
+            media_paths=list(paths),
+            public_media_base_url=settings.public_media_base_url,
+        )
+
+    renderer = PlaywrightCardRenderer()
     return EditorialPublishingUseCase(
         profile=profile,
         repository=repo,
         reviewer=create_telegram_notifier(settings),
         publisher=create_instagram_publisher(settings),
         public_media_base_url=settings.public_media_base_url,
-        renderer=PlaywrightCardRenderer(),
+        renderer=renderer,
+        story_renderer=renderer,
+        cdn_sync_hook=_sync_cdn,
         llm_client=create_llm_client(settings),
         image_generator=create_image_generator(settings),
         regen_output_dir=media_dir,
@@ -849,7 +862,7 @@ async def cmd_handle_action(
             await notifier.notify_status(reply_html)
         return
 
-    if action in {"publish", "queue", "regen", "reject"}:
+    if action in {"publish", "publish_story", "queue", "regen", "reject"}:
         pid = UUID(post_id_raw)
         typed_action = cast("EditorActionName", action)
         try:

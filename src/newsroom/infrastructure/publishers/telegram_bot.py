@@ -42,7 +42,7 @@ from newsroom.infrastructure.publishers.instagram import _is_configured_secret
 
 logger = structlog.get_logger(__name__)
 
-EditorActionName = Literal["publish", "queue", "regen", "edit", "reject"]
+EditorActionName = Literal["publish", "publish_story", "queue", "regen", "edit", "reject"]
 
 
 class EditorActionCallback(CallbackData, prefix="ed"):
@@ -71,7 +71,7 @@ class EditorActionHandlerProtocol(Protocol):
 
 
 def build_editor_keyboard(post_id: UUID) -> InlineKeyboardMarkup:
-    """Build the 5-button HITL Telegram inline keyboard for an editorial draft."""
+    """Build the 6-button HITL Telegram inline keyboard for an editorial draft."""
     pid = post_id.hex
     return InlineKeyboardMarkup(
         inline_keyboard=[
@@ -81,21 +81,25 @@ def build_editor_keyboard(post_id: UUID) -> InlineKeyboardMarkup:
                     callback_data=EditorActionCallback(action="publish", post_id=pid).pack(),
                 ),
                 InlineKeyboardButton(
-                    text="⏰ Sıraya Ekle",
-                    callback_data=EditorActionCallback(action="queue", post_id=pid).pack(),
+                    text="📲 Paylaş + Hikaye",
+                    callback_data=EditorActionCallback(action="publish_story", post_id=pid).pack(),
                 ),
             ],
             [
+                InlineKeyboardButton(
+                    text="⏰ Sıraya Ekle",
+                    callback_data=EditorActionCallback(action="queue", post_id=pid).pack(),
+                ),
                 InlineKeyboardButton(
                     text="🎨 Görseli Yenile",
                     callback_data=EditorActionCallback(action="regen", post_id=pid).pack(),
                 ),
+            ],
+            [
                 InlineKeyboardButton(
                     text="✏️ Açıklamayı Düzenle",
                     callback_data=EditorActionCallback(action="edit", post_id=pid).pack(),
                 ),
-            ],
-            [
                 InlineKeyboardButton(
                     text="❌ Reddet",
                     callback_data=EditorActionCallback(action="reject", post_id=pid).pack(),
@@ -416,6 +420,7 @@ def build_editor_router(
         # never trigger TelegramBadRequest ("query is too old") before replying.
         ack_labels: dict[EditorActionName, str] = {
             "publish": "🚀 Instagram'da yayınlanıyor...",
+            "publish_story": "📲 Gönderi + Hikaye yayınlanıyor...",
             "regen": "🎨 Yeni görsel varyasyonu hazırlanıyor...",
             "queue": "⏰ Sıraya ekleniyor...",
             "reject": "❌ Reddediliyor...",
