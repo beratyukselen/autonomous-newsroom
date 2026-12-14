@@ -35,7 +35,7 @@ from newsroom.domain.interfaces.publishers import (
     PostRepositoryPort,
     PublishedMediaResult,
 )
-from newsroom.domain.interfaces.renderer import CardRendererPort
+from newsroom.domain.interfaces.renderer import CardRendererPort, StoryRendererPort
 from newsroom.domain.rules import (
     EditorialCandidate,
     QuotaDecision,
@@ -43,6 +43,7 @@ from newsroom.domain.rules import (
 )
 from newsroom.infrastructure.publishers.instagram import (
     DryRunInstagramPublisher,
+    ensure_jpeg_asset,
     resolve_public_media_urls,
 )
 from newsroom.infrastructure.publishers.telegram_bot import EditorActionName
@@ -50,6 +51,7 @@ from newsroom.infrastructure.publishers.telegram_bot import EditorActionName
 logger = structlog.get_logger(__name__)
 
 RegenerateHook = Callable[[UUID], Awaitable[str]]
+CdnSyncHook = Callable[[Sequence[Path]], Awaitable[Sequence[str]]]
 
 _THEME_CYCLE: tuple[VisualTheme, ...] = (
     VisualTheme.CRIMSON_ALERT,
@@ -137,6 +139,8 @@ class EditorialPublishingUseCase:
         public_media_base_url: str = "",
         regenerate_hook: RegenerateHook | None = None,
         renderer: CardRendererPort | None = None,
+        story_renderer: StoryRendererPort | None = None,
+        cdn_sync_hook: CdnSyncHook | None = None,
         llm_client: StructuredLLMClientPort | None = None,
         image_generator: ImageGeneratorPort | None = None,
         regen_output_dir: Path = Path("output/regenerated"),
@@ -148,6 +152,10 @@ class EditorialPublishingUseCase:
         self.public_media_base_url = public_media_base_url
         self.regenerate_hook = regenerate_hook
         self.renderer = renderer
+        self.story_renderer: StoryRendererPort | None = story_renderer or (
+            renderer if hasattr(renderer, "render_story_reshare") else None  # type: ignore[assignment]
+        )
+        self.cdn_sync_hook = cdn_sync_hook
         self.llm_client = llm_client
         self.image_generator = image_generator
         self.regen_output_dir = regen_output_dir
@@ -195,6 +203,98 @@ class EditorialPublishingUseCase:
             published_at=result.published_at,
         )
         return result
+
+    def _resolve_story_cover_source(self, post: GeneratedPostEntity) -> tuple[Path | str, int]:
+        """Locate the best local (or fallback CDN) cover image path and slide count for Story."""
+        raw_paths = self._extract_image_paths(post)
+        first_raw = raw_paths[0]
+        if first_raw.startswith(("http://", "https://")):
+            return first_raw, len(raw_paths)
+
+        direct_path = Path(first_raw)
+        if direct_path.exists():
+            return direct_path, len(raw_paths)
+
+        fallback_local = self.regen_output_dir / direct_path.name
+        if fallback_local.exists():
+            return fallback_local, len(raw_paths)
+
+        fallback_urls = resolve_public_media_urls(
+            [first_raw],
+            self.public_media_base_url,
+            allow_local_fallback=isinstance(self.publisher, DryRunInstagramPublisher),
+        )
+        return fallback_urls[0], len(raw_paths)
+
+    async def _publish_story_for_entity(
+        self,
+        post: GeneratedPostEntity,
+    ) -> PublishedMediaResult:
+        """Render a 1080x1920 reshare Story JPEG, sync to CDN if configured, and publish."""
+        cover_src, slide_count = self._resolve_story_cover_source(post)
+        meta = dict(post.template_payload)
+        stored_card = meta.get("card_payload")
+        location_badge: str | None = None
+        if isinstance(stored_card, dict) and stored_card.get("location_badge"):
+            location_badge = str(stored_card["location_badge"])
+        else:
+            district = str(meta.get("district", self.profile.region.primary_district))
+            neighborhood_raw = meta.get("neighborhood")
+            location_badge = (
+                f"{_tr_upper(district)} / {_tr_upper(str(neighborhood_raw))}"
+                if neighborhood_raw
+                else f"GAZİANTEP / {_tr_upper(district)}"
+            )
+
+        story_asset: Path | str
+        if self.story_renderer is not None:
+            stem = (
+                cover_src.stem
+                if isinstance(cover_src, Path)
+                else f"{self.profile.profile_id}_{str(post.id)[:8]}"
+            )
+            story_png = self.regen_output_dir / f"{stem}_story.png"
+            rendered_png = await self.story_renderer.render_story_reshare(
+                post_image=cover_src,
+                output_path=story_png,
+                instagram_handle=self.profile.instagram_handle,
+                brand_name=_tr_upper(self.profile.display_name),
+                location_badge=location_badge,
+                slide_count=slide_count,
+            )
+            story_jpg = ensure_jpeg_asset(rendered_png)
+            if (
+                rendered_png.suffix.lower() == ".png"
+                and story_jpg != rendered_png
+                and story_jpg.exists()
+            ):
+                rendered_png.unlink(missing_ok=True)
+            if self.cdn_sync_hook is not None:
+                await self.cdn_sync_hook([story_jpg])
+            story_asset = story_jpg
+        else:
+            story_asset = cover_src
+
+        allow_fallback = isinstance(self.publisher, DryRunInstagramPublisher)
+        story_urls = resolve_public_media_urls(
+            [story_asset],
+            self.public_media_base_url,
+            allow_local_fallback=allow_fallback,
+            convert_local_png_to_jpeg=not allow_fallback,
+        )
+        story_res = await self.publisher.publish_story(story_urls[0])
+
+        meta["story_media_id"] = story_res.media_id
+        meta["story_published_at"] = story_res.published_at.isoformat()
+        if isinstance(story_asset, Path):
+            meta["story_image_path"] = str(story_asset)
+        await self.repository.update_rendered_media(
+            post.id,
+            rendered_image_path=post.rendered_image_path,
+            template_type=post.template_type,
+            template_payload=meta,
+        )
+        return story_res
 
     async def submit_post(
         self,
@@ -429,6 +529,53 @@ class EditorialPublishingUseCase:
             return (
                 f"✅ <b>Instagram'da Yayınlandı{mode_tag}!</b>\n"
                 f"🆔 Media ID: <code>{published.media_id}</code>{link_line}"
+            )
+
+        if action == "publish_story":
+            existing_feed_id = post.instagram_media_id
+            existing_story_id = post.template_payload.get("story_media_id")
+            if existing_feed_id and existing_story_id:
+                return (
+                    f"ℹ️ Bu gönderi hem akışta (<code>{existing_feed_id}</code>) "
+                    f"hem hikayede (<code>{existing_story_id}</code>) zaten paylaşılmış."
+                )
+
+            feed_result: PublishedMediaResult | None = None
+            if not existing_feed_id:
+                feed_result = await self._publish_entity(post)
+                refreshed = await self.repository.get_post(post.id)
+                if refreshed is not None:
+                    post = refreshed
+
+            try:
+                story_result = await self._publish_story_for_entity(post)
+            except Exception as exc:
+                if feed_result is not None:
+                    logger.exception("publishing.story_failed_after_feed", post_id=str(post.id))
+                    mode_tag = " (DRY-RUN)" if feed_result.dry_run else ""
+                    link_line = f"\n🔗 {feed_result.permalink}" if feed_result.permalink else ""
+                    return (
+                        f"✅ <b>Instagram Gönderisi Yayınlandı{mode_tag}!</b>\n"
+                        f"🆔 Gönderi ID: <code>{feed_result.media_id}</code>{link_line}\n\n"
+                        f"⚠️ <b>Hikaye paylaşımı başarısız oldu:</b> "
+                        f"<code>{html.escape(str(exc)[:260])}</code>\n"
+                        "<i>Aynı karttan tekrar <b>📲 Paylaş + Hikaye</b> butonuna basarak "
+                        "yalnızca hikayeyi yeniden deneyebilirsin.</i>"
+                    )
+                raise
+
+            mode_tag = " (DRY-RUN)" if story_result.dry_run else ""
+            if feed_result is not None:
+                link_line = f"\n🔗 {feed_result.permalink}" if feed_result.permalink else ""
+                return (
+                    f"✅ <b>Instagram Gönderi + Hikaye Yayınlandı{mode_tag}!</b>\n"
+                    f"🆔 Gönderi ID: <code>{feed_result.media_id}</code>{link_line}\n"
+                    f"📲 Hikaye ID: <code>{story_result.media_id}</code>"
+                )
+            return (
+                f"📲 <b>Instagram Hikayesi Yayınlandı{mode_tag}!</b>\n"
+                f"🆔 Hikaye ID: <code>{story_result.media_id}</code>\n"
+                f"<i>(Gönderi zaten akışta yayındaydı: <code>{existing_feed_id}</code>)</i>"
             )
 
         return f"⚠️ Bilinmeyen işlem: {action}"

@@ -37,12 +37,12 @@ from newsroom.infrastructure.scrapers import GaskiWaterOutageScraper
 from newsroom.infrastructure.vision import LocalAtmosphericBackgroundGenerator
 
 
-def test_editor_keyboard_five_buttons_respect_telegram_64_byte_limit() -> None:
+def test_editor_keyboard_six_buttons_respect_telegram_64_byte_limit() -> None:
     post_id = uuid4()
     kb = build_editor_keyboard(post_id)
     buttons = [btn for row in kb.inline_keyboard for btn in row]
 
-    assert len(buttons) == 5
+    assert len(buttons) == 6
     actions = []
     for btn in buttons:
         assert btn.callback_data is not None
@@ -51,7 +51,7 @@ def test_editor_keyboard_five_buttons_respect_telegram_64_byte_limit() -> None:
         assert parsed.post_id == post_id.hex
         actions.append(parsed.action)
 
-    assert actions == ["publish", "queue", "regen", "edit", "reject"]
+    assert actions == ["publish", "publish_story", "queue", "regen", "edit", "reject"]
 
 
 def test_format_review_message_escapes_html_and_shows_override() -> None:

@@ -12,6 +12,8 @@ logger = structlog.get_logger(__name__)
 
 CANVAS_WIDTH = 1080
 CANVAS_HEIGHT = 1350
+STORY_WIDTH = 1080
+STORY_HEIGHT = 1920
 
 
 class PlaywrightCardRenderer:
@@ -94,3 +96,56 @@ class PlaywrightCardRenderer:
                 await browser.close()
 
         return rendered_paths
+
+    async def render_story_reshare(
+        self,
+        *,
+        post_image: Path | str,
+        output_path: Path,
+        instagram_handle: str,
+        brand_name: str,
+        location_badge: str | None = None,
+        slide_count: int = 1,
+        logo_path: str = "assets/logo.jpg",
+    ) -> Path:
+        """Render a 1080x1920 (9:16) Instagram Story card wrapping a published feed image."""
+        story_html = self.compiler.compile_story_reshare(
+            post_image=post_image,
+            instagram_handle=instagram_handle,
+            brand_name=brand_name,
+            location_badge=location_badge,
+            slide_count=slide_count,
+            logo_path=logo_path,
+        )
+        output_path.parent.mkdir(parents=True, exist_ok=True)
+
+        async with async_playwright() as pw:
+            browser = await pw.chromium.launch(headless=True)
+            try:
+                context = await browser.new_context(
+                    viewport={"width": STORY_WIDTH, "height": STORY_HEIGHT},
+                    device_scale_factor=self.device_scale_factor,
+                )
+                page = await context.new_page()
+                await page.set_content(story_html, wait_until="networkidle")
+                await page.evaluate("() => document.fonts.ready")
+                await page.screenshot(
+                    path=str(output_path),
+                    type="png",
+                    clip={
+                        "x": 0,
+                        "y": 0,
+                        "width": STORY_WIDTH,
+                        "height": STORY_HEIGHT,
+                    },
+                )
+                logger.info(
+                    "renderer.story_rendered",
+                    width=STORY_WIDTH,
+                    height=STORY_HEIGHT,
+                    path=str(output_path),
+                )
+            finally:
+                await browser.close()
+
+        return output_path
