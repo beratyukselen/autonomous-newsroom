@@ -7248,6 +7248,68 @@
       "instagram_media_id": "18138542767672630",
       "published_at": "2026-12-15T10:01:47.326741+00:00",
       "created_at": "2026-12-15T09:31:40.329285+00:00"
+    },
+    "19ab6253-5298-4d10-bd67-bde7c854fe22": {
+      "id": "19ab6253-5298-4d10-bd67-bde7c854fe22",
+      "cluster_id": "e9878a3c-dfb0-44f8-8dbc-babe3e1f09e4",
+      "category": "BELEDIYE",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "599c8466-d283-4cd3-bb22-1c5adb073ea4",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "ŞAHİNBEY'DE DENETİM",
+          "headline_white": "TARİHİ GEÇMİŞ ÜRÜN SATAN",
+          "headline_accent": "O MARKET MÜHÜRLENDİ!",
+          "subheadline": "Şahinbey Belediyesi zabıta ekipleri, denetimlerde aynı kural ihlalini ikinci kez tekrarladığı tespit edilen yerel marketi 7 gün süreyle kapattı.",
+          "background_image": "https://cdn.olaymedya.com/news/150105.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "info",
+              "highlight_title": "İkinci İhlal",
+              "body_text": "Daha önce uyarılan markette yine tarihi geçmiş ürün satıldığı belirlendi."
+            },
+            {
+              "icon": "gavel",
+              "highlight_title": "7 Gün Kapatma",
+              "body_text": "Zabıta ekipleri kural tanımayan işletmenin kapısına mühür vurdu."
+            },
+            {
+              "icon": "user",
+              "highlight_title": "Taviz Yok",
+              "body_text": "Başkan Tahmazoğlu halk sağlığını tehdit edenlere taviz verilmeyeceğini açıkladı."
+            }
+          ]
+        },
+        "background_image": "https://cdn.olaymedya.com/news/150105.jpg",
+        "title": "Şahinbey Zabıtası Aynı İhlali Tekrarlayan Marketi Kapattı",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 60.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_e9878a3c.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/gaziantephaberler-gaziantep/17425501/sahinbey-zabitasi-ayni-ihlali-tekrarlayan-marketi-kapatti"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_e9878a3c.jpg",
+      "caption": "Şahinbey Belediyesi Zabıta Müdürlüğü ekipleri, ilçe genelinde yürüttüğü gıda denetimlerinde halk sağlığını hiçe sayan bir işletmeye geçit vermedi. Raflarında son kullanma tarihi geçmiş ürünler bulundurup sattığı tespit edilen yerel bir market denetlendi.\n\nEkiplerin yaptığı sicil sorgusunda, söz konusu işletmenin daha önce de aynı kural ihlali nedeniyle resmi işlem gördüğü belirlendi. Hatasında ısrar eden ve uyarılara rağmen tarihi geçmiş gıdaları satmaya devam eden market, zabıta tarafından mühürlenerek 7 gün süreyle kapatıldı.\n\nKonuya ilişkin açıklama yapan Şahinbey Belediye Başkanı Mehmet Tahmazoğlu, vatandaşın sağlığını tehdit eden hiçbir işletmeye taviz verilmeyeceğini ve denetimlerin ilçe genelinde aralıksız sürdürüleceğini vurguladı.\n\nSiz alışveriş yaparken ürünlerin son kullanma tarihini kontrol ediyor musunuz?\n\n📰 Kaynak: Olay Medya\n\n#sahinbey #gaziantep #mehmettahmazoglu #sahinbeybelediyesi #zabita #denetim #halksagligi #gaziantephaber",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-15T12:31:23.168010+00:00"
     }
   },
   "seen_articles": {
@@ -7616,7 +7678,9 @@
     "1bda6fb6328a37da1f5e0b920a5a75e9": "2026-12-15T09:31:42.168108+00:00",
     "71c62de065e110d348a39c2326a024c9": "2026-12-15T09:31:42.168108+00:00",
     "81aa556b941346768250894a0789160c": "2026-12-15T09:31:42.168108+00:00",
-    "cb0d2ebb91a9a86b98abc77909caec72": "2026-12-15T09:31:42.168108+00:00"
+    "cb0d2ebb91a9a86b98abc77909caec72": "2026-12-15T09:31:42.168108+00:00",
+    "fa2e4dc03651d6cd793d556e529c8cdf": "2026-12-15T12:31:25.414618+00:00",
+    "562d7c408f31ae4f00cfa22fa4dbda01": "2026-12-15T12:31:25.414618+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
