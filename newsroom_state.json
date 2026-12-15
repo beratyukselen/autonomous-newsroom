@@ -7395,6 +7395,68 @@
       "instagram_media_id": "17924069424542658",
       "published_at": "2026-12-15T14:31:31.790453+00:00",
       "created_at": "2026-12-15T14:31:23.966480+00:00"
+    },
+    "6d61c9b3-133a-4cb6-b0e1-59e0ec03ad55": {
+      "id": "6d61c9b3-133a-4cb6-b0e1-59e0ec03ad55",
+      "cluster_id": "714f7350-4b07-4697-bbc4-079ea96a2149",
+      "category": "SPOR",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "b57aa50f-bb0b-40bf-a54b-774b40d4cd3a",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / SON DAKİKA",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "GAZİANTEP FK",
+          "headline_white": "KENT DİNAMİKLERİNE ÇAĞRI:",
+          "headline_accent": "YÖNETİME İSTİFA SESLERİ YÜKSELDİ!",
+          "subheadline": "Saha içindeki kronik başarısızlık ve kriz sonrası yönetim ile teknik heyete kenara çekilme çağrısı yapıldı. Valilik, belediyeler ve iş dünyası acil ortak masaya davet edildi.",
+          "background_image": "https://cdn.olaymedya.com/author/150108_b.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "bell",
+              "highlight_title": "İstifa Çağrısı",
+              "body_text": "Yönetim ve teknik heyetin koltukta ısrar etmeyerek kenara çekilmesi talep edildi."
+            },
+            {
+              "icon": "quote",
+              "highlight_title": "Şehrin Onuru",
+              "body_text": "Kötü gidişatın tesadüf olmadığı ve konunun kentin onur meselesi haline geldiği vurgulandı."
+            },
+            {
+              "icon": "pin",
+              "highlight_title": "Ortak Masa",
+              "body_text": "Valilik, milletvekilleri, belediye başkanları ve iş dünyasına kulübe sahip çıkma çağrısı yapıldı."
+            }
+          ]
+        },
+        "background_image": "https://cdn.olaymedya.com/author/150108_b.jpg",
+        "title": "Gaziantep FK İçin Onur Meselesi! Bu Tablo Tesadüf Değil",
+        "category": "SPOR",
+        "district": "Gaziantep",
+        "neighborhood": null,
+        "urgency_score": 7,
+        "explore_score": 47.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_714f7350.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/makale/17425504/gaziantep-fk-icin-onur-meselesi-bu-tablo-tesaduf-degil"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_714f7350.jpg",
+      "caption": "Gaziantep FK'nın ligde ve sahada üst üste aldığı başarısız sonuçlar ile bir türlü aşılamayan yenilgi psikolojisi kentte sabırları taşırdı. Kamuoyunda yükselen ortak seste, mevcut yönetim anlayışı ve teknik heyetle bu derin krizin aşılamayacağı vurgulanarak topyekün istifa ve değişim çağrısı yapıldı.\n\nKulüp yöneticilerine koltuklarını kulübün geleceğinin önüne koymayarak fedakarlık yapmaları ve görevi devretmeleri çağrısında bulunuldu. Ortaya çıkan bu tablonun kesinlikle bir tesadüf olmadığı, meselenin sadece sportif bir başarısızlık değil kentin prestiji ve ortak onuru olduğu kaydedildi.\n\nTakımın sahipsiz bırakılmaması için Gaziantep Valiliği, milletvekilleri, büyükşehir ve ilçe belediye başkanları ile Gaziantep iş dünyasına çağrıda bulunularak, acil şekilde tek bir masa etrafında toplanıp kulübün geleceğini kurtaracak somut bir yol haritasının çizilmesi istendi.\n\nSizce Gaziantep FK'nın bu krizden çıkması için yönetim ve teknik ekip değişmeli mi, şehrin dinamikleri nasıl bir adım atmalı?\n\n📰 Kaynak: Olay Medya\n\n#GaziantepFK #Gaziantep #GaziantepHaber #SüperLig #GaziantepSpor #Futbol #İstifa",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-15T15:32:10.735708+00:00"
     }
   },
   "seen_articles": {
@@ -7765,7 +7827,14 @@
     "81aa556b941346768250894a0789160c": "2026-12-15T09:31:42.168108+00:00",
     "cb0d2ebb91a9a86b98abc77909caec72": "2026-12-15T09:31:42.168108+00:00",
     "fa2e4dc03651d6cd793d556e529c8cdf": "2026-12-15T12:31:25.414618+00:00",
-    "562d7c408f31ae4f00cfa22fa4dbda01": "2026-12-15T12:31:25.414618+00:00"
+    "562d7c408f31ae4f00cfa22fa4dbda01": "2026-12-15T12:31:25.414618+00:00",
+    "2a233bcd1b810fdfb7cf3733f73667ea": "2026-12-15T15:32:13.129837+00:00",
+    "64207d5e07c6c8c4252be7bbbd9df30a": "2026-12-15T15:32:13.129837+00:00",
+    "e4164f1a1ff3e4c947e5c672a621a270": "2026-12-15T15:32:13.129837+00:00",
+    "b78bfc01eb5b4b2acfbbdc260b013016": "2026-12-15T15:32:13.129837+00:00",
+    "ebd7719daf8bae987d6a1faab6c9875a": "2026-12-15T15:32:13.129837+00:00",
+    "04f4c5b043ca3e9484415b234b47b615": "2026-12-15T15:32:13.129837+00:00",
+    "65be4686c6dbd8ce00a1cb0911e6ddb4": "2026-12-15T15:32:13.129837+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
