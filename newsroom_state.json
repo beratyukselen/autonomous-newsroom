@@ -7183,6 +7183,68 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-15T05:31:43.119966+00:00"
+    },
+    "0e59438b-4b3c-44ad-8a7d-e008049c13b8": {
+      "id": "0e59438b-4b3c-44ad-8a7d-e008049c13b8",
+      "cluster_id": "d55f2206-2af7-44a7-98e2-0edb097b9205",
+      "category": "ASAYIS",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "726de30f-eaec-470a-a20e-7f401009fbfa",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / SON DAKİKA",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "GAZİANTEP'TE DEV OPERASYON",
+          "headline_accent": "1.314 ARANAN ŞAHIS YAKALANDI!",
+          "subheadline": "Jandarma ve JASAT ekiplerinin kasım ayı boyunca sürdürdüğü nefes kesen operasyonlarda yakalanan şahıslardan 125'i tutuklanarak cezaevine gönderildi.",
+          "background_image": "state/media/backgrounds/bg_d55f2206-2af7-44a7-98e2-0edb097b9205.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "user",
+              "highlight_title": "1.314 Gözaltı",
+              "body_text": "JASAT koordinesinde kasım ayı boyunca il genelinde yakalandı."
+            },
+            {
+              "icon": "gavel",
+              "highlight_title": "125 Tutuklama",
+              "body_text": "Haklarında kesinleşmiş hapis cezası bulunan şahıslar cezaevine gönderildi."
+            },
+            {
+              "icon": "check",
+              "highlight_title": "1.189 Kişi Sevk",
+              "body_text": "İfade işlemleri için aranan şüpheliler adli mercilere çıkarıldı."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_d55f2206-2af7-44a7-98e2-0edb097b9205.jpg",
+        "title": "Gaziantep'te dev operasyon: 1.314 aranan şahıs yakalandı",
+        "category": "ASAYIS",
+        "district": "Gaziantep",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 52.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_d55f2206.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/asayis/17425488/gaziantepte-dev-operasyon-1-314-aranan-sahis-yakalandi"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_d55f2206.jpg",
+      "caption": "Gaziantep İl Jandarma Komutanlığı ve JASAT ekipleri, Cumhuriyet Başsavcılığı koordinesinde kasım ayı boyunca il genelinde aranan şahıslara yönelik dev operasyonlara imza attı.\n\nAsayiş ve çeşitli suçlardan aranan kişilere yönelik yürütülen kapsamlı çalışmalar neticesinde tam 1.314 şahıs yakalanarak gözaltına alındı.\n\nİşlemlerinin ardından adli makamlara sevk edilen şüphelilerden, haklarında kesinleşmiş ceza ve yakalama kararı bulunan 125'i tutuklanarak cezaevine teslim edilirken; ifade işlemleri için aranan 1.189 kişi ise savcılık ve mahkemelere sevk edildi.\n\nSizce denetimlerin bu şekilde aralıksız artarak devam etmesi sokak güvenliğine nasıl yansıyor?\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #sondakika #asayiş #jandarma #jasat #operasyon #gaziantephaber #şahinbey",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-15T09:31:40.329285+00:00"
     }
   },
   "seen_articles": {
@@ -7546,7 +7608,12 @@
     "b8d6f3acda2c12ef45c7e4cbdc7a1d39": "2026-12-14T22:41:38.443843+00:00",
     "04788e19a6b648dcc97d3553816403c6": "2026-12-14T22:41:38.443843+00:00",
     "43c3b20851b0ecfcbad973239840e724": "2026-12-15T05:31:45.506895+00:00",
-    "603e0dd09fdeade3e047c1670d2a032e": "2026-12-15T05:31:45.506895+00:00"
+    "603e0dd09fdeade3e047c1670d2a032e": "2026-12-15T05:31:45.506895+00:00",
+    "c9be7e164f5677d227ae41ae74982122": "2026-12-15T09:31:42.168108+00:00",
+    "1bda6fb6328a37da1f5e0b920a5a75e9": "2026-12-15T09:31:42.168108+00:00",
+    "71c62de065e110d348a39c2326a024c9": "2026-12-15T09:31:42.168108+00:00",
+    "81aa556b941346768250894a0789160c": "2026-12-15T09:31:42.168108+00:00",
+    "cb0d2ebb91a9a86b98abc77909caec72": "2026-12-15T09:31:42.168108+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
