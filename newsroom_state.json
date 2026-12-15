@@ -7457,6 +7457,70 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-15T15:32:10.735708+00:00"
+    },
+    "11d3aa0d-1aaa-4459-8d00-dfa0741201d6": {
+      "id": "11d3aa0d-1aaa-4459-8d00-dfa0741201d6",
+      "cluster_id": "714f7350-4b07-4697-bbc4-079ea96a2149",
+      "category": "SPOR",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "OCEAN_CIVIC",
+        "trace_id": "b57aa50f-bb0b-40bf-a54b-774b40d4cd3a",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "OCEAN_CIVIC",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / GAZİANTEP",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "KENTİN ONUR MESELESİ",
+          "headline_white": "GAZİANTEP FK'DA KRİZ DERİNLEŞTİ:",
+          "headline_accent": "TOPYEKÜN İSTİFA ÇAĞRISI!",
+          "subheadline": "Üst üste gelen mağlubiyetler ve sahada aşılmayan yenilgi psikolojisi Gaziantep'te sabırları taşırdı. Taraftar ve kamuoyu yönetim ile teknik heyeti görevi devretmeye çağırıyor.",
+          "background_image": "state/media/backgrounds/bg_6d61c9b3_v1.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "trophy",
+              "highlight_title": "Sahada Çöküş",
+              "body_text": "Ligde peş peşe alınan yenilgiler krizin tesadüf olmadığını ve derinleştiğini gösterdi."
+            },
+            {
+              "icon": "quote",
+              "highlight_title": "Açık Çağrı",
+              "body_text": "Yöneticilerin koltuklarını bırakıp kulübün geleceği için istifa etmeleri istendi."
+            },
+            {
+              "icon": "bell",
+              "highlight_title": "Valiliğe Görev",
+              "body_text": "Takımın sahipsiz kalmaması için Gaziantep Valiliği ve kentin dinamikleri göreve davet edildi."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_6d61c9b3_v1.jpg",
+        "title": "Gaziantep FK İçin Onur Meselesi! Bu Tablo Tesadüf Değil",
+        "category": "SPOR",
+        "district": "Gaziantep",
+        "neighborhood": null,
+        "urgency_score": 7,
+        "explore_score": 47.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_6d61c9b3_v1.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/makale/17425504/gaziantep-fk-icin-onur-meselesi-bu-tablo-tesaduf-degil"
+        ],
+        "regen_attempt": 1,
+        "parent_post_id": "6d61c9b3-133a-4cb6-b0e1-59e0ec03ad55"
+      },
+      "rendered_image_path": "state/media/sahinbey_6d61c9b3_v1.jpg",
+      "caption": "Gaziantep FK'nın ligde ve sahada üst üste aldığı başarısız sonuçlar ile bir türlü aşılamayan yenilgi psikolojisi kentte sabırları taşırdı. Kamuoyunda yükselen ortak seste, mevcut yönetim anlayışı ve teknik heyetle bu derin krizin aşılamayacağı vurgulanarak topyekün istifa ve değişim çağrısı yapıldı.\n\nKulüp yöneticilerine koltuklarını kulübün geleceğinin önüne koymayarak fedakarlık yapmaları ve görevi devretmeleri çağrısında bulunuldu. Ortaya çıkan bu tablonun kesinlikle bir tesadüf olmadığı, meselenin sadece sportif bir başarısızlık değil kentin prestiji ve ortak onuru olduğu kaydedildi.\n\nTakımın sahipsiz bırakılmaması için Gaziantep Valiliği, milletvekilleri, büyükşehir ve ilçe belediye başkanları ile Gaziantep iş dünyasına çağrıda bulunularak, acil şekilde tek bir masa etrafında toplanıp kulübün geleceğini kurtaracak somut bir yol haritasının çizilmesi istendi.\n\nSizce Gaziantep FK'nın bu krizden çıkması için yönetim ve teknik ekip değişmeli mi, şehrin dinamikleri nasıl bir adım atmalı?\n\n📰 Kaynak: Olay Medya\n\n#GaziantepFK #Gaziantep #GaziantepHaber #SüperLig #GaziantepSpor #Futbol #İstifa",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-15T15:33:21.812566+00:00"
     }
   },
   "seen_articles": {
