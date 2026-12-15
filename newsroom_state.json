@@ -1,90 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c": {
-      "id": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
-      "cluster_id": "6a50d51a-0e60-4028-a4f3-eff0ca267ee1",
-      "category": "ECZANE",
-      "template_type": "PHARMACY_DUTY",
-      "template_payload": {
-        "card_payload": {
-          "template_type": "PHARMACY_DUTY",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "city_badge": "GAZİANTEP",
-          "district_title": "ŞAHİNBEY",
-          "slogan": "Sağlığınız Her Zaman Önceliğimiz",
-          "duty_start_label": "1 ARALIK 2026 SALI AKŞAMINDAN",
-          "duty_end_label": "2 ARALIK 2026 ÇARŞAMBA SABAHINA KADAR",
-          "background_image": null,
-          "pharmacies": [
-            {
-              "name": "KALKANCI ECZANESI",
-              "address": "İnönü Cad. N:70/A (Eski Garajlar’ da-Murat Otel’i Karşısı)",
-              "phone": "0 (342) 252-42-46"
-            },
-            {
-              "name": "BEGÜL ECZANESİ",
-              "address": "İstiklal Mahallesi 76001 Nolu Sok. (Kafadar Sağlık Ocağı Karşısı , Pazar Pazarının Yanı Taziye Evi Karşısı)",
-              "phone": "0 (342) 336-50-90"
-            },
-            {
-              "name": "DÜZTEPE ECZANESİ",
-              "address": "İnönü Mah. Sadıklar Cad. No:7/A (Yaşam Hastanesi Acil Sağ Çaprazı, Düztepe Büyük Cemevi Karşısı)",
-              "phone": "0 (342) 251-70-70"
-            },
-            {
-              "name": "BİNEVLER RANA ECZANESİ",
-              "address": "Üniversite Bul. N:142/C (Binevler’de Reno Servisi Yanı)",
-              "phone": "0 (342) 339-65-51"
-            },
-            {
-              "name": "DEMİR ECZANESİ",
-              "address": "İbn-i sina mah.190011 nolu cadde Başakevler sitesi no:1DB (Şehir hastanesi acil kapısı karşısı)",
-              "phone": "0 (342) 332-00-32"
-            },
-            {
-              "name": "GÜNEYKENT ECZANESİ",
-              "address": "Güneykent Mahallesi 102208 Nolu Cadde No:9A/B-C (DefaLife hastanesi arkası Acil'in 50 mt yukarısı ışıkların sol köşesi)",
-              "phone": "0 (342) 360-60-16"
-            },
-            {
-              "name": "BAHADIR ECZANESİ",
-              "address": "15 Temmuz Mahallesi 148255 Nolu Cadde No:6/J (Üniversite Hastanesi Poliklinikleri Karşısı)",
-              "phone": "0 (534) 688-66-18"
-            },
-            {
-              "name": "FERYAL ECZANESİ",
-              "address": "Ertuğrulgazi mah. Su yolu cad. No:177/A (Alpet petrol 100 mt. İlerisi)",
-              "phone": "0 (532) 680-88-27"
-            }
-          ]
-        },
-        "title": "1 ARALIK 2026 SALI AKŞAMINDAN — Şahinbey Nöbetçi Eczaneler",
-        "category": "ECZANE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 60.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_pharmacy_20261201.jpg"
-        ],
-        "source_urls": [
-          "https://www.gaziantepeo.org.tr/nobetci-eczaneler"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_pharmacy_20261201.jpg",
-      "caption": "💊 1 ARALIK 2026 SALI AKŞAMINDAN — Gaziantep Şahinbey Nöbetçi Eczaneleri\n\nŞahinbey ilçemizde bugün nöbetçi olan 8 eczanenin güncel adres ve telefon bilgileri görselde yer almaktadır. 🏥\n\nAcil şifalar dileriz. İhtiyacı olabilecek sevdiklerinizle paylaşmayı ve kaydetmeyi unutmayın! 👇\n\n#şahinbey #gaziantep #nöbetçieczane #şahinbeynöbetçieczane #sahinbeysondakika",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-11-30T23:29:42.530493+00:00"
-    },
     "dbb9d42f-6f8c-4121-8b77-ddb1710d02f4": {
       "id": "dbb9d42f-6f8c-4121-8b77-ddb1710d02f4",
       "cluster_id": "4938c9bc-f53d-4817-be76-07fa217a6cbb",
@@ -7205,6 +7121,68 @@
       "instagram_media_id": "18119608577139966",
       "published_at": "2026-12-15T05:01:40.986530+00:00",
       "created_at": "2026-12-15T05:01:40.986608+00:00"
+    },
+    "75826168-322d-4cd7-94b2-8956c3234395": {
+      "id": "75826168-322d-4cd7-94b2-8956c3234395",
+      "cluster_id": "1be459c4-0ae3-4fe4-9e86-bbfa79199e64",
+      "category": "EKONOMI",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "EMERALD_GOOD",
+        "trace_id": "0b7505a1-c68f-4e32-bfcd-cf1b474ea076",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "EMERALD_GOOD",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "GAZİANTEP EMLAK RAPORU",
+          "headline_white": "EN UYGUN KİRALIK EVLER",
+          "headline_accent": "BU 5 MAHALLEDE TOPLANDI",
+          "subheadline": "Gaziantep'te artan kira maliyetlerine karşı bütçe dostu konut arayanlar Şahinbey ve Şehitkamil'deki alternatif semtlere yöneliyor; işte öne çıkan o mahalleler.",
+          "background_image": "state/media/backgrounds/bg_1be459c4-0ae3-4fe4-9e86-bbfa79199e64.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "Şahinbey'in 3 Semti",
+              "body_text": "Düztepe, Vatan ve Güzelvadi mahalleleri hem ulaşım kolaylığı hem de müstakil ve esnek bütçeli kiralık alternatifleriyle öne çıkıyor."
+            },
+            {
+              "icon": "pin",
+              "highlight_title": "Şehitkamil Tercihleri",
+              "body_text": "Karşıyaka ana arter bağlantısıyla, Gazikent ise sosyal donatıları ve toplu taşıma ağıyla bütçe dostu kiralıklarda ilk sırada."
+            },
+            {
+              "icon": "info",
+              "highlight_title": "Piyasa Ortalamaları",
+              "body_text": "Kent genelinde ortalama konut satış bedelleri Şehitkamil'de 4,77 milyon TL, Şahinbey'de ise 3,95 milyon TL seviyesinde."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_1be459c4-0ae3-4fe4-9e86-bbfa79199e64.jpg",
+        "title": "Gaziantep'te En Ucuz Kiralık Evler Hangi Mahallelerde?",
+        "category": "EKONOMI",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 60.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_1be459c4.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/ekonomi/17425479/gaziantepte-en-ucuz-kiralik-evler-hangi-mahallelerde"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_1be459c4.jpg",
+      "caption": "Gaziantep genelinde yükselen kira ve konut maliyetleri, ev arayan vatandaşları bütçe dostu semtlere yönlendiriyor. Kent genelinde ortalama konut satış fiyatları Şehitkamil'de 4,77 milyon TL, Şahinbey'de ise 3,95 milyon TL seviyesinde seyrederken; kiralık daire arayışında Şahinbey ve Şehitkamil'in 5 mahallesi sunduğu avantajlarla öne çıkıyor.\n\nŞahinbey ilçesinde çarşı ve pazara yürüme mesafesindeki eski yapı stoku sayesinde dengeli kira fiyatları sunan Düztepe, geniş ailelere hitap eden müstakil konutlarıyla Vatan ve farklı metrekare seçenekleri sağlayan Güzelvadi Mahallesi yoğun talep görüyor. Şehitkamil tarafında ise ana arterlere doğrudan bağlantısıyla Karşıyaka ile okul, sağlık ocağı ve toplu taşıma olanaklarıyla geniş bir alana yayılan Gazikent Mahallesi en güçlü bütçe dostu alternatifleri oluşturuyor.\n\nSizce Gaziantep'te şu an en yaşanabilir ve bütçeye en uygun mahalle hangisi? Kiralarda siz nasıl bir tabloyla karşılaşıyorsunuz?\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #şahinbey #şehitkamil #gaziantepkiralık #düztepe #gazikent #gaziantephaber #gaziantepemlak",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-15T05:31:43.119966+00:00"
     }
   },
   "seen_articles": {
@@ -7566,7 +7544,9 @@
     "f0b92d6d48398a6a83d732a14b8c2fd7": "2026-12-14T22:41:38.443843+00:00",
     "2d0d44753935c9f66ad2849444d8a0de": "2026-12-14T22:41:38.443843+00:00",
     "b8d6f3acda2c12ef45c7e4cbdc7a1d39": "2026-12-14T22:41:38.443843+00:00",
-    "04788e19a6b648dcc97d3553816403c6": "2026-12-14T22:41:38.443843+00:00"
+    "04788e19a6b648dcc97d3553816403c6": "2026-12-14T22:41:38.443843+00:00",
+    "43c3b20851b0ecfcbad973239840e724": "2026-12-15T05:31:45.506895+00:00",
+    "603e0dd09fdeade3e047c1670d2a032e": "2026-12-15T05:31:45.506895+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
