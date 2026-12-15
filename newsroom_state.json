@@ -7182,6 +7182,29 @@
       "instagram_media_id": "17982604233147929",
       "published_at": "2026-12-14T22:42:32.111700+00:00",
       "created_at": "2026-12-14T22:41:36.127919+00:00"
+    },
+    "496b14fe-5ed8-4a6b-a685-3ae8e7121816": {
+      "id": "496b14fe-5ed8-4a6b-a685-3ae8e7121816",
+      "cluster_id": "18f4ee74-4043-49df-bb63-993893eca9bb",
+      "category": "HAVA",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "title": "15 ARALIK 2026 SALI — GÜNAYDIN ŞAHİNBEY",
+        "is_story_only": true,
+        "utility_kind": "MORNING_BRIEF",
+        "rendered_paths": [
+          "state/media/sahinbey_morning_20261215.jpg"
+        ],
+        "story_image_path": "state/media/sahinbey_morning_20261215.jpg",
+        "story_media_id": "18119608577139966",
+        "category": "HAVA"
+      },
+      "rendered_image_path": "state/media/sahinbey_morning_20261215.jpg",
+      "caption": "GÜNAYDIN ŞAHİNBEY — 15 ARALIK 2026 SALI",
+      "approval_status": "AUTO_APPROVED",
+      "instagram_media_id": "18119608577139966",
+      "published_at": "2026-12-15T05:01:40.986530+00:00",
+      "created_at": "2026-12-15T05:01:40.986608+00:00"
     }
   },
   "seen_articles": {
@@ -7559,7 +7582,8 @@
     "pharmacy:20261211": "b9c53f9b-2395-4036-896e-991a681abe49",
     "pharmacy:20261212": "62e6a28c-820e-4132-a9b9-c5f100bb4538",
     "pharmacy:20261213": "34a13e03-a4fd-4e86-996f-60dab68075d6",
-    "pharmacy:20261214": "84b3c5ea-4245-464f-a36d-8455d66b3a7b"
+    "pharmacy:20261214": "84b3c5ea-4245-464f-a36d-8455d66b3a7b",
+    "morning_brief:20261215": "496b14fe-5ed8-4a6b-a685-3ae8e7121816"
   },
   "pending_edits": {}
 }
