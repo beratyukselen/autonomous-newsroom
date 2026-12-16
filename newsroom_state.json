@@ -1,569 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "dbb9d42f-6f8c-4121-8b77-ddb1710d02f4": {
-      "id": "dbb9d42f-6f8c-4121-8b77-ddb1710d02f4",
-      "cluster_id": "4938c9bc-f53d-4817-be76-07fa217a6cbb",
-      "category": "ELEKTRIK",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "AMBER_UTILITY",
-        "trace_id": "c8af72b3-ffb3-4be5-8fb0-0781af2eb6c4",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "AMBER_UTILITY",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "ŞAHİNBEY / BÜLBÜLZADE",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "BÜLBÜLZADE MAHALLESİ",
-          "headline_accent": "SOKAĞA DÖKÜLDÜ!",
-          "subheadline": "Şahinbey Bülbülzade Mahallesi'nde günlerdir süren elektrik kesintilerine isyan eden vatandaşlar sokağa indi. Kesintiler sürerse eylem kararı alındı.",
-          "background_image": "https://cdn.olaymedya.com/news/149729.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "bolt",
-              "highlight_title": "Elektrik Yok",
-              "body_text": "Günlerdir süren kesintiler hayatı felç etti."
-            },
-            {
-              "icon": "pin",
-              "highlight_title": "Sokakta Tepki",
-              "body_text": "Mahalle halkı toplanarak tepkisini gösterdi."
-            },
-            {
-              "icon": "bell",
-              "highlight_title": "Eylem Uyarısı",
-              "body_text": "Çözüm bulunmazsa eylemler sürecek."
-            }
-          ]
-        },
-        "background_image": "https://cdn.olaymedya.com/news/149729.jpg",
-        "title": "Gaziantep'te Mahalle Sokağa İndi",
-        "category": "ELEKTRIK",
-        "district": "Şahinbey",
-        "neighborhood": "Bülbülzade",
-        "urgency_score": 8,
-        "explore_score": 66.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_4938c9bc.jpg"
-        ],
-        "source_urls": [
-          "https://www.olaymedya.com/gaziantephaberler-gaziantep/17425155/gaziantepte-mahalle-sokaga-indi"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_4938c9bc.jpg",
-      "caption": "⚡ Gaziantep Şahinbey'e bağlı Bülbülzade Mahallesi'nde günlerdir devam eden elektrik kesintileri vatandaşları sokağa döktü!\n\nKaranlıkta kalan mahalle sakinleri tepkilerini sokaklarda gösterirken, elektrik kesintilerinin devam etmesi durumunda eylemlerini sürdüreceklerini açıkladı.\n\n📍 Sizin mahallenizde durumlar nasıl? Yorumlarda paylaşın!\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #sahinbey #bulbulzade #elektrikkesintisi #gaziantepsondakika #sahinbeysondakika #gaziantephaber #sondakika",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-01T22:42:26.366434+00:00"
-    },
-    "ddc71306-1586-4e3a-b48e-e8a084c22312": {
-      "id": "ddc71306-1586-4e3a-b48e-e8a084c22312",
-      "cluster_id": "f985f1c2-f0ba-4eaa-8a0e-816929eb7cd8",
-      "category": "SPOR",
-      "template_type": "VIRAL_CAROUSEL",
-      "template_payload": {
-        "theme": "EMERALD_GOOD",
-        "trace_id": "7843f284-8c26-4bda-8e45-6b1a0a2d6fea",
-        "card_payload": {
-          "template_type": "VIRAL_CAROUSEL",
-          "theme": "EMERALD_GOOD",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "cover_image": "https://www.sahinbey.bel.tr/upload/tr/resim/haberyonetimi/01122026150429_1095_582_id_11072.jpg",
-          "hook_headline": "DÜNYA ÜÇÜNCÜSÜ AMPUTE MİLLİ TAKIMI VALİ ÇEBER'İ ZİYARET ETTİ",
-          "hook_subheadline": "GURURUMuzsunuz",
-          "detail_lead": "Dünya Kupası'nda üçüncülük elde eden Ampute Milli Takımı ve Şahinbey Belediye Başkanı Mehmet Tahmazoğlu, Gaziantep Valisi Kemal Çeber'i makamında ziyaret etti.",
-          "detail_paragraphs": [
-            "Dünya Kupası'nda üçüncülük kupasını kaldıran Ampute Milli Takımı'nın gurur dolu heyeti Gaziantep'te ağırlandı.",
-            "Şahinbey Ampute Futbol Takımı'ndan milli kadroda yer alan 4 başarılı sporcu ve antrenörleri, Şahinbey Belediye Başkanı Mehmet Tahmazoğlu ile birlikte Gaziantep Valisi Kemal Çeber'i ziyaret etti.",
-            "Ziyaret sırasında Vali Çeber'e milli takım forması ve kaleci Mert Yıldız'ın imzalı forması hediye edildi.",
-            "Başkan Mehmet Tahmazoğlu, Şahinbey'in spora ve sporcuya destek vermeye devam edeceğini vurguladı."
-          ]
-        },
-        "background_image": "https://www.sahinbey.bel.tr/upload/tr/resim/haberyonetimi/01122026150429_1095_582_id_11072.jpg",
-        "title": "Dünya Üçüncüsü Ampute Milli Takımı'ndan Vali Çeber'e Ziyaret",
-        "category": "SPOR",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 6,
-        "explore_score": 50.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_f985f1c2_01.jpg",
-          "state/media/sahinbey_f985f1c2_02.jpg"
-        ],
-        "source_urls": [
-          "https://www.sahinbey.bel.tr/haber/1/11072/dunya-ucuncusu-ampute-milli-takimindan-vali-cebere-ziyaret.aspx"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_f985f1c2_01.jpg",
-      "caption": "Dünya üçüncüsü olan Ampute Milli Takımımızın kahramanları ve Şahinbey Belediye Başkanımız Mehmet Tahmazoğlu, Gaziantep Valimiz Kemal Çeber'i makamında ziyaret etti. Şahinbey'in gururu olan sporcularımızı tebrik ediyoruz! 🇹🇷⚽\n\n📰 Kaynak: Şahinbey Belediyesi\n\n#Şahinbey #Gaziantep #AmputeMilliTakımı #MehmetTahmazoğlu #KemalÇeber #DünyaÜçüncüsü #Spor #SonDakika",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "18095620247203178",
-      "published_at": "2026-12-01T23:19:50.593005+00:00",
-      "created_at": "2026-12-01T23:18:16.217067+00:00"
-    },
-    "46e34ee9-43ed-4577-a65b-b0f93267f97a": {
-      "id": "46e34ee9-43ed-4577-a65b-b0f93267f97a",
-      "cluster_id": "b2f20369-b8a3-4cd7-98d8-2196d7638aa2",
-      "category": "BELEDIYE",
-      "template_type": "VIRAL_CAROUSEL",
-      "template_payload": {
-        "theme": "OCEAN_CIVIC",
-        "trace_id": "94717132-bdb2-4ba8-97ad-5cff16460be5",
-        "card_payload": {
-          "template_type": "VIRAL_CAROUSEL",
-          "theme": "OCEAN_CIVIC",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "cover_image": "https://www.sahinbey.bel.tr/upload/tr/resim/haberyonetimi/01122026145950_1095_582_id_11070.jpeg",
-          "hook_headline": "UMRE ÖDÜLLÜ KİTAP OKUMA YARIŞMASINDA YENİ HEYECAN",
-          "hook_subheadline": "ŞAHİNBEY'DE GELENEK SÜRÜYOR",
-          "detail_lead": "Şahinbey Belediyesi'nin gelenekselleşen ödüllü kitap okuma yarışmasında heyecan başladı. Lise öğrencileri hem okuyacak hem de Umre ödülü için yarışacak.",
-          "detail_paragraphs": [
-            "Şahinbey Belediyesi tarafından Gaziantep Valiliği, İl Milli Eğitim Müdürlüğü ve İl Müftülüğü iş birliğiyle geleneksel olarak düzenlenen Umre Ödüllü Kitap Okuma Yarışması'nın hazırlıkları tüm hızıyla başladı.",
-            "Proje kapsamında lise öğrencilerine Salih Suruç'un kaleme aldığı 'Allah’ın Elçisi Hz. Muhammed’in Hayatı' kitabı ücretsiz olarak dağıtıldı.",
-            "Binlerce gencin katılımıyla gerçekleşecek olan sınav, 18 Aralık tarihinde saat 09.30'da yapılacak.",
-            "2017 yılından bu yana büyük bir gelenek haline gelen proje ile bugüne kadar yüzlerce başarılı öğrenci Umre ziyareti ile ödüllendirildi."
-          ]
-        },
-        "background_image": "https://www.sahinbey.bel.tr/upload/tr/resim/haberyonetimi/01122026145950_1095_582_id_11070.jpeg",
-        "title": "Umre Ödüllü Kitap Okuma Yarışmasında Yeni Heyecan",
-        "category": "BELEDIYE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 6,
-        "explore_score": 50.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_b2f20369_01.jpg",
-          "state/media/sahinbey_b2f20369_02.jpg"
-        ],
-        "source_urls": [
-          "https://www.sahinbey.bel.tr/haber/1/11070/umre-odullu-kitap-okuma-yarismasinda-yeni-heyecan.aspx"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_b2f20369_01.jpg",
-      "caption": "Şahinbey Belediyesi'nden gençlere unutulmaz ödül! 🕋📚 Umre Ödüllü Kitap Okuma Yarışması için hazırlıklar başladı. Lise öğrencilerimize ücretsiz dağıtılan kitaplarla başlayacak bu heyecan, 18 Aralık'taki sınavla zirve yapacak. Detaylar profilimizdeki bağlantıda ve hikayemizde! 👇\n\n📰 Kaynak: Şahinbey Belediyesi\n\n#Şahinbey #Gaziantep #ŞahinbeySonDakika #UmreÖdülü #KitapOkumaYarışması #Eğitim #ŞahinbeyBelediyesi #MehmetTahmazoğlu",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-01T23:21:27.743059+00:00"
-    },
-    "216c1273-d9ee-4bbe-8e04-1d24e77da562": {
-      "id": "216c1273-d9ee-4bbe-8e04-1d24e77da562",
-      "cluster_id": "92b68c8e-613e-488c-870f-c31ed019e026",
-      "category": "ASAYIS",
-      "template_type": "MEMORIAL_CARD",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "1891c1d7-c4c0-45fa-9ad3-ecdae0476137",
-        "card_payload": {
-          "template_type": "MEMORIAL_CARD",
-          "theme": "NOIR_MEMORIAL",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "header_badge": "BAŞIMIZ SAĞ OLSUN",
-          "person_name": "PARK KAVGASINDA",
-          "person_subtitle": "MÜEBBET İSTEMİ",
-          "portrait_image": null,
-          "message_body": "Gaziantep'in Şahinbey ilçesinde parkta çıkan bıçaklı kavgada 25 yaşındaki Ferhat Karadağ'ın hayatını kaybetmesiyle ilgili soruşturma tamamlandı. 2 sanık hakkında müebbet hapis cezası istendi.",
-          "funeral_info": "Gaziantep'in Şahinbey ilçesinde 3 Mayıs tarihinde bir parkta iki grup arasında çıkan bıçaklı kavgada 25 yaşındaki Ferhat Karadağ hayatını kaybetmişti. Olayla ilgili yürütülen soruşturma tamamlandı."
-        },
-        "title": "Gaziantep'te park kavgasında 1 kişi yaşamını yitirdi, 2 sanığa müebbet hapis istendi",
-        "category": "ASAYIS",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 9,
-        "explore_score": 77.0,
-        "source_count": 2,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_92b68c8e.jpg"
-        ],
-        "source_urls": [
-          "https://www.sondakika.com/3-sayfa/haber-gaziantep-te-park-kavgasinda-1-kisi-yasamini-20468227/",
-          "https://www.haberler.com/3-sayfa/gaziantep-te-parkta-1-kisinin-oldugu-kavgada-2-20468226-haberi/"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_92b68c8e.jpg",
-      "caption": "Şahinbey'de parkta yaşanan ve Ferhat Karadağ'ın hayatını kaybettiği bıçaklı kavgaya ilişkin soruşturma tamamlandı. 2 sanık hakkında müebbet hapis cezası isteniyor. Sizce bu tür olayların önüne geçmek için parklardaki güvenlik önlemleri nasıl artırılmalı?\n\n📰 Kaynak: SonDakika.com, Haberler.com\n\n#Şahinbey #Gaziantep #SonDakika #Asayiş #Adalet #Haber #Güneykent",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-01T23:39:01.399592+00:00"
-    },
-    "9d8313d1-a5ef-4a7e-b6e3-131486f1d4a0": {
-      "id": "9d8313d1-a5ef-4a7e-b6e3-131486f1d4a0",
-      "cluster_id": "8df9906a-2221-40a8-bcf0-8b3eba4361bc",
-      "category": "ASAYIS",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "177366e2-615e-4966-9762-c4e865263997",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "ŞAHİNBEY / GEYLANİ",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "ŞAHİNBEY'DE KANLI CİNAYET",
-          "headline_accent": "KATİL ZANLISI TUTUKLANDI",
-          "subheadline": "Geylani Mahallesi'nde dini nikahlı eşini ve üvey oğlunu tabancayla vurarak öldüren Cemal Y. çıkarıldığı hakimlikçe tutuklandı.",
-          "background_image": "state/media/backgrounds/bg_8df9906a-2221-40a8-bcf0-8b3eba4361bc.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "pin",
-              "highlight_title": "OLAY YERİ",
-              "body_text": "Gaziantep'in Şahinbey ilçesi Geylani Mahallesi'ndeki bir evde meydana geldi."
-            },
-            {
-              "icon": "gavel",
-              "highlight_title": "TUTUKLAMA",
-              "body_text": "Emniyetteki işlemleri tamamlanan şüpheli, çıkarıldığı nöbetçi hakimlikçe cezaevine gönderildi."
-            },
-            {
-              "icon": "info",
-              "highlight_title": "TARTIŞMA KAVGASI",
-              "body_text": "Cemal Yılmaz (58) ile dini nikahlı eşi ve üvey oğlu arasında tartışma çıktı."
-            }
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_8df9906a-2221-40a8-bcf0-8b3eba4361bc.jpg",
-        "title": "Gaziantep'te dini nikahlı eşi ve üvey oğlunu öldüren şüpheli tutuklandı",
-        "category": "ASAYIS",
-        "district": "Şahinbey",
-        "neighborhood": "Geylani",
-        "urgency_score": 10,
-        "explore_score": 88.0,
-        "source_count": 2,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_8df9906a.jpg"
-        ],
-        "source_urls": [
-          "https://yerel-haberler.haberturk.com/gaziantep-haberleri/gaziantepte-dini-nikahli-esi-ve-uvey-oglunu-olduren-supheli-tutuklandi-33698469",
-          "https://yerel-haberler.haberturk.com/gaziantep-haberleri/gaziantepte-bir-kisi-dini-nikahli-esi-ve-uvey-oglunu-oldurdu-33690348"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_8df9906a.jpg",
-      "caption": "Şahinbey Geylani Mahallesi'nde yaşanan vahşi olayda dini nikahlı eşini ve üvey oğlunu hayattan koparan katil zanlısı adalete teslim edildi. Emniyetteki işlemlerinin ardından mahkemeye sevk edilen zanlı tutuklanarak cezaevine gönderildi.\n\nSizce bu tür şiddet olaylarının önüne geçmek için cezalar yeterli mi? Yorumlarda buluşalım.\n\n📰 Kaynak: Habertürk\n\n#Şahinbey #Gaziantep #SonDakika #Asayiş #Geylani #Adalet #Güncel #Haber #GaziantepHaber #ŞahinbeySonDakika",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-01T23:46:10.527001+00:00"
-    },
-    "88d563cc-b8a7-48c5-8ac4-ed65e1eed9d5": {
-      "id": "88d563cc-b8a7-48c5-8ac4-ed65e1eed9d5",
-      "cluster_id": "064a231f-734d-4044-aeb2-983f811d32f4",
-      "category": "SPOR",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "EMERALD_GOOD",
-        "trace_id": "1ce8f17f-0d4d-478e-bb7b-c7478ed31514",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "EMERALD_GOOD",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "KUPA'DA GÖVDE GÖSTERİSİ",
-          "headline_white": "VOLKAN DEMİREL'Lİ",
-          "headline_accent": "GAZİANTEP FK YIKTI GEÇTİ!",
-          "subheadline": "Ziraat Türkiye Kupası 4. Tur maçında Aliağa FK'yı konuk eden Gaziantep FK, rakibine gol yağdırdı ve sahadan 6-0 galibiyetle ayrıldı.",
-          "background_image": "https://cdn.olaymedya.com/news/149724.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "trophy",
-              "highlight_title": "Net Skor",
-              "body_text": "Gaziantep FK rakibini 6-0 yenerek üst tura adını yazdırdı."
-            },
-            {
-              "icon": "user",
-              "highlight_title": "Demirel Etkisi",
-              "body_text": "Volkan Demirel'in öğrencileri sahada fırtına gibi esti."
-            },
-            {
-              "icon": "check",
-              "highlight_title": "Kupa Hedefi",
-              "body_text": "Kırmızı-siyahlı ekip kupada yoluna doludizgin devam ediyor."
-            }
-          ]
-        },
-        "background_image": "https://cdn.olaymedya.com/news/149724.jpg",
-        "title": "Volkan Demirel'li Gaziantep FK Yıktı Geçti! 6-0",
-        "category": "SPOR",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 7,
-        "explore_score": 79.0,
-        "source_count": 3,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_064a231f.jpg"
-        ],
-        "source_urls": [
-          "https://www.olaymedya.com/spor/17425150/volkan-demirelli-gaziantep-fk-yikti-gecti-6-0",
-          "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcEI4c19hNkxkV3NKT21nRmJPUnAtYVVoTGFCdXpBbzFtOGV1b3NRUWE1c1FvdDR5cXBTLVFRa2FuQU53U3lTQmZhX0VOWmFkXzl5RGh0MUFYSXcxaGUtZG1sNUF3NVlCUk1obkNlTS1BMG5aSG1SYktod1ZYWEpLUFJLQdIBgwFBVV95cUxQcEI4c19hNkxkV3NKT21nRmJPUnAtYVVoTGFCdXpBbzFtOGV1b3NRUWE1c1FvdDR5cXBTLVFRa2FuQU53U3lTQmZhX0VOWmFkXzl5RGh0MUFYSXcxaGUtZG1sNUF3NVlCUk1obkNlTS1BMG5aSG1SYktod1ZYWEpLUFJLQQ?oc=5",
-          "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdUJZeVRzV041VlR0SnVieVYweEpVZ09WQlIzR3VOQ2hONVdIMHpJTFRVdWtVUWxqeVNZdzVQcEpVdDk1UGJLNUpYSFV0ODQ5d2NPcXlPQm1TWXFKWW1EdDk2TkZYeHk3Z3ZJeFFabW5TMnA4VTd2VGlxeWhrVGFxR1IweWxJYWUzV1dqQ2IyMVFVVmJUTmhFOHVB?oc=5"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_064a231f.jpg",
-      "caption": "Volkan Demirel yönetimindeki Gaziantep FK, Ziraat Türkiye Kupası 4. Tur maçında Aliağa FK karşısında adeta gol şov yaptı ve sahadan 6-0 galip ayrılarak üst tura yükseldi! ⚽🔥\n\nSizce Gaziantep FK'nın bu sezon kupadaki hedefi ne olmalı? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: Olay Medya, Gaziantep Haber, Habertürk\n\n#GaziantepFK #VolkanDemirel #ZiraatTürkiyeKupası #Şahinbey #Gaziantep #Futbol #SonDakika #Spor",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-01T23:59:02.137782+00:00"
-    },
-    "fa4eb50e-d399-4c41-a658-fad03927a158": {
-      "id": "fa4eb50e-d399-4c41-a658-fad03927a158",
-      "cluster_id": "7ba6d700-cf12-4296-b5aa-fad81ca024c7",
-      "category": "ELEKTRIK",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "AMBER_UTILITY",
-        "trace_id": "1c2d2f2c-ef46-45f4-b9ec-7ddcfff6e5ae",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "AMBER_UTILITY",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "PLANLI KESİNTİ",
-          "headline_white": "ŞAHİNBEY'DE 1 SAATLİK",
-          "headline_accent": "ELEKTRIK KESINTISI!",
-          "subheadline": "02 Aralık 2026 tarihinde Gaziantep'in Şahinbey ilçesinde şebeke iyileştirme çalışmaları nedeniyle planlı kesinti yaşanacak.",
-          "background_image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "calendar",
-              "highlight_title": "Tarih",
-              "body_text": "02 Aralık 2026 tarihinde gerçekleşecektir."
-            },
-            {
-              "icon": "clock",
-              "highlight_title": "Süre",
-              "body_text": "Planlanan kesinti yaklaşık 1 saat sürecek."
-            },
-            {
-              "icon": "pin",
-              "highlight_title": "Bölge",
-              "body_text": "Gaziantep Şahinbey genelini etkileyecek."
-            }
-          ]
-        },
-        "background_image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-        "title": "Şahinbey 02/Aralık 2026 Tarihinde 1 Saat Sürecek Elektrik Kesintisi Planlanmaktadır - guncelkesintiler.com",
-        "category": "ELEKTRIK",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 84.0,
-        "source_count": 3,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_7ba6d700.jpg"
-        ],
-        "source_urls": [
-          "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUC04T29ud1F5emdDRk5MTVJTcVI0RV9FTHNKSl96ajlIRHFLdXFBX0syRm1DRFZqWXNfdUZiQU1HdVk3Z1FGaTdSM1Etck1WOWUtVUk4cHFYQ0diWWRyX0NrclFxVWMyT0pJd0J6TnNHWFdmcEVXYVlCYkRzV2Y2ZXRVVGNCSjFYa0Y3cl9tYTBVWGw3TUVXMzl5Nmt5N0tfWFUyME56bW1WbzhmNlN3TDNZVThoSVRFNlRkLXVXUXY0T25QYUNiWk5haTRBWUppQTc0MEo1c2I?oc=5",
-          "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY3NndGZqdS1Md0cwR1k1VGM1dlJsS01fR29pMENMVlVCV1B4NzItdUZ1MnhVNW1ubVZKVWtDdUhjZnRfOEZ3Z2VMV0hONUp3TWE1c1pPZmhod3lyZTc1a0kta05zTWxRR3VTWjRHcUZRWjlTWkJERGg2MFFzcF80SzFlR2M3WVFBZFdTNjJqTGlhdXdYNm5yd201QUtlQmNFMFc1YXJwUHp6eUplczZqVFR4QjBYUQ?oc=5",
-          "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQWRzTGdScnAtSXBxd0hSM043RTUtSjZGWVAwS3ZpdlBNMzRfMUpsQkczM29PS1pIOFNYWXhqME9oZmM2R2JmOThmeEd3MEN6NmNjcWJTWkJyWnptdW5nUklnQUxST1UyZEhiVHlOVVhsSjc1RlRmdnJNU0h2NV83SF9fdEg2YllicVNUNHhDNTYwWEU?oc=5"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_7ba6d700.jpg",
-      "caption": "Şahinbey'de elektrik kesintisi kapıda! ⚠️ 02 Aralık 2026 tarihinde Şahinbey genelinde planlanan 1 saatlik elektrik kesintisi için hazırlıklı olun. Detaylar ve güncel gelişmeler için takipte kalın.\n\nSizce bu tür planlı kesintiler günlük hayatınızı ne kadar etkiliyor? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: guncelkesintiler.com, Gaziantep Postası\n\n#Şahinbey #Gaziantep #ElektrikKesintisi #SonDakika #ŞahinbeySonDakika #GaziantepHaber #Güncel",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-02T00:01:37.150413+00:00"
-    },
-    "76922dd0-93ae-424c-9e89-d89e07a93300": {
-      "id": "76922dd0-93ae-424c-9e89-d89e07a93300",
-      "cluster_id": "965e003f-3da7-4a9a-a81c-d8270cbb8d72",
-      "category": "BELEDIYE",
-      "template_type": "VIRAL_CAROUSEL",
-      "template_payload": {
-        "theme": "EMERALD_GOOD",
-        "trace_id": "d1e28c94-379c-4307-9a68-94a7ed9c85cc",
-        "card_payload": {
-          "template_type": "VIRAL_CAROUSEL",
-          "theme": "EMERALD_GOOD",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "cover_image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-          "hook_headline": "ŞAHİNBEY'DEN 121 ENGELLİ VATANDAŞA TEKERLEKLİ SANDALYE DESTEĞİ!",
-          "hook_subheadline": "SOSYAL BELEDİYECİLİK",
-          "detail_lead": "Şahinbey Belediyesi'nin sosyal destek projeleri kesintisiz devam ediyor; Gaziantep'te yaşayan 121 engelli vatandaş daha hayata umutla bağlanıyor.",
-          "detail_paragraphs": [
-            "Şahinbey Belediyesi, sosyal belediyecilik alanındaki öncü çalışmalarına bir yenisini daha ekleyerek bölgedeki engelli vatandaşların hayatını kolaylaştırmaya devam ediyor.",
-            "Gerçekleştirilen son sosyal destek çalışması kapsamında, ihtiyaç sahibi 121 engelli vatandaşa tekerlekli sandalyeleri titizlikle teslim edildi.",
-            "Ulusal ve yerel ajansların da geniş yer verdiği bu anlamlı proje, vatandaşların günlük yaşamda yaşadığı ulaşım engellerini ortadan kaldırmayı hedefliyor.",
-            "Şahinbey Belediyesi yetkilileri, ilçede kimsenin yalnız olmadığını belirterek bu tür sosyal sorumluluk projelerinin artarak süreceğini vurguladı."
-          ]
-        },
-        "background_image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-        "title": "Şahinbey'den 121 engelli vatandaşa tekerlekli sandalye desteği - Habertürk",
-        "category": "BELEDIYE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 6,
-        "explore_score": 74.0,
-        "source_count": 3,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_965e003f_01.jpg",
-          "state/media/sahinbey_965e003f_02.jpg"
-        ],
-        "source_urls": [
-          "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcjF0YXlYMmF2V0lGVDd4T0V3S3dMcjZZcmpTcGpSaUxCelFxY29ZNlRSbGtrQmp6X1Q1ZlhyVGNxSGNpWVFQQlRJcDNuV1pyWXJvUFlfVmxuQnBPUFEwUHZrYWtWUThxaS1XN2w1UV9jZ0R4RkN6YnhLWVBIM0NuOE5acE9zc3gzYmF3bTkzQV9jU0xaQmh4bUw4ZE1STVh0UGxlWnNGS0ZvQ0E1RGxoYnRlSm9mdUdHMXFzSF92R25yOWs5Ujlj?oc=5",
-          "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeU91SEU3U1NZSkpBUkdqWHBHenhtZTRscDFzSTlWbFVmbmFLVnFjR0p2RU56eGJwWHBXVXluY2ZpbVdpVzc4YTh4ZEgxLUVNM1hoQVJwY1FvYkhmT0xEZFFhYUxIMFFsNTZLM0ZhdHAyYWlzQmQ0Rkxia0M5SDh4SU9OM1NySFZHdE5nd3Z6eDhXNmlwRGUyMDdGMVNxV1h2X1BORg?oc=5",
-          "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeUZlT0NVMHptcTNTWmlqTTNoWkR2ZG0yRldQUEpHaGVpdU10RUREWXUwY2lkbDVZb3QtbHlLcW1EamJRUGR1eFpQV3k2NVAybHpXVGRVV3dPZWd4S1l5OV83TVJMejQ0eW1sX0UtUW1UV1FMcjNkWVBTWDRVRVVIc3J1bmxUUlJkYXl4Wkp2dDF0NjlVTXc?oc=5"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_965e003f_01.jpg",
-      "caption": "Şahinbey Belediyesi'nden anlamlı destek! 💙 Gaziantep genelinde yaşayan 121 engelli vatandaşımıza tekerlekli sandalyeleri ulaştırıldı, hayatlarındaki engeller birer birer kaldırıldı.\n\nSizce yerel yönetimlerin sosyal yardımlaşma projeleri toplumsal dayanışmayı güçlendirmede ne kadar etkili? Görüşlerinizi yorumlarda bizimle paylaşın! 👇\n\n📰 Kaynak: Habertürk, DHA | Demirören Haber Ajansı, Gaziantep Söz\n\n#Şahinbey #Gaziantep #ŞahinbeyBelediyesi #SonDakika #EngelsizYaşam #SosyalBelediyecilik #Haber #GaziantepSonDakika #TekerlekliSandalye #Destek",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-02T00:04:00.713960+00:00"
-    },
-    "a75fda17-a0ed-46cc-8693-32818841c97c": {
-      "id": "a75fda17-a0ed-46cc-8693-32818841c97c",
-      "cluster_id": "7ee0cdb4-4e1c-41c4-b532-d15daa852784",
-      "category": "BELEDIYE",
-      "template_type": "VIRAL_CAROUSEL",
-      "template_payload": {
-        "theme": "EMERALD_GOOD",
-        "trace_id": "adf4d219-d50a-41e0-bdad-bdc46d13b7ee",
-        "card_payload": {
-          "template_type": "VIRAL_CAROUSEL",
-          "theme": "EMERALD_GOOD",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "cover_image": "https://www.sahinbey.bel.tr/upload/tr/resim/haberyonetimi/01122026145532_1095_582_id_11068.jpg",
-          "hook_headline": "Şahinbey Belediyesi'nden Uygun Fiyatlı Zeytinyağı Satışı",
-          "hook_subheadline": "ŞAHİNBEY'DE EKONOMİK DESTEK",
-          "detail_lead": "Üreticiden doğrudan temin edilen kaliteli zeytinyağı Et Satış Noktası'nda 4 bin 250 TL'den vatandaşlara sunuluyor.",
-          "detail_paragraphs": [
-            "Şahinbey Belediyesi, vatandaşların kaliteli ve uygun fiyatlı gıdaya ulaşabilmesi için başlattığı çalışmalara bir yenisini ekledi.",
-            "Üreticilerden doğrudan ve peşin parayla temin edilen zeytinyağı, Et Satış Noktası'nda 4 bin 250 TL fiyatla satışa sunuldu.",
-            "Uygulama sayesinde hem üretici ürününü değerinde satma imkanı buluyor hem de vatandaşlar ekonomik zeytinyağına güvenle ulaşıyor.",
-            "Satışa sunulan ürünlerin dolum ve hazırlık süreçleri zabıta ekipleri ile gıda mühendislerinin titiz denetiminde gerçekleştiriliyor."
-          ]
-        },
-        "background_image": "https://www.sahinbey.bel.tr/upload/tr/resim/haberyonetimi/01122026145532_1095_582_id_11068.jpg",
-        "title": "Belediyemizin Uygun Fiyatlı Zeytinyağına Vatandaştan Yoğun İlgi",
-        "category": "BELEDIYE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 60.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_7ee0cdb4_01.jpg",
-          "state/media/sahinbey_7ee0cdb4_02.jpg"
-        ],
-        "source_urls": [
-          "https://www.sahinbey.bel.tr/haber/1/11068/belediyemizin-uygun-fiyatli-zeytinyagina-vatandastan-yogun-ilgi.aspx"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_7ee0cdb4_01.jpg",
-      "caption": "Şahinbey Belediyesi'nin üreticiden doğrudan temin ederek Et Satış Noktası'nda 4 bin 250 TL'den satışa sunduğu zeytinyağına vatandaşlar yoğun ilgi gösterdi! 🫒✨ Hem üreticinin yüzünü güldüren hem de bütçe dostu olan bu uygulama hakkında siz ne düşünüyorsunuz? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: Şahinbey Belediyesi\n\n#Şahinbey #Gaziantep #ŞahinbeyBelediyesi #Zeytinyağı #SonDakika #HalktanYoğunİlgi #MehmetTahmazoğlu #BelediyeHizmetleri",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-02T01:29:24.097629+00:00"
-    },
-    "b77cd474-9864-40b7-8e3b-496a9245df5f": {
-      "id": "b77cd474-9864-40b7-8e3b-496a9245df5f",
-      "cluster_id": "c3d97b3c-2490-4860-b2af-b748e088e12c",
-      "category": "ELEKTRIK",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "AMBER_UTILITY",
-        "trace_id": "b7601923-d844-468d-9285-c41c92ebf4b1",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "AMBER_UTILITY",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "PLANLI KESİNTİ",
-          "headline_white": "ŞAHİNBEY VE ŞEHİTKAMİL'DE",
-          "headline_accent": "ELEKTRİK KESİNTİSİ!",
-          "subheadline": "Gaziantep şehir merkezinde yapılacak çalışmalar nedeniyle Şahinbey ve Şehitkamil ilçelerinin bazı bölgelerinde elektrik kesintisi yaşanacak.",
-          "background_image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "bolt",
-              "highlight_title": "Etkilenen Bölge",
-              "body_text": "Şahinbey ve Şehitkamil ilçeleri."
-            },
-            {
-              "icon": "calendar",
-              "highlight_title": "Zamanlama",
-              "body_text": "Yarın gün boyu planlı kesinti."
-            },
-            {
-              "icon": "info",
-              "highlight_title": "Uyarı",
-              "body_text": "Vatandaşların tedbirli olması istendi."
-            }
-          ]
-        },
-        "background_image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-        "title": "Gaziantep şehir merkezinde yarın elektrik kesintisi! Şahinbey ve Şehitkamil'de hangi sokaklar etkilenecek? - Batman Rehber Gazetesi",
-        "category": "ELEKTRIK",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 72.0,
-        "source_count": 2,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_c3d97b3c.jpg"
-        ],
-        "source_urls": [
-          "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVTh0eW9ZaWhtQXdIZERsTTZkS21PTDA5c3NBMGNiZGYyUkN2MFFJZ0NzZEpLMkh0MDVCbmxidkRQQWE1ejdDYTgyQkJBWUlGTHdDTnFaU3l2RTVxOHB4QTBReGJkamFvN0NqbjJhRXpfdTZfUm5TQTVnWk0yVHZiUEdMSVNNRl9KYy1HclozeUd2SElIMDROLUZHT1RfdDRxVGVBM0pMV3drdEJaSjhKNVBwVjgwYXVhSmg3WE93QjZCX0tValVrMWhiV1IzX1QtY0E?oc=5",
-          "https://news.google.com/rss/articles/CBMilgFBVV95cUxONUduWjJPbjZ6ZmtpWjZXRkFrNGlqcDNuR3JvUkJTRXFhbGlyUXZla1R6NzhZaFIxZkJCdzZDaUZjVFFqTUlxSmtBb0t1MVhLTEJ5cGEwTEYxUkhCVmRmUUx4NnBHZzdJNnRTZF9yanJRc3RXcEFGZE9oUUY5UVp1TDNWNXZQTHh3eHRGUEZDR2pwRi1KZXfSAZYBQVVfeXFMTjVHbloyT242emZraVo2V0ZBazRpanAzbkdyb1JCU0VxYWxpclF2ZWtUejc4WWhSMWZCQnc2Q2lGY1RRak1JcUprQW9LdTFYS0xCeXBhMExGMVJIQlZkZlFMeDZwR2c3STZ0U2RfcmpyUXN0V3BBRmRPaFFGOVFadUwzVjV2UEx4d3h0RlBGQ0dqcEYtSmV3?oc=5"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_c3d97b3c.jpg",
-      "caption": "Gaziantep'te yaşayanlar dikkat! Şahinbey ve Şehitkamil ilçelerinde yarın planlı elektrik kesintisi yaşanacak. Hazırlığınızı yaptınız mı? Yorumlarda buluşalım! 👇\n\nDetaylar profilimizdeki bağlantıda ve birazdan story'de! 📲\n\n#Gaziantep #Şahinbey #Şehitkamil #ElektrikKesintisi #SonDakika #GaziantepHaber\n\n📰 Kaynak: Batman Rehber Gazetesi, Gaziantep Haber\n\n#Gaziantep #Şahinbey #Şehitkamil #ElektrikKesintisi #SonDakika #GaziantepHaber #ŞahinbeySonDakika",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-02T05:31:16.426486+00:00"
-    },
     "29ba0301-4baf-4ee6-8e71-e797dfc66385": {
       "id": "29ba0301-4baf-4ee6-8e71-e797dfc66385",
       "cluster_id": "8f17379f-3b06-41fb-8618-476be20a004c",
@@ -7547,6 +6984,70 @@
       "instagram_media_id": "18157036411555083",
       "published_at": "2026-12-16T05:02:18.368964+00:00",
       "created_at": "2026-12-16T05:02:18.369031+00:00"
+    },
+    "ec8fdad8-a0a2-42b7-b217-5480587a1283": {
+      "id": "ec8fdad8-a0a2-42b7-b217-5480587a1283",
+      "cluster_id": "6dbec307-14ef-4412-bc3e-842a1721e09d",
+      "category": "BELEDIYE",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "3080e299-8aa0-4fee-b7ff-38778603f30f",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "ŞAHİNBEY'DE DENETİM",
+          "headline_white": "AYNI İHLALİ YİNELEYEN MARKETE",
+          "headline_accent": "7 GÜN KAPATMA CEZASI!",
+          "subheadline": "Şahinbey'de son kullanma tarihi geçmiş ürün satan ve aynı kuralı ikinci kez çiğneyen marketin kepenkleri zabıta ekiplerince 1 hafta süreyle indirildi.",
+          "background_image": "https://foto.sondakika.com/crop/550x345/webp/haber/2026/12/15/gaziantep-sahinbey-de-son-kullanma-tarihi-gec-20528593_sd.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "gavel",
+              "highlight_title": "İkinci İhlal",
+              "body_text": "Tarihi geçmiş ürün satmayı sürdürdüğü tespit edildi."
+            },
+            {
+              "icon": "clock",
+              "highlight_title": "7 Gün Kapatıldı",
+              "body_text": "Zabıta ekipleri marketin faaliyetini 1 hafta durdurdu."
+            },
+            {
+              "icon": "check",
+              "highlight_title": "Taviz Yok",
+              "body_text": "Tahmazoğlu denetimlerin kararlılıkla süreceğini açıkladı."
+            }
+          ]
+        },
+        "background_image": "https://foto.sondakika.com/crop/550x345/webp/haber/2026/12/15/gaziantep-sahinbey-de-son-kullanma-tarihi-gec-20528593_sd.jpg",
+        "title": "Zabıta aynı markete ikinci kez girdi! Bu defa kepenkleri indirdi",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 84.0,
+        "source_count": 3,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_6dbec307.jpg"
+        ],
+        "source_urls": [
+          "https://www.sondakika.com/guncel/haber-sahinbey-de-son-kullanma-tarihi-gecmis-urun-satan-20528594/",
+          "https://www.sondakika.com/guncel/haber-sahinbey-de-son-kullanma-tarihi-gecmis-urun-satan-20528594/",
+          "https://www.sondakika.com/guncel/haber-sahinbey-de-son-kullanma-tarihi-gecmis-urun-satan-20528594/#cmt-box"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_6dbec307.jpg",
+      "caption": "Gaziantep'in Şahinbey ilçesinde halk sağlığının korunması amacıyla denetimlerini aralıksız sürdüren Şahinbey Belediyesi Zabıta Müdürlüğü ekipleri, son kullanma tarihi geçmiş ürün satışı yapan bir zincir/yerel markete baskın düzenledi.\n\nEkiplerin yaptığı resmi incelemede, söz konusu marketin aynı kural ihlalini daha önce de gerçekleştirdiği ve hakkında yasal işlem uygulandığı tespit edildi. İkaz ve cezalara rağmen bozuk ve tarihi geçmiş gıda satmaya devam ettiği belirlenen işletmeye, kuralı ikinci kez çiğnemesi nedeniyle 7 gün süreyle kapatma cezası verildi. Zabıta ekipleri işletmenin kepenklerini indirerek ticari faaliyetlerini 1 hafta boyunca mühürledi.\n\nKonuya ilişkin açıklama yapan Şahinbey Belediye Başkanı Mehmet Tahmazoğlu, ilçe genelinde vatandaşların sağlığını tehdit eden unsurlara karşı tavizsiz denetimlerin kararlılıkla sürdürüleceğini ifade etti.\n\nSiz alışveriş yaparken son kullanma tarihlerini kontrol ediyor musunuz? Kararı nasıl buldunuz?\n\n📰 Kaynak: SonDakika.com\n\n#sahinbey #gaziantep #mehmettahmazoglu #zabita #denetim #halksagligi #gaziantephaber #sondakika",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-16T05:31:18.739373+00:00"
     }
   },
   "seen_articles": {
@@ -7924,7 +7425,10 @@
     "b78bfc01eb5b4b2acfbbdc260b013016": "2026-12-15T15:32:13.129837+00:00",
     "ebd7719daf8bae987d6a1faab6c9875a": "2026-12-15T15:32:13.129837+00:00",
     "04f4c5b043ca3e9484415b234b47b615": "2026-12-15T15:32:13.129837+00:00",
-    "65be4686c6dbd8ce00a1cb0911e6ddb4": "2026-12-15T15:32:13.129837+00:00"
+    "65be4686c6dbd8ce00a1cb0911e6ddb4": "2026-12-15T15:32:13.129837+00:00",
+    "36857d2e270bc0a2ee1c655261be01d0": "2026-12-16T05:31:20.529041+00:00",
+    "db55df6bc4bddf5518db8ee1595e75ed": "2026-12-16T05:31:20.529041+00:00",
+    "a026b21f19f2e0b0b75696e10f6831dd": "2026-12-16T05:31:20.529041+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
