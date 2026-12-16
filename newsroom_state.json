@@ -1,214 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "9a6d6a56-1ea8-4d35-add6-ab5c002b8df3": {
-      "id": "9a6d6a56-1ea8-4d35-add6-ab5c002b8df3",
-      "cluster_id": "7ef47cdd-aa7f-4900-bfea-87b4c8eceb62",
-      "category": "ASAYIS",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "be5bf4d1-338e-43d0-909e-ea0e738ef88f",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "BALIKÇI HAYRİ TAŞKIN",
-          "headline_accent": "CİNAYETİNDE KARAR ÇIKTI",
-          "subheadline": "Gaziantep'te husumetlisi tarafından pompalı tüfekle katledilen balıkçı Hayri Taşkın davasında mahkeme kararını verdi.",
-          "background_image": "https://cdn.olaymedya.com/news/149740.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "gavel",
-              "highlight_title": "KARAR AÇIKLANDI",
-              "body_text": "Mahkeme heyeti dava dosyasını karara bağladı."
-            },
-            {
-              "icon": "bolt",
-              "highlight_title": "POMPALI TÜFEK",
-              "body_text": "Saldırı husumetli kişi tarafından gerçekleştirildi."
-            },
-            {
-              "icon": "pin",
-              "highlight_title": "GAZİANTEP",
-              "body_text": "Asayiş şokunda adalet yerini buldu."
-            }
-          ]
-        },
-        "background_image": "https://cdn.olaymedya.com/news/149740.jpg",
-        "title": "Gaziantep'te Balıkçı Cinayeti Davasında Karar",
-        "category": "ASAYIS",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 60.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_7ef47cdd.jpg"
-        ],
-        "source_urls": [
-          "https://www.olaymedya.com/gaziantephaberler-gaziantep/17425165/gaziantepte-balikci-cinayeti-davasinda-karar"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_7ef47cdd.jpg",
-      "caption": "Gaziantep'te işlenen ve vicdanları sızlatan balıkçı Hayri Taşkın cinayeti davasında karar çıktı! Husumetlisi tarafından pompalı tüfekle hayattan koparılan Taşkın'ın davasında mahkemenin verdiği bu karar hakkında ne düşünüyorsunuz? Yorumlarda buluşalım.\n\n👇 Sizin bu konudaki görüşünüz nedir?\n\n📰 Kaynak: Olay Medya\n\n#Gaziantep #Şahinbey #HayriTaşkın #SonDakika #Asayiş #Adalet #GaziantepSonDakika #Mahkeme #Haber #GaziantepAdliye",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "18206425270378866",
-      "published_at": "2026-12-02T12:34:17.093074+00:00",
-      "created_at": "2026-12-02T12:33:02.080045+00:00"
-    },
-    "89a92df8-cf2c-486d-9a99-a98b03affa60": {
-      "id": "89a92df8-cf2c-486d-9a99-a98b03affa60",
-      "cluster_id": "ea6dd469-93ce-494d-b0de-1b39abc25598",
-      "category": "ECZANE",
-      "template_type": "PHARMACY_DUTY",
-      "template_payload": {
-        "card_payload": {
-          "template_type": "PHARMACY_DUTY",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "city_badge": "GAZİANTEP",
-          "district_title": "ŞAHİNBEY",
-          "slogan": "Sağlığınız Her Zaman Önceliğimiz",
-          "duty_start_label": "2 ARALIK 2026 ÇARŞAMBA AKŞAMINDAN",
-          "duty_end_label": "3 ARALIK 2026 PERŞEMBE SABAHINA KADAR",
-          "background_image": null,
-          "pharmacies": [
-            {
-              "name": "NECCAR ECZANESİ",
-              "address": "Eyüpoğlu Mahallesi Değirmen Sokak No:5/B (Ersin Arslan Devlet Hst. civarı)",
-              "phone": "0 (342) 221-20-02"
-            },
-            {
-              "name": "KELEŞ ECZANESİ",
-              "address": "Güneş mah 1 nolu cadde no 65/a (GÜNEŞ TAKSİ ÇAPRAZ KARŞISI)",
-              "phone": "0 (542) 633-30-09"
-            },
-            {
-              "name": "DÜZTEPE CAN ECZANESI",
-              "address": "NURİPAZARBAŞI MAHALLESİ ÖZDEMİRBEY CADDESİ 14:A/D / ŞAHİNBEY (YAŞAM HASTANESİ KARŞISI)",
-              "phone": "0 (342) 251-68-51"
-            },
-            {
-              "name": "KESKİNÖZ ECZANESİ",
-              "address": "23 Nisan mah. Üniversite bulvarı. (Özel Kemal Bayındır Hastanesi Yanı)",
-              "phone": "0 (342) 360-90-30"
-            },
-            {
-              "name": "CİHAN ECZANESİ",
-              "address": "Mavikent Mahallesi 135015 Nolu Cadde No:10/P",
-              "phone": "0 (342) 485-15-55"
-            },
-            {
-              "name": "KATIRCI ECZANESİ",
-              "address": "Karataş mah. 103404 nolu cad. Kavaklık Rotary Sağlık Ocağı Karşısı, Günko Sitesi Altı Karataş Merkez/Şahinbey",
-              "phone": "0 (342) 371-16-36"
-            },
-            {
-              "name": "E.KAFADAR ECZANESI",
-              "address": "23 Nisan Mahallesi Üniversite Bul.305/A (Gaziantep Üniversitesi Diş Hekimliği Fakültesi Karşısı)",
-              "phone": "0 (342) 360-80-50"
-            },
-            {
-              "name": "ESRA ALICI ECZANESİ",
-              "address": "Şahintepe Mahallesi 133335 Nolu Sokak No:12B (Şahintepe teleferik parkı sonu, Sevinç göymen ortaokulu yanı, sefaköy konutları üst tarafı)",
-              "phone": "0 (506) 882-27-27"
-            }
-          ]
-        },
-        "title": "2 ARALIK 2026 ÇARŞAMBA AKŞAMINDAN — Şahinbey Nöbetçi Eczaneler",
-        "category": "ECZANE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 60.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_pharmacy_20261202_1731.jpg"
-        ],
-        "source_urls": [
-          "https://www.gaziantepeo.org.tr/nobetci-eczaneler"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_pharmacy_20261202_1731.jpg",
-      "caption": "💊 2 ARALIK 2026 ÇARŞAMBA AKŞAMINDAN — Gaziantep Şahinbey Nöbetçi Eczaneleri\n\nŞahinbey ilçemizde bugün nöbetçi olan 8 eczanenin güncel adres ve telefon bilgileri görselde yer almaktadır. 🏥\n\nAcil şifalar dileriz. İhtiyacı olabilecek sevdiklerinizle paylaşmayı ve kaydetmeyi unutmayın! 👇\n\n📰 Kaynak: Gaziantep Eczacı Odası\n\n#şahinbey #gaziantep #nöbetçieczane #şahinbeynöbetçieczane #sahinbeysondakika",
-      "approval_status": "AUTO_APPROVED",
-      "instagram_media_id": "18124477754056308",
-      "published_at": "2026-12-02T14:31:51.768855+00:00",
-      "created_at": "2026-12-02T14:31:41.301890+00:00"
-    },
-    "baae9477-e587-4693-af6c-d25a098a81e6": {
-      "id": "baae9477-e587-4693-af6c-d25a098a81e6",
-      "cluster_id": "04cdd09b-da0f-4930-a5fd-12bae39c77c6",
-      "category": "BELEDIYE",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "OCEAN_CIVIC",
-        "trace_id": "8436ad84-7ca9-4ad8-bbcf-4bd35f41ef55",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "OCEAN_CIVIC",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "RİSKLİ YAPILAR YIKILDI",
-          "headline_accent": "YENİ BULVAR İNŞA EDİLDİ",
-          "subheadline": "Gaziantep'te deprem riski taşıyan yapılar ortadan kaldırılarak yerine modern ve güvenli dev bir bulvar kazandırıldı.",
-          "background_image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "bolt",
-              "highlight_title": "Deprem Riski",
-              "body_text": "Can ve mal güvenliğini tehdit eden riskli yapılar hızla yıkıldı."
-            },
-            {
-              "icon": "road",
-              "highlight_title": "Dev Bulvar",
-              "body_text": "Yıkılan alanların yerine bölgenin trafiğini rahatlatacak bulvar yapıldı."
-            },
-            {
-              "icon": "check",
-              "highlight_title": "Güvenli Ulaşım",
-              "body_text": "Modern alt ve üst yapısıyla yeni güzergah hizmete açıldı."
-            }
-          ]
-        },
-        "background_image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-        "title": "Gaziantep'te deprem riski taşıyan yapılar yıkıldı! Yerine dev bulvar inşa edildi - Gazete Vatan",
-        "category": "BELEDIYE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 7,
-        "explore_score": 55.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_04cdd09b.jpg"
-        ],
-        "source_urls": [
-          "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQ2FaYkl6SEJMSDM2cDJjQkdROTdmOGNlQmgwZWhFMFlpOGpINGZRSk90bUxldkhrSUJPaFFFNVhXc05hVTFsRlFuZFRoVnNRWmN5SVlHaUVweHB2aVFPb09ST2ZMX1ROSE9PNHhzVnd4ZDlxQ1lkeHhJV3RlWGg4UndEbGVSMm53d2VXTFR0RUg1SWJlcmc0SXcwWkNaOEE3OGlfM0VybFM2MkxxbDZWUUtVUGNyTkh4TURWaVM1azhtTVN5a1k1eDBxQ3lNZw?oc=5"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_04cdd09b.jpg",
-      "caption": "Gaziantep'te deprem riski taşıyan yapılar yıkıldı, yerine modern dev bulvar inşa edildi! Şehrimizin ulaşımını rahatlatacak ve güvenliğini artıracak bu projeyi nasıl buluyorsunuz? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: Gazete Vatan\n\n#Gaziantep #Şahinbey #SonDakika #DepremRiski #KentselDönüşüm #Hizmet #GaziantepSonDakika #ŞahinbeyBelediyesi",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-02T15:31:28.546056+00:00"
-    },
     "851ae576-503f-424b-ace1-347c4cf264ea": {
       "id": "851ae576-503f-424b-ace1-347c4cf264ea",
       "cluster_id": "ea012415-cd61-4f70-968f-a180463eeb09",
@@ -7200,6 +6992,68 @@
       "instagram_media_id": "18136065307802656",
       "published_at": "2026-12-16T14:31:41.549832+00:00",
       "created_at": "2026-12-16T14:31:30.929433+00:00"
+    },
+    "9b210149-997a-48cd-94c3-7fcc02ee43cf": {
+      "id": "9b210149-997a-48cd-94c3-7fcc02ee43cf",
+      "cluster_id": "5e2e4e69-4722-4fea-b104-2393ba48ef59",
+      "category": "ELEKTRIK",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "AMBER_UTILITY",
+        "trace_id": "d5077b46-8a16-4d86-9d64-d82fbdf93866",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "AMBER_UTILITY",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "PLANLI KESİNTİ",
+          "headline_white": "GAZİANTEP'TE ÇOK SAYIDA BÖLGEDE",
+          "headline_accent": "SAATLER SÜRECEK KESİNTİ!",
+          "subheadline": "16 Aralık Çarşamba günü şebeke bakım ve yenileme çalışmaları nedeniyle birçok cadde ve sokakta 8 saate varan elektrik kesintileri uygulanıyor.",
+          "background_image": "state/media/backgrounds/bg_5e2e4e69-4722-4fea-b104-2393ba48ef59.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "bolt",
+              "highlight_title": "Bakım Çalışması",
+              "body_text": "Şebeke yenileme ve onarım nedeniyle kentin birçok noktasında enerji kesiliyor."
+            },
+            {
+              "icon": "clock",
+              "highlight_title": "8 Saate Varan Süre",
+              "body_text": "Kesintiler 09:00'dan itibaren başlayıp 17:30'a kadar kademeli olarak sürecek."
+            },
+            {
+              "icon": "pin",
+              "highlight_title": "Etkilenen Bölgeler",
+              "body_text": "Şanlıdere, Fikri Paşa, Aslanbey caddeleri ve çevre mahallelerde elektrik kesik."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_5e2e4e69-4722-4fea-b104-2393ba48ef59.jpg",
+        "title": "Gaziantep’te o bölgelerde alarm! İşte 16 Aralık 2026 tarihli elektrik kesintisinin detayları - Gaziantep Postası",
+        "category": "ELEKTRIK",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 60.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_5e2e4e69.jpg"
+        ],
+        "source_urls": [
+          "https://www.gazianteppostasi.com/gundem/gaziantep-te-o-bolgelerde-alarm-i-ste-16-aralik-2026-tarihli-elektrik-kesintisinin-detaylari"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_5e2e4e69.jpg",
+      "caption": "Gaziantep genelinde 16 Aralık 2026 Çarşamba günü şebeke iyileştirme ve planlı bakım-onarım çalışmaları nedeniyle kentin geniş bir bölümünde elektrik kesintileri uygulanıyor. Yetkililer, vatandaşların mağduriyet yaşamaması adına elektronik cihazlar ve günlük planlamalar konusunda tedbirli olunması çağrısında bulundu.\n\nKesinti programına göre; 09:00 - 17:00 saatleri arasında Şanlıdere, Fikri Paşa, Aslanbey, Şehit Mehmet Gezelge, Şehit İskan Çakan, Şehit Zeynel Direkçi ve Şehit Ömer Faruk Polat caddeleri ile bağlı sokaklar ve Acar Değirmen mevkisinde elektrik kesintisi yaşanıyor. 10:00 - 17:00 arasında Yenimahale, Arapuşağı, Bayraktepe, Aslan Yaylası, Toplamalar, Karşıyaka ve Katrancı; 09:30 - 17:30 arasında ise Karakuş, Melek, Gökhan, Habeş Efendi, Rüştiye, Özel İdare ve Şehitler sokaklarına enerji verilemiyor.\n\nProgram dahilinde ayrıca 09:00 - 16:30 aralığında Cedid, Savaş, Tekin Geçidi, Soylu, Sokullu, Prof. Dr. Cahit Tanyol, Karkamış, Yalangoz ve Nogaylar bölgeleri elektriksiz kalırken; Sinanpaşa, Adnan Menderes, Turgut Özal, Battalgazi, Hamidiye, Gencolar ve Kömürler mevkilerinde 1,5 saatlik periyotlarla kesintiler uygulanıyor. Çalışmaların tamamlanmasının ardından şebekeye yeniden enerji verilmesi hedefleniyor.\n\nSizin bulunduğunuz sokakta elektrikler kesildi mi, planlanan saatte geldi mi?\n\n📰 Kaynak: Gaziantep Postası\n\n#Gaziantep #Şahinbey #ElektrikKesintisi #GaziantepHaber #GaziantepSondakika #KesintiDuyurusu #GaziantepGündem",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-16T15:31:51.515839+00:00"
     }
   },
   "seen_articles": {
@@ -7589,7 +7443,12 @@
     "f4b2796e17f447c171d1a07676344789": "2026-12-16T12:31:36.908350+00:00",
     "de8423a690d7a62a13c85683000926d0": "2026-12-16T12:31:36.908350+00:00",
     "af86e04a782b2062a9c842668ab3f668": "2026-12-16T12:31:36.908350+00:00",
-    "78270bf17efbe3056d7161be8b87bc9e": "2026-12-16T12:31:36.908350+00:00"
+    "78270bf17efbe3056d7161be8b87bc9e": "2026-12-16T12:31:36.908350+00:00",
+    "632e9249f5a524e2ba8fb30d26543f6a": "2026-12-16T15:31:53.486217+00:00",
+    "6fb0d0e4e6448ca093131fefccfbef5b": "2026-12-16T15:31:53.486217+00:00",
+    "ba6acf9c462ec1feaebc3c0f68049387": "2026-12-16T15:31:53.486217+00:00",
+    "2243d4859cdcbb37c859207688fe15f3": "2026-12-16T15:31:53.486217+00:00",
+    "4c142761336fdab020cffe3519423215": "2026-12-16T15:31:53.486217+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
