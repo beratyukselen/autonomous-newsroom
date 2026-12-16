@@ -7054,6 +7054,68 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-16T15:31:51.515839+00:00"
+    },
+    "fee45e38-bf7e-41bd-a691-cf9ab814af1d": {
+      "id": "fee45e38-bf7e-41bd-a691-cf9ab814af1d",
+      "cluster_id": "ef4915f6-ffce-4821-ba84-bf4c7ca38846",
+      "category": "ASAYIS",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "594aa190-60f7-4374-bba1-2146b9cb6785",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / SON DAKİKA",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "MALATYA'DA 4.7 DEPREM",
+          "headline_accent": "GAZİANTEP'TE HİSSEDİLDİ",
+          "subheadline": "Malatya Pütürge merkezli 4.7 büyüklüğündeki deprem Gaziantep ve çevre illerde hissedildi; ilk belirlemelere göre herhangi bir olumsuz durum yaşanmadı.",
+          "background_image": "https://cdn.olaymedya.com/news/150130.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "Merkez Üssü",
+              "body_text": "Malatya Pütürge, 9.7 km derinlik"
+            },
+            {
+              "icon": "clock",
+              "highlight_title": "Saat & Şiddet",
+              "body_text": "13.45'te 4.7 büyüklüğünde sarsıntı"
+            },
+            {
+              "icon": "check",
+              "highlight_title": "Durum Raporu",
+              "body_text": "Herhangi bir hasar veya can kaybı yok"
+            }
+          ]
+        },
+        "background_image": "https://cdn.olaymedya.com/news/150130.jpg",
+        "title": "Deprem Gaziantep’te de hissedildi",
+        "category": "ASAYIS",
+        "district": "Gaziantep",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 52.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_ef4915f6.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/yasam/17425524/deprem-gaziantepte-de-hissedildi-1"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_ef4915f6.jpg",
+      "caption": "Malatya'nın Pütürge ilçesinde saat 13.45 sıralarında yerin 9,7 kilometre derinliğinde 4.7 büyüklüğünde bir deprem meydana geldi.\n\nSarsıntı çevre illerle birlikte Gaziantep'te de belirgin şekilde hissedildi. Kısa süreli endişe ve paniğe yol açan sarsıntı sonrası saha taraması yapan yetkililer, ilk belirlemelere göre kent genelinde herhangi bir can ya da mal kaybı ve olumsuzluk kaydedilmediğini açıkladı.\n\nSiz depremi bulunduğunuz bölgede hissettiniz mi?\n\n📰 Kaynak: Olay Medya\n\n#Gaziantep #Deprem #Malatya #Pütürge #SonDakika #GaziantepHaber #SondakikaGaziantep #Afad",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-16T17:31:41.952416+00:00"
     }
   },
   "seen_articles": {
@@ -7448,7 +7510,10 @@
     "6fb0d0e4e6448ca093131fefccfbef5b": "2026-12-16T15:31:53.486217+00:00",
     "ba6acf9c462ec1feaebc3c0f68049387": "2026-12-16T15:31:53.486217+00:00",
     "2243d4859cdcbb37c859207688fe15f3": "2026-12-16T15:31:53.486217+00:00",
-    "4c142761336fdab020cffe3519423215": "2026-12-16T15:31:53.486217+00:00"
+    "4c142761336fdab020cffe3519423215": "2026-12-16T15:31:53.486217+00:00",
+    "89bb9c98a2b3826a2187b1803323e779": "2026-12-16T17:31:43.596526+00:00",
+    "26c6ab890c2876a7b480dea317a63f15": "2026-12-16T17:31:43.596526+00:00",
+    "729226165f7149d01138812a3f06b787": "2026-12-16T17:31:43.596526+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
