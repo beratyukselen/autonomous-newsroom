@@ -7048,6 +7048,68 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-16T05:31:18.739373+00:00"
+    },
+    "6809e0ad-ae95-41cc-90a6-252a692529b7": {
+      "id": "6809e0ad-ae95-41cc-90a6-252a692529b7",
+      "cluster_id": "4dac832b-8438-4a22-aee6-83d6fbccbbf5",
+      "category": "HAVA",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "aca044cb-da23-46c1-8915-49a3e8e84df8",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "GAZİANTEP'TE 16 ARALIK'TA",
+          "headline_accent": "OKULLAR TATİL EDİLDİ Mİ?",
+          "subheadline": "Valilik ve kaymakamlıklardan resmi açıklama geldi: Şahinbey ve Şehitkamil başta olmak üzere tüm ilçelerde eğitime kesintisiz devam ediliyor.",
+          "background_image": "https://kayserihabercom.teimg.com/kayserihaber-com/uploads/2026/12/2026/12/kayseride-bir-ilcede-daha-egitime-kar-engeli-ana-yol-ulasima-kapandi-1.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "bell",
+              "highlight_title": "Tatil Kararı Yok",
+              "body_text": "Valilik ve kaymakamlıklarca alınmış bir tatil kararı bulunmuyor."
+            },
+            {
+              "icon": "droplet",
+              "highlight_title": "Hava Koşulları",
+              "body_text": "Gündüz 9, gece 3 derece; yağış ulaşımı olumsuz etkilemiyor."
+            },
+            {
+              "icon": "info",
+              "highlight_title": "Resmi Duyurular",
+              "body_text": "Sosyal medyadaki asılsız iddialara karşı veliler uyarıldı."
+            }
+          ]
+        },
+        "background_image": "https://kayserihabercom.teimg.com/kayserihaber-com/uploads/2026/12/2026/12/kayseride-bir-ilcede-daha-egitime-kar-engeli-ana-yol-ulasima-kapandi-1.jpg",
+        "title": "Gaziantep okullar tatil mi, 16 Aralık'ta kar tatili var mı? Şahinbey ile Şehitkamil'de okul olacak mı? - kayserihaber.com",
+        "category": "HAVA",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 60.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_4dac832b.jpg"
+        ],
+        "source_urls": [
+          "https://www.kayserihaber.com/gaziantep-okullar-tatil-mi-16-aralikta-kar-tatili-var-mi-sahinbey-ile-sehitkamilde-okul-olacak-mi"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_4dac832b.jpg",
+      "caption": "Gaziantep il genelinde etkili olan soğuk ve yağışlı havanın ardından öğrenci ve velilerin merakla takip ettiği kar tatili iddialarına ilişkin resmi durum netleşti. Gaziantep Valiliği ve kaymakamlıklar tarafından 16 Aralık Çarşamba günü için alınmış herhangi bir kar tatili kararı bulunmuyor.\n\nYetkililerden edinilen bilgilere göre; öğrenci nüfusunun yoğun olduğu Şahinbey ve Şehitkamil ilçeleri başta olmak üzere Nizip, İslahiye, Nurdağı, Oğuzeli, Araban, Karkamış ve Yavuzeli ilçelerinde de eğitim-öğretim planlandığı şekilde kesintisiz devam ediyor. Kent merkezinde gündüz 9, gece ise 3 derece civarında seyreden hava sıcaklığı ve sağanak yağışın ulaşımı engelleyecek bir boyutta olmadığı kaydedildi.\n\nYetkililer, sosyal medyada dolaşan asılsız tatil paylaşımlarına ve dedikodulara itibar edilmemesi gerektiğini belirterek, yalnızca Gaziantep Valiliği ve resmi kurumların yapacağı açıklamaların dikkate alınması yönünde uyarıda bulundu.\n\nSizin bulunduğunuz mahallede hava şartları nasıl, kar yağışı başladı mı?\n\n📰 Kaynak: kayserihaber.com\n\n#gaziantep #sahinbey #sehitkamil #gaziantephaber #sondakikagaziantep #okullartatilmi #gaziantepvaliligi #havadurumu",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-16T09:31:30.262378+00:00"
     }
   },
   "seen_articles": {
@@ -7428,7 +7490,11 @@
     "65be4686c6dbd8ce00a1cb0911e6ddb4": "2026-12-15T15:32:13.129837+00:00",
     "36857d2e270bc0a2ee1c655261be01d0": "2026-12-16T05:31:20.529041+00:00",
     "db55df6bc4bddf5518db8ee1595e75ed": "2026-12-16T05:31:20.529041+00:00",
-    "a026b21f19f2e0b0b75696e10f6831dd": "2026-12-16T05:31:20.529041+00:00"
+    "a026b21f19f2e0b0b75696e10f6831dd": "2026-12-16T05:31:20.529041+00:00",
+    "51d2fdf8867fa7902b7e452a7af52e7c": "2026-12-16T09:31:32.714190+00:00",
+    "1f10a65f6e97bed0fb8694d573b186e2": "2026-12-16T09:31:32.714190+00:00",
+    "3c4e87c3e4c9e4cfc2b9c09ef9aa0263": "2026-12-16T09:31:32.714190+00:00",
+    "e263ef162630f3975886f7f9ecfed951": "2026-12-16T09:31:32.714190+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
