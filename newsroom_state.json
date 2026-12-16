@@ -1,69 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "29ba0301-4baf-4ee6-8e71-e797dfc66385": {
-      "id": "29ba0301-4baf-4ee6-8e71-e797dfc66385",
-      "cluster_id": "8f17379f-3b06-41fb-8618-476be20a004c",
-      "category": "SU_KESINTISI",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "AMBER_UTILITY",
-        "trace_id": "e08293e0-ecfe-40bc-bde0-385f02f11014",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "AMBER_UTILITY",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "ŞAHİNBEY'DE SU KESİNTİSİ",
-          "headline_white": "2 ARALIK ÇARŞAMBA",
-          "headline_accent": "GÜNCEL SU KESİNTİSİ",
-          "subheadline": "Gaziantep Şahinbey ilçesinde 2 Aralık 2026 Çarşamba günü su kesintisi yaşanacağı duyuruldu. Vatandaşların tedbirli olması istendi.",
-          "background_image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "calendar",
-              "highlight_title": "Tarih",
-              "body_text": "2 Aralık 2026 Çarşamba günü."
-            },
-            {
-              "icon": "pin",
-              "highlight_title": "Bölge",
-              "body_text": "Gaziantep Şahinbey ilçesi."
-            },
-            {
-              "icon": "droplet",
-              "highlight_title": "Durum",
-              "body_text": "Planlı veya güncel su kesintisi."
-            }
-          ]
-        },
-        "background_image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-        "title": "2 Aralık-2026(Çarşamba) Tarihinde Su Kesintisi Şahinbey - Güncel Kesintiler",
-        "category": "SU_KESINTISI",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 72.0,
-        "source_count": 2,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_8f17379f.jpg"
-        ],
-        "source_urls": [
-          "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZmdnai1kek1yVGlOQzRkOFdZdlY3aGpfcmdwQ3hNdkg3dUpleHlnekVDNjl4RUthMUxTMzAwSGVLbVNFZThnXzhzcXp2WUdTWXd0elJuT1UzRkRZZ3J2STRLUlBWN2R6M2VnWUV1Y3p1THRCYzVUSUkxU0JnZHV0dXljZHNuTXhPLW1YblZtcUYtTWZlazBXMkY2SW1tYzRjTDMtbFk2OWwxUQ?oc=5",
-          "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZFFkbnZRYjY0TlVtcVJIZDREUWlTclFWTWI0eXBVUVB2UEZwS182NkNrWEMyZjRGb2FJaEdIUUt4T0NSLUlZM3dmWWNMMXlfdlFDS2JuRnJWUHg5SF9yamRQMWNFREhucXJ6MEotVmNJQkFkMm9SMGRmWkl3X3ZRblRQbGh2cVROWjFIT0RJZHZtczRFOG5RWjUweDlfNnMtVk15Rkk3NG9OWEZYMGJDSg?oc=5"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_8f17379f.jpg",
-      "caption": "Şahinbey'de su kesintisi! 💧 2 Aralık 2026 Çarşamba günü Gaziantep'in Şahinbey ilçesinde yaşanacak su kesintileri için yetkililer uyarıda bulundu. Mahallenizde sular kesildi mi? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: Güncel Kesintiler\n\n#Şahinbey #Gaziantep #SuKesintisi #SonDakika #ŞahinbeySonDakika #Gaski",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-02T09:35:17.267937+00:00"
-    },
     "9a6d6a56-1ea8-4d35-add6-ab5c002b8df3": {
       "id": "9a6d6a56-1ea8-4d35-add6-ab5c002b8df3",
       "cluster_id": "7ef47cdd-aa7f-4900-bfea-87b4c8eceb62",
@@ -7110,6 +7047,69 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-16T09:31:30.262378+00:00"
+    },
+    "f1e83229-ec07-4e6e-bb34-d9e433c398f7": {
+      "id": "f1e83229-ec07-4e6e-bb34-d9e433c398f7",
+      "cluster_id": "93acb578-0bb7-453b-a70f-5f6b33d9462e",
+      "category": "ASAYIS",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "4803557a-d1f7-4228-bcff-71a00f2ba4c5",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞEHİTKAMİL",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "GAZİANTEP'TE KANLI HESAPLAŞMA",
+          "headline_white": "KUZEN CİNAYETİNDE SANIK",
+          "headline_accent": "7. KEZ HAKİM KARŞISINDA!",
+          "subheadline": "Şehitkamil Ahmet Ziylan Bulvarı'nda alacak verecek kavgası sonucu kuzeni Mikail U.'yu kalbinden bıçaklayarak öldüren Bekir U., mahkemede 'Kaçmak istedim' diyerek beraatini talep etti.",
+          "background_image": "https://cdn.olaymedya.com/news/150124.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "Olay Yeri",
+              "body_text": "Şehitkamil ilçesi Ahmet Ziylan Bulvarı"
+            },
+            {
+              "icon": "user",
+              "highlight_title": "Sanık İfadesi",
+              "body_text": "Kastım yoktu, önümü kesti diyerek tahliye istedi"
+            },
+            {
+              "icon": "gavel",
+              "highlight_title": "Mahkeme Kararı",
+              "body_text": "Sanığın tutukluluğu devam etti, mütalaa bekleniyor"
+            }
+          ]
+        },
+        "background_image": "https://cdn.olaymedya.com/news/150124.jpg",
+        "title": "Gaziantep’te kuzen cinayetinde sanık hakim karşısında",
+        "category": "ASAYIS",
+        "district": "Şehitkamil",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 64.0,
+        "source_count": 2,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_93acb578.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/asayis/17425518/gaziantepte-kuzen-cinayetinde-sanik-hakim-karsisinda",
+          "https://yerel-haberler.haberturk.com/gaziantep-haberleri/gaziantepte-kuzen-cinayetinde-sanik-hakim-karsisinda-119553538"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_93acb578.jpg",
+      "caption": "Gaziantep'in Şehitkamil ilçesi Ahmet Ziylan Bulvarı'nda kuzenler arasında alacak verecek meselesi yüzünden çıkan ve ölümle sonuçlanan kanlı kavganın davasında yeni gelişme yaşandı. Ortak iş yaptıkları öğrenilen kuzenlerden 34 yaşındaki Mikail U.'yu kalbinden bıçaklayarak öldüren 32 yaşındaki tutuklu sanık Bekir U., Gaziantep 1. Ağır Ceza Mahkemesi'nde 7'nci kez hakim karşısına çıktı.\n\nDuruşmaya tutuklu sanık Bekir U., maktul Mikail U.'nun ailesi, taraf avukatları ve tanıklar katıldı. Duruşmada söz alan maktulün yakınları, sanığın en ağır şekilde cezalandırılmasını talep etti. Sanık Bekir U. ise savunmasında maktulün sürekli kendisine musallat olduğunu öne sürerek, olay günü kaçmak istediği sırada maktulün aracıyla önünü kestiğini, öldürme ya da yaralama kastının bulunmadığını ve pişman olduğunu belirterek tahliyesini ve beraatini istedi.\n\nDosyayı inceleyen mahkeme heyeti, sanık Bekir U.'nun tutukluluk halinin devamına karar vererek, dosyanın esas hakkındaki mütalaanın hazırlanması amacıyla Cumhuriyet savcılığına tevdi edilmesine hükmetti.\n\nSizce alacak verecek tartışmalarının bu denli can yakıcı noktalara ulaşmasının önüne nasıl geçilebilir?\n\n📰 Kaynak: Olay Medya, Habertürk\n\n#gaziantep #şehitkamil #asayiş #adliye #cinayet #gaziantephaber #sondakika #mahkeme",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-16T12:31:34.619468+00:00"
     }
   },
   "seen_articles": {
@@ -7494,7 +7494,12 @@
     "51d2fdf8867fa7902b7e452a7af52e7c": "2026-12-16T09:31:32.714190+00:00",
     "1f10a65f6e97bed0fb8694d573b186e2": "2026-12-16T09:31:32.714190+00:00",
     "3c4e87c3e4c9e4cfc2b9c09ef9aa0263": "2026-12-16T09:31:32.714190+00:00",
-    "e263ef162630f3975886f7f9ecfed951": "2026-12-16T09:31:32.714190+00:00"
+    "e263ef162630f3975886f7f9ecfed951": "2026-12-16T09:31:32.714190+00:00",
+    "a2ab519f6747d5dfb7e5a8fe32b14932": "2026-12-16T12:31:36.908350+00:00",
+    "f4b2796e17f447c171d1a07676344789": "2026-12-16T12:31:36.908350+00:00",
+    "de8423a690d7a62a13c85683000926d0": "2026-12-16T12:31:36.908350+00:00",
+    "af86e04a782b2062a9c842668ab3f668": "2026-12-16T12:31:36.908350+00:00",
+    "78270bf17efbe3056d7161be8b87bc9e": "2026-12-16T12:31:36.908350+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
