@@ -6895,6 +6895,93 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-17T14:01:13.490643+00:00"
+    },
+    "056714ce-a306-4db2-92fc-c121aea9227b": {
+      "id": "056714ce-a306-4db2-92fc-c121aea9227b",
+      "cluster_id": "12c7f941-5abb-4bf7-ba33-0334f71f3c1c",
+      "category": "ECZANE",
+      "template_type": "PHARMACY_DUTY",
+      "template_payload": {
+        "card_payload": {
+          "template_type": "PHARMACY_DUTY",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "city_badge": "GAZİANTEP",
+          "district_title": "ŞAHİNBEY",
+          "slogan": "Sağlığınız Her Zaman Önceliğimiz",
+          "duty_start_label": "17 ARALIK 2026 PERŞEMBE AKŞAMINDAN",
+          "duty_end_label": "18 ARALIK 2026 CUMA SABAHINA KADAR",
+          "background_image": null,
+          "pharmacies": [
+            {
+              "name": "NECCAR ECZANESİ",
+              "address": "Eyüpoğlu Mahallesi Değirmen Sokak No:5/B (Ersin Arslan Devlet Hst. civarı)",
+              "phone": "0 (342) 221-20-02"
+            },
+            {
+              "name": "ARPAT ECZANESI",
+              "address": "75.YIL MAH.140 NOLU CAD.52 NOLU SOK.NO:9/A (YEŞİLEVLER CAMİİ KARŞISI)",
+              "phone": "0 (342) 336-80-38"
+            },
+            {
+              "name": "ÇİMEN ECZANESİ",
+              "address": "Bozoklar Mah. 177 No.lu Cad.No:24/B (Perilikaya Sağlık Karşısı)",
+              "phone": "0 (342) 225-40-92"
+            },
+            {
+              "name": "DENİZ ECZANESİ",
+              "address": "Üniversite Bul. No:229/A (Şahinbey Polis Karakolu Yanı)",
+              "phone": "0 (342) 336-09-90"
+            },
+            {
+              "name": "KUZUCU ECZANESİ",
+              "address": "AKKENT MAH 134016 CAD NO:1BC (Millet Camii Civarı, Ercan Oyuncak Arkası)",
+              "phone": "0 (533) 978-77-77"
+            },
+            {
+              "name": "MELEK ECZANESI",
+              "address": "Karataş mahallesi. 404 nolu cadde. Işıl sitesi. L blok. Kavaklık rotary sağlık ocağı karşısı.",
+              "phone": "0 (342) 999-19-20"
+            },
+            {
+              "name": "SELİM KASAPBAŞI ECZANESİ",
+              "address": "15 TEMMUZ MAH PROF.DR.NECMETTİN SÖKÜCÜ CAD NO:6/M ( (GAÜN TIP FAKÜLTESİ POLİKLİNİK KARŞISI)",
+              "phone": "0 (505) 136-88-89"
+            },
+            {
+              "name": "FERYAL ECZANESİ",
+              "address": "Ertuğrulgazi mah. Su yolu cad. No:177/A (Alpet petrol 100 mt. İlerisi)",
+              "phone": "0 (532) 680-88-27"
+            }
+          ]
+        },
+        "title": "17 ARALIK 2026 PERŞEMBE AKŞAMINDAN — Şahinbey Nöbetçi Eczaneler",
+        "category": "ECZANE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 60.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_pharmacy_20261217_1731.jpg"
+        ],
+        "source_urls": [
+          "https://www.gaziantepeo.org.tr/nobetci-eczaneler"
+        ],
+        "story_media_id": "18060158804610492",
+        "story_published_at": "2026-12-17T14:32:06.248494+00:00",
+        "story_image_path": "state/media/sahinbey_pharmacy_20261217_1731_story.jpg"
+      },
+      "rendered_image_path": "state/media/sahinbey_pharmacy_20261217_1731.jpg",
+      "caption": "💊 17 ARALIK 2026 PERŞEMBE AKŞAMINDAN — Gaziantep Şahinbey Nöbetçi Eczaneleri\n\nŞahinbey ilçemizde bugün nöbetçi olan 8 eczanenin güncel adres ve telefon bilgileri görselde yer almaktadır. 🏥\n\nAcil şifalar dileriz. İhtiyacı olabilecek sevdiklerinizle paylaşmayı ve kaydetmeyi unutmayın! 👇\n\n📰 Kaynak: Gaziantep Eczacı Odası\n\n#şahinbey #gaziantep #nöbetçieczane #şahinbeynöbetçieczane #sahinbeysondakika",
+      "approval_status": "AUTO_APPROVED",
+      "instagram_media_id": "17963626722321693",
+      "published_at": "2026-12-17T14:31:50.653137+00:00",
+      "created_at": "2026-12-17T14:31:38.110821+00:00"
     }
   },
   "seen_articles": {
@@ -7335,7 +7422,8 @@
     "morning_brief:20261216": "f920c593-d482-4570-9568-dc6624e3b866",
     "pharmacy:20261216": "9b161869-080b-4f18-aa19-77517a18e7b4",
     "morning_brief:20261217": "89f5372c-93bf-4b3b-ad28-8711bb019acd",
-    "quiz_reel:20261217": "88836d6e-826a-4885-ac8e-7e15a8805f15"
+    "quiz_reel:20261217": "88836d6e-826a-4885-ac8e-7e15a8805f15",
+    "pharmacy:20261217": "056714ce-a306-4db2-92fc-c121aea9227b"
   },
   "pending_edits": {},
   "quiz_history": {
