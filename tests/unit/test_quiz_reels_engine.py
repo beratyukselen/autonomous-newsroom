@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import base64
 import json
 import os
 import shutil
@@ -48,8 +49,18 @@ from newsroom.infrastructure.renderer.quiz_reel_renderer import (
     QUESTION_DURATION,
     REEL_HEIGHT,
     REEL_WIDTH,
+    VOICED_COUNTDOWN_DURATION,
     QuizReelVideoRenderer,
+    build_quiz_timeline,
     synthesize_quiz_audio_wav,
+)
+from newsroom.infrastructure.renderer.quiz_tts import (
+    VOICE_SAMPLE_RATE,
+    QuizVoiceoverTrack,
+    TurkishQuizVoiceoverSynthesizer,
+    VoiceClip,
+    polish_voice_pcm,
+    split_batched_voice_pcm,
 )
 
 
@@ -429,3 +440,182 @@ async def test_telegram_notifier_sends_video_for_reel_review(tmp_path: Path) -> 
     assert events[0][1]["width"] == 1080
     assert events[0][1]["height"] == 1920
     assert events[0][1]["supports_streaming"] is True
+
+
+def _make_synthetic_batched_pcm(
+    durations: list[float],
+    *,
+    sample_rate: int = 24_000,
+    gap_sec: float = 1.8,
+) -> bytes:
+    """Create 16-bit PCM containing speech-like tone bursts separated by long silences."""
+    parts: list[np.ndarray] = []
+    gap = np.zeros(int(gap_sec * sample_rate), dtype=np.float32)
+    for idx, dur in enumerate(durations):
+        t = np.arange(int(dur * sample_rate), dtype=np.float32) / sample_rate
+        tone = 0.35 * np.sin(2.0 * np.pi * (240.0 + idx * 35.0) * t)
+        parts.append(tone)
+        if idx < len(durations) - 1:
+            parts.append(gap)
+    full = np.concatenate(parts)
+    return np.clip(full * 32767.0, -32767, 32767).astype(np.int16).tobytes()
+
+
+def test_split_batched_voice_pcm_exact_boundaries() -> None:
+    raw_i16 = _make_synthetic_batched_pcm(
+        [1.2, 0.7, 1.5],
+        sample_rate=VOICE_SAMPLE_RATE,
+        gap_sec=1.6,
+    )
+    pcm_f32 = np.frombuffer(raw_i16, dtype=np.int16).astype(np.float32) / 32768.0
+    clips = split_batched_voice_pcm(pcm_f32, expected_count=3)
+    assert len(clips) == 3
+    assert 1.1 <= clips[0].duration_seconds <= 1.4
+    assert 0.6 <= clips[1].duration_seconds <= 0.9
+    assert 1.4 <= clips[2].duration_seconds <= 1.7
+
+    # Insufficient silence boundaries raises ValueError so caller retries/falls back cleanly
+    with pytest.raises(ValueError, match="silence boundaries"):
+        split_batched_voice_pcm(pcm_f32, expected_count=5)
+
+
+@pytest.mark.asyncio
+async def test_gemini_batched_tts_synthesizer_uses_four_calls_for_22_clips() -> None:
+    profile = Settings().load_tenant_profile()
+    script = await GaziantepQuizGenerator(llm_client=None).generate(profile, topic_key="sahinbey")
+    call_count = 0
+
+    def tts_handler(request: httpx.Request) -> httpx.Response:
+        nonlocal call_count
+        call_count += 1
+        body = json.loads(request.content.decode("utf-8"))
+        prompt_text = body["contents"][0]["parts"][0]["text"]
+        n_items = prompt_text.count("\n\n...\n\n") + 1
+        raw_pcm = _make_synthetic_batched_pcm(
+            [1.1 if i % 2 == 0 else 0.7 for i in range(n_items)],
+            sample_rate=24_000,
+            gap_sec=1.9,
+        )
+        return httpx.Response(
+            200,
+            json={
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {
+                                    "inlineData": {
+                                        "mimeType": "audio/L16;codec=pcm;rate=24000",
+                                        "data": base64.b64encode(raw_pcm).decode("ascii"),
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+        )
+
+    synth = TurkishQuizVoiceoverSynthesizer(
+        gemini_api_key="AIzaSyRealKeyForTest12345",
+        gemini_atempo=1.0,
+        transport=httpx.MockTransport(tts_handler),
+    )
+    track = await synth.synthesize_script(script)
+    assert track is not None
+    assert track.engine_name == "gemini-aoede"
+    assert call_count == 4
+    assert len(track.questions) == 10
+    assert len(track.answers) == 10
+    assert track.intro.duration_seconds > 0.5
+    assert track.outro.duration_seconds > 0.4
+
+
+@pytest.mark.asyncio
+async def test_google_search_fact_checker_rejects_bad_candidate_and_tops_up() -> None:
+    profile = Settings().load_tenant_profile()
+    stub_llm = _StubQuizLLM()
+    grounding_requests: list[dict[str, Any]] = []
+
+    def fact_check_handler(request: httpx.Request) -> httpx.Response:
+        payload = json.loads(request.content.decode("utf-8"))
+        grounding_requests.append(payload)
+        # Reject index 0 & 1, verify index 2..9 (8 verified -> 2 topped up from fallback bank)
+        verdicts = [
+            {"index": i, "verdict": "REJECTED" if i < 2 else "VERIFIED", "reason": "test"}
+            for i in range(10)
+        ]
+        return httpx.Response(
+            200,
+            json={
+                "candidates": [
+                    {"content": {"parts": [{"text": f"```json\n{json.dumps(verdicts)}\n```"}]}}
+                ]
+            },
+        )
+
+    gen = GaziantepQuizGenerator(
+        llm_client=stub_llm,
+        gemini_api_key="AIzaSyRealKeyForTest12345",
+        fact_check_transport=httpx.MockTransport(fact_check_handler),
+    )
+    script = await gen.generate(profile, topic_key="sahinbey")
+    assert len(grounding_requests) == 1
+    assert grounding_requests[0]["tools"] == [{"google_search": {}}]
+    answers = [q.answer for q in script.questions]
+    assert len(answers) == 10
+    assert "Cevap 1" not in answers
+    assert "Cevap 2" not in answers
+    assert "Cevap 3" in answers
+
+
+def test_voiced_timeline_sync_and_ducked_audio_mix(tmp_path: Path) -> None:
+    def _clip(sec: float, freq: float = 330.0) -> VoiceClip:
+        t = np.arange(int(sec * VOICE_SAMPLE_RATE), dtype=np.float32) / VOICE_SAMPLE_RATE
+        return polish_voice_pcm(0.3 * np.sin(2.0 * np.pi * freq * t))
+
+    vo = QuizVoiceoverTrack(
+        engine_name="gemini-aoede",
+        intro=_clip(1.8),
+        questions=[_clip(2.6), _clip(3.1)],
+        answers=[_clip(0.7), _clip(1.0)],
+        outro=_clip(2.2),
+    )
+    tl = build_quiz_timeline(2, vo)
+    assert tl.intro_end >= 2.2
+    for slot in tl.questions:
+        assert slot.countdown_start > slot.q_voice_end
+        assert pytest.approx(slot.countdown_end - slot.countdown_start, abs=1e-3) == (
+            VOICED_COUNTDOWN_DURATION
+        )
+        assert slot.a_voice_start > slot.countdown_end
+        assert slot.end > slot.a_voice_end
+
+    wav_path = tmp_path / "voiced_mix.wav"
+    synthesize_quiz_audio_wav(wav_path, num_questions=2, timeline=tl, voiceover=vo)
+    with wave.open(str(wav_path), "rb") as wf:
+        assert wf.getnchannels() == 2
+        assert wf.getframerate() == AUDIO_SAMPLE_RATE
+        pcm = np.frombuffer(wf.readframes(wf.getnframes()), dtype=np.int16)
+    assert int(np.max(np.abs(pcm))) > 5000
+
+
+def test_telegram_review_message_includes_editor_checklist(tmp_path: Path) -> None:
+    req = EditorialReviewRequest(
+        post_id=uuid4(),
+        title="ŞAHİNBEY SORU-CEVAP",
+        category=EventCategory.BELEDIYE,
+        district="Şahinbey",
+        neighborhood=None,
+        urgency_score=8,
+        explore_score=80.0,
+        template_type=TemplateType.VIRAL_CAROUSEL,
+        image_paths=[_write_tiny_jpg(tmp_path / "c.jpg")],
+        caption="Sen kaçını bildin?",
+        video_path=tmp_path / "v.mp4",
+        review_notes="🎙️ Ses: gemini-aoede\n1. Soru 1? → Şahinbey",
+    )
+    msg_html = format_review_message(req)
+    assert "Editör Kontrol Listesi" in msg_html
+    assert "1. Soru 1? → Şahinbey" in msg_html
+    assert "Editör Kontrol Listesi" not in req.caption

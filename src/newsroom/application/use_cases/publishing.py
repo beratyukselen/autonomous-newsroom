@@ -368,6 +368,7 @@ class EditorialPublishingUseCase:
         template_payload: dict[str, Any] | None = None,
         now_utc: datetime | None = None,
         video_path: Path | None = None,
+        review_notes: str | None = None,
     ) -> SubmissionOutcome:
         """Persist a rendered post, evaluate daily quota, and auto-publish or send to Telegram."""
         paths = [Path(p) for p in rendered_paths]
@@ -499,6 +500,7 @@ class EditorialPublishingUseCase:
             is_breaking_override=decision.is_breaking_override,
             next_slot_label=decision.next_slot_label,
             video_path=video_path,
+            review_notes=review_notes,
         )
         tg_msg_id = await self.reviewer.send_for_approval(review_req)
         return SubmissionOutcome(

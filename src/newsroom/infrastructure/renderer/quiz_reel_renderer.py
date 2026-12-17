@@ -14,6 +14,7 @@ import structlog
 from PIL import Image, ImageDraw, ImageFont
 
 from newsroom.application.dto.visual_cards import QuizReelScript
+from newsroom.infrastructure.renderer.quiz_tts import QuizVoiceoverTrack, VoiceClip
 
 logger = structlog.get_logger(__name__)
 
@@ -32,12 +33,125 @@ TEXT_FAINT = (186, 179, 173)
 DIVIDER_COLOR = (231, 224, 219)
 WHITE = (255, 255, 255)
 
-# Choreography timeline (seconds)
+# Choreography defaults (seconds)
 INTRO_DURATION = 2.8
 QUESTION_DURATION = 3.8
 COUNTDOWN_START = 0.30
 COUNTDOWN_END = 2.55
+VOICED_COUNTDOWN_DURATION = 2.30
 OUTRO_DURATION = 3.0
+
+
+@dataclass(frozen=True, slots=True)
+class QuestionTiming:
+    """Exact start/end boundaries for a single question slot in the Reel timeline."""
+
+    index: int
+    start: float
+    q_voice_start: float
+    q_voice_end: float
+    countdown_start: float
+    countdown_end: float
+    a_voice_start: float
+    a_voice_end: float
+    end: float
+
+
+@dataclass(frozen=True, slots=True)
+class QuizReelTimeline:
+    """Complete frame-and-audio timeline synced to spoken voiceover (or fixed fallback)."""
+
+    intro_voice_start: float
+    intro_voice_end: float
+    intro_end: float
+    questions: tuple[QuestionTiming, ...]
+    outro_start: float
+    outro_voice_start: float
+    outro_voice_end: float
+    total_duration: float
+
+
+def build_quiz_timeline(
+    num_questions: int,
+    voiceover: QuizVoiceoverTrack | None = None,
+) -> QuizReelTimeline:
+    """Build a deterministic timeline synced to spoken clip lengths (or fixed fallback)."""
+    if voiceover is None:
+        slots: list[QuestionTiming] = []
+        cursor = INTRO_DURATION
+        for idx in range(num_questions):
+            s = cursor
+            slots.append(
+                QuestionTiming(
+                    index=idx,
+                    start=s,
+                    q_voice_start=s,
+                    q_voice_end=s + COUNTDOWN_START,
+                    countdown_start=s + COUNTDOWN_START,
+                    countdown_end=s + COUNTDOWN_END,
+                    a_voice_start=s + COUNTDOWN_END,
+                    a_voice_end=s + QUESTION_DURATION,
+                    end=s + QUESTION_DURATION,
+                )
+            )
+            cursor = s + QUESTION_DURATION
+        return QuizReelTimeline(
+            intro_voice_start=0.0,
+            intro_voice_end=INTRO_DURATION,
+            intro_end=INTRO_DURATION,
+            questions=tuple(slots),
+            outro_start=cursor,
+            outro_voice_start=cursor,
+            outro_voice_end=cursor + OUTRO_DURATION,
+            total_duration=cursor + OUTRO_DURATION,
+        )
+
+    intro_v_start = 0.20
+    intro_v_end = intro_v_start + voiceover.intro.duration_seconds
+    intro_end = max(2.2, intro_v_end + 0.35)
+
+    voiced_slots: list[QuestionTiming] = []
+    cursor = intro_end
+    for idx in range(num_questions):
+        q_dur = voiceover.questions[idx].duration_seconds if idx < len(voiceover.questions) else 2.2
+        a_dur = voiceover.answers[idx].duration_seconds if idx < len(voiceover.answers) else 1.0
+        s = cursor
+        q_v_start = s + 0.20
+        q_v_end = q_v_start + q_dur
+        cd_start = q_v_end + 0.12
+        cd_end = cd_start + VOICED_COUNTDOWN_DURATION
+        a_v_start = cd_end + 0.08
+        a_v_end = a_v_start + a_dur
+        slot_end = max(cd_end + 1.25, a_v_end + 0.42)
+        voiced_slots.append(
+            QuestionTiming(
+                index=idx,
+                start=s,
+                q_voice_start=q_v_start,
+                q_voice_end=q_v_end,
+                countdown_start=cd_start,
+                countdown_end=cd_end,
+                a_voice_start=a_v_start,
+                a_voice_end=a_v_end,
+                end=slot_end,
+            )
+        )
+        cursor = slot_end
+
+    outro_start = cursor
+    outro_v_start = outro_start + 0.25
+    outro_v_end = outro_v_start + voiceover.outro.duration_seconds
+    total_dur = max(outro_start + 3.2, outro_v_end + 0.85)
+    return QuizReelTimeline(
+        intro_voice_start=intro_v_start,
+        intro_voice_end=intro_v_end,
+        intro_end=intro_end,
+        questions=tuple(voiced_slots),
+        outro_start=outro_start,
+        outro_voice_start=outro_v_start,
+        outro_voice_end=outro_v_end,
+        total_duration=total_dur,
+    )
 
 
 def _ease_out_cubic(x: float) -> float:
@@ -222,14 +336,20 @@ def synthesize_quiz_audio_wav(
     *,
     num_questions: int = 10,
     total_duration: float | None = None,
+    timeline: QuizReelTimeline | None = None,
+    voiceover: QuizVoiceoverTrack | None = None,
 ) -> Path:
-    """Synthesize clean copyright-free stereo 48kHz audio (ambient pad + ticks + answer chimes)."""
-    dur = total_duration or (INTRO_DURATION + num_questions * QUESTION_DURATION + OUTRO_DURATION)
+    """Synthesize broadcast-grade 48kHz stereo WAV (ducked ambient + ticks + chimes + voiceover)."""
+    tl = timeline or build_quiz_timeline(num_questions, voiceover)
+    dur = total_duration if total_duration is not None else tl.total_duration
     n_samples = int(dur * AUDIO_SAMPLE_RATE)
     t = np.arange(n_samples, dtype=np.float32) / AUDIO_SAMPLE_RATE
-    mix = np.zeros(n_samples, dtype=np.float32)
+    bed = np.zeros(n_samples, dtype=np.float32)
+    sfx = np.zeros(n_samples, dtype=np.float32)
+    voice = np.zeros(n_samples, dtype=np.float32)
+    duck_mask = np.ones(n_samples, dtype=np.float32)
 
-    # 1. Subtle warm editorial ambient chord bed (A minor9 / F maj7 / C maj7 / G6 cycling)
+    # 1. Subtle warm editorial ambient chord bed (Am7 / Fmaj7 / Cmaj / G cycling)
     chords = [
         (220.00, 261.63, 329.63, 392.00),  # Am7
         (174.61, 220.00, 261.63, 329.63),  # Fmaj7
@@ -237,6 +357,7 @@ def synthesize_quiz_audio_wav(
         (196.00, 246.94, 293.66, 392.00),  # G
     ]
     chord_len = 4.0
+    bed_amp = 0.015 if voiceover is not None else 0.022
     for idx in range(math.ceil(dur / chord_len)):
         start_s = int(idx * chord_len * AUDIO_SAMPLE_RATE)
         end_s = min(n_samples, int((idx + 1) * chord_len * AUDIO_SAMPLE_RATE))
@@ -247,7 +368,7 @@ def synthesize_quiz_audio_wav(
         chord_sig = np.zeros_like(seg_t)
         for freq in chords[idx % len(chords)]:
             chord_sig += np.sin(2.0 * np.pi * freq * seg_t)
-        mix[start_s:end_s] += 0.022 * env * chord_sig
+        bed[start_s:end_s] += bed_amp * env * chord_sig
 
     def _add_tone(
         start_sec: float, freq: float, length_sec: float, amp: float, decay: float
@@ -260,34 +381,66 @@ def synthesize_quiz_audio_wav(
         attack = np.clip(lt / 0.006, 0.0, 1.0)
         env = attack * np.exp(-lt * decay)
         wave_sig = np.sin(2.0 * np.pi * freq * lt) + 0.25 * np.sin(4.0 * np.pi * freq * lt)
-        mix[s0:s1] += amp * env * wave_sig
+        sfx[s0:s1] += amp * env * wave_sig
+
+    def _place_voice(start_sec: float, clip: VoiceClip) -> None:
+        if clip.pcm_f32.size == 0:
+            return
+        s0 = int(start_sec * AUDIO_SAMPLE_RATE)
+        if s0 >= n_samples:
+            return
+        s1 = min(n_samples, s0 + clip.pcm_f32.size)
+        if s0 < 0 or s1 <= s0:
+            return
+        voice[s0:s1] += clip.pcm_f32[: s1 - s0]
+        # Smooth sidechain ducking on the music bed during spoken narration (100ms ramp)
+        ramp = int(0.10 * AUDIO_SAMPLE_RATE)
+        duck_floor = 0.30
+        d0 = max(0, s0 - ramp)
+        d1 = min(n_samples, s1 + ramp)
+        duck_mask[s0:s1] = np.minimum(duck_mask[s0:s1], duck_floor)
+        if s0 > d0:
+            down = np.linspace(1.0, duck_floor, s0 - d0, dtype=np.float32)
+            duck_mask[d0:s0] = np.minimum(duck_mask[d0:s0], down)
+        if d1 > s1:
+            up = np.linspace(duck_floor, 1.0, d1 - s1, dtype=np.float32)
+            duck_mask[s1:d1] = np.minimum(duck_mask[s1:d1], up)
 
     # 2. Opening soft chime
-    _add_tone(0.15, 523.25, 0.45, 0.14, 7.0)  # C5
-    _add_tone(0.28, 659.25, 0.55, 0.14, 6.0)  # E5
+    _add_tone(0.08, 523.25, 0.40, 0.11, 7.5)  # C5
+    _add_tone(0.18, 659.25, 0.45, 0.11, 6.5)  # E5
 
-    # 3. Per-question soft ticks + warm answer reveal marimba chime
-    for q_idx in range(num_questions):
-        q_base = INTRO_DURATION + q_idx * QUESTION_DURATION
-        # Three gentle countdown wood-ticks
-        for tick_offset, freq in ((0.65, 880.0), (1.35, 880.0), (2.05, 1046.5)):
-            _add_tone(q_base + tick_offset, freq, 0.06, 0.09, 55.0)
-        # Answer reveal warm two-note chime
-        reveal_t = q_base + COUNTDOWN_END
-        _add_tone(reveal_t, 587.33, 0.35, 0.18, 9.0)  # D5
-        _add_tone(reveal_t + 0.08, 880.00, 0.50, 0.18, 7.0)  # A5
+    # 3. Per-question synced countdown wood-ticks + warm answer reveal marimba chime
+    for slot in tl.questions:
+        cd_len = max(0.5, slot.countdown_end - slot.countdown_start)
+        for frac, freq in ((0.22, 880.0), (0.52, 880.0), (0.82, 1046.5)):
+            _add_tone(slot.countdown_start + cd_len * frac, freq, 0.06, 0.10, 55.0)
+        # Answer reveal warm two-note marimba chime right as crimson pill pops in
+        _add_tone(slot.countdown_end, 587.33, 0.32, 0.16, 9.5)  # D5
+        _add_tone(slot.countdown_end + 0.07, 880.00, 0.42, 0.15, 7.5)  # A5
 
     # 4. Closing celebratory triad
-    outro_t = INTRO_DURATION + num_questions * QUESTION_DURATION + 0.10
     for step, freq in enumerate((523.25, 659.25, 783.99, 1046.50)):
-        _add_tone(outro_t + step * 0.07, freq, 1.1, 0.13, 3.5)
+        _add_tone(tl.outro_start + 0.08 + step * 0.07, freq, 1.0, 0.10, 3.8)
 
-    # Gentle fade-out on final 0.5s & soft-clip normalize to prevent distortion
-    fade_n = min(n_samples, int(0.5 * AUDIO_SAMPLE_RATE))
+    # 5. Overlay spoken Turkish voiceover clips at exact timeline anchors
+    if voiceover is not None:
+        _place_voice(tl.intro_voice_start, voiceover.intro)
+        for slot in tl.questions:
+            if slot.index < len(voiceover.questions):
+                _place_voice(slot.q_voice_start, voiceover.questions[slot.index])
+            if slot.index < len(voiceover.answers):
+                _place_voice(slot.a_voice_start, voiceover.answers[slot.index])
+        _place_voice(tl.outro_voice_start, voiceover.outro)
+
+    mix = (bed * duck_mask) + sfx + (voice * 0.85)
+
+    # Gentle fade-out on final 0.45s & broadcast soft-clip mastering
+    fade_n = min(n_samples, int(0.45 * AUDIO_SAMPLE_RATE))
     if fade_n > 0:
         mix[-fade_n:] *= np.linspace(1.0, 0.0, fade_n, dtype=np.float32)
 
-    normalized = np.tanh(mix * 1.1) * 0.82
+    normalized = np.tanh(mix * 1.05) * 0.88
     pcm = np.clip(normalized * 32767.0, -32767, 32767).astype(np.int16)
     stereo = np.column_stack((pcm, pcm)).ravel()
 
@@ -308,6 +461,7 @@ class RenderedQuizReel:
     cover_jpg_path: Path
     duration_seconds: float
     frame_count: int
+    voice_engine: str = "silent"
 
 
 class QuizReelVideoRenderer:
@@ -414,14 +568,41 @@ class QuizReelVideoRenderer:
                 col = _blend_rgb(TEXT_FAINT, BG_CREAM, fade)
                 draw.text((x, y), str(num), font=self._font_step, fill=col, anchor="mm")
 
-    def render_frame(self, script: QuizReelScript, t_sec: float) -> Image.Image:
+    @staticmethod
+    def _static_hold_key(
+        t_sec: float,
+        tl: QuizReelTimeline,
+    ) -> tuple[str, int] | None:
+        """Identify zero-motion hold segments so identical frames reuse encoded RGB bytes."""
+        if t_sec < tl.intro_end:
+            return None
+        if t_sec < tl.outro_start:
+            for slot in tl.questions:
+                if slot.start <= t_sec < slot.end:
+                    if (slot.start + 0.42) < t_sec < (slot.countdown_start - 0.02):
+                        return ("q_listen", slot.index)
+                    if (slot.countdown_end + 0.36) < t_sec < slot.end:
+                        return ("q_answer", slot.index)
+                    return None
+            return None
+        if t_sec > (tl.outro_start + 0.50):
+            return ("outro_hold", 0)
+        return None
+
+    def render_frame(
+        self,
+        script: QuizReelScript,
+        t_sec: float,
+        *,
+        timeline: QuizReelTimeline | None = None,
+    ) -> Image.Image:
         """Render a single deterministic 1080x1920 RGB frame at timestamp `t_sec`."""
         num_q = len(script.questions)
-        q_total_dur = num_q * QUESTION_DURATION
+        tl = timeline or build_quiz_timeline(num_q)
         cx, cy = REEL_WIDTH // 2, 775
 
-        # ---- PHASE 1: OPENING HOOK (0.0 .. INTRO_DURATION) ----
-        if t_sec < INTRO_DURATION:
+        # ---- PHASE 1: OPENING HOOK (0.0 .. tl.intro_end) ----
+        if t_sec < tl.intro_end:
             img = self._create_base_canvas(script, counter_text=f"00/{num_q:02d}")
             # Center 1..7 symmetrically around x=540 so intro feels balanced and editorial
             self._draw_stepper(img, active_pos=4.0, highlight_active=False, total=num_q)
@@ -430,7 +611,7 @@ class QuizReelVideoRenderer:
             r = self._clue_circle.width // 2
             img.paste(self._clue_circle, (cx - r, cy - r), self._clue_circle)
 
-            orbit_start = -90.0 + (t_sec / INTRO_DURATION) * 540.0
+            orbit_start = -90.0 + (t_sec / max(0.5, tl.intro_end)) * 540.0
             arc_img = _make_supersampled_arc(
                 152, 9, orbit_start, orbit_start + 105.0, (*CRIMSON, 255)
             )
@@ -471,11 +652,15 @@ class QuizReelVideoRenderer:
             )
             return img
 
-        # ---- PHASE 2: 10 QUESTIONS ----
-        q_elapsed = t_sec - INTRO_DURATION
-        if q_elapsed < q_total_dur:
-            q_idx = min(num_q - 1, int(q_elapsed // QUESTION_DURATION))
-            local_t = q_elapsed - q_idx * QUESTION_DURATION
+        # ---- PHASE 2: 10 QUESTIONS (Voice Read -> 2.5s Countdown -> Spoken Answer) ----
+        if t_sec < tl.outro_start:
+            slot = tl.questions[-1]
+            for candidate in tl.questions:
+                if candidate.start <= t_sec < candidate.end:
+                    slot = candidate
+                    break
+            q_idx = slot.index
+            local_t = t_sec - slot.start
             item = script.questions[q_idx]
 
             counter_text = f"{q_idx + 1:02d}/{num_q:02d}"
@@ -501,9 +686,10 @@ class QuizReelVideoRenderer:
                 anchor="mm",
             )
 
-            # Clockwise 360° crimson progress ring sweep
-            if local_t >= COUNTDOWN_START:
-                sweep_raw = (local_t - COUNTDOWN_START) / (COUNTDOWN_END - COUNTDOWN_START)
+            # Clockwise 360° crimson progress ring sweep AFTER narrator finishes reading question
+            if t_sec >= slot.countdown_start:
+                cd_span = max(0.1, slot.countdown_end - slot.countdown_start)
+                sweep_raw = (t_sec - slot.countdown_start) / cd_span
                 sweep = _ease_in_out_sine(min(1.0, sweep_raw))
                 if sweep > 0.005:
                     end_deg = -90.0 + sweep * 360.0
@@ -525,22 +711,23 @@ class QuizReelVideoRenderer:
                     anchor="mm",
                 )
 
-            # Thinking cue ("Cevap birazdan") vs Answer pill reveal
+            # Thinking cue ("Cevap birazdan") during countdown -> Answer pill reveal
             pill_y = int(q_y_start + max(2, len(lines)) * line_h + 76)
-            if local_t < COUNTDOWN_END:
-                wait_in = _ease_out_cubic(min(1.0, max(0.0, (local_t - 0.35) / 0.30)))
-                wait_out = 1.0 - max(0.0, (local_t - (COUNTDOWN_END - 0.22)) / 0.22)
-                wait_alpha = min(wait_in, wait_out)
-                if wait_alpha > 0.02:
-                    draw.text(
-                        (cx, pill_y),
-                        "Cevap birazdan",
-                        font=self._font_wait,
-                        fill=_blend_rgb(TEXT_MUTED, BG_CREAM, wait_alpha),
-                        anchor="mm",
-                    )
+            if t_sec < slot.countdown_end:
+                if t_sec >= slot.countdown_start:
+                    wait_in = _ease_out_cubic(min(1.0, (t_sec - slot.countdown_start) / 0.28))
+                    wait_out = 1.0 - max(0.0, (t_sec - (slot.countdown_end - 0.20)) / 0.20)
+                    wait_alpha = min(wait_in, wait_out)
+                    if wait_alpha > 0.02:
+                        draw.text(
+                            (cx, pill_y),
+                            "Cevap birazdan",
+                            font=self._font_wait,
+                            fill=_blend_rgb(TEXT_MUTED, BG_CREAM, wait_alpha),
+                            anchor="mm",
+                        )
             else:
-                rev = min(1.0, (local_t - COUNTDOWN_END) / 0.30)
+                rev = min(1.0, (t_sec - slot.countdown_end) / 0.30)
                 scale = 0.86 + 0.14 * _ease_out_back(rev)
                 alpha = _ease_out_cubic(rev)
                 ans_font = self._font_answer if len(item.answer) <= 22 else self._font_answer_sm
@@ -568,7 +755,7 @@ class QuizReelVideoRenderer:
             return img
 
         # ---- PHASE 3: OUTRO ENGAGEMENT CTA ----
-        outro_t = q_elapsed - q_total_dur
+        outro_t = t_sec - tl.outro_start
         img = self._create_base_canvas(script, counter_text=f"{num_q:02d}/{num_q:02d}")
         self._draw_stepper(img, active_pos=float(num_q), highlight_active=True, total=num_q)
 
@@ -617,17 +804,19 @@ class QuizReelVideoRenderer:
         output_mp4: Path,
         *,
         cover_jpg_path: Path | None = None,
+        voiceover: QuizVoiceoverTrack | None = None,
     ) -> RenderedQuizReel:
         """Render complete 1080x1920 30fps H.264/AAC Meta-compliant MP4 + 4:5 cover JPEG."""
         num_q = len(script.questions)
-        total_duration = INTRO_DURATION + num_q * QUESTION_DURATION + OUTRO_DURATION
+        tl = build_quiz_timeline(num_q, voiceover)
+        total_duration = tl.total_duration
         total_frames = round(total_duration * self.fps)
 
         output_mp4.parent.mkdir(parents=True, exist_ok=True)
         resolved_cover = cover_jpg_path or output_mp4.with_name(f"{output_mp4.stem}_cover.jpg")
 
         # Crisp 4:5 (1080x1350) crop of hook (t=1.2s) preserving both header & handle
-        hook_frame = self.render_frame(script, 1.2)
+        hook_frame = self.render_frame(script, min(1.2, tl.intro_end * 0.5), timeline=tl)
         crop_top = 215
         hook_crop = hook_frame.crop((0, crop_top, REEL_WIDTH, crop_top + 1350))
         hook_crop.save(resolved_cover, format="JPEG", quality=94, optimize=True)
@@ -638,6 +827,8 @@ class QuizReelVideoRenderer:
                 wav_path,
                 num_questions=num_q,
                 total_duration=total_duration,
+                timeline=tl,
+                voiceover=voiceover,
             )
 
             cmd = [
@@ -703,10 +894,23 @@ class QuizReelVideoRenderer:
                 stderr=subprocess.PIPE,
             )
             assert proc.stdin is not None
+            last_static_key: tuple[str, int] | None = None
+            cached_bytes: bytes | None = None
             try:
                 for frame_idx in range(total_frames):
-                    frame_img = self.render_frame(script, frame_idx / self.fps)
-                    proc.stdin.write(frame_img.tobytes())
+                    ts = frame_idx / self.fps
+                    static_key = self._static_hold_key(ts, tl)
+                    if static_key is not None and static_key == last_static_key and cached_bytes:
+                        proc.stdin.write(cached_bytes)
+                        continue
+                    frame_bytes = self.render_frame(script, ts, timeline=tl).tobytes()
+                    proc.stdin.write(frame_bytes)
+                    if static_key is not None:
+                        last_static_key = static_key
+                        cached_bytes = frame_bytes
+                    else:
+                        last_static_key = None
+                        cached_bytes = None
             finally:
                 proc.stdin.close()
 
@@ -717,9 +921,11 @@ class QuizReelVideoRenderer:
                 msg = f"FFmpeg failed encoding Quiz Reel (rc={rc}): {err_msg}"
                 raise RuntimeError(msg)
 
+        voice_engine = voiceover.engine_name if voiceover is not None else "silent"
         logger.info(
             "renderer.quiz_reel_rendered",
             topic=script.topic_key,
+            voice_engine=voice_engine,
             path=str(output_mp4),
             frames=total_frames,
             duration_s=round(total_duration, 1),
@@ -730,4 +936,5 @@ class QuizReelVideoRenderer:
             cover_jpg_path=resolved_cover,
             duration_seconds=total_duration,
             frame_count=total_frames,
+            voice_engine=voice_engine,
         )

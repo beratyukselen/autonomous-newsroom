@@ -171,6 +171,11 @@ def format_review_message(
             f"<i>{html.escape(cap_text)}</i>",
         ]
 
+        if request.review_notes and request.review_notes.strip():
+            lines.append("")
+            lines.append("<b>📋 Editör Kontrol Listesi (Instagram'a Gitmez):</b>")
+            lines.append(html.escape(request.review_notes.strip()))
+
         if request.source_urls:
             lines.append("")
             lines.append("<b>🔗 Kaynaklar:</b>")
