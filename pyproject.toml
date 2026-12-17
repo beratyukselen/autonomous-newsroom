@@ -29,6 +29,7 @@ dependencies = [
     "beautifulsoup4>=4.15.0",
     "langgraph>=1.2.22",
     "aiogram>=3.17.0,<3.25.0",
+    "pillow>=13.0.0",
 ]
 
 [dependency-groups]

@@ -174,10 +174,19 @@ class MetaInstagramGraphPublisher:
         self,
         client: httpx.AsyncClient,
         container_id: str,
+        *,
+        max_attempts: int | None = None,
+        poll_interval_seconds: float | None = None,
     ) -> None:
         """Poll container processing status until Meta marks it FINISHED."""
         url = f"{self._base_endpoint}/{container_id}"
-        for attempt in range(1, self.max_poll_attempts + 1):
+        attempts = max_attempts if max_attempts is not None else self.max_poll_attempts
+        interval = (
+            poll_interval_seconds
+            if poll_interval_seconds is not None
+            else self.poll_interval_seconds
+        )
+        for attempt in range(1, attempts + 1):
             resp = await client.get(url, params={"fields": "status_code,status"})
             resp.raise_for_status()
             payload: dict[str, Any] = resp.json()
@@ -192,8 +201,8 @@ class MetaInstagramGraphPublisher:
                 )
                 raise RuntimeError(msg)
 
-            if attempt < self.max_poll_attempts and self.poll_interval_seconds > 0:
-                await asyncio.sleep(self.poll_interval_seconds)
+            if attempt < attempts and interval > 0:
+                await asyncio.sleep(interval)
 
         msg = f"Timed out waiting for Instagram container {container_id} to become FINISHED."
         raise RuntimeError(msg)
@@ -363,6 +372,70 @@ class MetaInstagramGraphPublisher:
             published_at=datetime.now(UTC),
         )
 
+    async def publish_reel(
+        self,
+        video_url: str,
+        caption: str,
+        *,
+        share_to_feed: bool = True,
+        thumb_offset_ms: int = 1200,
+    ) -> PublishedMediaResult:
+        """Publish a 9:16 MP4 Instagram Reel via `media_type=REELS` 2-step container API."""
+        cleaned_url = video_url.strip()
+        if not cleaned_url:
+            msg = "A public HTTPS MP4 URL is required to publish an Instagram Reel."
+            raise ValueError(msg)
+
+        container_payload: dict[str, Any] = {
+            "media_type": "REELS",
+            "video_url": cleaned_url,
+            "caption": caption,
+            "share_to_feed": share_to_feed,
+        }
+        if thumb_offset_ms >= 0:
+            container_payload["thumb_offset"] = thumb_offset_ms
+
+        reel_poll_interval = (
+            max(self.poll_interval_seconds, 2.5) if self.poll_interval_seconds > 0 else 0.0
+        )
+
+        async with self._build_client() as client:
+            container = await self._post_json(
+                client,
+                f"{self.business_account_id}/media",
+                container_payload,
+            )
+            creation_id = str(container["id"])
+            await self._wait_for_container_ready(
+                client,
+                creation_id,
+                max_attempts=max(self.max_poll_attempts, 45),
+                poll_interval_seconds=reel_poll_interval,
+            )
+
+            published = await self._post_json(
+                client,
+                f"{self.business_account_id}/media_publish",
+                {"creation_id": creation_id},
+            )
+            media_id = str(published["id"])
+            permalink = await self._fetch_permalink(client, media_id)
+
+        logger.info(
+            "instagram.published_reel",
+            media_id=media_id,
+            permalink=permalink,
+            share_to_feed=share_to_feed,
+        )
+        return PublishedMediaResult(
+            media_id=media_id,
+            is_carousel=False,
+            slide_count=1,
+            dry_run=False,
+            permalink=permalink,
+            published_at=datetime.now(UTC),
+        )
+
 
 class DryRunInstagramPublisher:
     """Safe offline/local Instagram publisher used when Meta credentials are not configured."""
@@ -451,6 +524,46 @@ class DryRunInstagramPublisher:
             slide_count=1,
             dry_run=True,
             permalink=f"https://instagram.com/stories/sahinbeysondakika/{media_id}/",
+            published_at=now,
+        )
+
+    async def publish_reel(
+        self,
+        video_url: str,
+        caption: str,
+        *,
+        share_to_feed: bool = True,
+        thumb_offset_ms: int = 1200,
+    ) -> PublishedMediaResult:
+        """Simulate Instagram Reel publishing safely without external API calls."""
+        cleaned_url = video_url.strip()
+        if not cleaned_url:
+            msg = "A public HTTPS MP4 URL is required to publish an Instagram Reel."
+            raise ValueError(msg)
+
+        media_id = self._make_dryrun_id([cleaned_url], f"REELS::{caption}")
+        now = datetime.now(UTC)
+        record = {
+            "media_id": media_id,
+            "video_url": cleaned_url,
+            "caption": caption,
+            "is_reel": True,
+            "share_to_feed": share_to_feed,
+            "thumb_offset_ms": thumb_offset_ms,
+            "published_at": now.isoformat(),
+        }
+        self.published_history.append(record)
+        logger.info(
+            "instagram.dry_run_reel_published",
+            media_id=media_id,
+            share_to_feed=share_to_feed,
+        )
+        return PublishedMediaResult(
+            media_id=media_id,
+            is_carousel=False,
+            slide_count=1,
+            dry_run=True,
+            permalink=f"https://instagram.com/reel/{media_id}/",
             published_at=now,
         )
 

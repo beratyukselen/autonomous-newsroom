@@ -258,7 +258,7 @@ export default {
       return new Response("OK", { status: 200 });
     }
 
-    // 3. Handle Text Commands (`/start`, `/status`, `/haber`, `/cancel`, `/id`) and Caption Edits
+    // 3. Handle Text Commands (`/start`, `/status`, `/haber`, `/quiz`, `/gunaydin`, `/cancel`, `/id`) and Caption Edits
     if (update.message && typeof update.message.text === "string") {
       const chatId = String(update.message.chat?.id ?? "").trim();
       const senderId = String(update.message.from?.id ?? "").trim();
@@ -300,6 +300,27 @@ export default {
             env.TELEGRAM_BOT_TOKEN,
             authorizedChat,
             "☀️ Gaziantep Günaydın sabah hikayesi hazırlanıp yayınlanıyor (~25 sn)...",
+          ),
+        );
+        return new Response("OK", { status: 200 });
+      }
+
+      if (cmd === "/quiz" || cmd === "/yarisma") {
+        const topicArg = text.split(/\s+/).slice(1).join(" ").trim().slice(0, 40);
+        ctx.waitUntil(
+          dispatchGitHubEvent(env, "scheduled_newsroom_slot", {
+            task: "quiz-reel",
+            topic: topicArg,
+            cron: "telegram_manual",
+            triggered_at: new Date().toISOString(),
+          }),
+        );
+        const topicSuffix = topicArg ? ` (Konu: ${topicArg})` : "";
+        ctx.waitUntil(
+          sendTelegramMessage(
+            env.TELEGRAM_BOT_TOKEN,
+            authorizedChat,
+            `🎬 10 Soruluk Gaziantep Quiz Reels videosu hazırlanıyor${topicSuffix} (~45 sn içinde önizleme gelecek)...`,
           ),
         );
         return new Response("OK", { status: 200 });
