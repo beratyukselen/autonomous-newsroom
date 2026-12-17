@@ -1,90 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "8329b8b1-9bca-483d-8858-ae3874b67e0e": {
-      "id": "8329b8b1-9bca-483d-8858-ae3874b67e0e",
-      "cluster_id": "ea83a8ae-ffbe-4e0f-8331-49970c899e60",
-      "category": "ECZANE",
-      "template_type": "PHARMACY_DUTY",
-      "template_payload": {
-        "card_payload": {
-          "template_type": "PHARMACY_DUTY",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "city_badge": "GAZİANTEP",
-          "district_title": "ŞAHİNBEY",
-          "slogan": "Sağlığınız Her Zaman Önceliğimiz",
-          "duty_start_label": "3 ARALIK 2026 PERŞEMBE AKŞAMINDAN",
-          "duty_end_label": "4 ARALIK 2026 CUMA SABAHINA KADAR",
-          "background_image": null,
-          "pharmacies": [
-            {
-              "name": "NEHİR ECZANESİ",
-              "address": "Ünaldı Mah. Hasip Düri Cad. No:56 (Ulucanlar Camii Karşısı)",
-              "phone": "0 (342) 225-00-90"
-            },
-            {
-              "name": "GAMZE ECZANESI",
-              "address": "İstiklal Mh..138 nolu Sk. (Kafadar Sağ.Ocağı.Karş, Pazar Pazarının Yanı, Taziye Evi Karşısı)",
-              "phone": "0 (342) 339-29-88"
-            },
-            {
-              "name": "DÜZTEPE ÖYKÜ ECZANESİ",
-              "address": "Nuripazarbaşı Mahallesi 58012 Nolu Cadde No:2D/A (Yaşam hastanesi çaprazı, Ptt’nin üstü)",
-              "phone": "0 (342) 251-79-37"
-            },
-            {
-              "name": "SEVİLAY FEDAYİ ECZANESİ",
-              "address": "Binevler Mahallesi 14 Nolu Cadde No:33 (Binevler Sağlık ocağı karşısı)",
-              "phone": "0 (342) 335-30-35"
-            },
-            {
-              "name": "AKKENT ECZANESİ",
-              "address": "Karataş 1.Bölge Tramvay (Akkent Parkı Durağı-Shell Civarı-Cergibozan Arkası)",
-              "phone": "0 (342) 290-19-00"
-            },
-            {
-              "name": "KOLUKISA ECZANESİ",
-              "address": "Güneykent Mahallesi 102208 Nolu Cadde No:3 106/107 ÖZEL DEFA LIFE HASTANESi ACİL ÇIKIŞI KARŞISI",
-              "phone": "0 (543) 618-55-44"
-            },
-            {
-              "name": "EĞİTİM ECZANESİ",
-              "address": "Gaziantep üniversitesi polikinlik karşısı 15 temmuz mah 148255 nolu cad no:6/k Şehitkamil/GAZİANTEP",
-              "phone": "0 (501) 102-80-82"
-            },
-            {
-              "name": "NİHAT USLU ECZANESİ",
-              "address": "Ertuğrul Gazi Mahallesi Su Yolu Caddesi No:173F (Karataş 1.Bölge Winmar Market'ten Doğuser Seramik yönünde ilerlerken 500 m. ilerde ana cadde üzeri Cergibozan ve Gök Gross Market karşısı)",
-              "phone": "0 (342) 343-73-27"
-            }
-          ]
-        },
-        "title": "3 ARALIK 2026 PERŞEMBE AKŞAMINDAN — Şahinbey Nöbetçi Eczaneler",
-        "category": "ECZANE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 60.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_pharmacy_20261203_1731.jpg"
-        ],
-        "source_urls": [
-          "https://www.gaziantepeo.org.tr/nobetci-eczaneler"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_pharmacy_20261203_1731.jpg",
-      "caption": "💊 3 ARALIK 2026 PERŞEMBE AKŞAMINDAN — Gaziantep Şahinbey Nöbetçi Eczaneleri\n\nŞahinbey ilçemizde bugün nöbetçi olan 8 eczanenin güncel adres ve telefon bilgileri görselde yer almaktadır. 🏥\n\nAcil şifalar dileriz. İhtiyacı olabilecek sevdiklerinizle paylaşmayı ve kaydetmeyi unutmayın! 👇\n\n📰 Kaynak: Gaziantep Eczacı Odası\n\n#şahinbey #gaziantep #nöbetçieczane #şahinbeynöbetçieczane #sahinbeysondakika",
-      "approval_status": "AUTO_APPROVED",
-      "instagram_media_id": "18171628534468852",
-      "published_at": "2026-12-03T14:32:04.123668+00:00",
-      "created_at": "2026-12-03T14:31:56.223780+00:00"
-    },
     "6d78032c-6d7f-4171-aa8b-190c1bc13d58": {
       "id": "6d78032c-6d7f-4171-aa8b-190c1bc13d58",
       "cluster_id": "0175bfd8-be76-45ac-93cd-2ab9f7c0c8f3",
@@ -6982,6 +6898,55 @@
       "instagram_media_id": "17963626722321693",
       "published_at": "2026-12-17T14:31:50.653137+00:00",
       "created_at": "2026-12-17T14:31:38.110821+00:00"
+    },
+    "99d1c61b-938e-4d86-bd8c-4de86b2d0045": {
+      "id": "99d1c61b-938e-4d86-bd8c-4de86b2d0045",
+      "cluster_id": "7b83326a-5013-41f6-b846-29c545a77029",
+      "category": "BELEDIYE",
+      "template_type": "VIRAL_CAROUSEL",
+      "template_payload": {
+        "theme": "EMERALD_GOOD",
+        "trace_id": "5febc190-92f0-451f-9912-3452900168de",
+        "card_payload": {
+          "template_type": "VIRAL_CAROUSEL",
+          "theme": "EMERALD_GOOD",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "ŞAHİNBEY / AKKENT",
+          "logo_path": "assets/logo.jpg",
+          "cover_image": "state/media/backgrounds/bg_7b83326a-5013-41f6-b846-29c545a77029.jpg",
+          "hook_headline": "POLİS VE ASKER ADAYLARINA ÜCRETSİZ SINAV PARKURU!",
+          "hook_subheadline": "GENÇLERE DEV DESTEK",
+          "detail_lead": "Şahinbey Belediyesi, Akkent Spor Köyü'nde POMEM, MSÜ ve jandarma sınavlarına hazırlanan gençlere ücretsiz fiziki yeterlilik kursu veriyor. Projeden 4 bin 575 genç yararlandı.",
+          "detail_paragraphs": [
+            "Şahinbey Belediyesi, geleceğini askerlik, polislik ve spor alanında kurmak isteyen adaylar için Akkent Spor Köyü'nde ücretsiz fiziki yeterlilik kurslarını aralıksız sürdürüyor.",
+            "POMEM, PMYO, MSÜ, Jandarma, Özel Harekât, subaylık, astsubaylık, BESYO, spor liseleri ve hakemlik sınavları için oluşturulan zorlu parkurlarda gençlere profesyonel kondisyon eğitimi veriliyor.",
+            "Şahinbey Belediye Başkanı Mehmet Tahmazoğlu, 2017 yılında başlatılan projeyle bugüne dek 4 bin 575 gencin bu imkândan yararlandığını belirterek gençlere desteklerinin süreceğini kaydetti."
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_7b83326a-5013-41f6-b846-29c545a77029.jpg",
+        "title": "Şahinbey Belediyesi’nden gençlere ücretsiz fiziki yeterlilik kursu İhlas Haber Ajansı - İhlas Haber Ajansı",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": "Akkent",
+        "urgency_score": 6,
+        "explore_score": 56.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_7b83326a_01.jpg",
+          "state/media/sahinbey_7b83326a_02.jpg"
+        ],
+        "source_urls": [
+          "https://www.iha.com.tr/gaziantep-haberleri/sahinbey-belediyesinden-genclere-ucretsiz-fiziki-yeterlilik-kursu-532725864"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_7b83326a_01.jpg",
+      "caption": "Şahinbey Belediyesi, üniforma ve spor kariyeri hayali kuran gençler için Akkent Spor Köyü'nde düzenlediği ücretsiz fiziki yeterlilik hazırlık kurslarını sürdürüyor. Profesyonel antrenörler eşliğinde kurulan nizami parkurlarda; POMEM, PMYO, MSÜ, Jandarma, Özel Harekât, subaylık, astsubaylık, BESYO, spor liseleri ve hakemlik sınavlarına hazırlık yapılıyor.\n\nŞahinbey Belediye Başkanı Mehmet Tahmazoğlu, 2017 yılında hayata geçirilen proje kapsamında bugüne kadar toplam 4 bin 575 gencin bu imkândan tamamen ücretsiz faydalandığını bildirdi. Tahmazoğlu, gençlerin hayallerindeki mesleklere ulaşabilmesi ve sınav parkurlarını başarıyla geçebilmesi için belediye olarak her türlü desteği vermeye devam edeceklerini vurguladı.\n\nSiz veya çevrenizden bu sınavlara hazırlanan var mı? Akkent Spor Köyü'ndeki ücretsiz parkur desteği hakkında ne düşünüyorsunuz?\n\n📰 Kaynak: İHA\n\n#sahinbey #gaziantep #pomem #msu #akkentsporkoyu #mehmettahmazoglu #fizikiyeterlilik #sahinbeybelediyesi",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-17T15:32:03.005972+00:00"
     }
   },
   "seen_articles": {
@@ -7400,7 +7365,9 @@
     "ed5b3cdbb33cf362cb30337b620cd06a": "2026-12-17T12:32:31.473078+00:00",
     "79568160415f53f70d968d5aab6f21b8": "2026-12-17T12:32:31.473078+00:00",
     "d4d249b78a63e296bc660f7ad4231f96": "2026-12-17T12:32:31.473078+00:00",
-    "89e8688c32ba10e1c28192c14f80f71a": "2026-12-17T12:32:31.473078+00:00"
+    "89e8688c32ba10e1c28192c14f80f71a": "2026-12-17T12:32:31.473078+00:00",
+    "8c67772a221dafcf8437a79e0d587fb4": "2026-12-17T15:32:05.453343+00:00",
+    "f5332ef132963d2a72f13a847803462d": "2026-12-17T15:32:05.453343+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
