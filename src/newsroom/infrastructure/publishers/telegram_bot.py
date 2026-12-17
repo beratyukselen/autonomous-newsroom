@@ -130,11 +130,12 @@ def format_review_message(
     so no caption or hashtag truncation occurs unless `max_caption_chars` is explicitly requested
     or the overall Telegram message would exceed 4,096 visible characters.
     """
-    header = (
-        "🚨 <b>ACİL DURUM OVERRIDE — ONAY BEKLİYOR</b>"
-        if request.is_breaking_override
-        else "📰 <b>YENİ HABER TASLAĞI — EDİTÖR ONAYI</b>"
-    )
+    if request.is_breaking_override:
+        header = "🚨 <b>ACİL DURUM OVERRIDE — ONAY BEKLİYOR</b>"
+    elif request.video_path is not None:
+        header = "🎬 <b>YENİ REELS VİDEOSU — EDİTÖR ONAYI</b>"
+    else:
+        header = "📰 <b>YENİ HABER TASLAĞI — EDİTÖR ONAYI</b>"
     location = (
         f"{request.district} / {request.neighborhood}" if request.neighborhood else request.district
     )
@@ -143,9 +144,12 @@ def format_review_message(
         if request.next_slot_label
         else ""
     )
-    slide_label = (
-        f"{len(request.image_paths)} slayt" if len(request.image_paths) > 1 else "Tek görsel"
-    )
+    if request.video_path is not None:
+        slide_label = "9:16 Reels Video"
+    elif len(request.image_paths) > 1:
+        slide_label = f"{len(request.image_paths)} slayt"
+    else:
+        slide_label = "Tek görsel"
 
     caption_preview = request.caption.strip()
     if max_caption_chars is not None and len(caption_preview) > max_caption_chars:
@@ -272,6 +276,32 @@ class TelegramEditorNotifier:
         keyboard = build_editor_keyboard(request.post_id)
 
         existing_paths = [path for path in request.image_paths if path.exists()]
+        has_video = request.video_path is not None and request.video_path.exists()
+        if has_video:
+            video_file = request.video_path
+            assert video_file is not None
+            await self._execute_with_retry(
+                "send_video",
+                lambda bot: bot.send_video(
+                    chat_id=self.editor_chat_id,
+                    video=FSInputFile(video_file),
+                    width=1080,
+                    height=1920,
+                    supports_streaming=True,
+                ),
+            )
+            control_msg = await self._execute_with_retry(
+                "send_review_controls",
+                lambda bot: bot.send_message(
+                    chat_id=self.editor_chat_id,
+                    text=text,
+                    parse_mode=ParseMode.HTML,
+                    reply_markup=keyboard,
+                    disable_web_page_preview=True,
+                ),
+            )
+            return str(control_msg.message_id)
+
         fits_in_photo_caption = (
             _visible_text_len(text) <= TELEGRAM_PHOTO_CAPTION_LIMIT - 24
             and len(text) <= TELEGRAM_PHOTO_CAPTION_LIMIT
@@ -355,6 +385,7 @@ class DryRunTelegramNotifier:
             post_id=str(request.post_id),
             explore_score=request.explore_score,
             slides=len(request.image_paths),
+            has_video=request.video_path is not None,
         )
         return msg_id
 

@@ -188,15 +188,39 @@ class EditorialPublishingUseCase:
             return [str(item) for item in stored]
         return [post.rendered_image_path]
 
+    @staticmethod
+    def _is_reel_post(post: GeneratedPostEntity) -> bool:
+        meta = post.template_payload
+        if str(meta.get("media_kind", "")).upper() == "REEL":
+            return True
+        video_raw = str(meta.get("video_path", "")).strip()
+        return bool(video_raw) or post.rendered_image_path.lower().endswith(".mp4")
+
+    @staticmethod
+    def _extract_video_path(post: GeneratedPostEntity) -> str:
+        video_raw = str(post.template_payload.get("video_path", "")).strip()
+        if video_raw:
+            return video_raw
+        return post.rendered_image_path
+
     async def _publish_entity(self, post: GeneratedPostEntity) -> PublishedMediaResult:
         allow_fallback = isinstance(self.publisher, DryRunInstagramPublisher)
-        image_urls = resolve_public_media_urls(
-            self._extract_image_paths(post),
-            self.public_media_base_url,
-            allow_local_fallback=allow_fallback,
-            convert_local_png_to_jpeg=not allow_fallback,
-        )
-        result = await self.publisher.publish_post(image_urls, post.caption)
+        if self._is_reel_post(post):
+            video_urls = resolve_public_media_urls(
+                [self._extract_video_path(post)],
+                self.public_media_base_url,
+                allow_local_fallback=allow_fallback,
+                convert_local_png_to_jpeg=False,
+            )
+            result = await self.publisher.publish_reel(video_urls[0], post.caption)
+        else:
+            image_urls = resolve_public_media_urls(
+                self._extract_image_paths(post),
+                self.public_media_base_url,
+                allow_local_fallback=allow_fallback,
+                convert_local_png_to_jpeg=not allow_fallback,
+            )
+            result = await self.publisher.publish_post(image_urls, post.caption)
         await self.repository.mark_published(
             post.id,
             instagram_media_id=result.media_id,
@@ -206,6 +230,17 @@ class EditorialPublishingUseCase:
 
     def _resolve_story_cover_source(self, post: GeneratedPostEntity) -> tuple[Path | str, int]:
         """Locate the best local (or fallback CDN) cover image path and slide count for Story."""
+        cover_raw = str(post.template_payload.get("cover_image_path", "")).strip()
+        if cover_raw:
+            if cover_raw.startswith(("http://", "https://")):
+                return cover_raw, 1
+            cover_path = Path(cover_raw)
+            if cover_path.exists():
+                return cover_path, 1
+            cover_local = self.regen_output_dir / cover_path.name
+            if cover_local.exists():
+                return cover_local, 1
+
         raw_paths = self._extract_image_paths(post)
         first_raw = raw_paths[0]
         if first_raw.startswith(("http://", "https://")):
@@ -265,6 +300,10 @@ class EditorialPublishingUseCase:
                 cta_primary = "KESİNTİ DUYURUSU"
                 cta_secondary = "DETAYLAR PROFİLDE"
                 footer_chip = "KESİNTİ BİLGİSİ"
+            elif self._is_reel_post(post):
+                cta_primary = "YENİ REELS • 10 SORUDA TEST"
+                cta_secondary = "PROFİLDEN İZLE"
+                footer_chip = "GAZİANTEP QUİZ"
 
             rendered_png = await self.story_renderer.render_story_reshare(
                 post_image=cover_src,
@@ -328,11 +367,14 @@ class EditorialPublishingUseCase:
         source_urls: Sequence[str] = (),
         template_payload: dict[str, Any] | None = None,
         now_utc: datetime | None = None,
+        video_path: Path | None = None,
     ) -> SubmissionOutcome:
         """Persist a rendered post, evaluate daily quota, and auto-publish or send to Telegram."""
         paths = [Path(p) for p in rendered_paths]
+        if not paths and video_path is not None:
+            paths = [video_path]
         if not paths:
-            msg = "submit_post requires at least one rendered PNG path."
+            msg = "submit_post requires at least one rendered PNG/JPEG or video path."
             raise ValueError(msg)
 
         policy = self.profile.publishing
@@ -383,6 +425,11 @@ class EditorialPublishingUseCase:
                 "source_urls": list(source_urls),
             }
         )
+        if video_path is not None:
+            payload_meta["media_kind"] = "REEL"
+            payload_meta["video_path"] = str(video_path)
+            if paths[0] != video_path:
+                payload_meta.setdefault("cover_image_path", str(paths[0]))
 
         entity = GeneratedPostEntity(
             cluster_id=cluster_id,
@@ -451,6 +498,7 @@ class EditorialPublishingUseCase:
             source_urls=list(source_urls),
             is_breaking_override=decision.is_breaking_override,
             next_slot_label=decision.next_slot_label,
+            video_path=video_path,
         )
         tg_msg_id = await self.reviewer.send_for_approval(review_req)
         return SubmissionOutcome(
@@ -525,6 +573,13 @@ class EditorialPublishingUseCase:
             # card can always be published cleanly without colliding with the earlier Media ID.
             if self.regenerate_hook is not None:
                 return await self.regenerate_hook(post_id)
+            if self._is_reel_post(post):
+                return (
+                    "🎬 <b>Reels videoları için yeni soru seti ve video üretmek istersen</b> "
+                    "sohbete <code>/quiz</code> (veya <code>/quiz şive</code>, "
+                    "<code>/quiz yemek</code>, <code>/quiz şahinbey</code>, "
+                    "<code>/quiz tarih</code>, <code>/quiz spor</code>) yazabilirsin!"
+                )
             if self.renderer is not None:
                 return await self._regenerate_visual_variation(post)
             await self.repository.update_approval_status(post_id, ApprovalStatus.PENDING)

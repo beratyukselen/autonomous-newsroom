@@ -30,7 +30,7 @@ async def wait_for_cdn_urls(
     poll_interval_seconds: float = 2.0,
     transport: httpx.AsyncBaseTransport | None = None,
 ) -> None:
-    """Poll public HTTPS image URLs until GitHub Edge CDN serves HTTP 200 image/* for all."""
+    """Poll public HTTPS media URLs until GitHub Edge CDN serves HTTP 200 image/video for all."""
     http_urls = [u for u in urls if u.startswith(("http://", "https://"))]
     if not http_urls:
         return
@@ -49,7 +49,8 @@ async def wait_for_cdn_urls(
                     resp = await client.head(url)
                     content_type = resp.headers.get("content-type", "").lower()
                     if resp.status_code == 200 and (
-                        not content_type or content_type.startswith("image/")
+                        not content_type
+                        or content_type.startswith(("image/", "video/", "application/octet-stream"))
                     ):
                         continue
                     all_ready = False
@@ -118,7 +119,7 @@ async def sync_media_to_git_cdn(
             state_dir,
             "commit",
             "-m",
-            "chore(media): upload auto-publish jpeg assets to CDN",
+            "chore(media): upload auto-publish media assets to CDN",
         )
         if commit_proc.returncode != 0:
             msg = f"git commit failed for CDN media: {commit_proc.stderr.strip()}"

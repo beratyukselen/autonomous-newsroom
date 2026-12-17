@@ -339,3 +339,45 @@ class MorningBriefPayload(BaseModel):
     fuels: list[FuelPriceItem] = Field(default_factory=list)
     background_image: str | None = None
     footer_note: str = "HAYIRLI SABAHLAR • GÜNCEL VERİLER"
+
+
+# ----------------------------------------------------------------------------
+# 9. Viral 10-Question Interactive Quiz Reel (1080x1920 30fps Motion Graphics)
+# ----------------------------------------------------------------------------
+
+_TR_UPPER_MAP = str.maketrans(
+    {"i": "İ", "ı": "I", "ğ": "Ğ", "ü": "Ü", "ş": "Ş", "ö": "Ö", "ç": "Ç"}
+)
+
+
+class QuizQuestionItem(BaseModel):
+    """Single quiz question + short unambiguous answer for 10-question Reels."""
+
+    question: str = Field(min_length=8, max_length=125)
+    answer: str = Field(min_length=1, max_length=42)
+
+    @property
+    def clue_letter(self) -> str:
+        """Return Turkish-aware uppercase first alphanumeric letter of the answer."""
+        for ch in self.answer.strip():
+            if ch.isalnum():
+                return ch.translate(_TR_UPPER_MAP).upper()
+        return "?"
+
+
+class QuizReelScript(BaseModel):
+    """Complete 10-question Gaziantep/Şahinbey viral Quiz Reel script & branding."""
+
+    topic_key: str = "sahinbey"
+    header_title: str = Field(default="ŞAHİNBEY SORU-CEVAP", max_length=38)
+    hook_line_muted: str = Field(default="Şahinbey'i ne kadar", max_length=42)
+    hook_line_accent: str = Field(default="tanıyorsun?", max_length=28)
+    outro_headline: str = Field(default="Sen kaçını bildin?", max_length=40)
+    outro_cta: str = Field(
+        default="Skorunu yoruma yaz, arkadaşını etiketle!",
+        max_length=72,
+    )
+    questions: list[QuizQuestionItem] = Field(min_length=10, max_length=10)
+    caption: str = Field(min_length=10)
+    brand_name: str = "ŞAHİNBEY SON DAKİKA"
+    instagram_handle: str = "@sahinbeysondakika"

@@ -30,9 +30,16 @@ from newsroom.infrastructure.ai.newsroom_graph import (
     NewsroomGraphState,
     NewsroomMultiAgentGraph,
 )
+from newsroom.infrastructure.ai.quiz_generator import (
+    QUIZ_TOPICS,
+    GaziantepQuizGenerator,
+    resolve_quiz_topic,
+)
 
 __all__ = [
+    "QUIZ_TOPICS",
     "DeterministicMockLLMClient",
+    "GaziantepQuizGenerator",
     "GeminiEmbeddingProvider",
     "GeminiStructuredLLMClient",
     "GeoMatchResult",
@@ -51,5 +58,6 @@ __all__ = [
     "create_llmops_tracer",
     "l2_normalize",
     "prepare_article_embedding_text",
+    "resolve_quiz_topic",
     "tr_lower",
 ]
