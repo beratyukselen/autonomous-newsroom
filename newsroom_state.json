@@ -1,68 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "8dacc69e-cdb4-405f-8d02-f00b56c4521a": {
-      "id": "8dacc69e-cdb4-405f-8d02-f00b56c4521a",
-      "cluster_id": "a8393426-4941-407b-af58-46eb1b11c88e",
-      "category": "HAVA",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "2e56ad41-626b-4d45-b062-42e89843cf8b",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "TÜRKİYE / SON DAKİKA",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "Ankara'da",
-          "headline_accent": "5.7 Büyüklüğünde Deprem!",
-          "subheadline": "EMSC verilerine göre Ankara'nın kuzeyinde meydana gelen deprem çevre illerde de şiddetli şekilde hissedildi.",
-          "background_image": "https://cdn.olaymedya.com/news/149775.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "bolt",
-              "highlight_title": "BÜYÜKLÜK",
-              "body_text": "Depremin şiddeti 5.7 olarak ölçüldü."
-            },
-            {
-              "icon": "pin",
-              "highlight_title": "MERKEZ ÜSSÜ",
-              "body_text": "Sarsıntı Ankara'nın kuzeyinde gerçekleşti."
-            },
-            {
-              "icon": "info",
-              "highlight_title": "KAYNAK",
-              "body_text": "Veriler EMSC tarafından açıklandı."
-            }
-          ]
-        },
-        "background_image": "https://cdn.olaymedya.com/news/149775.jpg",
-        "title": "Son Dakika! Ankara’da hissedilen deprem!",
-        "category": "HAVA",
-        "district": "Türkiye",
-        "neighborhood": null,
-        "urgency_score": 10,
-        "explore_score": 62.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_a8393426.jpg"
-        ],
-        "source_urls": [
-          "https://www.olaymedya.com/gundem/17425200/son-dakika-ankarada-hissedilen-deprem"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_a8393426.jpg",
-      "caption": "Ankara'da hissettiğiniz sarsıntıyı ne kadar yoğun yaşadınız? Geçmiş olsun dileklerinizi ve bulunduğunuz konumu yorumlarda bizimle paylaşın. 🔴\n\n#Ankara #SonDakika #Deprem #AnkaraDeprem\n\n📰 Kaynak: Olay Medya\n\n#ankara #sondakika #deprem #ankaradeprem #gündem #haber #türkiye",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-03T13:37:19.261151+00:00"
-    },
     "8329b8b1-9bca-483d-8858-ae3874b67e0e": {
       "id": "8329b8b1-9bca-483d-8858-ae3874b67e0e",
       "cluster_id": "ea83a8ae-ffbe-4e0f-8331-49970c899e60",
@@ -6807,6 +6745,81 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-17T12:33:38.266584+00:00"
+    },
+    "4d6f3204-2cce-428c-850a-c94d2491eb81": {
+      "id": "4d6f3204-2cce-428c-850a-c94d2491eb81",
+      "cluster_id": "faad0e50-b72f-4959-ad52-20ea0c0fd5b7",
+      "category": "BELEDIYE",
+      "template_type": "VIRAL_CAROUSEL",
+      "template_payload": {
+        "media_kind": "REEL",
+        "quiz_topic": "sive",
+        "voice_engine": "gemini-aoede",
+        "video_path": "state/media/sahinbey_quiz_sive_20261217_1644.mp4",
+        "cover_image_path": "state/media/sahinbey_quiz_sive_20261217_1644_cover.jpg",
+        "duration_seconds": 76.26654166666665,
+        "question_count": 10,
+        "quiz_questions": [
+          {
+            "question": "Antep'te \"yıkanmak\" veya \"banyo yapmak\" eylemine ne denir?",
+            "answer": "Çimmek"
+          },
+          {
+            "question": "Antep ağzında kırık cam parçasına ne ad verilir?",
+            "answer": "Cıncık"
+          },
+          {
+            "question": "Antep'te geleneksel küçük tahta tabureye ne ad verilir?",
+            "answer": "Kürsü"
+          },
+          {
+            "question": "Antep mutfağında taze sarımsaklı meşhur mücvere ne denir?",
+            "answer": "Öcce"
+          },
+          {
+            "question": "Antep ağzında \"geçen yıl\" anlamında hangi kelime kullanılır?",
+            "answer": "Bıldır"
+          },
+          {
+            "question": "Antep ağzında sebze fidesine veya fidanına ne ad verilir?",
+            "answer": "Çitil"
+          },
+          {
+            "question": "Antep'te giysi, çamaşır ve kumaş parçalarına ne denir?",
+            "answer": "Pırtı"
+          },
+          {
+            "question": "Antep fırınlarında pişen yuvarlak tırnaklı ekmeğe ne denir?",
+            "answer": "Kübban"
+          },
+          {
+            "question": "Gaziantep şivesinde 'çabuk, acele' anlamına gelen yöresel sözcük?",
+            "answer": "Tez"
+          },
+          {
+            "question": "Antep ağzında 'çok küçük, küçücük' anlamında kullanılan sözcük?",
+            "answer": "Bıcık"
+          }
+        ],
+        "title": "🎬 GAZİANTEP ŞİVESİ — Antep şivesini ne kadar biliyorsun?",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 60.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_quiz_sive_20261217_1644_cover.jpg"
+        ],
+        "source_urls": []
+      },
+      "rendered_image_path": "state/media/sahinbey_quiz_sive_20261217_1644_cover.jpg",
+      "caption": "Gaziantep şivesi soru-cevap:\n10 soruda Antep ağzı.\n\nSen kaçını bildin? Skorunu yoruma yaz, arkadaşını etiketle! 👇\n📲 Daha fazlası için @sahinbeysondakika hesabını takip et!\n\n#gaziantepşivesi #antepağzı #gaziantep #şahinbey #şahinbeysondakika #gaziantephaber #bilgiyarışması #sorucevap #keşfet",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-17T13:45:52.790095+00:00"
     }
   },
   "seen_articles": {
@@ -7252,9 +7265,20 @@
   "pending_edits": {},
   "quiz_history": {
     "topics": [
+      "sive",
       "sahinbey"
     ],
     "answers": [
+      "Çimmek",
+      "Cıncık",
+      "Kürsü",
+      "Öcce",
+      "Bıldır",
+      "Çitil",
+      "Pırtı",
+      "Kübban",
+      "Tez",
+      "Bıcık",
       "Gaziantep Üniversitesi",
       "Tramvay",
       "Yeşilvadi Parkı",
