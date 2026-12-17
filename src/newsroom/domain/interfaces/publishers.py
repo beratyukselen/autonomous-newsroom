@@ -45,6 +45,7 @@ class EditorialReviewRequest:
     is_breaking_override: bool = False
     next_slot_label: str | None = None
     video_path: Path | None = None
+    review_notes: str | None = None
 
 
 @dataclass(frozen=True, slots=True)

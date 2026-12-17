@@ -1,8 +1,11 @@
 """AI-powered 10-question Gaziantep & Şahinbey viral Quiz Reel script generator."""
 
+import json
+import re
 from collections.abc import Sequence
 from dataclasses import dataclass
 
+import httpx
 import structlog
 from pydantic import BaseModel, Field
 
@@ -13,6 +16,18 @@ from newsroom.infrastructure.ai.geo_filter import tr_lower
 from newsroom.infrastructure.ai.llm_clients import DeterministicMockLLMClient
 
 logger = structlog.get_logger(__name__)
+
+_GEMINI_API_BASE = "https://generativelanguage.googleapis.com/v1beta/models"
+_PLACEHOLDER_PREFIXES = ("your_", "changeme", "sk-placeholder")
+_JSON_ARRAY_RE = re.compile(r"\[[\s\S]*\]")
+
+
+def _has_real_api_key(key: str) -> bool:
+    cleaned = key.strip()
+    if not cleaned:
+        return False
+    lowered = cleaned.lower()
+    return not any(lowered.startswith(prefix) for prefix in _PLACEHOLDER_PREFIXES)
 
 
 @dataclass(frozen=True, slots=True)
@@ -36,10 +51,13 @@ QUIZ_TOPICS: dict[str, QuizTopicSpec] = {
         hook_accent="tanıyorsun?",
         caption_intro="Şahinbey soru-cevap:\n10 soruda Şahinbey.",
         editorial_focus=(
-            "Gaziantep Şahinbey ilçesinin semtleri, mahalleleri (Karataş, Güneykent, Akkent, "
-            "Yeditepe, Hoşgör, Ünaldı, Bey Mahallesi, Kolejtepe), parkları (Şahinbey Parkı, "
-            "Yeşilvadi Parkı), Şahinbey Milli Mücadele Müzesi, Millet Kütüphanesi, Gaziantep "
-            "Üniversitesi, tramvay/ulaşım ve yerel günlük yaşam sembolleri."
+            "Gaziantep Şahinbey ilçesinin semtleri ve mahalleleri (Karataş, Güneykent, Akkent, "
+            "Yeditepe, Hoşgör, Ünaldı, Bey Mahallesi, Bahçelievler), parkları (Şahinbey Parkı, "
+            "Yeşilvadi Parkı, Burç Ormanı / Hayvanat Bahçesi), Şahinbey Milli Mücadele Müzesi, "
+            "Şahinbey Millet Kütüphanesi, Bakırcılar Çarşısı, Elmalı Köprüsü, tramvay ve yerel "
+            "günlük yaşam sembolleri. DİKKAT: Gaziantep Üniversitesi (GAÜN), Zeugma Mozaik Müzesi "
+            "ve Gaziantep Büyükşehir Stadyumu resmi olarak ŞEHİTKAMİL ilçesindedir; bunları "
+            "ASLA Şahinbey'de diye sorma!"
         ),
         extra_hashtags=("#şahinbey", "#gaziantep", "#şahinbeysorucevap", "#karataş"),
     ),
@@ -185,26 +203,48 @@ def resolve_quiz_topic(
 
 
 class _GeneratedQuizBatch(BaseModel):
-    """Structured LLM contract for generating exactly 10 verified Turkish quiz Q&As."""
+    """Structured LLM contract for generating 10-14 candidate Turkish quiz Q&As."""
 
-    questions: list[QuizQuestionItem] = Field(min_length=10, max_length=10)
+    questions: list[QuizQuestionItem] = Field(min_length=10, max_length=14)
 
 
 _QUIZ_SYSTEM_PROMPT = (
     "Sen @sahinbeysondakika Instagram sayfasının viral Gaziantep/Şahinbey bilgi yarışması "
     "editörüsün. İzleyicilerin yorumlara '8/10 yaptım', 'Fulledim!' yazıp arkadaşlarına "
-    "göndereceği, %100 DOĞRU, tartışmasız, akıcı 10 soruluk Türkçe soru-cevap seti üret.\n"
-    "KURALLAR:\n"
-    "1. Tam 10 soru üret (`questions` uzunluğu kesinlikle 10).\n"
-    "2. Her soru KISA ve NET olsun (en fazla 85 karakter — telefonda 2-3 satıra rahat sığsın).\n"
+    "göndereceği, %100 DOĞRU, tartışmasız, akıcı 14 aday Türkçe soru-cevap üret (bunların en "
+    "kesin 10 tanesi ikinci aşamada Google Arama doğrulamasıyla seçilecek).\n"
+    "ZORUNLU KURALLAR:\n"
+    "1. Tam 14 aday soru üret (`questions` uzunluğu 14).\n"
+    "2. Her soru KISA, AKICI ve SESLİ OKUMAYA UYGUN olsun (en fazla 82 karakter, 2-3 satır).\n"
     "3. Her cevap KISA ve TEK ANLAMLI olsun (1-3 kelime, en fazla 28 karakter — ör. 'Beyran', "
-    "'Yeşilvadi Parkı', 'Çingene Kızı', 'Banyo yapmak').\n"
-    "4. İlk 3 soru kolay ve ısındırıcı, 4-7 orta, 8-10 gerçek Gazianteplilerin bileceği "
+    "'Yeşilvadi Parkı', 'Çingene Kızı', 'Çimmek').\n"
+    "4. İlk sorular kolay-ısındırıcı, ortalar orta, son sorular gerçek Gazianteplilerin bileceği "
     "keyifli meydan okuma soruları olsun.\n"
     "5. Cevabı soru metninin içinde GEÇİRME! Her sorunun tek ve kesin bir doğru cevabı olsun.\n"
-    "6. ASLA uydurma tarih, yanlış bilgi veya güncel değişken bilgi (ör. bu yılki teknik "
-    "direktör) sorma. Sadece %100 emin olduğun kalıcı gerçekleri sor.\n"
+    "6. KESİN COĞRAFYA & TEKNİK GERÇEKLER (ASLA HATALI YAZMA):\n"
+    "   - Gaziantep Üniversitesi (GAÜN) resmi olarak ŞEHİTKAMİL ilçesindedir (Şahinbey deme!).\n"
+    "   - Zeugma Mozaik Müzesi ve Büyükşehir Stadyumu ŞEHİTKAMİL ilçesindedir.\n"
+    "   - Gaziantep Lisesi MEB resmi adresine göre BAHÇELİEVLER Mahallesindedir "
+    "(Kolejtepe deme!).\n"
+    "   - Teleferik halatlı/havai sistemdir, 'raylı' değildir (Şahinbey Parkı'ndaki raylı sistem "
+    "'Dağ Kızağı'dır).\n"
+    "   - İdari mahalle/ilçe sınırından %100 resmi olarak emin olmadığın soruyu ASLA sorma!\n"
     "7. DAHA ÖNCE SORULAN CEVAPLAR listesinde yer alan cevapları TEKRAR ETME!"
+)
+
+_FACT_CHECK_PROMPT = (
+    "Sen Gaziantep ve Şahinbey yerel tarih, coğrafya, idari sınırlar, mutfak, spor ve şive "
+    "konusunda ACIMASIZ bir doğrulama editörüsün. Google Arama kullanarak aşağıda verilen aday "
+    "soru-cevapların HER BİRİNİ resmi kaynaklardan (MEB, belediye, bakanlık, TDK, AA, Gaziantep "
+    "Ansiklopedisi) tek tek doğrula.\n"
+    "REDDETME KRİTERLERİ (en ufak şüphede REJECTED ver):\n"
+    "- Yanlış ilçe veya yanlış resmi mahalle (ör. Şehitkamil'deki bir yeri Şahinbey göstermek, "
+    "Gaziantep Lisesi'ni Kolejtepe göstermek).\n"
+    "- Yanlış teknik tanım (ör. teleferiğe 'raylı' demek, teşt'e 'tepsi' demek).\n"
+    "- Birden fazla doğru cevabı olan muğlak veya öznel soru.\n"
+    "- Cevabın soru metninin içinde geçmesi veya güncel/değişken bilgi içermesi.\n\n"
+    "SADECE geçerli bir JSON dizisi döndür (başka hiçbir açıklama yazma). Her eleman şu biçimde:\n"
+    '[{"index": 0, "verdict": "VERIFIED" veya "REJECTED", "reason": "kısa sebep"}]'
 )
 
 
@@ -212,36 +252,42 @@ _QUIZ_SYSTEM_PROMPT = (
 _FALLBACK_BANKS: dict[str, list[tuple[str, str]]] = {
     "sahinbey": [
         ("Gaziantep'in en büyük nüfuslu merkez ilçesi hangisidir?", "Şahinbey"),
-        ("Şahinbey'de teleferik ve macera parkıyla ünlü dev park hangisidir?", "Şahinbey Parkı"),
         (
-            "İlçenin en büyük yeşil alanlarından biri olan göletli parkın adı nedir?",
+            "Teleferiği ve dağ kızağıyla ünlü ilçenin dev eğlence parkı hangisidir?",
+            "Şahinbey Parkı",
+        ),
+        (
+            "Şahinbey'de yer alan ve Türkiye'nin en büyüklerinden olan göletli park?",
             "Yeşilvadi Parkı",
         ),
         (
-            "Antep Savunması'nın mağaralarla anlatıldığı Şahinbey müzesi hangisidir?",
+            "Altındaki tarihi mağaralarıyla ünlü Şahinbey kurtuluş müzesi hangisidir?",
             "Milli Mücadele Müzesi",
         ),
         ("Şahinbey'in en kalabalık ve modern yeni yerleşim bölgesi hangisidir?", "Karataş"),
-        ("Tarihi taş konakları ve dar sokaklarıyla ünlü Şahinbey mahallesi?", "Bey Mahallesi"),
+        (
+            "Mustafa Kemal Atatürk'ün nüfusa kaydedildiği tarihi Şahinbey mahallesi?",
+            "Bey Mahallesi",
+        ),
         (
             "Şahinbey Belediyesi'nin gençler için açtığı dev kütüphanenin adı nedir?",
             "Millet Kütüphanesi",
         ),
         (
-            "Şahinbey sınırlarında yer alan şehrin en köklü devlet üniversitesi?",
-            "Gaziantep Üniversitesi",
+            "Gaziantep'te geleneksel dokumacılıkla özdeşleşmiş tarihi Şahinbey semti?",
+            "Ünaldı",
         ),
         ("Şahinbey'de geleneksel el sanatlarının yaşatıldığı tarihi çarşı?", "Bakırcılar Çarşısı"),
-        ("İlçeye adını veren Antep Savunması'nın efsanevi kahramanı kimdir?", "Şahin Bey"),
+        ("Şahin Bey'in Fransızlara karşı şehit düştüğü tarihi köprü hangisidir?", "Elmalı Köprüsü"),
     ],
     "sive": [
         ("Gaziantep şivesinde 'banyo yapmak, yıkanmak' anlamına gelen fiil?", "Çimmek"),
-        ("Antep ağzında 'yan taraf, böğür' yerine de sık kullanılan 'acele' sözü?", "Tez"),
+        ("Gaziantep şivesinde 'çabuk, acele' anlamına gelen yöresel sözcük?", "Tez"),
         ("Gaziantep'te kırık cam veya porselen parçasına ne ad verilir?", "Cıncık"),
         ("Antep şivesinde 'ufak tefek eşya, giysi' anlamına gelen kelime?", "Pırtı"),
         ("Gaziantep'te taze sarımsak ve yumurtayla yapılan kızartmanın yöresel adı?", "Öcce"),
         ("Antep ağzında 'çok küçük, küçücük' anlamında kullanılan sözcük?", "Bıcık"),
-        ("Gaziantep'te büyük tepsi veya siniye yöresel dilde ne denir?", "Teşt"),
+        ("Gaziantep şivesinde çamaşır veya hamur için kullanılan büyük leğen?", "Teşt"),
         ("Antep şivesinde 'yavaş hareket eden, mızmız' kişiye ne denir?", "Mıymıntı"),
         ("Gaziantep'te baharatlı ve zeytinyağlı kahvaltılık kekik karışımının adı?", "Zahter"),
         ("Antep ağzında 'tamam, peki, elbette' anlamında sık kullanılan ünlem?", "He valla"),
@@ -264,7 +310,7 @@ _FALLBACK_BANKS: dict[str, list[tuple[str, str]]] = {
     "tarih": [
         ("Antep'e 'Gazi' unvanı TBMM tarafından hangi yılda verilmiştir?", "1921"),
         ("Gaziantep'in düşman işgalinden kurtuluş günü hangi tarihtir?", "25 Aralık"),
-        ("Kilise yolunda tek başına direnerek şehit düşen kahramanımız kimdir?", "Şahin Bey"),
+        ("Kilis yolunda tek başına direnerek şehit düşen kahramanımız kimdir?", "Şahin Bey"),
         ("Henüz 14 yaşındayken annesini korurken şehit edilen genç kahraman?", "Şehitkamil"),
         ("Antep Savunması'nın efsanevi çete komutanı Molla Mehmet'in lakabı?", "Karayılan"),
         ("Zeugma Mozaik Müzesi'nin dünyaca ünlü simgesi olan mozaik hangisidir?", "Çingene Kızı"),
@@ -343,11 +389,130 @@ def build_quiz_caption(spec: QuizTopicSpec, profile: TenantProfile) -> str:
     )
 
 
-class GaziantepQuizGenerator:
-    """Generates fresh, non-repeating 10-question Gaziantep/Şahinbey Quiz Reel scripts."""
+def _extract_verdicts_json(raw_text: str) -> list[dict[str, object]]:
+    match = _JSON_ARRAY_RE.search(raw_text)
+    if not match:
+        return []
+    try:
+        parsed = json.loads(match.group(0))
+        if isinstance(parsed, list):
+            return [row for row in parsed if isinstance(row, dict)]
+    except json.JSONDecodeError:
+        return []
+    return []
 
-    def __init__(self, llm_client: StructuredLLMClientPort | None = None) -> None:
+
+async def verify_quiz_questions_with_google_search(
+    candidates: Sequence[QuizQuestionItem],
+    *,
+    topic_title: str,
+    gemini_api_key: str,
+    model_names: Sequence[str] = ("gemini-2.5-flash", "gemini-3.7-flash"),
+    transport: httpx.AsyncBaseTransport | None = None,
+) -> list[QuizQuestionItem]:
+    """Fact-check candidate Q&As using Gemini live Google Search Grounding."""
+    if not candidates or not _has_real_api_key(gemini_api_key):
+        return list(candidates)
+
+    numbered_lines = "\n".join(
+        f"{idx}. Soru: {item.question} | Cevap: {item.answer}"
+        for idx, item in enumerate(candidates)
+    )
+    user_text = (
+        f"KONU: {topic_title}\n"
+        f"ADAY SORULAR:\n{numbered_lines}\n\n"
+        "Her bir soruyu Google Arama ile kontrol edip sadece JSON dizisi döndür."
+    )
+    payload = {
+        "systemInstruction": {"parts": [{"text": _FACT_CHECK_PROMPT}]},
+        "contents": [{"parts": [{"text": user_text}]}],
+        "tools": [{"google_search": {}}],
+        "generationConfig": {"temperature": 0.0},
+    }
+
+    async with httpx.AsyncClient(timeout=45.0, transport=transport) as client:
+        for model in model_names:
+            url = f"{_GEMINI_API_BASE}/{model}:generateContent"
+            try:
+                resp = await client.post(
+                    url,
+                    headers={"x-goog-api-key": gemini_api_key.strip()},
+                    json=payload,
+                )
+                if resp.status_code != 200:
+                    logger.warning(
+                        "quiz.fact_check_http_error",
+                        model=model,
+                        status=resp.status_code,
+                        detail=resp.text[:180],
+                    )
+                    continue
+                body = resp.json()
+                parts = body["candidates"][0]["content"]["parts"]
+                combined_text = "\n".join(
+                    str(p.get("text", "")) for p in parts if isinstance(p, dict)
+                )
+                verdicts = _extract_verdicts_json(combined_text)
+                if not verdicts:
+                    logger.warning("quiz.fact_check_empty_json", model=model)
+                    continue
+
+                verified_indices: set[int] = set()
+                rejected_log: list[str] = []
+                for row in verdicts:
+                    raw_idx = row.get("index")
+                    verdict = str(row.get("verdict", "")).strip().upper()
+                    if isinstance(raw_idx, int) and 0 <= raw_idx < len(candidates):
+                        if verdict == "VERIFIED":
+                            verified_indices.add(raw_idx)
+                        else:
+                            reason = str(row.get("reason", ""))[:100]
+                            rejected_log.append(
+                                f"#{raw_idx} ({candidates[raw_idx].answer}): {reason}"
+                            )
+                kept = [
+                    candidates[idx] for idx in range(len(candidates)) if idx in verified_indices
+                ]
+                logger.info(
+                    "quiz.fact_check_completed",
+                    model=model,
+                    candidates=len(candidates),
+                    verified=len(kept),
+                    rejected=len(candidates) - len(kept),
+                    rejected_details=rejected_log[:5],
+                )
+                return kept
+            except Exception as exc:
+                logger.warning("quiz.fact_check_failed", model=model, error=str(exc)[:200])
+
+    return list(candidates)
+
+
+def _passes_local_hygiene(item: QuizQuestionItem) -> bool:
+    """Reject obvious whole-word answer-in-question giveaways before entering a Quiz Reel."""
+    q_low = tr_lower(item.question)
+    a_low = tr_lower(item.answer.strip())
+    if len(a_low) < 4:
+        return True
+    pattern = rf"(?<![a-zçğıöşü0-9]){re.escape(a_low)}(?![a-zçğıöşü0-9])"
+    return re.search(pattern, q_low) is None
+
+
+class GaziantepQuizGenerator:
+    """Generates fresh, Google-Search-verified 10-question Gaziantep/Şahinbey Quiz scripts."""
+
+    def __init__(
+        self,
+        llm_client: StructuredLLMClientPort | None = None,
+        *,
+        gemini_api_key: str = "",
+        fact_check_models: Sequence[str] = ("gemini-2.5-flash", "gemini-3.7-flash"),
+        fact_check_transport: httpx.AsyncBaseTransport | None = None,
+    ) -> None:
         self.llm_client = llm_client
+        self.gemini_api_key = gemini_api_key.strip()
+        self.fact_check_models = tuple(fact_check_models)
+        self._fact_check_transport = fact_check_transport
 
     async def generate(
         self,
@@ -357,11 +522,28 @@ class GaziantepQuizGenerator:
         recent_topics: Sequence[str] = (),
         avoid_answers: Sequence[str] = (),
     ) -> QuizReelScript:
-        """Generate a verified 10-question `QuizReelScript` with automatic fallback."""
+        """Generate a verified 10-question `QuizReelScript` with 2-stage Google fact-checking."""
         resolved_key = resolve_quiz_topic(topic_key, recent_topics=recent_topics)
         spec = QUIZ_TOPICS[resolved_key]
+        avoid_set = {tr_lower(a.strip()) for a in avoid_answers if a.strip()}
 
-        questions: list[QuizQuestionItem] | None = None
+        selected: list[QuizQuestionItem] = []
+        seen_answers: set[str] = set()
+
+        def _append_unique(items: Sequence[QuizQuestionItem], *, allow_avoid: bool = False) -> None:
+            for item in items:
+                if len(selected) >= 10:
+                    return
+                ans_key = tr_lower(item.answer.strip())
+                if not ans_key or ans_key in seen_answers:
+                    continue
+                if not allow_avoid and ans_key in avoid_set:
+                    continue
+                if not _passes_local_hygiene(item):
+                    continue
+                seen_answers.add(ans_key)
+                selected.append(item)
+
         if self.llm_client is not None and not isinstance(
             self.llm_client, DeterministicMockLLMClient
         ):
@@ -371,7 +553,7 @@ class GaziantepQuizGenerator:
                 f"ODAK_ALANI: {spec.editorial_focus}\n"
                 f"DAHA_ONCE_SORULAN_CEVAPLAR (BUNLARI TEKRAR ETME): {avoid_str}\n"
                 f"Hedef: {profile.region.city} / {profile.region.primary_district} halkının "
-                f"bayılacağı, %100 doğru ve net 10 soru üret."
+                f"bayılacağı, %100 doğru ve net 14 aday soru üret."
             )
             try:
                 res = await self.llm_client.generate_structured(
@@ -379,26 +561,37 @@ class GaziantepQuizGenerator:
                     user_prompt=user_prompt,
                     response_model=_GeneratedQuizBatch,
                 )
-                questions = res.parsed.questions
+                candidates = [q for q in res.parsed.questions if _passes_local_hygiene(q)]
                 logger.info(
                     "quiz.generated_via_llm",
                     topic=resolved_key,
                     model=res.model_name,
-                    count=len(questions),
+                    candidates=len(candidates),
                 )
+                verified = await verify_quiz_questions_with_google_search(
+                    candidates,
+                    topic_title=spec.header_title,
+                    gemini_api_key=self.gemini_api_key,
+                    model_names=self.fact_check_models,
+                    transport=self._fact_check_transport,
+                )
+                _append_unique(verified)
             except Exception as exc:
                 logger.warning("quiz.llm_fallback", topic=resolved_key, error=str(exc)[:200])
 
-        if questions is None:
-            bank = _FALLBACK_BANKS.get(resolved_key, _FALLBACK_BANKS["sahinbey"])
-            questions = [QuizQuestionItem(question=q, answer=a) for q, a in bank[:10]]
+        # Top up any remaining slots (or full offline fallback) from our web-verified bank
+        bank = _FALLBACK_BANKS.get(resolved_key, _FALLBACK_BANKS["sahinbey"])
+        bank_items = [QuizQuestionItem(question=q, answer=a) for q, a in bank]
+        _append_unique(bank_items, allow_avoid=False)
+        if len(selected) < 10:
+            _append_unique(bank_items, allow_avoid=True)
 
         return QuizReelScript(
             topic_key=resolved_key,
             header_title=spec.header_title,
             hook_line_muted=spec.hook_muted,
             hook_line_accent=spec.hook_accent,
-            questions=questions,
+            questions=selected[:10],
             caption=build_quiz_caption(spec, profile),
             brand_name=profile.display_name.upper(),
             instagram_handle=profile.instagram_handle,

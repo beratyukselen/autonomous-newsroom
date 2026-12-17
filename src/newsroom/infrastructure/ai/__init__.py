@@ -34,6 +34,7 @@ from newsroom.infrastructure.ai.quiz_generator import (
     QUIZ_TOPICS,
     GaziantepQuizGenerator,
     resolve_quiz_topic,
+    verify_quiz_questions_with_google_search,
 )
 
 __all__ = [
@@ -60,4 +61,5 @@ __all__ = [
     "prepare_article_embedding_text",
     "resolve_quiz_topic",
     "tr_lower",
+    "verify_quiz_questions_with_google_search",
 ]
