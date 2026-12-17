@@ -44,6 +44,7 @@ class EditorialReviewRequest:
     source_urls: list[str] = field(default_factory=list)
     is_breaking_override: bool = False
     next_slot_label: str | None = None
+    video_path: Path | None = None
 
 
 @dataclass(frozen=True, slots=True)
@@ -75,6 +76,17 @@ class InstagramPublisherPort(Protocol):
 
     async def publish_story(self, image_url: str) -> PublishedMediaResult:
         """Publish a 9:16 (1080x1920) JPEG Instagram Story via `media_type=STORIES`."""
+        ...
+
+    async def publish_reel(
+        self,
+        video_url: str,
+        caption: str,
+        *,
+        share_to_feed: bool = True,
+        thumb_offset_ms: int = 1200,
+    ) -> PublishedMediaResult:
+        """Publish a 9:16 (1080x1920) MP4 Instagram Reel via `media_type=REELS`."""
         ...
 
 

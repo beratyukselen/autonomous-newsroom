@@ -37,6 +37,7 @@ from newsroom.domain.rules import (
     is_placeholder_or_logo_media,
 )
 from newsroom.infrastructure.ai import (
+    GaziantepQuizGenerator,
     GeoRelevanceFilter,
     NewsroomMultiAgentGraph,
     cosine_similarity,
@@ -57,7 +58,7 @@ from newsroom.infrastructure.publishers import (
     resolve_public_media_urls,
     sync_media_to_git_cdn,
 )
-from newsroom.infrastructure.renderer import PlaywrightCardRenderer
+from newsroom.infrastructure.renderer import PlaywrightCardRenderer, QuizReelVideoRenderer
 from newsroom.infrastructure.scrapers import (
     GaskiWaterOutageScraper,
     GaziantepMorningBriefScraper,
@@ -798,6 +799,95 @@ async def cmd_morning_brief(state_dir: Path) -> None:
     print(f"☀️ Günaydın Şahinbey hikayesi yayınlandı: media_id={story_res.media_id}")
 
 
+async def cmd_quiz_reel(
+    state_dir: Path,
+    *,
+    topic: str | None = None,
+    force: bool = False,
+) -> None:
+    """Generate a 10-question Gaziantep/Şahinbey kinetic-typography Quiz Reel & send to Telegram."""
+    settings = get_settings()
+    profile = settings.load_tenant_profile()
+    now_local = datetime.now(ZoneInfo(profile.timezone))
+    date_slug = now_local.strftime("%Y%m%d")
+    time_slug = now_local.strftime("%H%M")
+    marker = f"quiz_reel:{date_slug}"
+
+    media_dir = state_dir / "media"
+    media_dir.mkdir(parents=True, exist_ok=True)
+    repo = JsonFilePostRepository(state_dir / "newsroom_state.json")
+    if not force and repo.has_daily_marker(marker):
+        print(f"ℹ️ Bugünkü Quiz Reels taslağı zaten oluşturulmuş ({marker}).")
+        return
+
+    workflow = _build_workflow(
+        settings, profile, repo, media_dir, state_dir=state_dir, force_hitl=True
+    )
+    try:
+        recent_topics, recent_answers = repo.get_quiz_history()
+        generator = GaziantepQuizGenerator(llm_client=create_llm_client(settings))
+        script = await generator.generate(
+            profile,
+            topic_key=topic,
+            recent_topics=recent_topics,
+            avoid_answers=recent_answers,
+        )
+
+        video_out = (
+            media_dir / f"{profile.profile_id}_quiz_{script.topic_key}_{date_slug}_{time_slug}.mp4"
+        )
+        renderer = QuizReelVideoRenderer()
+        rendered = renderer.render_reel(script, video_out)
+        caption = script.caption
+
+        # Pre-sync MP4 & 4:5 cover JPEG to GitHub Raw CDN so Meta can fetch right on approval
+        await sync_media_to_git_cdn(
+            state_dir=state_dir,
+            media_paths=[rendered.video_path, rendered.cover_jpg_path],
+            public_media_base_url=settings.public_media_base_url,
+        )
+
+        outcome = await workflow.submit_post(
+            cluster_id=uuid4(),
+            title=f"🎬 {script.header_title} — {script.hook_line_muted} {script.hook_line_accent}",
+            category=EventCategory.SPOR if script.topic_key == "spor" else EventCategory.BELEDIYE,
+            template_type=TemplateType.VIRAL_CAROUSEL,
+            rendered_paths=[rendered.cover_jpg_path],
+            video_path=rendered.video_path,
+            caption=caption,
+            district=profile.region.primary_district,
+            urgency_score=8,
+            source_count=1,
+            has_real_media=True,
+            template_payload={
+                "media_kind": "REEL",
+                "quiz_topic": script.topic_key,
+                "video_path": str(rendered.video_path),
+                "cover_image_path": str(rendered.cover_jpg_path),
+                "duration_seconds": rendered.duration_seconds,
+                "question_count": len(script.questions),
+            },
+        )
+    except Exception as exc:
+        with contextlib.suppress(Exception):
+            await workflow.reviewer.notify_status(
+                "⚠️ <b>Quiz Reels üretimi başarısız oldu:</b>\n"
+                f"<code>{html.escape(str(exc)[:300])}</code>"
+            )
+        raise
+
+    repo.record_quiz_history(script.topic_key, [q.answer for q in script.questions])
+    if not force:
+        repo.set_daily_marker(marker, str(outcome.post_id))
+    repo.prune_old_records(keep_days=14, media_dir=media_dir)
+    size_mb = rendered.video_path.stat().st_size / (1024 * 1024)
+    print(
+        f"🎬 Quiz Reels Telegram'a gönderildi: post_id={outcome.post_id} | "
+        f"topic={script.topic_key} | {rendered.duration_seconds:.1f}s | "
+        f"{size_mb:.2f} MB | msg={outcome.telegram_message_id}"
+    )
+
+
 async def cmd_outages(state_dir: Path) -> None:
     """Check live GASKİ water outages and auto-publish alert card if active."""
     settings = get_settings()
@@ -1006,7 +1096,10 @@ async def cmd_handle_action(
             # Ensure newly regenerated PNG(s) also have sibling JPEGs for GitHub CDN publishing
             target_pid = workflow.last_regenerated_post_id or pid
             updated = await repo.get_post(target_pid)
-            if updated is not None:
+            if (
+                updated is not None
+                and str(updated.template_payload.get("media_kind", "")).upper() != "REEL"
+            ):
                 raw_paths = updated.template_payload.get("rendered_paths") or [
                     updated.rendered_image_path
                 ]
@@ -1044,6 +1137,16 @@ def main() -> None:
     sub.add_parser("morning-brief")
     sub.add_parser("drain-queue")
 
+    p_quiz = sub.add_parser("quiz-reel")
+    p_quiz.add_argument(
+        "--topic",
+        default="",
+        help="Optional quiz topic (sahinbey, sive, yemek, tarih, gaziantep, spor)",
+    )
+    p_quiz.add_argument(
+        "--force", action="store_true", help="Bypass daily marker for on-demand generation"
+    )
+
     p_act = sub.add_parser("handle-action")
     p_act.add_argument("--action", required=True)
     p_act.add_argument("--post-id", default="")
@@ -1064,6 +1167,14 @@ def main() -> None:
         asyncio.run(cmd_outages(args.state_dir))
     elif args.command == "morning-brief":
         asyncio.run(cmd_morning_brief(args.state_dir))
+    elif args.command == "quiz-reel":
+        asyncio.run(
+            cmd_quiz_reel(
+                args.state_dir,
+                topic=args.topic or None,
+                force=args.force,
+            )
+        )
     elif args.command == "drain-queue":
         asyncio.run(cmd_drain_queue(args.state_dir))
     elif args.command == "handle-action":

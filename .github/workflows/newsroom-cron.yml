@@ -16,7 +16,13 @@ on:
           - pharmacy
           - outages
           - morning-brief
+          - quiz-reel
           - drain-queue
+      topic:
+        description: "Optional topic for quiz-reel (sahinbey, sive, yemek, tarih, gaziantep, spor)"
+        required: false
+        default: ""
+        type: string
 
 permissions:
   contents: write
@@ -75,12 +81,14 @@ jobs:
 
       - name: Cache Playwright Chromium browser
         id: playwright-cache
+        if: inputs.task != 'quiz-reel' && github.event.client_payload.task != 'quiz-reel'
         uses: actions/cache@v4
         with:
           path: ~/.cache/ms-playwright
           key: playwright-${{ runner.os }}-${{ hashFiles('uv.lock') }}
 
       - name: Ensure Playwright Chromium is ready (skip slow apt when preinstalled)
+        if: inputs.task != 'quiz-reel' && github.event.client_payload.task != 'quiz-reel'
         run: |
           if [ "${{ steps.playwright-cache.outputs.cache-hit }}" != "true" ]; then
             uv run playwright install chromium
@@ -93,22 +101,45 @@ jobs:
       - name: Execute scheduled or manual serverless task
         env:
           INPUT_TASK: ${{ inputs.task }}
+          INPUT_TOPIC: ${{ inputs.topic }}
           DISPATCH_TASK: ${{ github.event.client_payload.task }}
+          DISPATCH_TOPIC: ${{ github.event.client_payload.topic }}
           DISPATCH_CRON: ${{ github.event.client_payload.cron }}
         run: |
           RAW_TASK="${INPUT_TASK:-$DISPATCH_TASK}"
+          QUIZ_TOPIC="${INPUT_TOPIC:-$DISPATCH_TOPIC}"
           case "$RAW_TASK" in
-            news-slot|pharmacy|outages|morning-brief|drain-queue) TASK="$RAW_TASK" ;;
-            *)                                                    TASK="news-slot" ;;
+            news-slot|pharmacy|outages|morning-brief|quiz-reel|drain-queue) TASK="$RAW_TASK" ;;
+            *)                                                              TASK="news-slot" ;;
           esac
-          echo "Running serverless task: $TASK (event=${{ github.event_name }}, cron=$DISPATCH_CRON)"
+          TR_DOW=$(TZ=Europe/Istanbul date +%u)
+          TR_HOUR=$(TZ=Europe/Istanbul date +%-H)
+          AUTO_QUIZ="false"
+          if [ "$TASK" = "news-slot" ] && [ "$DISPATCH_CRON" != "telegram_manual" ]; then
+            if { [ "$TR_DOW" = "2" ] || [ "$TR_DOW" = "4" ] || [ "$TR_DOW" = "7" ]; } && [ "$TR_HOUR" -ge 15 ]; then
+              AUTO_QUIZ="true"
+            fi
+          fi
+          if [ "$TASK" = "quiz-reel" ] || [ "$AUTO_QUIZ" = "true" ]; then
+            command -v ffmpeg >/dev/null 2>&1 || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+          fi
+          echo "Running serverless task: $TASK (event=${{ github.event_name }}, cron=$DISPATCH_CRON, auto_quiz=$AUTO_QUIZ)"
           if [ "$TASK" = "news-slot" ] && [ "$DISPATCH_CRON" = "telegram_manual" ]; then
             uv run python scripts/serverless_runner.py --state-dir state news-slot --notify-empty
+          elif [ "$TASK" = "quiz-reel" ]; then
+            if [ -n "$QUIZ_TOPIC" ]; then
+              uv run python scripts/serverless_runner.py --state-dir state quiz-reel --force --topic "$QUIZ_TOPIC"
+            else
+              uv run python scripts/serverless_runner.py --state-dir state quiz-reel --force
+            fi
           else
             uv run python scripts/serverless_runner.py --state-dir state "$TASK"
           fi
           if [ "$TASK" = "outages" ]; then
             uv run python scripts/serverless_runner.py --state-dir state morning-brief
+          fi
+          if [ "$AUTO_QUIZ" = "true" ]; then
+            uv run python scripts/serverless_runner.py --state-dir state quiz-reel
           fi
           if [ "$TASK" = "news-slot" ]; then
             uv run python scripts/serverless_runner.py --state-dir state drain-queue

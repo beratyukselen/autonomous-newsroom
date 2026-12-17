@@ -39,6 +39,7 @@ class JsonFilePostRepository:
             "seen_articles": {},
             "daily_markers": {},
             "pending_edits": {},
+            "quiz_history": {"topics": [], "answers": []},
         }
 
     def _load(self) -> dict[str, Any]:
@@ -125,6 +126,44 @@ class JsonFilePostRepository:
         self._save()
         return UUID(raw)
 
+    def get_quiz_history(self) -> tuple[list[str], list[str]]:
+        """Return `(recent_topics_newest_first, recent_answers)` for anti-repeat Quiz Reels."""
+        history = self._data.setdefault("quiz_history", {"topics": [], "answers": []})
+        raw_topics = history.get("topics") if isinstance(history, dict) else []
+        raw_answers = history.get("answers") if isinstance(history, dict) else []
+        topics = (
+            [str(t) for t in raw_topics if str(t).strip()] if isinstance(raw_topics, list) else []
+        )
+        answers = (
+            [str(a) for a in raw_answers if str(a).strip()] if isinstance(raw_answers, list) else []
+        )
+        return topics, answers
+
+    def record_quiz_history(
+        self,
+        topic_key: str,
+        answers: list[str],
+        *,
+        max_topics: int = 12,
+        max_answers: int = 120,
+    ) -> None:
+        """Prepend the newly generated quiz topic & answers to prevent repetitive Reels."""
+        recent_topics, recent_answers = self.get_quiz_history()
+        updated_topics = [topic_key, *recent_topics][:max_topics]
+        merged_answers: list[str] = []
+        seen_lower: set[str] = set()
+        for ans in [*answers, *recent_answers]:
+            cleaned = ans.strip()
+            key = cleaned.lower()
+            if cleaned and key not in seen_lower:
+                seen_lower.add(key)
+                merged_answers.append(cleaned)
+        self._data["quiz_history"] = {
+            "topics": updated_topics,
+            "answers": merged_answers[:max_answers],
+        }
+        self._save()
+
     def get_recent_editorial_history(
         self,
         *,
@@ -135,10 +174,15 @@ class JsonFilePostRepository:
         rows: list[tuple[datetime, dict[str, Any]]] = []
         for row in posts.values():
             payload_meta = row.get("template_payload") or {}
-            if row.get("template_type") in {
-                TemplateType.PHARMACY_DUTY.value,
-                TemplateType.POWER_OUTAGE.value,
-            } or payload_meta.get("is_story_only"):
+            if (
+                row.get("template_type")
+                in {
+                    TemplateType.PHARMACY_DUTY.value,
+                    TemplateType.POWER_OUTAGE.value,
+                }
+                or payload_meta.get("is_story_only")
+                or str(payload_meta.get("media_kind", "")).upper() == "REEL"
+            ):
                 continue
             if row.get("approval_status") == ApprovalStatus.REJECTED.value:
                 continue
@@ -168,10 +212,15 @@ class JsonFilePostRepository:
         titles: list[str] = []
         for row in posts.values():
             payload_meta = row.get("template_payload") or {}
-            if row.get("template_type") in {
-                TemplateType.PHARMACY_DUTY.value,
-                TemplateType.POWER_OUTAGE.value,
-            } or payload_meta.get("is_story_only"):
+            if (
+                row.get("template_type")
+                in {
+                    TemplateType.PHARMACY_DUTY.value,
+                    TemplateType.POWER_OUTAGE.value,
+                }
+                or payload_meta.get("is_story_only")
+                or str(payload_meta.get("media_kind", "")).upper() == "REEL"
+            ):
                 continue
             ts = _parse_dt(row.get("created_at") or row.get("published_at"))
             if ts is None or ts < cutoff:
@@ -189,10 +238,15 @@ class JsonFilePostRepository:
         fingerprints: list[str] = []
         for row in posts.values():
             payload_meta = row.get("template_payload") or {}
-            if row.get("template_type") in {
-                TemplateType.PHARMACY_DUTY.value,
-                TemplateType.POWER_OUTAGE.value,
-            } or payload_meta.get("is_story_only"):
+            if (
+                row.get("template_type")
+                in {
+                    TemplateType.PHARMACY_DUTY.value,
+                    TemplateType.POWER_OUTAGE.value,
+                }
+                or payload_meta.get("is_story_only")
+                or str(payload_meta.get("media_kind", "")).upper() == "REEL"
+            ):
                 continue
             ts = _parse_dt(row.get("created_at") or row.get("published_at"))
             if ts is None or ts < cutoff:
@@ -242,6 +296,12 @@ class JsonFilePostRepository:
             story_path = payload.get("story_image_path")
             if isinstance(story_path, str) and story_path:
                 active_files.add(Path(story_path).name)
+            video_path = payload.get("video_path")
+            if isinstance(video_path, str) and video_path:
+                active_files.add(Path(video_path).name)
+            cover_path = payload.get("cover_image_path")
+            if isinstance(cover_path, str) and cover_path:
+                active_files.add(Path(cover_path).name)
             bg_path = payload.get("background_image")
             if (
                 isinstance(bg_path, str)
@@ -440,8 +500,10 @@ class JsonFilePostRepository:
                 cat == EventCategory.ECZANE
             ):
                 pharmacy_count += 1
-            elif row.get("template_type") == TemplateType.POWER_OUTAGE.value or (
-                (row.get("template_payload") or {}).get("is_story_only")
+            elif (
+                row.get("template_type") == TemplateType.POWER_OUTAGE.value
+                or (row.get("template_payload") or {}).get("is_story_only")
+                or str((row.get("template_payload") or {}).get("media_kind", "")).upper() == "REEL"
             ):
                 continue
             else:
