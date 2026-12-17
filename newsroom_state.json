@@ -1,132 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "5162ef99-4cf6-4786-8ac6-b8cd0f9cda1b": {
-      "id": "5162ef99-4cf6-4786-8ac6-b8cd0f9cda1b",
-      "cluster_id": "8d1b3490-1c1d-4102-8de3-d6d4dc7965c2",
-      "category": "ELEKTRIK",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "AMBER_UTILITY",
-        "trace_id": "9153caf9-5f37-4513-97b1-8470dd87544b",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "AMBER_UTILITY",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "PLANLI KESİNTİ",
-          "headline_white": "ŞAHİNBEY'DE ELEKTRİKLER",
-          "headline_accent": "NE ZAMAN GELECEK?",
-          "subheadline": "3 Aralık 2026 Perşembe günü şebeke iyileştirme çalışmaları nedeniyle Şahinbey genelinde planlı kesinti yaşanacak.",
-          "background_image": "https://www.mersinhaber.com/cropp/1200x675/Depo/haber/865892/org/865892.webp",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "calendar",
-              "highlight_title": "Kesinti Tarihi",
-              "body_text": "3 Aralık 2026 Perşembe günü planlanmıştır."
-            },
-            {
-              "icon": "clock",
-              "highlight_title": "Kesinti Saatleri",
-              "body_text": "Sabah 09:30 ile akşam 17:30 saatleri arasındadır."
-            },
-            {
-              "icon": "pin",
-              "highlight_title": "Etkilenen Bölge",
-              "body_text": "Şahinbey ilçesine bağlı 23 mahalle etkilenecektir."
-            }
-          ]
-        },
-        "background_image": "https://www.mersinhaber.com/cropp/1200x675/Depo/haber/865892/org/865892.webp",
-        "title": "Gaziantep Şahinbey Elektrik Kesintileri (3 Aralık 2026 Perşembe ve Takip Eden Günler) - Mersin Haber",
-        "category": "ELEKTRIK",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 72.0,
-        "source_count": 2,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_8d1b3490.jpg"
-        ],
-        "source_urls": [
-          "https://www.mersinhaber.com/haber-gaziantep-sahinbey-elektrik-kesintileri-3-aralik-2026-persembe-ve-takip-eden-gunler/865892",
-          "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeFBZcUlfbTlzbUZ2cm1ZZ0dKNDdtOU1HeUZ2UWxkY3NlaGdQWmRlYXpaa0RnZjM2SGF6LVMzelR6VVJuRlpoSnlHSUtRSll2TEsxR29nRWlyakJHSkphN2NJNHNlY1JfdFM1aDhfdjFDTnhBcm0zeWtRVTVUbFpGdDFaSFgyS3FWcTI3dWstb0pPQUdVTGx5M3VIS1NBQWpKQ0ZiQjM4RG5Od1VuRm1HMVhibUFQMFZLemxOaDk3MUFCSDgyd0pMMEg1ZlZFQmFqdk1n?oc=5"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_8d1b3490.jpg",
-      "caption": "Şahinbey'de yaşanacak planlı elektrik kesintisi hakkında ne düşünüyorsunuz? Hazırlığınızı yaptınız mı? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: Mersin Haber, Türkiye Gazetesi\n\n#Şahinbey #Gaziantep #SonDakika #ElektrikKesintisi #ŞahinbeySonDakika #Haber #3Aralık2026",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "17919309339539922",
-      "published_at": "2026-12-03T08:48:51.751446+00:00",
-      "created_at": "2026-12-03T05:31:20.608840+00:00"
-    },
-    "b759c266-96f3-4a4e-aa07-72a604d847ec": {
-      "id": "b759c266-96f3-4a4e-aa07-72a604d847ec",
-      "cluster_id": "807f1ec2-34b7-4fcb-a37f-48a8ad4e5901",
-      "category": "BELEDIYE",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "OCEAN_CIVIC",
-        "trace_id": "7142215e-892f-4129-a423-dd9a54542142",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "OCEAN_CIVIC",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "HİÇ KİMSENİN BİR DAKİKA",
-          "headline_accent": "SONRASININ GARANTİSİ YOK!",
-          "subheadline": "Şahinbey Belediye Başkanı Mehmet Tahmazoğlu'ndan 3 Aralık Engelliler Günü'nde anlamlı ve düşündürücü mesaj.",
-          "background_image": "https://cdn.olaymedya.com/news/149768.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "calendar",
-              "highlight_title": "3 Aralık",
-              "body_text": "Dünya Engelliler Günü dolayısıyla özel bir mesaj yayımlandı."
-            },
-            {
-              "icon": "user",
-              "highlight_title": "Mehmet Tahmazoğlu",
-              "body_text": "Şahinbey Belediye Başkanı'ndan anlamlı farkındalık çağrısı."
-            },
-            {
-              "icon": "info",
-              "highlight_title": "Engelsiz Yaşam",
-              "body_text": "Hiç kimsenin yarın ne yaşayacağının garantisi olmadığı vurgulandı."
-            }
-          ]
-        },
-        "background_image": "https://cdn.olaymedya.com/news/149768.jpg",
-        "title": "Tahmazoğlu, Engelliler Günü’nü kutladı",
-        "category": "BELEDIYE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 3,
-        "explore_score": 47.0,
-        "source_count": 2,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_807f1ec2.jpg"
-        ],
-        "source_urls": [
-          "https://www.olaymedya.com/yasam/17425193/tahmazoglu-engelliler-gununu-kutladi",
-          "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZGFqc0RXR3hRMnN6YVBKOEF6X0ZTMXpuYnFFdnVQTTZMTmZVdG15ak56U2F2RFpNV3ZVWnZPTk12SmxqaGVJdjJfNnlnOVY1TG56QzhGUHFZTi1ueVpyM2dXM2ZzSmc1UTRwbklUVmtwaUJ2eGFLa3I0TzJ6eWNITHYtMl9nYkJzUnJTV2toNzVrOGl1bENKekp0Q2xmRHRSZDItbHh6TQ?oc=5"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_807f1ec2.jpg",
-      "caption": "Şahinbey Belediye Başkanı Mehmet Tahmazoğlu, 3 Aralık Dünya Engelliler Günü dolayısıyla anlamlı bir mesaj yayımlayarak hayatın gerçeğine dikkat çekti: 'Hiç kimsenin bir dakika sonrasının garantisi yok.' \n\nPeki sizce engelsiz bir yaşam için bireysel olarak daha neler yapmalıyız? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: Olay Medya, Kenthaber27\n\n#Şahinbey #MehmetTahmazoğlu #3AralıkDünyaEngellilerGünü #EngelsizYaşam #Gaziantep #SonDakika #ŞahinbeyBelediyesi",
-      "approval_status": "REJECTED",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-03T09:31:10.308799+00:00"
-    },
     "ae8d3a1c-50b3-4e99-9205-978cd5a46961": {
       "id": "ae8d3a1c-50b3-4e99-9205-978cd5a46961",
       "cluster_id": "10a7bb5b-9dc2-4500-ae46-e8abc21b9585",
@@ -6885,6 +6759,70 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-17T05:31:20.327185+00:00"
+    },
+    "0fa4858b-0115-4983-995f-5032c938ded6": {
+      "id": "0fa4858b-0115-4983-995f-5032c938ded6",
+      "cluster_id": "525aaec6-7f88-45f9-bd18-e3142e7936d5",
+      "category": "TRAFIK",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "2870bdf8-d3fe-441a-9806-cd1ebcb2886c",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "ŞAHİNBEY / CEBELER",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "ÇEVRE YOLUNDA GİZLİ BUZLANMA DEHŞETİ:",
+          "headline_accent": "14 ARAÇ BİRBİRİNE GİRDİ, 4 YARALI!",
+          "subheadline": "Gaziantep çevre yolu Cebeler mevkiinde buzlanma nedeniyle aralarında ambulansın da bulunduğu 14 aracın karıştığı zincirleme kaza meydana geldi.",
+          "background_image": "https://cdn.olaymedya.com/news/150150.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "OLAY YERİ",
+              "body_text": "Gaziantep çevre yolu Cebeler mevkii"
+            },
+            {
+              "icon": "road",
+              "highlight_title": "KAZA BİLANÇOSU",
+              "body_text": "1 ambulans dahil toplam 14 araç karıştı"
+            },
+            {
+              "icon": "hospital",
+              "highlight_title": "DURUM",
+              "body_text": "4 yaralı hastanelere kaldırıldı"
+            }
+          ]
+        },
+        "background_image": "https://cdn.olaymedya.com/news/150150.jpg",
+        "title": "Gaziantep’te 14 aracın karıştığı zincirleme trafik kazası: 4 yaralı",
+        "category": "TRAFIK",
+        "district": "Şahinbey",
+        "neighborhood": "Cebeler",
+        "urgency_score": 9,
+        "explore_score": 95.0,
+        "source_count": 3,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_525aaec6.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/gaziantephaberler-gaziantep/17425543/gaziantepte-14-aracin-karistigi-zincirleme-trafik-kazasi-4",
+          "https://www.sabah.com.tr/video/yasam/gaziantepte-14-aracin-karistigi-zincirleme-trafik-kazasi-meydana-geldi-video",
+          "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSW0tc2JoX1dzcjMwVmJ4YzhlSmJaS1Bxa1JPT3NwMF9sOGdPbTZmVFdIWG93T0hCUGtmQkc4bTZIMXVtOTdWcVVvTnV2ODY3MUFYcDFrNGRDdjRTUk53SjF4bWM2OS1qOUtBTk4wOGk0VktwS1QtbnRvTWFaSEpJVTlZS3ZkNzhiWmtNbWpsYmo3bnhlNm13ZjNoMTR1ellINUVfczJXOWZ4ZzVCbFBj0gFXQVVfeXFMTWotV04yQlZnWk1xZERxMVdSSXVfZnJVRm5TVktEZGprZEVKbldvSGp6OXIxb3JrRnZrLUtSQTR4RG1ibG9kLVozQUFPeGZ6Skt3d3hOdmZz?oc=5"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_525aaec6.jpg",
+      "caption": "Gaziantep çevre yolunda sabah saatlerinde gizli buzlanma nedeniyle facianın eşiğinden dönüldü. Cebeler mevkiinde meydana gelen zincirleme trafik kazasında, aralarında görevdeki bir ambulansın da bulunduğu tam 14 araç birbirine girdi.\n\nFeci kazada ilk belirlemelere göre 4 kişi yaralandı. İhbar üzerine bölgeye çok sayıda polis ve 112 Acil Sağlık ekibi yönlendirildi. Yaralı vatandaşlar olay yerinde yapılan ilk müdahalelerinin ardından ambulanslarla kentteki çeşitli hastanelere kaldırılarak tedavi altına alındı.\n\nKaza nedeniyle çevre yolunda trafik akışı uzun süre durma noktasına gelirken araçlarda büyük çapta maddi hasar meydana geldi. Polis ekipleri yeni bir kaza yaşanmaması için güzergahta güvenlik önlemleri alırken olayla ilgili resmi tahkikat başlatıldı.\n\nSizce kış aylarında çevre yollarındaki gizli buzlanmaya karşı alınan önlemler ve tuzlama çalışmaları yeterli mi?\n\n📰 Kaynak: Olay Medya, Sabah, Mersin Haber\n\n#gaziantep #sahinbey #cebeler #sondakika #trafikkazasi #gaziantephaber #cevreyolu #asayis",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-17T09:31:22.267649+00:00"
     }
   },
   "seen_articles": {
@@ -7285,7 +7223,14 @@
     "729226165f7149d01138812a3f06b787": "2026-12-16T17:31:43.596526+00:00",
     "2ef2c8eeaee8e648011e3d05aacce494": "2026-12-17T05:31:22.168326+00:00",
     "1b5f1d88fa6884c2dbeb9f075bc2f2d8": "2026-12-17T05:31:22.168326+00:00",
-    "851a400f8677b71ccca593029972b0fe": "2026-12-17T05:31:22.168326+00:00"
+    "851a400f8677b71ccca593029972b0fe": "2026-12-17T05:31:22.168326+00:00",
+    "cfc86dd5da4b8ece0d96e29d9c84df74": "2026-12-17T09:31:24.172657+00:00",
+    "05daf8bb1f3f0cdab0ad1826462339aa": "2026-12-17T09:31:24.172657+00:00",
+    "aafc468ad61bee12f154214bb2817dc8": "2026-12-17T09:31:24.172657+00:00",
+    "f05a3b3335a14d66dba7f7a9a5fcec1b": "2026-12-17T09:31:24.172657+00:00",
+    "4f9595a4fd12461c4f9707bb25ea08df": "2026-12-17T09:31:24.172657+00:00",
+    "f9e6ec7852961b1569ec9709a29e9e71": "2026-12-17T09:31:24.172657+00:00",
+    "a2f72e8de83c548fc84dac779264f35d": "2026-12-17T09:31:24.172657+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
