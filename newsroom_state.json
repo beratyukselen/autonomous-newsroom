@@ -1,119 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "ae8d3a1c-50b3-4e99-9205-978cd5a46961": {
-      "id": "ae8d3a1c-50b3-4e99-9205-978cd5a46961",
-      "cluster_id": "10a7bb5b-9dc2-4500-ae46-e8abc21b9585",
-      "category": "BELEDIYE",
-      "template_type": "VIRAL_CAROUSEL",
-      "template_payload": {
-        "theme": "OCEAN_CIVIC",
-        "trace_id": "b3ebbf8c-d1d8-4efd-bb96-00c119e3648b",
-        "card_payload": {
-          "template_type": "VIRAL_CAROUSEL",
-          "theme": "OCEAN_CIVIC",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "cover_image": "https://image.gazetevatan.com/i/gazetevatan/75/1200x0/6b10f40a9906868d8e95a6a7.jpg",
-          "hook_headline": "Gaziantep'in Altında Gizli Bir Medeniyet Var!",
-          "hook_subheadline": "YERALTI ŞEHRİ",
-          "detail_lead": "Evlerin altından geçen tüneller, su kanalları ve antik tapınaklarla Gaziantep, yer üstü kadar yer altında da büyüliyor!",
-          "detail_paragraphs": [
-            "Gaziantep, sadece zengin mutfağı ve yer üstü tarihiyle değil, adeta ikinci bir şehri andıran yeraltı yapılarıyla da dikkat çekiyor.",
-            "Şehrin su ihtiyacını karşılayan 'livas' adı verilen kaya galerileri ve sosyal yaşamın merkezi olan altı kastel günümüze kadar ulaştı.",
-            "Asri Mezarlık çevresindeki 62 bin 500 metrekarelik devasa insan yapımı mağara ağı ve Dülük Antik Kenti'ndeki Mitras Tapınağı kentin gizemini gözler önüne seriyor."
-          ]
-        },
-        "background_image": "https://image.gazetevatan.com/i/gazetevatan/75/1200x0/6b10f40a9906868d8e95a6a7.jpg",
-        "title": "Gaziantep'in altında adeta ikinci bir şehir var! Evlerin altından geçiyor - Gazete Vatan",
-        "category": "BELEDIYE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 6,
-        "explore_score": 50.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_10a7bb5b_01.jpg",
-          "state/media/sahinbey_10a7bb5b_02.jpg"
-        ],
-        "source_urls": [
-          "https://www.gazetevatan.com/sehirler/gaziantep/gaziantepin-altinda-adeta-ikinci-bir-sehir-var-evlerin-altindan-geciyor-2471602"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_10a7bb5b_01.jpg",
-      "caption": "Gaziantep'in evlerinin altında devasa bir tarih yattığını biliyor muydunuz? 🏛️ Livaslar, kasteller, devasa mağara ağları ve Anadolu'nun ilk Mitras Tapınağı bu şehrin en büyük gizemleri arasında yer alıyor. Peki siz Gaziantep'in yeraltı zenginliklerinden hangisini gördünüz? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: Gazete Vatan\n\n#Şahinbey #Gaziantep #ŞahinbeySonDakika #YeraltıŞehri #Kastel #Livas #DülükAntikKenti #Tarih #Keşfet",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "18148886266606732",
-      "published_at": "2026-12-03T09:36:12.403687+00:00",
-      "created_at": "2026-12-03T09:34:15.664728+00:00"
-    },
-    "64194ab1-c2c8-41a6-befd-d8a2f1d4893e": {
-      "id": "64194ab1-c2c8-41a6-befd-d8a2f1d4893e",
-      "cluster_id": "eb21d116-e441-456b-82f0-195024938af7",
-      "category": "ASAYIS",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "OCEAN_CIVIC",
-        "trace_id": "4b6cd733-ea2a-4761-b0b9-beb48f851a4c",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "OCEAN_CIVIC",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / TÜRKİYE",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "ÇORUM'DA KORKUTAN DEPREM:",
-          "headline_accent": "5.5 BÜYÜKLÜĞÜNDE SARSINTI!",
-          "subheadline": "Merkez üssü İskilip olan 5.5 büyüklüğündeki deprem Ankara başta olmak üzere çevre illerden de hissedildi. Ekipler saha taramasına başladı.",
-          "background_image": "state/media/backgrounds/bg_64194ab1_v1.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "bolt",
-              "highlight_title": "BÜYÜKLÜK",
-              "body_text": "Afet ve Acil Durum Yönetimi depremin büyüklüğünü 5.5 olarak duyurdu."
-            },
-            {
-              "icon": "pin",
-              "highlight_title": "MERKEZ ÜSSÜ",
-              "body_text": "Sarsıntının merkez üssü Çorum'un İskilip ilçesi olarak açıklandı."
-            },
-            {
-              "icon": "info",
-              "highlight_title": "SAHA TARAMASI",
-              "body_text": "Ekipler bölgede hasar tespiti için çalışmalarını sürdürüyor."
-            }
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_64194ab1_v1.jpg",
-        "title": "Çorum İskilip’te 5,5 büyüklüğünde deprem",
-        "category": "ASAYIS",
-        "district": "Türkiye",
-        "neighborhood": null,
-        "urgency_score": 9,
-        "explore_score": 69.0,
-        "source_count": 2,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_64194ab1_v1.jpg"
-        ],
-        "source_urls": [
-          "https://www.olaymedya.com/haber/17425201/corum-iskilipte-55-buyuklugunde-deprem",
-          "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdUE4TmRSVzhGSm9vZnQzMXJyTVM0UWhqakZocHJLWEJZYTN1Y1Y5WEVTZnIyM2hFa2lBNnllSWZxNmRSZkJhRFN5d1JuOGo0bVZnbkZzd0VQQTRUVjRQNkg5SzlQaExqU3ZHMjRkLUZ1YURnTHV1bnA4YW5zeXZBb095MnR2c0k?oc=5"
-        ],
-        "regen_attempt": 1
-      },
-      "rendered_image_path": "state/media/sahinbey_64194ab1_v1.jpg",
-      "caption": "Çorum İskilip'te meydana gelen 5.5 büyüklüğündeki deprem Ankara ve çevre illerde de hissedildi. İlk belirlemelere göre panik yaşanırken ekipler sahada taramalara devam ediyor. Tüm hemşehrilerimize geçmiş olsun.\n\nSiz sarsıntıyı nerede hissettiniz? Durumunuz nasıl?\n\n📰 Kaynak: Olay Medya, TRT Haber\n\n#Çorum #İskilip #Deprem #SonDakika #Ankara #AFAD #GeçmişOlsunÇorum #SondakikaHaber",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-03T12:31:25.726177+00:00"
-    },
     "8dacc69e-cdb4-405f-8d02-f00b56c4521a": {
       "id": "8dacc69e-cdb4-405f-8d02-f00b56c4521a",
       "cluster_id": "a8393426-4941-407b-af58-46eb1b11c88e",
@@ -6826,6 +6713,100 @@
       "instagram_media_id": "18512815735101777",
       "published_at": "2026-12-17T09:33:21.379817+00:00",
       "created_at": "2026-12-17T09:31:22.267649+00:00"
+    },
+    "eef62757-1a96-4cda-9f8a-076f1c0c6b77": {
+      "id": "eef62757-1a96-4cda-9f8a-076f1c0c6b77",
+      "cluster_id": "f096d550-9cf6-4898-b842-9941c063e085",
+      "category": "ASAYIS",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "3b43c8d8-2732-42ee-ab39-fee286d8acb2",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "ŞAHİNBEY / DUMLUPINAR",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "ADLİYE / FLAŞ GELİŞME",
+          "headline_white": "CEBRAİL ŞAHİN CİNAYETİNDE",
+          "headline_accent": "İSTİNAF BOZDU, DAVA SİL BAŞTAN!",
+          "subheadline": "Şahinbey Dumlupınar'da 2021 yılında 4 çocuk babası Cebrail Şahin'in öldürüldüğü dava, üst mahkemenin suç vasfını 'kasten öldürmeye teşebbüs' olarak görmesiyle 1. Ağır Ceza Mahkemesi'nde yeniden görülmeye başlandı.",
+          "background_image": "state/media/backgrounds/bg_f096d550-9cf6-4898-b842-9941c063e085.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "gavel",
+              "highlight_title": "Karar Bozuldu",
+              "body_text": "İstinaf mahkemesi yaralama mahkumiyetini bozup 'öldürmeye teşebbüs' dedi."
+            },
+            {
+              "icon": "pin",
+              "highlight_title": "Dumlupınar Mah.",
+              "body_text": "2021'de 28 yaşındaki 4 çocuk babası 2 kurşunla hayattan koparılmıştı."
+            },
+            {
+              "icon": "user",
+              "highlight_title": "Tutukluluğa Devam",
+              "body_text": "Sanık Halil İbrahim K.'nin tahliye talebi reddedildi, duruşma ertelendi."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_f096d550-9cf6-4898-b842-9941c063e085.jpg",
+        "title": "Gaziantep’te 5 Yıl Önceki Cebrail Şahin Cinayeti Sil Baştan",
+        "category": "ASAYIS",
+        "district": "Şahinbey",
+        "neighborhood": "Dumlupınar",
+        "urgency_score": 8,
+        "explore_score": 66.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_f096d550.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/asayis/17425548/gaziantepte-5-yil-onceki-cebrail-sahin-cinayeti-sil-bastan"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_f096d550.jpg",
+      "caption": "Gaziantep'in Şahinbey ilçesi Dumlupınar Mahallesi'nde 2021 yılında meydana gelen ve 28 yaşındaki 4 çocuk babası Cebrail Şahin'in 2 kurşunla vurularak öldürüldüğü, Gökhan B.'nin ise yaralandığı cinayet davasında yargılama süreci sil baştan başladı.\n\nGaziantep Bölge Adliye Mahkemesi 20. Ceza Dairesi, sanık Halil İbrahim K. hakkında daha önce Gökhan B.'ye yönelik verilen 'kasten yaralama' kararını bozdu. Üst mahkeme, eylemin 'kasten öldürmeye teşebbüs' kapsamında değerlendirilmesi gerektiğine hükmederek dosyayı Gaziantep 1. Ağır Ceza Mahkemesi'ne iade etti.\n\nYeniden yapılan duruşmada savunma yapan tutuklu sanık Halil İbrahim K., kimseyi öldürme kastı olmadığını ileri sürerek tahliyesini ve beraatini istedi. Duruşmada dinlenen mağdur Gökhan B. ise olayın kazayla gerçekleştiğini, Cebrail'in sanığa küfürlü mesaj attığını gördüğünü ve sanıktan şikayetçi olmadığını beyan etti. Mahkeme heyeti, Halil İbrahim K.'nin tutukluluk halinin devamına, daha önce beraat eden suça sürüklenen çocuk A.K. hakkında zorla getirme emri çıkarılmasına karar vererek duruşmayı erteledi.\n\nSizce üst mahkemenin suç vasfını 'öldürmeye teşebbüs' olarak değiştirmesi davada nasıl bir sonuç doğurur?\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #sahinbey #dumlupinar #sondakika #gaziantephaber #asayis #adliye #mahkeme",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-17T12:32:29.595580+00:00"
+    },
+    "88836d6e-826a-4885-ac8e-7e15a8805f15": {
+      "id": "88836d6e-826a-4885-ac8e-7e15a8805f15",
+      "cluster_id": "364ffbc2-6456-4d58-a535-513235be0162",
+      "category": "BELEDIYE",
+      "template_type": "VIRAL_CAROUSEL",
+      "template_payload": {
+        "media_kind": "REEL",
+        "quiz_topic": "sahinbey",
+        "video_path": "state/media/sahinbey_quiz_sahinbey_20261217_1532.mp4",
+        "cover_image_path": "state/media/sahinbey_quiz_sahinbey_20261217_1532_cover.jpg",
+        "duration_seconds": 43.8,
+        "question_count": 10,
+        "title": "🎬 ŞAHİNBEY SORU-CEVAP — Şahinbey'i ne kadar tanıyorsun?",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 60.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_quiz_sahinbey_20261217_1532_cover.jpg"
+        ],
+        "source_urls": []
+      },
+      "rendered_image_path": "state/media/sahinbey_quiz_sahinbey_20261217_1532_cover.jpg",
+      "caption": "Şahinbey soru-cevap:\n10 soruda Şahinbey.\n\nSen kaçını bildin? Skorunu yoruma yaz, arkadaşını etiketle! 👇\n📲 Daha fazlası için @sahinbeysondakika hesabını takip et!\n\n#şahinbey #gaziantep #şahinbeysorucevap #karataş #şahinbeysondakika #gaziantephaber #bilgiyarışması #sorucevap #keşfet",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-17T12:33:38.266584+00:00"
     }
   },
   "seen_articles": {
@@ -7233,7 +7214,18 @@
     "f05a3b3335a14d66dba7f7a9a5fcec1b": "2026-12-17T09:31:24.172657+00:00",
     "4f9595a4fd12461c4f9707bb25ea08df": "2026-12-17T09:31:24.172657+00:00",
     "f9e6ec7852961b1569ec9709a29e9e71": "2026-12-17T09:31:24.172657+00:00",
-    "a2f72e8de83c548fc84dac779264f35d": "2026-12-17T09:31:24.172657+00:00"
+    "a2f72e8de83c548fc84dac779264f35d": "2026-12-17T09:31:24.172657+00:00",
+    "af549ebb4390f2390696069964cde2f9": "2026-12-17T12:32:31.473078+00:00",
+    "ef2f01b3faebb724ae01857ffc88da84": "2026-12-17T12:32:31.473078+00:00",
+    "699ea73b4feef7dfb5efd9719bcb68ad": "2026-12-17T12:32:31.473078+00:00",
+    "c01ae5b3d12aea7f526d81e613ed6dfd": "2026-12-17T12:32:31.473078+00:00",
+    "58c5bbad0e8b5fb74c9fd4b4dcd01be9": "2026-12-17T12:32:31.473078+00:00",
+    "020e5e047f0aab5ce1e9b24906f6f692": "2026-12-17T12:32:31.473078+00:00",
+    "5036edfac4f4bb787dd930c53fece92f": "2026-12-17T12:32:31.473078+00:00",
+    "ed5b3cdbb33cf362cb30337b620cd06a": "2026-12-17T12:32:31.473078+00:00",
+    "79568160415f53f70d968d5aab6f21b8": "2026-12-17T12:32:31.473078+00:00",
+    "d4d249b78a63e296bc660f7ad4231f96": "2026-12-17T12:32:31.473078+00:00",
+    "89e8688c32ba10e1c28192c14f80f71a": "2026-12-17T12:32:31.473078+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
@@ -7254,11 +7246,25 @@
     "pharmacy:20261215": "bd9e2742-3b5a-4e5f-97a2-f5c02fa033a0",
     "morning_brief:20261216": "f920c593-d482-4570-9568-dc6624e3b866",
     "pharmacy:20261216": "9b161869-080b-4f18-aa19-77517a18e7b4",
-    "morning_brief:20261217": "89f5372c-93bf-4b3b-ad28-8711bb019acd"
+    "morning_brief:20261217": "89f5372c-93bf-4b3b-ad28-8711bb019acd",
+    "quiz_reel:20261217": "88836d6e-826a-4885-ac8e-7e15a8805f15"
   },
   "pending_edits": {},
   "quiz_history": {
-    "topics": [],
-    "answers": []
+    "topics": [
+      "sahinbey"
+    ],
+    "answers": [
+      "Gaziantep Üniversitesi",
+      "Tramvay",
+      "Yeşilvadi Parkı",
+      "Teleferik",
+      "Milli Mücadele Müzesi",
+      "Yeditepe",
+      "Bey Mahallesi",
+      "Ünaldı",
+      "Kolejtepe",
+      "Elmalı Köprüsü"
+    ]
   }
 }
