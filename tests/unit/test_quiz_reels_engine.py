@@ -540,11 +540,20 @@ async def test_google_search_fact_checker_rejects_bad_candidate_and_tops_up() ->
     def fact_check_handler(request: httpx.Request) -> httpx.Response:
         payload = json.loads(request.content.decode("utf-8"))
         grounding_requests.append(payload)
-        # Reject index 0 & 1, verify index 2..9 (8 verified -> 2 topped up from fallback bank)
-        verdicts = [
-            {"index": i, "verdict": "REJECTED" if i < 2 else "VERIFIED", "reason": "test"}
-            for i in range(10)
-        ]
+        user_msg = payload["contents"][0]["parts"][0]["text"]
+        # Reject "Cevap 1" and "Cevap 2" whenever they appear in a 4-item focused chunk
+        verdicts = []
+        for line in user_msg.splitlines():
+            if ". Soru: " in line and " | Cevap: " in line:
+                local_idx = int(line.split(".", 1)[0].strip())
+                ans = line.split(" | Cevap: ", 1)[1].strip()
+                verdicts.append(
+                    {
+                        "index": local_idx,
+                        "verdict": "REJECTED" if ans in {"Cevap 1", "Cevap 2"} else "VERIFIED",
+                        "reason": "test",
+                    }
+                )
         return httpx.Response(
             200,
             json={
@@ -560,8 +569,9 @@ async def test_google_search_fact_checker_rejects_bad_candidate_and_tops_up() ->
         fact_check_transport=httpx.MockTransport(fact_check_handler),
     )
     script = await gen.generate(profile, topic_key="sahinbey")
-    assert len(grounding_requests) == 1
-    assert grounding_requests[0]["tools"] == [{"google_search": {}}]
+    # 10 candidates split into 3 focused parallel chunks ([4, 4, 2])
+    assert len(grounding_requests) == 3
+    assert all(req["tools"] == [{"google_search": {}}] for req in grounding_requests)
     answers = [q.answer for q in script.questions]
     assert len(answers) == 10
     assert "Cevap 1" not in answers

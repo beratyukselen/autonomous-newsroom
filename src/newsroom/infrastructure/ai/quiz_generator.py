@@ -1,5 +1,6 @@
 """AI-powered 10-question Gaziantep & Şahinbey viral Quiz Reel script generator."""
 
+import asyncio
 import json
 import re
 from collections.abc import Sequence
@@ -234,15 +235,19 @@ _QUIZ_SYSTEM_PROMPT = (
 
 _FACT_CHECK_PROMPT = (
     "Sen Gaziantep ve Şahinbey yerel tarih, coğrafya, idari sınırlar, mutfak, spor ve şive "
-    "konusunda ACIMASIZ bir doğrulama editörüsün. Google Arama kullanarak aşağıda verilen aday "
-    "soru-cevapların HER BİRİNİ resmi kaynaklardan (MEB, belediye, bakanlık, TDK, AA, Gaziantep "
-    "Ansiklopedisi) tek tek doğrula.\n"
-    "REDDETME KRİTERLERİ (en ufak şüphede REJECTED ver):\n"
-    "- Yanlış ilçe veya yanlış resmi mahalle (ör. Şehitkamil'deki bir yeri Şahinbey göstermek, "
-    "Gaziantep Lisesi'ni Kolejtepe göstermek).\n"
-    "- Yanlış teknik tanım (ör. teleferiğe 'raylı' demek, teşt'e 'tepsi' demek).\n"
-    "- Birden fazla doğru cevabı olan muğlak veya öznel soru.\n"
-    "- Cevabın soru metninin içinde geçmesi veya güncel/değişken bilgi içermesi.\n\n"
+    "konusunda ÇOK TİTİZ ve ACIMASIZ bir doğrulama editörüsün. Google Arama kullanarak aşağıda "
+    "verilen 3-4 aday soru-cevabın HER BİRİNİ tek tek resmi kaynaklardan (MEB, belediye, "
+    "bakanlık, TDK, AA, Gaziantep Kültür Portalı, Ömer Asım Aksoy Gaziantep Ağzı Sözlüğü) "
+    "doğrula.\n"
+    "HER BİR SIFATI VE DETAYI SORGULA! En ufak pürüzde REJECTED ver:\n"
+    "- Yanlış ilçe veya yanlış resmi mahalle (ör. Şehitkamil'deki GAÜN/Zeugma/Stadyum'u Şahinbey "
+    "göstermek, Gaziantep Lisesi'ni Bahçelievler yerine Kolejtepe göstermek).\n"
+    "- Soru metnindeki TEK BİR SIFAT veya teknik terim bile hatalıysa REJECTED ver (ör. Kübban "
+    "ekmeğine 'tırnaklı' demek YANLIŞTIR, kübban kubbeli yuvarlak ekmektir; teleferiğe 'raylı' "
+    "demek YANLIŞTIR; teşt'e 'tepsi' demek YANLIŞTIR).\n"
+    "- Gaziantep şivesinde halkın yaygın telaffuzuyla çelişen veya komşu illere ait kelimeler "
+    "(ör. 'Çitil' yerine Antep'te 'Şitil' yaygındır, 'Havış' Kilis'e aittir -> REJECTED).\n"
+    "- Birden fazla doğru cevabı olan muğlak soru veya cevabın soru metninde geçmesi.\n\n"
     "SADECE geçerli bir JSON dizisi döndür (başka hiçbir açıklama yazma). Her eleman şu biçimde:\n"
     '[{"index": 0, "verdict": "VERIFIED" veya "REJECTED", "reason": "kısa sebep"}]'
 )
@@ -282,7 +287,7 @@ _FALLBACK_BANKS: dict[str, list[tuple[str, str]]] = {
     ],
     "sive": [
         ("Gaziantep şivesinde 'banyo yapmak, yıkanmak' anlamına gelen fiil?", "Çimmek"),
-        ("Gaziantep şivesinde 'çabuk, acele' anlamına gelen yöresel sözcük?", "Tez"),
+        ("Geleneksel Gaziantep taş evlerinin ortasındaki açık avluya ne denir?", "Hayat"),
         ("Gaziantep'te kırık cam veya porselen parçasına ne ad verilir?", "Cıncık"),
         ("Antep şivesinde 'ufak tefek eşya, giysi' anlamına gelen kelime?", "Pırtı"),
         ("Gaziantep'te taze sarımsak ve yumurtayla yapılan kızartmanın yöresel adı?", "Öcce"),
@@ -402,26 +407,23 @@ def _extract_verdicts_json(raw_text: str) -> list[dict[str, object]]:
     return []
 
 
-async def verify_quiz_questions_with_google_search(
-    candidates: Sequence[QuizQuestionItem],
+async def _verify_single_chunk(
+    client: httpx.AsyncClient,
+    chunk: Sequence[QuizQuestionItem],
     *,
     topic_title: str,
     gemini_api_key: str,
-    model_names: Sequence[str] = ("gemini-2.5-flash", "gemini-3.7-flash"),
-    transport: httpx.AsyncBaseTransport | None = None,
-) -> list[QuizQuestionItem]:
-    """Fact-check candidate Q&As using Gemini live Google Search Grounding."""
-    if not candidates or not _has_real_api_key(gemini_api_key):
-        return list(candidates)
-
+    model_names: Sequence[str],
+) -> tuple[list[QuizQuestionItem], list[str]]:
+    """Run one focused Google-Search-grounded audit call on 3-4 candidates."""
     numbered_lines = "\n".join(
-        f"{idx}. Soru: {item.question} | Cevap: {item.answer}"
-        for idx, item in enumerate(candidates)
+        f"{idx}. Soru: {item.question} | Cevap: {item.answer}" for idx, item in enumerate(chunk)
     )
     user_text = (
         f"KONU: {topic_title}\n"
         f"ADAY SORULAR:\n{numbered_lines}\n\n"
-        "Her bir soruyu Google Arama ile kontrol edip sadece JSON dizisi döndür."
+        "Her bir sorudaki tüm sıfatları, idari sınırları ve yöresel ifadeleri Google Arama ile "
+        "ayrı ayrı doğrulayıp sadece JSON dizisi döndür."
     )
     payload = {
         "systemInstruction": {"parts": [{"text": _FACT_CHECK_PROMPT}]},
@@ -430,62 +432,94 @@ async def verify_quiz_questions_with_google_search(
         "generationConfig": {"temperature": 0.0},
     }
 
-    async with httpx.AsyncClient(timeout=45.0, transport=transport) as client:
-        for model in model_names:
-            url = f"{_GEMINI_API_BASE}/{model}:generateContent"
-            try:
-                resp = await client.post(
-                    url,
-                    headers={"x-goog-api-key": gemini_api_key.strip()},
-                    json=payload,
-                )
-                if resp.status_code != 200:
-                    logger.warning(
-                        "quiz.fact_check_http_error",
-                        model=model,
-                        status=resp.status_code,
-                        detail=resp.text[:180],
-                    )
-                    continue
-                body = resp.json()
-                parts = body["candidates"][0]["content"]["parts"]
-                combined_text = "\n".join(
-                    str(p.get("text", "")) for p in parts if isinstance(p, dict)
-                )
-                verdicts = _extract_verdicts_json(combined_text)
-                if not verdicts:
-                    logger.warning("quiz.fact_check_empty_json", model=model)
-                    continue
-
-                verified_indices: set[int] = set()
-                rejected_log: list[str] = []
-                for row in verdicts:
-                    raw_idx = row.get("index")
-                    verdict = str(row.get("verdict", "")).strip().upper()
-                    if isinstance(raw_idx, int) and 0 <= raw_idx < len(candidates):
-                        if verdict == "VERIFIED":
-                            verified_indices.add(raw_idx)
-                        else:
-                            reason = str(row.get("reason", ""))[:100]
-                            rejected_log.append(
-                                f"#{raw_idx} ({candidates[raw_idx].answer}): {reason}"
-                            )
-                kept = [
-                    candidates[idx] for idx in range(len(candidates)) if idx in verified_indices
-                ]
-                logger.info(
-                    "quiz.fact_check_completed",
+    for model in model_names:
+        url = f"{_GEMINI_API_BASE}/{model}:generateContent"
+        try:
+            resp = await client.post(
+                url,
+                headers={"x-goog-api-key": gemini_api_key.strip()},
+                json=payload,
+            )
+            if resp.status_code != 200:
+                logger.warning(
+                    "quiz.fact_check_http_error",
                     model=model,
-                    candidates=len(candidates),
-                    verified=len(kept),
-                    rejected=len(candidates) - len(kept),
-                    rejected_details=rejected_log[:5],
+                    status=resp.status_code,
+                    detail=resp.text[:180],
                 )
-                return kept
-            except Exception as exc:
-                logger.warning("quiz.fact_check_failed", model=model, error=str(exc)[:200])
+                continue
+            body = resp.json()
+            parts = body["candidates"][0]["content"]["parts"]
+            combined_text = "\n".join(str(p.get("text", "")) for p in parts if isinstance(p, dict))
+            verdicts = _extract_verdicts_json(combined_text)
+            if not verdicts:
+                logger.warning("quiz.fact_check_empty_json", model=model)
+                continue
 
-    return list(candidates)
+            verified_indices: set[int] = set()
+            rejected_log: list[str] = []
+            for row in verdicts:
+                raw_idx = row.get("index")
+                verdict = str(row.get("verdict", "")).strip().upper()
+                if isinstance(raw_idx, int) and 0 <= raw_idx < len(chunk):
+                    if verdict == "VERIFIED":
+                        verified_indices.add(raw_idx)
+                    else:
+                        reason = str(row.get("reason", ""))[:120]
+                        rejected_log.append(f"({chunk[raw_idx].answer}): {reason}")
+            kept = [chunk[idx] for idx in range(len(chunk)) if idx in verified_indices]
+            return kept, rejected_log
+        except Exception as exc:
+            logger.warning("quiz.fact_check_failed", model=model, error=str(exc)[:200])
+
+    return list(chunk), []
+
+
+async def verify_quiz_questions_with_google_search(
+    candidates: Sequence[QuizQuestionItem],
+    *,
+    topic_title: str,
+    gemini_api_key: str,
+    model_names: Sequence[str] = ("gemini-2.5-flash", "gemini-3.7-flash"),
+    batch_size: int = 4,
+    transport: httpx.AsyncBaseTransport | None = None,
+) -> list[QuizQuestionItem]:
+    """Fact-check candidate Q&As in parallel 4-item focused Google Search Grounding batches."""
+    if not candidates or not _has_real_api_key(gemini_api_key):
+        return list(candidates)
+
+    step = max(1, batch_size)
+    chunks = [candidates[i : i + step] for i in range(0, len(candidates), step)]
+
+    async with httpx.AsyncClient(timeout=45.0, transport=transport) as client:
+        chunk_results = await asyncio.gather(
+            *(
+                _verify_single_chunk(
+                    client,
+                    chunk,
+                    topic_title=topic_title,
+                    gemini_api_key=gemini_api_key,
+                    model_names=model_names,
+                )
+                for chunk in chunks
+            )
+        )
+
+    kept_all: list[QuizQuestionItem] = []
+    rejected_all: list[str] = []
+    for kept, rej in chunk_results:
+        kept_all.extend(kept)
+        rejected_all.extend(rej)
+
+    logger.info(
+        "quiz.fact_check_completed",
+        batches=len(chunks),
+        candidates=len(candidates),
+        verified=len(kept_all),
+        rejected=len(candidates) - len(kept_all),
+        rejected_details=rejected_all[:8],
+    )
+    return kept_all
 
 
 def _passes_local_hygiene(item: QuizQuestionItem) -> bool:
