@@ -58,7 +58,11 @@ from newsroom.infrastructure.publishers import (
     resolve_public_media_urls,
     sync_media_to_git_cdn,
 )
-from newsroom.infrastructure.renderer import PlaywrightCardRenderer, QuizReelVideoRenderer
+from newsroom.infrastructure.renderer import (
+    PlaywrightCardRenderer,
+    QuizReelVideoRenderer,
+    TurkishQuizVoiceoverSynthesizer,
+)
 from newsroom.infrastructure.scrapers import (
     GaskiWaterOutageScraper,
     GaziantepMorningBriefScraper,
@@ -825,7 +829,10 @@ async def cmd_quiz_reel(
     )
     try:
         recent_topics, recent_answers = repo.get_quiz_history()
-        generator = GaziantepQuizGenerator(llm_client=create_llm_client(settings))
+        generator = GaziantepQuizGenerator(
+            llm_client=create_llm_client(settings),
+            gemini_api_key=settings.gemini_api_key,
+        )
         script = await generator.generate(
             profile,
             topic_key=topic,
@@ -833,12 +840,24 @@ async def cmd_quiz_reel(
             avoid_answers=recent_answers,
         )
 
+        voiceover = await TurkishQuizVoiceoverSynthesizer(
+            gemini_api_key=settings.gemini_api_key,
+        ).synthesize_script(script)
+
         video_out = (
             media_dir / f"{profile.profile_id}_quiz_{script.topic_key}_{date_slug}_{time_slug}.mp4"
         )
         renderer = QuizReelVideoRenderer()
-        rendered = renderer.render_reel(script, video_out)
+        rendered = renderer.render_reel(script, video_out, voiceover=voiceover)
         caption = script.caption
+
+        checklist_lines = [
+            f"{idx}. {q.question} → {q.answer}" for idx, q in enumerate(script.questions, start=1)
+        ]
+        review_notes = (
+            f"🎙️ Ses: {rendered.voice_engine} | ⏱️ Süre: {rendered.duration_seconds:.1f} sn\n"
+            + "\n".join(checklist_lines)
+        )
 
         # Pre-sync MP4 & 4:5 cover JPEG to GitHub Raw CDN so Meta can fetch right on approval
         await sync_media_to_git_cdn(
@@ -854,6 +873,7 @@ async def cmd_quiz_reel(
             template_type=TemplateType.VIRAL_CAROUSEL,
             rendered_paths=[rendered.cover_jpg_path],
             video_path=rendered.video_path,
+            review_notes=review_notes,
             caption=caption,
             district=profile.region.primary_district,
             urgency_score=8,
@@ -862,10 +882,14 @@ async def cmd_quiz_reel(
             template_payload={
                 "media_kind": "REEL",
                 "quiz_topic": script.topic_key,
+                "voice_engine": rendered.voice_engine,
                 "video_path": str(rendered.video_path),
                 "cover_image_path": str(rendered.cover_jpg_path),
                 "duration_seconds": rendered.duration_seconds,
                 "question_count": len(script.questions),
+                "quiz_questions": [
+                    {"question": q.question, "answer": q.answer} for q in script.questions
+                ],
             },
         )
     except Exception as exc:
