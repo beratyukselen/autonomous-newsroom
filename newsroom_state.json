@@ -6851,6 +6851,93 @@
       "instagram_media_id": "18186195394440081",
       "published_at": "2026-12-18T13:55:16.448548+00:00",
       "created_at": "2026-12-18T12:31:54.094077+00:00"
+    },
+    "be38b830-edf0-4758-b495-830d0d8fc4ac": {
+      "id": "be38b830-edf0-4758-b495-830d0d8fc4ac",
+      "cluster_id": "5dc5b95f-4b4d-46bc-b2ab-42d75a26235e",
+      "category": "ECZANE",
+      "template_type": "PHARMACY_DUTY",
+      "template_payload": {
+        "card_payload": {
+          "template_type": "PHARMACY_DUTY",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "city_badge": "GAZİANTEP",
+          "district_title": "ŞAHİNBEY",
+          "slogan": "Sağlığınız Her Zaman Önceliğimiz",
+          "duty_start_label": "18 ARALIK 2026 CUMA AKŞAMINDAN",
+          "duty_end_label": "19 ARALIK 2026 CUMARTESİ SABAHINA KADAR",
+          "background_image": null,
+          "pharmacies": [
+            {
+              "name": "DEMET ECZANESI",
+              "address": "Eski Garajlar Büyük Veliç Oteli Yukarısı (Sağlık Ocağı Karş.)",
+              "phone": "0 (342) 251-74-12"
+            },
+            {
+              "name": "BAŞAK ECZANESİ",
+              "address": "ÇAGDAS MAH. 20 NOLU CAD. NO:36/A 60.YIL SAĞLIK OCAĞI KARŞISI",
+              "phone": "0 (342) 336-19-41"
+            },
+            {
+              "name": "PERILIKAYA ELDEMIR ECZANESI",
+              "address": "Bozoklar Mah. (Perilikaya Sağlık Ocağı Karşısı)",
+              "phone": "0 (342) 225-33-51"
+            },
+            {
+              "name": "KEVSER ECZANESI",
+              "address": "Binevler Mh. 14 Cd. N:29/A (Binevler Sağlık Ocağı Karşısı)",
+              "phone": "0 (342) 336-33-31"
+            },
+            {
+              "name": "RUKİYEM ECZANESİ",
+              "address": "IBNI- Sina mahallesi 190011 nolu cadde no 5AE (şehir hastanesi poliklinikler karşısı)",
+              "phone": "0 (530) 700-14-98"
+            },
+            {
+              "name": "ÇAY ECZANESİ",
+              "address": "ŞAHİNTEPE MAH. 133380 NOLU SOKAK ŞİRECİ PLAZA NO:2B/A (OSKA-MEDİANTEP TIP MERKEZİ KARŞISI)",
+              "phone": "0 (342) 909-93-06"
+            },
+            {
+              "name": "AYYILDIZ ECZANESİ",
+              "address": "DENİZ MAHALLESİ 83039 NOLU SOKAK NO:36/A (YENİ İŞKUR ÇAPRAZI, DENİZ SEMT PAZARI CİVARI M.Ali Özkara Asm karşısı) / ŞAHİNBEY''",
+              "phone": "0 (554) 225-38-49"
+            },
+            {
+              "name": "ESRA ALICI ECZANESİ",
+              "address": "Şahintepe Mahallesi 133335 Nolu Sokak No:12B (Şahintepe teleferik parkı sonu, Sevinç göymen ortaokulu yanı, sefaköy konutları üst tarafı)",
+              "phone": "0 (506) 882-27-27"
+            }
+          ]
+        },
+        "title": "18 ARALIK 2026 CUMA AKŞAMINDAN — Şahinbey Nöbetçi Eczaneler",
+        "category": "ECZANE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 60.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_pharmacy_20261218_1731.jpg"
+        ],
+        "source_urls": [
+          "https://www.gaziantepeo.org.tr/nobetci-eczaneler"
+        ],
+        "story_media_id": "18363066394169375",
+        "story_published_at": "2026-12-18T14:31:46.284101+00:00",
+        "story_image_path": "state/media/sahinbey_pharmacy_20261218_1731_story.jpg"
+      },
+      "rendered_image_path": "state/media/sahinbey_pharmacy_20261218_1731.jpg",
+      "caption": "💊 18 ARALIK 2026 CUMA AKŞAMINDAN — Gaziantep Şahinbey Nöbetçi Eczaneleri\n\nŞahinbey ilçemizde bugün nöbetçi olan 8 eczanenin güncel adres ve telefon bilgileri görselde yer almaktadır. 🏥\n\nAcil şifalar dileriz. İhtiyacı olabilecek sevdiklerinizle paylaşmayı ve kaydetmeyi unutmayın! 👇\n\n📰 Kaynak: Gaziantep Eczacı Odası\n\n#şahinbey #gaziantep #nöbetçieczane #şahinbeynöbetçieczane #sahinbeysondakika",
+      "approval_status": "AUTO_APPROVED",
+      "instagram_media_id": "18020205851985757",
+      "published_at": "2026-12-18T14:31:33.243676+00:00",
+      "created_at": "2026-12-18T14:31:25.156012+00:00"
     }
   },
   "seen_articles": {
@@ -7311,7 +7398,8 @@
     "morning_brief:20261217": "89f5372c-93bf-4b3b-ad28-8711bb019acd",
     "quiz_reel:20261217": "88836d6e-826a-4885-ac8e-7e15a8805f15",
     "pharmacy:20261217": "056714ce-a306-4db2-92fc-c121aea9227b",
-    "morning_brief:20261218": "262bc0b6-e9ea-44a7-b550-e82ebf613954"
+    "morning_brief:20261218": "262bc0b6-e9ea-44a7-b550-e82ebf613954",
+    "pharmacy:20261218": "be38b830-edf0-4758-b495-830d0d8fc4ac"
   },
   "pending_edits": {},
   "quiz_history": {
