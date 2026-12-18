@@ -1,70 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "d2d46cfd-12c4-4f8e-b840-01939578ca2d": {
-      "id": "d2d46cfd-12c4-4f8e-b840-01939578ca2d",
-      "cluster_id": "efb5b5cf-021d-4cb1-8828-3b6b5d884ff3",
-      "category": "ELEKTRIK",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "AMBER_UTILITY",
-        "trace_id": "bd4f8951-344d-49f8-9f00-b4b76266e66e",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "AMBER_UTILITY",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "ELEKTRİK KESİNTİSİ",
-          "headline_white": "ŞAHİNBEY'DE PLANLI",
-          "headline_accent": "ELEKTRİK KESİNTİSİ",
-          "subheadline": "5 Aralık 2026 tarihinde Gaziantep ve Şahinbey bölgesinde planlı elektrik kesintileri yaşanacak.",
-          "background_image": "https://www.gazianteppostasi.com/uploads/news/2026/12/6b12e91b0b969_1796401435.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "calendar",
-              "highlight_title": "Kesinti Tarihi",
-              "body_text": "5 Aralık 2026 planlaması"
-            },
-            {
-              "icon": "bolt",
-              "highlight_title": "Şebeke Çalışması",
-              "body_text": "Planlı elektrik kesintisi"
-            },
-            {
-              "icon": "info",
-              "highlight_title": "Haber Kaynağı",
-              "body_text": "Gaziantep Postası duyurusu"
-            }
-          ]
-        },
-        "background_image": "https://www.gazianteppostasi.com/uploads/news/2026/12/6b12e91b0b969_1796401435.jpg",
-        "title": "Gaziantep’te o bölgelerde alarm! İşte 5 Aralık 2026 tarihli elektrik kesintisinin detayları - Gaziantep Postası",
-        "category": "ELEKTRIK",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 84.0,
-        "source_count": 3,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_efb5b5cf.jpg"
-        ],
-        "source_urls": [
-          "https://www.gazianteppostasi.com/gundem/gaziantep-te-o-bolgelerde-alarm-i-ste-5-aralik-2026-tarihli-elektrik-kesintisinin-detaylari",
-          "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSGFRSVBCTmVvNkdNTXY2Ri1zOEhMd0ZtVnZHT2s4dEp3WGEtZUtXaUFBWGh0dGFWbGlkUjJOTHo5N0xZS19PSlJMOHRON2tsY1c3TGhwSS1QeTNMTVJwaUQyZlhsWXZFUWpRMDZkWHFoZGhhbkdubUJUZDFwbXIzSUFNVnNBSTRmYWhhLUljdFB5T2F5V3fSAZYBQVVfeXFMTkhhUUlQQk5lbzZHTU12NkYtczhITHdGbVZ2R09rOHRKd1hhLWVLV2lBQVhodHRhVmxpZFIyTkx6OTdMWUtfT0pSTDh0TjdrbGNXN0xocEktUHkzTE1ScGlEMmZYbFl2RVFqUTA2ZFhxaGRoYW5Hbm1CVGQxcG1yM0lBTVZzQUk0ZmFoYS1JY3RQeU9heVd3?oc=5",
-          "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTUVjbnZ5YVJTdExaVW9zbktZMzNBcnV1VVd2cmpmbm5PZThYdC1lcVA5a0h6RmpXMHpUS1FxVEsybFRCN2xyb3N2R0taMC1TSjFlVkd4c1dLOWRVZkN1LU9mSFh0MXdfTjBYZFkyVUVqTHdhUk02MlFGY0YtY3AwYU1hQTNBY1U?oc=5"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_efb5b5cf.jpg",
-      "caption": "⚡ Şahinbey'de yaşayan hemşehrilerimizin dikkatine!\n\n5 Aralık 2026 tarihinde Gaziantep genelinde ve Şahinbey bölgesinde planlı elektrik kesintileri yaşanacağı bildirildi. Mağduriyet yaşamamak adına tedbirlerinizi almayı unutmayın.\n\nSizin mahallenizde planlı bir kesinti uyarısı var mı? Yorumlarda paylaşın!\n\n📰 Kaynak: Gaziantep Postası, Gaziantep Haber\n\n#gaziantep #sahinbey #sahinbeysondakika #gaziantepelektrik #elektrikkesintisi #gaziantephaber",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-04T17:32:16.742800+00:00"
-    },
     "580c9a84-e009-4020-a0a4-6e6c7481455c": {
       "id": "580c9a84-e009-4020-a0a4-6e6c7481455c",
       "cluster_id": "881765df-2080-4304-b6f8-8e2b7e488a93",
@@ -6868,6 +6804,69 @@
       "instagram_media_id": "18132634684875360",
       "published_at": "2026-12-18T16:37:47.355178+00:00",
       "created_at": "2026-12-18T15:33:12.609075+00:00"
+    },
+    "7a093002-4512-4180-8c45-4d88e80cd446": {
+      "id": "7a093002-4512-4180-8c45-4d88e80cd446",
+      "cluster_id": "73d5ac3c-68dc-4b64-971d-6ecd6c44fad7",
+      "category": "ASAYIS",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "e2605a45-ae4b-4abb-aa10-c17997dfc116",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "ŞEHİTKAMİL / SANAYİ MAHALLESİ",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "ŞEHİTKAMİL'DE KANLI DEHŞET:",
+          "headline_accent": "EVDE 2 KİŞİ ÖLÜ BULUNDU",
+          "subheadline": "Sanayi Mahallesi 18. Cadde'deki adreste kendilerinden haber alınamayan Rıdvan Sayan ve Yasemin Serengil, itfaiyenin açtığı evde silahla vurulmuş halde ölü bulundu.",
+          "background_image": "state/media/backgrounds/bg_73d5ac3c-68dc-4b64-971d-6ecd6c44fad7.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "18. Cadde",
+              "body_text": "Sanayi Mahallesi'ndeki eve ekipler kapıyı açarak girdi."
+            },
+            {
+              "icon": "user",
+              "highlight_title": "2 Can Kaybı",
+              "body_text": "Rıdvan Sayan (36) ve Yasemin Serengil (30) hayatını kaybetti."
+            },
+            {
+              "icon": "gavel",
+              "highlight_title": "Korkunç Şüphe",
+              "body_text": "Cinayet ve ardından intihar ihtimali araştırılıyor."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_73d5ac3c-68dc-4b64-971d-6ecd6c44fad7.jpg",
+        "title": "Gaziantep’te 2 kişi evlerinde silahla vurulmuş halde ölü bulundu",
+        "category": "ASAYIS",
+        "district": "Şehitkamil",
+        "neighborhood": "Sanayi Mahallesi",
+        "urgency_score": 9,
+        "explore_score": 75.0,
+        "source_count": 2,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_73d5ac3c.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/gaziantephaberler-gaziantep/17425592/gaziantepte-2-kisi-evlerinde-silahla-vurulmus-halde-olu",
+          "https://www.olaymedya.com/asayis/17425589/gaziantepte-is-yerinde-kan-donduran-olay-bir-kadin-ve-bir-erkek-olu-bulundu"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_73d5ac3c.jpg",
+      "caption": "Gaziantep'in Şehitkamil ilçesi Sanayi Mahallesi 18. Cadde'de bulunan bir ikamette dehşete düşüren bir olay yaşandı. Birlikte yaşadıkları öğrenilen 36 yaşındaki Rıdvan Sayan ve 30 yaşındaki Yasemin Serengil'den haber alamayan yakınları durumu 112 Acil Çağrı Merkezi'ne bildirdi.\n\nİhbar üzerine bölgeye çok sayıda polis, sağlık ve itfaiye ekibi sevk edildi. Çilingir ve itfaiye marifetiyle kapının açılmasının ardından eve giren görevliler, iki kişinin ateşli silahla vurulmuş hareketsiz bedenleriyle karşılaştı. Sağlık ekiplerinin yaptığı kontrolde hem Rıdvan Sayan'ın hem de Yasemin Serengil'in olay yerinde hayatını kaybettiği belirlendi.\n\nOlay yeri inceleme ekipleri ve cumhuriyet savcısının detaylı çalışmalarının ardından cenazeler otopsi için Gaziantep Adli Tıp Kurumu morguna gönderildi. Emniyet güçlerinin başlattığı geniş çaplı soruşturmada, ilk bulgulara göre Rıdvan Sayan'ın Yasemin Serengil'i vurduktan sonra aynı silahla kendi yaşamına son verdiği değerlendiriliyor.\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #şehitkamil #gaziantephaber #sondakika #asayiş #sanayimahallesi #olayyeri",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-18T17:32:23.898326+00:00"
     }
   },
   "seen_articles": {
@@ -7312,7 +7311,18 @@
     "b278743a1aeaddae0e0d4ccc7dcd71ab": "2026-12-18T15:31:48.367520+00:00",
     "6056e62964c0b8797f836676db41c0ae": "2026-12-18T15:31:48.367520+00:00",
     "c77f8b60821006bed54d68f247cdc093": "2026-12-18T15:31:48.367520+00:00",
-    "15f7052ccd25a9edbc55ed94fe84e665": "2026-12-18T15:31:48.367520+00:00"
+    "15f7052ccd25a9edbc55ed94fe84e665": "2026-12-18T15:31:48.367520+00:00",
+    "b6427e2f2b1259b254ea1a0ae870c958": "2026-12-18T17:32:26.429736+00:00",
+    "c672619740a1e986a2fe27d60200f618": "2026-12-18T17:32:26.429736+00:00",
+    "01e7948f8b954912441a1c028f3f0459": "2026-12-18T17:32:26.429736+00:00",
+    "6730fac5fda5aebdd437c64984bdab32": "2026-12-18T17:32:26.429736+00:00",
+    "83be21ead8eae1571b0bc29d8d76b827": "2026-12-18T17:32:26.429736+00:00",
+    "4c398787a7765b9a4bd68d55d0adbc12": "2026-12-18T17:32:26.429736+00:00",
+    "773424e215c7da4e5b4dc09b0a204a9b": "2026-12-18T17:32:26.429736+00:00",
+    "9753cb566384d5ffa2026cf3d0133e98": "2026-12-18T17:32:26.429736+00:00",
+    "b9d84aac84de4b36946c099df9c0e15e": "2026-12-18T17:32:26.429736+00:00",
+    "115b4634c18928423c5adf96a50b1063": "2026-12-18T17:32:26.429736+00:00",
+    "1853d487fda872693ddaaf387bd227c9": "2026-12-18T17:32:26.429736+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
