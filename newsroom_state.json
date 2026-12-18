@@ -6909,6 +6909,68 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-18T05:31:49.205426+00:00"
+    },
+    "33a1803b-676b-4ff7-a0a9-8d3fe828b712": {
+      "id": "33a1803b-676b-4ff7-a0a9-8d3fe828b712",
+      "cluster_id": "c336ceae-e95f-48fd-a152-f2153cce2277",
+      "category": "ASAYIS",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "370dfc14-cbdb-489f-8bd8-c6b9d850942f",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "ŞAHİNBEY / CENGİZ TOPEL",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "ŞAHİNBEY'DE KORKUTAN EV YANGINI",
+          "headline_accent": "10 KİŞİ HASTANELİK OLDU",
+          "subheadline": "Cengiz Topel Mahallesi'nde bir evde çıkan yangında duman altında kalan 10 kişi, itfaiye ve UMKE ekiplerinin müdahalesiyle kurtarılarak hastanelere kaldırıldı.",
+          "background_image": "https://cdn.olaymedya.com/news/150197.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "Olay Yeri",
+              "body_text": "Cengiz Topel Mahallesi 3 No'lu Sokak'taki müstakil ev."
+            },
+            {
+              "icon": "flame",
+              "highlight_title": "Müdahale",
+              "body_text": "İtfaiye ve UMKE ekipleri alevleri kontrol altına aldı."
+            },
+            {
+              "icon": "hospital",
+              "highlight_title": "10 Kişi Zehirlendi",
+              "body_text": "Yoğun dumandan etkilenenler hastaneye sevk edildi."
+            }
+          ]
+        },
+        "background_image": "https://cdn.olaymedya.com/news/150197.jpg",
+        "title": "Gaziantep’te Ev Yangını: 10 Kişi Dumandan Zehirlendi",
+        "category": "ASAYIS",
+        "district": "Şahinbey",
+        "neighborhood": "Cengiz Topel",
+        "urgency_score": 9,
+        "explore_score": 71.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_c336ceae.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/gaziantephaberler-gaziantep/17425584/gaziantepte-ev-yangini-10-kisi-dumandan-zehirlendi"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_c336ceae.jpg",
+      "caption": "Gaziantep'in Şahinbey ilçesine bağlı Cengiz Topel Mahallesi 3 No'lu Sokak'ta bulunan bir evde henüz belirlenemeyen bir nedenle yangın çıktı. Evden yükselen alev ve dumanları gören mahalle sakinlerinin 112 Acil Çağrı Merkezi'ne yaptığı ihbar üzerine olay yerine itfaiye, UMKE ve 112 Acil Sağlık ekipleri sevk edildi.\n\nİtfaiye ekiplerinin hızlı ve yoğun müdahalesi sonucu yangın diğer binalara sıçramadan kontrol altına alınarak söndürüldü. Yangın esnasında ev içerisinde biriken yoğun dumana maruz kalan 10 kişi, sağlık ekiplerinin ilk müdahalesinin ardından karbonmonoksit zehirlenmesi şüphesiyle kentteki çeşitli hastanelere sevk edildi.\n\nHastanede tedavi altına alınan vatandaşların sağlık durumları takip edilirken, itfaiye ve polis ekipleri yangının kesin çıkış nedenini belirlemek üzere geniş çaplı inceleme başlattı.\n\nDumandan etkilenen vatandaşlarımıza geçmiş olsun dileklerinizi paylaşabilirsiniz.\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #sahinbey #cengiztopel #sondakika #yangin #itfaiye #gaziantephaber #asayis",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-18T09:31:33.321135+00:00"
     }
   },
   "seen_articles": {
@@ -7335,7 +7397,12 @@
     "fb5d8c6c3d057a6949e241e202ff25cf": "2026-12-18T05:31:51.424594+00:00",
     "8dd2932bf90346de036c75745ef74add": "2026-12-18T05:31:51.424594+00:00",
     "29ff1c07c93059745d531d2debb5056e": "2026-12-18T05:31:51.424594+00:00",
-    "902979f1607b238bd6695218bf5c9dbd": "2026-12-18T05:31:51.424594+00:00"
+    "902979f1607b238bd6695218bf5c9dbd": "2026-12-18T05:31:51.424594+00:00",
+    "3a6e22613f7db7f6035febbab73a3df1": "2026-12-18T09:31:35.263624+00:00",
+    "cfcaf3892a16e95c182357954f682773": "2026-12-18T09:31:35.263624+00:00",
+    "ec5ed9ed995d99abd2f5ed788a822aac": "2026-12-18T09:31:35.263624+00:00",
+    "a2577817952b26effb5df2a3e50f463e": "2026-12-18T09:31:35.263624+00:00",
+    "c2a95ff41b83e52fc9a11250eb9fa57e": "2026-12-18T09:31:35.263624+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
