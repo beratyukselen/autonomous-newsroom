@@ -6796,6 +6796,75 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-18T15:31:45.972835+00:00"
+    },
+    "2da31660-3fd3-451a-bca2-d75ab778e827": {
+      "id": "2da31660-3fd3-451a-bca2-d75ab778e827",
+      "cluster_id": "d40d8aba-929d-444d-84e9-251ad599e2f7",
+      "category": "TRAFIK",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "OCEAN_CIVIC",
+        "trace_id": "809df774-6229-48ad-91e8-0bb5aed130f6",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "OCEAN_CIVIC",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "ÖZDEMİRBEY CADDESİ",
+          "headline_white": "YAYAYA ÇARPAN ARAÇ",
+          "headline_accent": "TAKLA ATTI: 3 YARALI",
+          "subheadline": "Özdemirbey Caddesi'nde kontrolden çıkan otomobil, karşıya geçmeye çalışan yayaya çarptıktan sonra takla attı; 1'i ağır 3 kişi yaralandı.",
+          "background_image": "state/media/backgrounds/bg_2e0de894_v1.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "road",
+              "highlight_title": "Özdemirbey Caddesi",
+              "body_text": "27 APA 276 plakalı araç kontrolden çıkarak yayaya çarptı ve kaldırıma vurup takla attı."
+            },
+            {
+              "icon": "hospital",
+              "highlight_title": "3 Yaralı Var",
+              "body_text": "Ağır yaralanan yaya ve araçtaki 2 kişi olay yerindeki ilk müdahalenin ardından hastaneye kaldırıldı."
+            },
+            {
+              "icon": "info",
+              "highlight_title": "Durumu Kritik",
+              "body_text": "Aracın çarptığı yayanın hayati tehlikesinin devam ettiği öğrenildi, inceleme sürüyor."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_2e0de894_v1.jpg",
+        "title": "Gaziantep Şahinbey'de Yayaya Çarpan Araç Takla Attı, 3 Yaralı - Mersin Haber",
+        "category": "TRAFIK",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 9,
+        "explore_score": 89.0,
+        "source_count": 6,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_2e0de894_v1.jpg"
+        ],
+        "source_urls": [
+          "https://www.mersinhaber.com/haber-gaziantep-sahinbeyde-yayaya-carpan-arac-takla-atti-3-yarali/877752",
+          "https://www.haberler.com/3-sayfa/gaziantep-sahinbey-de-yayaya-carpan-otomobil-takla-20539218-haberi/",
+          "https://www.olaymedya.com/asayis/17425591/gaziantepte-yayaya-carpan-otomobil-takla-atti-1i-agir-3-yarali",
+          "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVDJHZWJSV2luRnZwZXZycG5vLXZESTlCbnBjR0VuR1VFLUprMktoYUxHU1BKeG80azRFbkhfRG9Jb0VIa1JOTWpiMUtqTDNBTll3UTJNYjQwTV96X01jMWJwdHp3ZkUzcS1NWjJQM0gzT3pnUms4Z3l6bldFblhVVEMxNFY5QzNYQ01SRFJLbG1tYjJTNW1BM1h2cHY0R3ktUkHSAZwBQVVfeXFMTV8yRlI4WjA2R05mZHpMUDZnaHZ1YzEzUUpGYTEzWV8xWWo1M0dGOVlHamdfX1FVTGdQSXF2U1V3aEV6ZzRBNzh4dnVZTmN5WUl0ZDQtTUVnUGVkYndmM1lzTklIcEJPai0tbzN5Vy15aGdfRnZaYm9XeFdNREhHNmJ3MDY0Vzc1MHZvQ0RUalhQNmVYRzEzQUdYMlNx?oc=5",
+          "https://www.sondakika.com/3-sayfa/haber-gaziantep-te-otomobil-yayaya-carptiktan-sonra-20539219/",
+          "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMFF3b3M2WVZMM2dHRDJGOExoQkFpSjFNMm1iRWo1QlhKNFRjVDJPZzg0UzNha09kaGoxRmNUdy1iOG9NLW5DYWFicVVVN2kzRlhrNENJRkZ5b29EVmpibkp3SWtzajk3a0c3ZzdCREhKcldJaUY4NFFJcmJfQVdtcHF3ejFlck9QcllyN0E1cl9ueHNXeXZPME5jRdIBlgFBVV95cUxNNU9SZXpFX0dfMTJDazh6bVRaQkRNR3V2NlVmOTdCMWlTX2NYSC1fQzVXV0VoQURWcDRTZXBnQmpnTS1oWU1FQkJrbmtpY3BqUF9DTFJFTDhJMk52azRodmhoZmNwOUxtVFpscGVOZHJiN3plaUpYakFfT2FVYThDMzlOSWthU1ZBb1N2NnZnWEJWZGJHTGc?oc=5"
+        ],
+        "regen_attempt": 1,
+        "parent_post_id": "2e0de894-6e91-41df-841a-3822ca8248f7"
+      },
+      "rendered_image_path": "state/media/sahinbey_2e0de894_v1.jpg",
+      "caption": "Gaziantep'in Şahinbey ilçesine bağlı Özdemirbey Caddesi üzerinde yürekleri ağza getiren feci bir trafik kazası meydana geldi.\n\nSürücüsünün kimliği henüz belirlenemeyen 27 APA 276 plakalı otomobil, caddede kontrolden çıkarak önce yolun karşısına geçmeye çalışan yayaya çarptı. Çarpmanın şiddetiyle savrulan araç kaldırıma vurarak takla attı. Kazada araçtakiler ve çarptığı yaya dahil toplam 3 kişi yaralandı. Çarpmanın etkisiyle ağır yaralanan talihsiz yayanın durumunun ciddiyetini koruduğu bildirildi.\n\nİhbar üzerine olay yerine polis ve sağlık ekipleri sevk edildi. Sağlık ekipleri ilk müdahalenin ardından yaralıları acil olarak hastaneye kaldırırken, polis caddede güvenlik önlemleri alarak kazayla ilgili tahkikat başlattı.\n\nÖzdemirbey Caddesi'ndeki hız ve yaya güvenliği konusunda sizce ne gibi önlemler alınmalı?\n\n📰 Kaynak: Mersin Haber, Haberler.com, Olay Medya\n\n#gaziantep #sahinbey #sondakika #trafikkazası #ozdemirbeycaddesi #asayis #haber #gaziantephaber",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-18T15:33:12.609075+00:00"
     }
   },
   "seen_articles": {
