@@ -1,215 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "02ef510a-87a1-4d35-8299-36a8541000d2": {
-      "id": "02ef510a-87a1-4d35-8299-36a8541000d2",
-      "cluster_id": "22404f05-cd97-4eec-9fd8-8bd5f95a0f33",
-      "category": "SPOR",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "EMERALD_GOOD",
-        "trace_id": "fd85a69d-4b51-4953-b7a6-d87948eafb3f",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "EMERALD_GOOD",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "Konyaspor ile Gaziantep FK",
-          "headline_accent": "15. Kez Sahada",
-          "subheadline": "Trendyol Süper Lig'in 14. haftasında kritik randevu: Gaziantep FK deplasmanda galibiyet arıyor!",
-          "background_image": "https://cdn.olaymedya.com/news/149804.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "calendar",
-              "highlight_title": "14. Hafta",
-              "body_text": "Trendyol Süper Lig'de heyecan devam ediyor."
-            },
-            {
-              "icon": "trophy",
-              "highlight_title": "15. Randevu",
-              "body_text": "İki ekip lig tarihinde 15. kez karşı karşıya geliyor."
-            },
-            {
-              "icon": "pin",
-              "highlight_title": "Deplasman",
-              "body_text": "Kritik karşılaşma Konyaspor'un sahasında oynanacak."
-            }
-          ]
-        },
-        "background_image": "https://cdn.olaymedya.com/news/149804.jpg",
-        "title": "Konyaspor ile Gaziantep FK 15. randevuda",
-        "category": "SPOR",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 6,
-        "explore_score": 62.0,
-        "source_count": 2,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_22404f05.jpg"
-        ],
-        "source_urls": [
-          "https://www.olaymedya.com/spor/17425226/konyaspor-ile-gaziantep-fk-15-randevuda",
-          "https://news.google.com/rss/articles/CBMipAFBVV95cUxOR2VVQWIzdFBrTEJtVkRKVEhuMlA0YjB4V0xIQks3QV9ieWNvemtzOTU3RnFMeUhxUTdCaUhqdV9iaF9rZlU5WU0tRDJiU1RXMW9FMjVmalJjZHlVdUVDMjZWWk5Bc1p1aXF1Sl9IYTNEaWcyTnRGbVEyVi1RX1E3eDg3djY5ZG9PMmczcTFiUHp3b01RcElYMDVoVm9nVDdLazd2eg?oc=5"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_22404f05.jpg",
-      "caption": "Trendyol Süper Lig'de gözler bu maça çevrildi! Konyaspor ile Gaziantep FK lig tarihindeki 15. randevusuna çıkıyor. Temsilcimiz Gaziantep FK'nın deplasmandaki bu kritik mücadelesinden beklentiniz ne? Skor tahminlerinizi alalım! 👇\n\n📰 Kaynak: Olay Medya, Habertürk\n\n#GaziantepFK #Konyaspor #SüperLig #Şahinbey #Gaziantep #MaçGünü #Futbol #SonDakika",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "18131348600311609",
-      "published_at": "2026-12-04T12:37:28.854832+00:00",
-      "created_at": "2026-12-04T12:31:27.508436+00:00"
-    },
-    "18ad212d-0858-4b6c-b828-817becca0418": {
-      "id": "18ad212d-0858-4b6c-b828-817becca0418",
-      "cluster_id": "8078dc99-dbf2-428d-8fea-eba0474fac61",
-      "category": "ECZANE",
-      "template_type": "PHARMACY_DUTY",
-      "template_payload": {
-        "card_payload": {
-          "template_type": "PHARMACY_DUTY",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "city_badge": "GAZİANTEP",
-          "district_title": "ŞAHİNBEY",
-          "slogan": "Sağlığınız Her Zaman Önceliğimiz",
-          "duty_start_label": "4 ARALIK 2026 CUMA AKŞAMINDAN",
-          "duty_end_label": "5 ARALIK 2026 CUMARTESİ SABAHINA KADAR",
-          "background_image": null,
-          "pharmacies": [
-            {
-              "name": "OKUTUCU ECZANESİ",
-              "address": "Bey Mahallesi İstasyon Caddesi No:13/F (Özel Hayat Hastanesi Yanı)",
-              "phone": "0 (342) 230-33-99"
-            },
-            {
-              "name": "MELİS ECZANESİ",
-              "address": "75.Yıl Mahallesi 86052 Nolu Sokak No:15A Yeşilevler Cami civarı",
-              "phone": "0 (342) 517-92-60"
-            },
-            {
-              "name": "ESRA NUR ECZANESİ",
-              "address": "Perilikaya Mahallesi 98105 Nolu Sokak No:4/A (Abdülkadir Yüksel devlet hastanesi acil yanı)",
-              "phone": "0 (552) 723-20-27"
-            },
-            {
-              "name": "PINAR ECZANESI",
-              "address": "Fıstık Araştırma Karşısı-Cergibozanlar Market Arkası-Konak Mah.",
-              "phone": "0 (342) 227-50-00"
-            },
-            {
-              "name": "YUSUF ECZANESİ",
-              "address": "İbni Sina Mahallesi 400 Nolu Cadde No: 81/CG (Gaziantep Şehir Hastanesi Acil Karşısı)",
-              "phone": "0 (342) 230-44-41"
-            },
-            {
-              "name": "CEVİZLİ ECZANESİ",
-              "address": "Güneykent Mahallesi 102282 Nolu Sokak No:2 (Sembol Market ve Türk Petrol Karşısı Beşyüzevler Sağlık Ocağı Yanı) (defa life hastanesi civarı)",
-              "phone": "0 (342) 502-09-37"
-            },
-            {
-              "name": "AYLA ECZANESİ",
-              "address": "23 Nisan mahallesi . Üniversite bulvarı . no: 299 (Gaziantep Üniversitesi diş fakültesi karşısı)",
-              "phone": "0342 360 27 80 / 0501 144 00 27"
-            },
-            {
-              "name": "ARICI ECZANESİ",
-              "address": "ŞAHİNTEPE MH. TURKUAZ SİTESİ ALTI NO 133374 SK (KARATAŞ 1 EVKUR 100 MT İLERİSİ ERGÜN ELEKTRİK ARKASI, HASAN HOCA CAMİ ARKASI)",
-              "phone": "05541403095-03425023272"
-            }
-          ]
-        },
-        "title": "4 ARALIK 2026 CUMA AKŞAMINDAN — Şahinbey Nöbetçi Eczaneler",
-        "category": "ECZANE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 60.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_pharmacy_20261204_1731.jpg"
-        ],
-        "source_urls": [
-          "https://www.gaziantepeo.org.tr/nobetci-eczaneler"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_pharmacy_20261204_1731.jpg",
-      "caption": "💊 4 ARALIK 2026 CUMA AKŞAMINDAN — Gaziantep Şahinbey Nöbetçi Eczaneleri\n\nŞahinbey ilçemizde bugün nöbetçi olan 8 eczanenin güncel adres ve telefon bilgileri görselde yer almaktadır. 🏥\n\nAcil şifalar dileriz. İhtiyacı olabilecek sevdiklerinizle paylaşmayı ve kaydetmeyi unutmayın! 👇\n\n📰 Kaynak: Gaziantep Eczacı Odası\n\n#şahinbey #gaziantep #nöbetçieczane #şahinbeynöbetçieczane #sahinbeysondakika",
-      "approval_status": "AUTO_APPROVED",
-      "instagram_media_id": "18108717851368023",
-      "published_at": "2026-12-04T14:31:51.634725+00:00",
-      "created_at": "2026-12-04T14:31:39.204003+00:00"
-    },
-    "577fe8b5-b146-417d-98fd-273e01ff4052": {
-      "id": "577fe8b5-b146-417d-98fd-273e01ff4052",
-      "cluster_id": "9423f699-7093-4194-963b-f4939a4d0804",
-      "category": "HAVA",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "ffa2f3d6-e706-44e0-88d6-ade9caf8b577",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "TÜRKİYE / SON DAKİKA",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "ŞİDDETLİ DEPREM PANİK YARATTI",
-          "headline_accent": "5.5 İLE SALLANDIK!",
-          "subheadline": "Çorum İskilip merkezli 5.5 büyüklüğündeki deprem Ankara ve çevre illerde hissedildi. Vatandaşlar korkuyla sokağa döküldü.",
-          "background_image": "https://www.gazianteppostasi.com/uploads/news/2026/12/6b1193c54134f_1796314053.png",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "pin",
-              "highlight_title": "MERKEZ ÜSSÜ",
-              "body_text": "Çorum - İskilip"
-            },
-            {
-              "icon": "bolt",
-              "highlight_title": "BÜYÜKLÜK",
-              "body_text": "5.5 (Kandilli: 5.6)"
-            },
-            {
-              "icon": "bell",
-              "highlight_title": "ETKİ ALANI",
-              "body_text": "Ankara ve çevre iller"
-            }
-          ]
-        },
-        "background_image": "https://www.gazianteppostasi.com/uploads/news/2026/12/6b1193c54134f_1796314053.png",
-        "title": "Son Dakika 5.5 deprem halkı sokağa döktü! - Gaziantep Postası",
-        "category": "HAVA",
-        "district": "Türkiye",
-        "neighborhood": null,
-        "urgency_score": 9,
-        "explore_score": 57.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_9423f699.jpg"
-        ],
-        "source_urls": [
-          "https://www.gazianteppostasi.com/gundem/son-dakika-5-5-deprem-halki-sokaga-doktu"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_9423f699.jpg",
-      "caption": "🚨 SON DAKİKA: Çorum İskilip merkezli korkutan deprem!\n\nÇorum'un İskilip ilçesinde meydana gelen 5.5 büyüklüğündeki şiddetli sarsıntı, Ankara ve çevre illerde de hissedildi. Kandilli Rasathanesi depremin ilk büyüklüğünü 5.6 olarak açıkladı.\n\nDeprem nedeniyle büyük panik yaşayan vatandaşlar kendilerini sokağa attı.\n\nSiz sarsıntıyı hissettiniz mi? Bulunduğunuz bölgede durum nasıl? Yorumlarda paylaşın 👇\n\n📰 Kaynak: Gaziantep Postası\n\n#deprem #çorum #iskilip #ankara #sondakika #kandilli #sahinbeysondakika",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-04T15:31:26.067326+00:00"
-    },
     "d2d46cfd-12c4-4f8e-b840-01939578ca2d": {
       "id": "d2d46cfd-12c4-4f8e-b840-01939578ca2d",
       "cluster_id": "efb5b5cf-021d-4cb1-8828-3b6b5d884ff3",
@@ -6938,6 +6729,73 @@
       "instagram_media_id": "18020205851985757",
       "published_at": "2026-12-18T14:31:33.243676+00:00",
       "created_at": "2026-12-18T14:31:25.156012+00:00"
+    },
+    "2e0de894-6e91-41df-841a-3822ca8248f7": {
+      "id": "2e0de894-6e91-41df-841a-3822ca8248f7",
+      "cluster_id": "d40d8aba-929d-444d-84e9-251ad599e2f7",
+      "category": "TRAFIK",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "809df774-6229-48ad-91e8-0bb5aed130f6",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "Özdemirbey Caddesi'nde Feci Kaza:",
+          "headline_accent": "YAYAYA ÇARPIP TAKLA ATTI",
+          "subheadline": "Şahinbey'de kontrolden çıkan otomobil, karşıya geçen yayaya çarptıktan sonra takla attı. 1'i ağır 3 kişi yaralandı.",
+          "background_image": "https://www.mersinhaber.com/cropp/1200x675/Depo/haber/877752/org/877752.webp",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "OLAY YERİ",
+              "body_text": "Şahinbey Özdemirbey Caddesi"
+            },
+            {
+              "icon": "road",
+              "highlight_title": "ARAÇ PLAKASI",
+              "body_text": "27 APA 276 plakalı otomobil"
+            },
+            {
+              "icon": "hospital",
+              "highlight_title": "YARALI DURUMU",
+              "body_text": "1'i ağır toplam 3 yaralı"
+            }
+          ]
+        },
+        "background_image": "https://www.mersinhaber.com/cropp/1200x675/Depo/haber/877752/org/877752.webp",
+        "title": "Gaziantep Şahinbey'de Yayaya Çarpan Araç Takla Attı, 3 Yaralı - Mersin Haber",
+        "category": "TRAFIK",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 9,
+        "explore_score": 89.0,
+        "source_count": 6,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_d40d8aba.jpg"
+        ],
+        "source_urls": [
+          "https://www.mersinhaber.com/haber-gaziantep-sahinbeyde-yayaya-carpan-arac-takla-atti-3-yarali/877752",
+          "https://www.haberler.com/3-sayfa/gaziantep-sahinbey-de-yayaya-carpan-otomobil-takla-20539218-haberi/",
+          "https://www.olaymedya.com/asayis/17425591/gaziantepte-yayaya-carpan-otomobil-takla-atti-1i-agir-3-yarali",
+          "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVDJHZWJSV2luRnZwZXZycG5vLXZESTlCbnBjR0VuR1VFLUprMktoYUxHU1BKeG80azRFbkhfRG9Jb0VIa1JOTWpiMUtqTDNBTll3UTJNYjQwTV96X01jMWJwdHp3ZkUzcS1NWjJQM0gzT3pnUms4Z3l6bldFblhVVEMxNFY5QzNYQ01SRFJLbG1tYjJTNW1BM1h2cHY0R3ktUkHSAZwBQVVfeXFMTV8yRlI4WjA2R05mZHpMUDZnaHZ1YzEzUUpGYTEzWV8xWWo1M0dGOVlHamdfX1FVTGdQSXF2U1V3aEV6ZzRBNzh4dnVZTmN5WUl0ZDQtTUVnUGVkYndmM1lzTklIcEJPai0tbzN5Vy15aGdfRnZaYm9XeFdNREhHNmJ3MDY0Vzc1MHZvQ0RUalhQNmVYRzEzQUdYMlNx?oc=5",
+          "https://www.sondakika.com/3-sayfa/haber-gaziantep-te-otomobil-yayaya-carptiktan-sonra-20539219/",
+          "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMFF3b3M2WVZMM2dHRDJGOExoQkFpSjFNMm1iRWo1QlhKNFRjVDJPZzg0UzNha09kaGoxRmNUdy1iOG9NLW5DYWFicVVVN2kzRlhrNENJRkZ5b29EVmpibkp3SWtzajk3a0c3ZzdCREhKcldJaUY4NFFJcmJfQVdtcHF3ejFlck9QcllyN0E1cl9ueHNXeXZPME5jRdIBlgFBVV95cUxNNU9SZXpFX0dfMTJDazh6bVRaQkRNR3V2NlVmOTdCMWlTX2NYSC1fQzVXV0VoQURWcDRTZXBnQmpnTS1oWU1FQkJrbmtpY3BqUF9DTFJFTDhJMk52azRodmhoZmNwOUxtVFpscGVOZHJiN3plaUpYakFfT2FVYThDMzlOSWthU1ZBb1N2NnZnWEJWZGJHTGc?oc=5"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_d40d8aba.jpg",
+      "caption": "Gaziantep'in Şahinbey ilçesine bağlı Özdemirbey Caddesi üzerinde yürekleri ağza getiren feci bir trafik kazası meydana geldi.\n\nSürücüsünün kimliği henüz belirlenemeyen 27 APA 276 plakalı otomobil, caddede kontrolden çıkarak önce yolun karşısına geçmeye çalışan yayaya çarptı. Çarpmanın şiddetiyle savrulan araç kaldırıma vurarak takla attı. Kazada araçtakiler ve çarptığı yaya dahil toplam 3 kişi yaralandı. Çarpmanın etkisiyle ağır yaralanan talihsiz yayanın durumunun ciddiyetini koruduğu bildirildi.\n\nİhbar üzerine olay yerine polis ve sağlık ekipleri sevk edildi. Sağlık ekipleri ilk müdahalenin ardından yaralıları acil olarak hastaneye kaldırırken, polis caddede güvenlik önlemleri alarak kazayla ilgili tahkikat başlattı.\n\nÖzdemirbey Caddesi'ndeki hız ve yaya güvenliği konusunda sizce ne gibi önlemler alınmalı?\n\n📰 Kaynak: Mersin Haber, Haberler.com, Olay Medya\n\n#gaziantep #sahinbey #sondakika #trafikkazası #ozdemirbeycaddesi #asayis #haber #gaziantephaber",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-18T15:31:45.972835+00:00"
     }
   },
   "seen_articles": {
@@ -7374,7 +7232,15 @@
     "81fa815e919a8c20a305972bc7d2ea7c": "2026-12-18T12:31:56.858592+00:00",
     "b0e6ad2e6d66f3fbc313f30f9053d290": "2026-12-18T12:31:56.858592+00:00",
     "dca09eb60027ce1fc06a11781b8a4a6a": "2026-12-18T12:31:56.858592+00:00",
-    "d27f1505a57293efe6b9cd6910b88764": "2026-12-18T12:31:56.858592+00:00"
+    "d27f1505a57293efe6b9cd6910b88764": "2026-12-18T12:31:56.858592+00:00",
+    "bae8ff386d5a8720fbb18bb1c178f984": "2026-12-18T15:31:48.367520+00:00",
+    "b9f7cbad7bf246570c292b83e863c649": "2026-12-18T15:31:48.367520+00:00",
+    "2b828af36b2107a1edfd1f794750e51f": "2026-12-18T15:31:48.367520+00:00",
+    "f14e1e91008e171a5334f0321fc22ea2": "2026-12-18T15:31:48.367520+00:00",
+    "b278743a1aeaddae0e0d4ccc7dcd71ab": "2026-12-18T15:31:48.367520+00:00",
+    "6056e62964c0b8797f836676db41c0ae": "2026-12-18T15:31:48.367520+00:00",
+    "c77f8b60821006bed54d68f247cdc093": "2026-12-18T15:31:48.367520+00:00",
+    "15f7052ccd25a9edbc55ed94fe84e665": "2026-12-18T15:31:48.367520+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
