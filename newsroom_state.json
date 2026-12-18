@@ -1,130 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "6d78032c-6d7f-4171-aa8b-190c1bc13d58": {
-      "id": "6d78032c-6d7f-4171-aa8b-190c1bc13d58",
-      "cluster_id": "0175bfd8-be76-45ac-93cd-2ab9f7c0c8f3",
-      "category": "BELEDIYE",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "OCEAN_CIVIC",
-        "trace_id": "15024a7e-70f9-4e36-8c4d-1c9492a47584",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "OCEAN_CIVIC",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "ŞAHİNBEY BELEDİYESİ",
-          "headline_white": "ARALIK AYI MECLİS TOPLANTISI",
-          "headline_accent": "GERÇEKLEŞTİRİLDİ",
-          "subheadline": "Şahinbey Belediyesi Aralık ayı olağan meclis toplantısının ilk oturumu Başkan Mehmet Tahmazoğlu yönetiminde gerçekleştirildi.",
-          "background_image": "https://www.sahinbey.bel.tr/upload/tr/resim/haberyonetimi/02122026164558_1095_582_id_11073.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "calendar",
-              "highlight_title": "Toplantı Tarihi",
-              "body_text": "Aralık ayı olağan meclis toplantısının birinci oturumu tamamlandı."
-            },
-            {
-              "icon": "gavel",
-              "highlight_title": "Gündem Maddeleri",
-              "body_text": "7 madde görüşülerek ilgili komisyonlara havale edildi ve karara bağlandı."
-            },
-            {
-              "icon": "clock",
-              "highlight_title": "İkinci Oturum",
-              "body_text": "Meclisin ikinci oturumu 4 Aralık 2026 Cuma günü saat 16.00'da yapılacak."
-            }
-          ]
-        },
-        "background_image": "https://www.sahinbey.bel.tr/upload/tr/resim/haberyonetimi/02122026164558_1095_582_id_11073.jpg",
-        "title": "Belediyemiz Aralık Ayı Meclis Toplantısı Yapıldı",
-        "category": "BELEDIYE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 3,
-        "explore_score": 35.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_0175bfd8.jpg"
-        ],
-        "source_urls": [
-          "https://www.sahinbey.bel.tr/haber/1/11073/belediyemiz-aralik-ayi-meclis-toplantisi-yapildi.aspx"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_0175bfd8.jpg",
-      "caption": "Şahinbey Belediyesi Aralık ayı olağan meclis toplantısı, Meclis Başkanı Mehmet Tahmazoğlu'nun yönetiminde gerçekleştirildi. Gündemdeki maddelerin komisyonlara havale edildiği toplantıda alınan kararlar Şahinbey'imiz için hayırlı olsun.\n\nSizce Şahinbey'de öncelikli olarak çözülmesi gereken en önemli konu nedir?\n\n📰 Kaynak: Şahinbey Belediyesi\n\n#Şahinbey #Gaziantep #ŞahinbeyBelediyesi #MehmetTahmazoğlu #MeclisToplantısı #SonDakika #ŞahinbeySonDakika",
-      "approval_status": "REJECTED",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-03T15:32:09.697261+00:00"
-    },
-    "4ece0cd7-56d6-48d6-8e9e-8b801cfd922d": {
-      "id": "4ece0cd7-56d6-48d6-8e9e-8b801cfd922d",
-      "cluster_id": "05c72d86-4a06-4395-9052-4b5f8cc01d17",
-      "category": "ELEKTRIK",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "AMBER_UTILITY",
-        "trace_id": "75fd6399-0ccf-4ca3-8ca4-bd90436ef4a8",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "AMBER_UTILITY",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "ŞAHİNBEY / BÜLBÜLZADE",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "GAZİANTEP'TE ELEKTRİK İSYANI",
-          "headline_accent": "Bülbülzade ve Çevre Mahallelerde Eylem Kapıda!",
-          "subheadline": "Şahinbey'e bağlı 23 Nisan, Çağdaş ve Bülbülzade mahallelerinde ardı arkası kesilmeyen elektrik kesintileri, bölge halkını sokağa dökmeye hazırlanıyor!",
-          "background_image": "https://cdn.olaymedya.com/news/149783.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "pin",
-              "highlight_title": "Hedef Bölge",
-              "body_text": "23 Nisan, Çağdaş ve Bülbülzade mahalleleri."
-            },
-            {
-              "icon": "bolt",
-              "highlight_title": "Yaşanan Sorun",
-              "body_text": "Günlerdir süren ve hayatı durma noktasına getiren kesintiler."
-            },
-            {
-              "icon": "gavel",
-              "highlight_title": "Halkın Tepkisi",
-              "body_text": "Vatandaşlar mağduriyetin giderilmemesi durumunda eylem yapacak."
-            }
-          ]
-        },
-        "background_image": "https://cdn.olaymedya.com/news/149783.jpg",
-        "title": "Gaziantep’te 'DONARAK ÖLECEĞİZ': O mahallelerde eylem kapıda!",
-        "category": "ELEKTRIK",
-        "district": "Şahinbey",
-        "neighborhood": "Bülbülzade",
-        "urgency_score": 9,
-        "explore_score": 71.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_05c72d86.jpg"
-        ],
-        "source_urls": [
-          "https://www.olaymedya.com/gaziantephaberler-gaziantep/17425207/gaziantepte-donarak-olecegiz-o-mahallelerde-eylem-kapida"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_05c72d86.jpg",
-      "caption": "Gaziantep'in Şahinbey ilçesinde elektrik kesintileri çileden çıkardı! Bülbülzade, Çağdaş ve 23 Nisan mahallelerinde günlerdir süren kesintiler nedeniyle halk eyleme hazırlanıyor. \n\nSiz de mahallenizde sık sık elektrik kesintisi yaşıyor musunuz? Yetkililerin bu soruna sessiz kalmasını nasıl değerlendiriyorsunuz? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: Olay Medya\n\n#Şahinbey #Gaziantep #Bülbülzade #ElektrikKesintisi #SonDakika #GaziantepHaber #Haber #ŞahinbeySonDakika",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "18374349541245166",
-      "published_at": "2026-12-03T17:38:07.135780+00:00",
-      "created_at": "2026-12-03T17:33:53.584148+00:00"
-    },
     "c3ee25d3-f53d-4899-a77a-6dedc0d65132": {
       "id": "c3ee25d3-f53d-4899-a77a-6dedc0d65132",
       "cluster_id": "a418b88b-31e6-408e-a8f3-e309f445f89d",
@@ -6970,6 +6846,69 @@
       "instagram_media_id": "18118020428063738",
       "published_at": "2026-12-18T05:01:37.739213+00:00",
       "created_at": "2026-12-18T05:01:37.739287+00:00"
+    },
+    "a6ad3699-315a-4e51-a00d-b9df27ff181a": {
+      "id": "a6ad3699-315a-4e51-a00d-b9df27ff181a",
+      "cluster_id": "c6e82c29-3f62-4922-ac8a-b0ea1bb6c56f",
+      "category": "SPOR",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "9e06943c-9cf2-4200-bc60-97cc1104ba6d",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "Gaziantep FK'da Ayrılık:",
+          "headline_accent": "Memik Yılmaz Görevi Bıraktı",
+          "subheadline": "Kırmızı-siyahlı kulüpte Memik Yılmaz görevinden ayrıldı. Olağanüstü kongreye kadar geçici başkanlığa Mustafa Kara getirildi.",
+          "background_image": "state/media/backgrounds/bg_c6e82c29-3f62-4922-ac8a-b0ea1bb6c56f.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "user",
+              "highlight_title": "İstifa Etti",
+              "body_text": "Başkan Memik Yılmaz görevini bıraktı."
+            },
+            {
+              "icon": "trophy",
+              "highlight_title": "Geçici Başkan",
+              "body_text": "Yönetici Mustafa Kara kulübün başına geçti."
+            },
+            {
+              "icon": "calendar",
+              "highlight_title": "Kongre Takvimi",
+              "body_text": "Olağanüstü genel kurul kararı alınacak."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_c6e82c29-3f62-4922-ac8a-b0ea1bb6c56f.jpg",
+        "title": "SON DAKİKA Gaziantep FK'da Memik Yılmaz'la ilgili flaş gelişme - Gaziantep Postası",
+        "category": "SPOR",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 7,
+        "explore_score": 67.0,
+        "source_count": 2,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_c6e82c29.jpg"
+        ],
+        "source_urls": [
+          "https://www.gazianteppostasi.com/spor/son-daki-ka-gaziantep-fk-da-memik-yilmaz-la-ilgili-flas-gelisme",
+          "https://www.olaymedya.com/spor/17425558/gaziantep-fkye-gecici-baskan"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_c6e82c29.jpg",
+      "caption": "Gaziantep FK'da flaş gelişme yaşandı. Kulüpte gerçekleştirilen toplantının ardından Kulüp Başkanı Memik Yılmaz'ın görevini bıraktığı bildirildi. Ayrılık kararının ardından kırmızı-siyahlı kulübün olağanüstü genel kurula kadar geçici bir yönetimle idare edilmesi konusunda görüş birliğine varıldı.\n\nKulüpte iki dönemdir aktif görev yapan, saha kenarı görevliliğinden yönetim kuruluna geçen Mustafa Kara geçici başkanlık koltuğuna oturdu. Kara'nın kısa süre içinde yönetim kurulunu toplayarak yeni kulüp başkanının seçileceği genel kurul takvimini başlatmak üzere resmi karar alması bekleniyor.\n\nSizce Gaziantep FK'nın yeni başkanı kim olmalı? Kulübün gidişatını nasıl değerlendiriyorsunuz?\n\n📰 Kaynak: Gaziantep Postası, Olay Medya\n\n#GaziantepFK #MemikYılmaz #MustafaKara #Gaziantep #GaziantepHaber #Şahinbey #SüperLig",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-18T05:31:49.205426+00:00"
     }
   },
   "seen_articles": {
@@ -7390,7 +7329,13 @@
     "d4d249b78a63e296bc660f7ad4231f96": "2026-12-17T12:32:31.473078+00:00",
     "89e8688c32ba10e1c28192c14f80f71a": "2026-12-17T12:32:31.473078+00:00",
     "8c67772a221dafcf8437a79e0d587fb4": "2026-12-17T15:32:05.453343+00:00",
-    "f5332ef132963d2a72f13a847803462d": "2026-12-17T15:32:05.453343+00:00"
+    "f5332ef132963d2a72f13a847803462d": "2026-12-17T15:32:05.453343+00:00",
+    "dd47d692d53c52e039c9179ffa36c36f": "2026-12-18T05:31:51.424594+00:00",
+    "b72727b5c8aa942fdabbca5bb54aff2b": "2026-12-18T05:31:51.424594+00:00",
+    "fb5d8c6c3d057a6949e241e202ff25cf": "2026-12-18T05:31:51.424594+00:00",
+    "8dd2932bf90346de036c75745ef74add": "2026-12-18T05:31:51.424594+00:00",
+    "29ff1c07c93059745d531d2debb5056e": "2026-12-18T05:31:51.424594+00:00",
+    "902979f1607b238bd6695218bf5c9dbd": "2026-12-18T05:31:51.424594+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
