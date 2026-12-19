@@ -1,217 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "0ae5e06d-7aa9-4651-b03c-03caefa21b56": {
-      "id": "0ae5e06d-7aa9-4651-b03c-03caefa21b56",
-      "cluster_id": "a4c0ecf9-d35a-48dc-824a-742c3959bad0",
-      "category": "TRAFIK",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "fb34b11c-6f58-4138-bbd1-63f8d4156bdb",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "ŞAHİNBEY / MAVİKENT MAHALLESİ",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "MAVİKENT'TE YOLCU OTOBÜSÜ",
-          "headline_accent": "ARAZİYE UÇTU: 5 YARALI!",
-          "subheadline": "Şahinbey Mavikent Mahallesi'nde kontrolden çıkan şehir içi yolcu otobüsü boş araziye devrildi. Aralarında çocukların da olduğu 5 kişi hastaneye kaldırıldı.",
-          "background_image": "state/media/backgrounds/bg_a4c0ecf9-d35a-48dc-824a-742c3959bad0.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "pin",
-              "highlight_title": "Mavikent Mahallesi",
-              "body_text": "27 HO 1172 plakalı otobüs kontrolden çıkarak yan yattı."
-            },
-            {
-              "icon": "hospital",
-              "highlight_title": "5 Kişi Yaralandı",
-              "body_text": "Aralarında çocukların da olduğu yaralılar hastaneye kaldırıldı."
-            },
-            {
-              "icon": "gavel",
-              "highlight_title": "Sürücü Gözaltında",
-              "body_text": "Otobüs şoförü gözaltına alınırken adli tahkikat başlatıldı."
-            }
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_a4c0ecf9-d35a-48dc-824a-742c3959bad0.jpg",
-        "title": "Gaziantep Şahinbey'de Yolcu Otobüsü Araziye Uçtu, 5 Yaralı - Mersin Haber",
-        "category": "TRAFIK",
-        "district": "Şahinbey",
-        "neighborhood": "Mavikent Mahallesi",
-        "urgency_score": 8,
-        "explore_score": 54.0,
-        "source_count": 1,
-        "has_real_media": false,
-        "rendered_paths": [
-          "state/media/sahinbey_a4c0ecf9.jpg"
-        ],
-        "source_urls": [
-          "https://www.mersinhaber.com/amp/haber/868216"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_a4c0ecf9.jpg",
-      "caption": "Gaziantep Şahinbey Mavikent Mahallesi'nde yürekleri ağza getiren kaza! 27 HO 1172 plakalı şehir içi yolcu otobüsü, sürücüsünün kontrolünden çıkarak araziye uçup yan yattı.\n\nKazada aralarında çocukların da olduğu 5 kişi yaralanırken, yaralılar ambulanslarla hastaneye kaldırıldı. Şans eseri can kaybı yaşanmazken otobüs sürücüsü gözaltına alındı.\n\nSizce toplu taşıma araçlarında hız ve denetimler yeterli mi? Yorumlarda buluşalım.\n\n📰 Kaynak: Mersin Haber\n\n#gaziantep #sahinbey #mavikent #gaziantephaber #sondakika #trafikkazası #şahinbeysondakika",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "17999451699049681",
-      "published_at": "2026-12-05T12:32:12.405007+00:00",
-      "created_at": "2026-12-05T12:31:26.388077+00:00"
-    },
-    "b6a3bdf9-0978-4f97-a5aa-de3a783539f1": {
-      "id": "b6a3bdf9-0978-4f97-a5aa-de3a783539f1",
-      "cluster_id": "55654563-0c1d-45f3-8300-97f7b5524a60",
-      "category": "ECZANE",
-      "template_type": "PHARMACY_DUTY",
-      "template_payload": {
-        "card_payload": {
-          "template_type": "PHARMACY_DUTY",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "city_badge": "GAZİANTEP",
-          "district_title": "ŞAHİNBEY",
-          "slogan": "Sağlığınız Her Zaman Önceliğimiz",
-          "duty_start_label": "5 ARALIK 2026 CUMARTESİ AKŞAMINDAN",
-          "duty_end_label": "6 ARALIK 2026 PAZAR SABAHINA KADAR",
-          "background_image": null,
-          "pharmacies": [
-            {
-              "name": "SERHAT ECZANESİ",
-              "address": "Eski Garajlar Türkmenler Cd.No:52 (Büyük Veliç Oteli 200 mt.Yukarısı-Sağlık Ocğ Kar.)",
-              "phone": "0 (342) 252-05-84"
-            },
-            {
-              "name": "GÜNEŞ ECZANESI",
-              "address": "GÜNEŞ MAHALLESİ 1 NOLU CADDE NO:181/A (ŞEHİT TANER CİNPOLAT SOSYAL TESİSİ CİVARI TAŞKIN SOMUN FIRINI BİTİŞİĞİ)",
-              "phone": "0 (342) 220-19-55"
-            },
-            {
-              "name": "FIRAT ECZANESİ",
-              "address": "Güzelvadi Mah. 67. sokak no 12/A (Cengiztopel Cergibozanlar market arkası)",
-              "phone": "0 (342) 271-54-74"
-            },
-            {
-              "name": "AYBÜKE ECZANESİ",
-              "address": "Öğretmenevleri Mah. Ordu Caddesi No:120/E BİNEVLER POSTANESİ CİVARI ARENA OTEL İLERİSİ ASKERİYENİN KARŞISI",
-              "phone": "0 (501) 686-27-00"
-            },
-            {
-              "name": "GAZİ ECZANESİ",
-              "address": "Akkent Mahallesi 134017 nolu sokak No: 1GH Günsev 2 sitesi girişi Ali Tiryakioğlu Ticaret Meslek Lisesi karşısı (Ercan oyuncak arkası,Akkent Şirin Park karşısı)",
-              "phone": "0 (342) 230-55-44"
-            },
-            {
-              "name": "NARİN ECZANESİ",
-              "address": "Yeditepe Mahallesi Adnan Menderes Bulvarı No: 89/A (Özel Defa Life Hastanesi çaprazı, Özgecan Yüzme Havuz yukarısı, Erdem Koleji yakını, 13. Noter yanı)",
-              "phone": "0 (342) 999-12-20"
-            },
-            {
-              "name": "HELİN ILGIT ECZANESİ",
-              "address": "DENİZ MAHALLESİ, 83039 NOLU SOKAK NO:40/A (DENİZ SEMT PAZARI VE TÜRKİYE PETROLLERİ ARKASI, YENİ İŞKUR BİNASI ÇAPRAZI, M.ALİ ÖZKARA ASM)",
-              "phone": "0 (342) 360-04-22"
-            },
-            {
-              "name": "EVREN ECZANESİ",
-              "address": "ERTUĞRULGAZİ MAHALLESİ 189012 NOLU CADDE NO:10/B (DOĞUSER SERAMİK KARŞI SOKAĞI-ERTUĞRULGAZİ 32 NOLU SAĞLIK OCAĞI KARŞISI)",
-              "phone": "0 (538) 596-90-27"
-            }
-          ]
-        },
-        "title": "5 ARALIK 2026 CUMARTESİ AKŞAMINDAN — Şahinbey Nöbetçi Eczaneler",
-        "category": "ECZANE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 60.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_pharmacy_20261205_1731.jpg"
-        ],
-        "source_urls": [
-          "https://www.gaziantepeo.org.tr/nobetci-eczaneler"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_pharmacy_20261205_1731.jpg",
-      "caption": "💊 5 ARALIK 2026 CUMARTESİ AKŞAMINDAN — Gaziantep Şahinbey Nöbetçi Eczaneleri\n\nŞahinbey ilçemizde bugün nöbetçi olan 8 eczanenin güncel adres ve telefon bilgileri görselde yer almaktadır. 🏥\n\nAcil şifalar dileriz. İhtiyacı olabilecek sevdiklerinizle paylaşmayı ve kaydetmeyi unutmayın! 👇\n\n📰 Kaynak: Gaziantep Eczacı Odası\n\n#şahinbey #gaziantep #nöbetçieczane #şahinbeynöbetçieczane #sahinbeysondakika",
-      "approval_status": "AUTO_APPROVED",
-      "instagram_media_id": "17942126859406782",
-      "published_at": "2026-12-05T14:31:41.299329+00:00",
-      "created_at": "2026-12-05T14:31:30.210922+00:00"
-    },
-    "b9c86519-c5d5-47a9-9fdc-6f105a22864b": {
-      "id": "b9c86519-c5d5-47a9-9fdc-6f105a22864b",
-      "cluster_id": "7586c87a-4be4-4ea3-900a-690e3cbc710d",
-      "category": "BELEDIYE",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "OCEAN_CIVIC",
-        "trace_id": "83ee6aea-ff1b-46d7-b1b2-932586f75c72",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "OCEAN_CIVIC",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "ŞAHİNBEY / GÜNEYŞEHİR",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "GÜNEYŞEHİR'DE 3 BİN 414 KONUTUN",
-          "headline_accent": "KAT KURA ÇEKİMİ GERÇEKLEŞTİ",
-          "subheadline": "Şahinbey Belediyesi'nin 10 bin konutluk dev projesinde ilk etap heyecanı yaşandı; binlerce vatandaş yeni yuvalarına kavuştu.",
-          "background_image": "state/media/backgrounds/bg_7586c87a-4be4-4ea3-900a-690e3cbc710d.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "calendar",
-              "highlight_title": "Noter Huzurunda",
-              "body_text": "Kura çekimi Şahinbey Kongre ve Sanat Merkezi'nde şeffaf bir şekilde yapıldı."
-            },
-            {
-              "icon": "user",
-              "highlight_title": "Geniş Katılım",
-              "body_text": "Törene Gaziantep Valisi ve Şahinbey Belediye Başkanı Mehmet Tahmazoğlu katıldı."
-            },
-            {
-              "icon": "star",
-              "highlight_title": "51 Yeni Proje",
-              "body_text": "Programda Şahinbey'in geleceğine değer katacak 51 yeni projenin de tanıtımı yapıldı."
-            }
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_7586c87a-4be4-4ea3-900a-690e3cbc710d.jpg",
-        "title": "Gaziantep’te 3 bin 414 sosyal konut kat kura çekimi gerçekleşti - DHA | Demirören Haber Ajansı",
-        "category": "BELEDIYE",
-        "district": "Şahinbey",
-        "neighborhood": "Güneyşehir",
-        "urgency_score": 7,
-        "explore_score": 85.0,
-        "source_count": 4,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_7586c87a.jpg"
-        ],
-        "source_urls": [
-          "https://www.dha.com.tr/yerel-haberler/gaziantep/gaziantepte-3-bin-414-sosyal-konut-kat-kura-ce-2994854",
-          "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR2VjenpZckVkT0l2S2piS2RrcjJENVpQZ0hMcFZwLXR5SmsxTUJFYWVrNDBzVXV6aUs3TUZNWFZiOFg2U19lNDZocnNOM05mZ3VWNGhneWNKdFhtTkJaQzJCYmlsSEFoeWVNTUNtcmdxbnZvUGhwS0xURE1OYnFLelBrRGFGTmJOSEREVXhGWXZLYUpRR3JicV82enpoLTJXQU9NT2V4dUpvLU0?oc=5",
-          "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPelo4Vi16Ul9VaHNuYTQxbDhPRXFucHUtTGwtWTJ0dzBtT3g3RGtOc0xuTU1VQXBCTkNxbDJyQ0tjQXBHekRGeVk2c2hrR3A4Nm5NaUZONE4taXFCdm01VkdOY3E4UlFFaEJkblV3Y3p3VHhHZW4xaWtDaUtFWU4zY0tDWEVpRWdXWjNKZlJ3T3NzXzJ5SjVUME04NUI2M1daOUdOVlBXQmQ5Rk92MkhPWHpCZC14N0hf0gG4AUFVX3lxTE96WjhWLXpSX1Voc25hNDFsOE9FcW5wdS1MbC1ZMnR3MG1PeDdEa05zTG5NTVVBcEJOQ3FsMnJDS2NBcEd6REZ5WTZzaGtHcDg2bk1pRk40Ti1pcUJ2bTVWR05jcThSUUVoQmRuVXdjendUeEdlbjFpa0NpS0VZTjNjS0NYRWlFZ1daM0pmUndPc3NfMnlKNVQwTTg1QjYzV1o5R05WUFdCZDlGT3YySE9YekJkLXg3SF8?oc=5",
-          "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdzRhcV9WYWc0OUx5aHIwQ285MTI5Y2QxeEZyQnZFXzVKSElSY0V3VnpKdDlqVXpUNHpQS1ZMS2s5dzQ2dWhEdi1ObC1ZcXFVT2lIdHNDb1NNYWZ4VjUtZ3lYc2x6WUlTbm5HSUEtdzNKall0c2JSLTk2cU1BZWtoVlRXSVh0UUlQcVpXYWhn?oc=5"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_7586c87a.jpg",
-      "caption": "Şahinbey'imizde ev sahibi olma hayali kuran binlerce vatandaşımızın yüzü güldü! 🏡 Güneyşehir'deki 3 bin 414 sosyal konutumuzun kat kura çekimi noter huzurunda coşkuyla gerçekleştirildi. Yeni yuvalarına kavuşan tüm hemşehrilerimize hayırlı ve uğurlu olsun.\n\nSizce Güneyşehir projesi bölgeye nasıl bir hareketlilik katacak? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: DHA, Yozgat Gazetesi, Habername.com\n\n#Şahinbey #Gaziantep #Güneyşehir #Konut #KuraÇekimi #MehmetTahmazoğlu #SonDakika #Belediye #Emlak #GaziantepSonDakika",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-05T15:31:21.545675+00:00"
-    },
     "1e2f1e9d-7df9-4c8b-920c-dc5ba6bd55ba": {
       "id": "1e2f1e9d-7df9-4c8b-920c-dc5ba6bd55ba",
       "cluster_id": "33a25f4b-7059-4c98-a7c2-6c33bebb4e9b",
@@ -6984,6 +6773,68 @@
       "instagram_media_id": "18463601620130218",
       "published_at": "2026-12-19T14:31:38.494070+00:00",
       "created_at": "2026-12-19T14:31:28.969969+00:00"
+    },
+    "39aee949-a183-42ca-a630-cd90da77f578": {
+      "id": "39aee949-a183-42ca-a630-cd90da77f578",
+      "cluster_id": "9ce00df8-0fc1-4083-b8e9-23ed5e15e2f0",
+      "category": "ASAYIS",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "fbff7858-523c-4160-bf39-99cac0139a23",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / SON DAKİKA",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "GAZİANTEP'TE DEV OPERASYON:",
+          "headline_accent": "3 MİLYARLIK BAHİSE 29 TUTUKLAMA",
+          "subheadline": "MASAK raporuyla 6 ayda 3 milyar TL'lik para trafiği saptandı. Gaziantep merkezli baskınlarda gözaltına alınan 44 şüpheliden 29'u cezaevine gönderildi.",
+          "background_image": "https://cdn.olaymedya.com/news/150227.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "info",
+              "highlight_title": "3 Milyar TL Trafik",
+              "body_text": "6 ayda şüpheli hesaplarından 3 milyar 32 milyon 837 bin TL geçtiği MASAK raporuyla belgelendi."
+            },
+            {
+              "icon": "gavel",
+              "highlight_title": "29 Kişi Tutuklandı",
+              "body_text": "Adliyeye sevk edilen 44 şüpheliden 29'u tutuklandı, 14'üne adli kontrol verildi, 1 kişi serbest kaldı."
+            },
+            {
+              "icon": "user",
+              "highlight_title": "7 Firari Aranıyor",
+              "body_text": "Yasa dışı bahis paralarının nakline aracılık eden firari 7 şüpheli için yakalama emri çıkarıldı."
+            }
+          ]
+        },
+        "background_image": "https://cdn.olaymedya.com/news/150227.jpg",
+        "title": "Gaziantep'te Dev Operasyon! 29 Tutuklama",
+        "category": "ASAYIS",
+        "district": "Gaziantep",
+        "neighborhood": null,
+        "urgency_score": 9,
+        "explore_score": 57.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_9ce00df8.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/asayis/17425610/gaziantepte-dev-operasyon-29-tutuklama"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_9ce00df8.jpg",
+      "caption": "Gaziantep merkezli devasa yasa dışı bahis şebekesine yönelik operasyonda 29 kişi tutuklanarak cezaevine gönderildi.\n\nGaziantep Cumhuriyet Başsavcılığı koordinesinde yürütülen soruşturmada, Mali Suçları Araştırma Kurulu (MASAK) tarafından yapılan banka dökümü incelemelerinde çarpıcı rakamlar ortaya çıktı. 1 Aralık 2025 ile 11 Mayıs 2026 tarihleri arasındaki sadece 6 aylık dönemde, şüphelilerin banka hesaplarında toplam 3 milyar 32 milyon 837 bin 666 TL 48 kuruşluk para hareketi tespit edildi. Yasa dışı bahis gelirlerinin dolaşımına ve nakline aracılık ettiği belirlenen 51 şüpheliye yönelik 15 Aralık 2026 tarihinde Gaziantep merkezli eş zamanlı operasyon gerçekleştirildi.\n\nEmniyetteki sorgularının ardından 18 Aralık 2026'da adliyeye mevcutlu olarak sevk edilen 44 şüpheliden 29'u çıkarıldıkları Sulh Ceza Hakimliğince tutuklanarak cezaevine gönderildi. Mahkeme 14 şüpheli hakkında adli kontrol kararı verirken, 1 şüpheli savcılık ifadesinin ardından serbest bırakıldı. Firari durumda olan 7 zanlı hakkında ise yakalama emri çıkarıldı.\n\nGençleri ve aileleri hedef alan yasa dışı bahis ağlarına karşı yürütülen bu geniş çaplı operasyonlar hakkında ne düşünüyorsunuz?\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #sondakika #operasyon #asayis #masak #tutuklama #gaziantephaber #sahinbey",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-19T15:31:24.155242+00:00"
     }
   },
   "seen_articles": {
@@ -7458,7 +7309,10 @@
     "25b86d5edae6494ba0852f857c73ba04": "2026-12-19T12:31:44.255312+00:00",
     "7db952de514f03ba5a5625ce6c4420a4": "2026-12-19T12:31:44.255312+00:00",
     "32bb77bceec9176505b6af3abb92cb09": "2026-12-19T12:31:44.255312+00:00",
-    "0b5840b3ad4eb858854f1768a69e84ab": "2026-12-19T12:31:44.255312+00:00"
+    "0b5840b3ad4eb858854f1768a69e84ab": "2026-12-19T12:31:44.255312+00:00",
+    "c003791d2d7d665540520aa912320bea": "2026-12-19T15:31:26.370442+00:00",
+    "36e586d3768ae5e03c6dc876ac9b2a1c": "2026-12-19T15:31:26.370442+00:00",
+    "13b47b97ade6034ed8054a00abf9bc5f": "2026-12-19T15:31:26.370442+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
