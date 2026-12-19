@@ -1,132 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "90ac6ab0-bdfc-424c-9deb-9a97a5529b81": {
-      "id": "90ac6ab0-bdfc-424c-9deb-9a97a5529b81",
-      "cluster_id": "7731c71c-e940-4213-ad9c-1be1e9edd381",
-      "category": "HAVA",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "AMBER_UTILITY",
-        "trace_id": "528ff60f-7df7-4dec-9f80-660d0cd37507",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "AMBER_UTILITY",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "GAZİANTEP'TE KAR YAĞIŞI",
-          "headline_accent": "KRİTİK UYARI YAPILDI",
-          "subheadline": "5-9 Aralık tarihleri arasında sıcaklıklar düşüyor, gözler kar yağışı beklentisine çevrildi!",
-          "background_image": "https://cdn.olaymedya.com/news/149818.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "calendar",
-              "highlight_title": "Tarih Aralığı",
-              "body_text": "5-9 Aralık tarihleri arasındaki hava durumu tahminleri açıklandı."
-            },
-            {
-              "icon": "bolt",
-              "highlight_title": "Sıcaklık Düşüşü",
-              "body_text": "Ani sıcaklık düşüşleri ve yüksek kesimlerde kar ihtimali bulunuyor."
-            },
-            {
-              "icon": "info",
-              "highlight_title": "Detaylı Tahmin",
-              "body_text": "Meteorolojik verilere göre saatlik ve 5 günlük raporlar paylaşıldı."
-            }
-          ]
-        },
-        "background_image": "https://cdn.olaymedya.com/news/149818.jpg",
-        "title": "Gaziantep'te Kar Yağacak mı? Gaziantep için kritik uyarı",
-        "category": "HAVA",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 60.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_7731c71c.jpg"
-        ],
-        "source_urls": [
-          "https://www.olaymedya.com/yasam/17425239/gaziantepte-kar-yagacak-mi-gaziantep-icin-kritik-uyari"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_7731c71c.jpg",
-      "caption": "Gaziantep için kritik hava durumu uyarısı! ❄️ 5-9 Aralık tarihleri arasında sıcaklıkların düşmesiyle birlikte kar yağışı beklentisi gündeme geldi. Meteorolojik veriler doğrultusunda yetkililer vatandaşları uyardı.\n\nSizce Şahinbey'e bu yıl ilk kar ne zaman yağacak? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: Olay Medya\n\n#Gaziantep #Şahinbey #GaziantepHavaDurumu #SonDakika #KarYağışı #Meteoroloji #Haber #ŞahinbeySonDakika",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "18134241068513124",
-      "published_at": "2026-12-05T10:06:39.340688+00:00",
-      "created_at": "2026-12-05T09:31:29.105395+00:00"
-    },
-    "f6eb944c-95f0-4ee5-98e6-65f59a8e75ab": {
-      "id": "f6eb944c-95f0-4ee5-98e6-65f59a8e75ab",
-      "cluster_id": "0973bcc9-5178-4ebd-bf62-9ef996ee6c03",
-      "category": "BELEDIYE",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "OCEAN_CIVIC",
-        "trace_id": "5e07174b-f8c1-4d01-9bdd-a5a3442a56e0",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "OCEAN_CIVIC",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "ŞAHİNBEY'DE BÜYÜK HEYECAN",
-          "headline_accent": "3 BİN 414 KONUTUN KURASI ÇEKİLDİ",
-          "subheadline": "Şahinbey Belediyesi'nin öncülüğünde hayata geçirilen sosyal konut projesinde hak sahipleri ve katlar kura ile belirlendi.",
-          "background_image": "state/media/backgrounds/bg_0973bcc9-5178-4ebd-bf62-9ef996ee6c03.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "check",
-              "highlight_title": "3.414 Konut",
-              "body_text": "Binlerce vatandaş ev sahibi olmanın mutluluğunu yaşadı."
-            },
-            {
-              "icon": "pin",
-              "highlight_title": "Şahinbey",
-              "body_text": "İlçede gerçekleştirilen dev projede kuralar noter huzurunda çekildi."
-            },
-            {
-              "icon": "star",
-              "highlight_title": "Yeni Yuvalar",
-              "body_text": "Hak sahiplerinin daire katları düzenlenen törenle netleşti."
-            }
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_0973bcc9-5178-4ebd-bf62-9ef996ee6c03.jpg",
-        "title": "Şahinbey’de 3 bin 414 sosyal konutun kat kurası çekildi İhlas Haber Ajansı - İhlas Haber Ajansı",
-        "category": "BELEDIYE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 7,
-        "explore_score": 67.0,
-        "source_count": 3,
-        "has_real_media": false,
-        "rendered_paths": [
-          "state/media/sahinbey_0973bcc9.jpg"
-        ],
-        "source_urls": [
-          "https://www.iha.com.tr/gaziantep-haberleri/sahinbeyde-3-bin-414-sosyal-konutun-kat-kurasi-cekildi-526726378?__cf_chl_rt_tk=Cs6CD-h-noj5-_mwwZGuB2Gq1UkKPo61MfjXtWNtl0cr3Cxkr_IjO5ps7KWXDq0zgUSgVW1Rm99VTs_kM2OAChRMotwUVAKQYFyCpOfhf_GGxU2xY324lyJ2Mnu5J-sFIz4i0425g_cpjnBl3pFlaiQArtSYtvySLg",
-          "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZThlWlFiOWl0MnVMNDh3dXgyTk9QQ0tHXzBGTS1FWUI0VGs0QmhVNDBIMHNta2lRa2xob2ExQ3UtalQ4cEN3U2ZOYTZaeGh3MUljY1VxS2FqVmJ6WjZiaHJfQmY3Yk5MeE1uQnBPWVV0X1pUWmlUb1FZZmZJOTAzcFktV2k1eWdBSUtQOWhNMk91Y2FHR1hRYkhPYTFjU3BtUXdIZkFCUW5Odjh5enBNUGVXRjQxVUNxeEJmREFUQWR4OFAwSmVTaA?oc=5",
-          "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZk9wUlNnSzdfcVpTOEpOaGlDdWFqRENUOWdIMi1zTkNUMDYtOVBZN3RNVXpGMi1VMEVBRUZNZnRMOEh6N1c3VjhCQWc1ZTVmRFY5THhDMk5KeGNkdHd0UWhfUUhxTHRWeWVaOExGNE52ZzVsMkFFNGt4R3Z4ODBFMm5GeUR1TWFk0gGOAUFVX3lxTE5KLWxxWkdVWXpUdmxoZTlVcHBKYWd0MFJpZ1hVZU44YVpWT0NyaG9PbUU3VHpVS0E4cTJCWUV0aGF4cmFSMzdNOVE1MmpoV1VpNDBWVmhKNUdlQUhLTWw1V2tFSkctc2VKdzJJR2hzTnRQVE01cENvZFNBWDQ2T1J1NUhTcUI5b1VnbEtmVFE?oc=5"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_0973bcc9.jpg",
-      "caption": "Şahinbey'de ev sahibi olma hayali kuran binlerce vatandaş için heyecan dolu gün geldi! 3 bin 414 sosyal konutun hak sahipleri ve katları kura töreniyle belirlendi. Yeni yuvalarına kavuşacak tüm vatandaşlarımızı tebrik ederiz. Siz bu dev projeyi nasıl buluyorsunuz? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: İHA, Habertürk, Haber 342\n\n#Şahinbey #Gaziantep #SosyalKonut #SonDakika #KuraÇekimi #ŞahinbeyBelediyesi #Haber #Gündem",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "18012960230782020",
-      "published_at": "2026-12-05T11:52:15.070195+00:00",
-      "created_at": "2026-12-05T11:50:46.138242+00:00"
-    },
     "0ae5e06d-7aa9-4651-b03c-03caefa21b56": {
       "id": "0ae5e06d-7aa9-4651-b03c-03caefa21b56",
       "cluster_id": "a4c0ecf9-d35a-48dc-824a-742c3959bad0",
@@ -6958,6 +6832,68 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-19T09:31:51.341740+00:00"
+    },
+    "ba550aa7-50d7-429a-b86d-3b7e47f124ff": {
+      "id": "ba550aa7-50d7-429a-b86d-3b7e47f124ff",
+      "cluster_id": "23532555-b010-4214-986f-c50dd850f143",
+      "category": "ASAYIS",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "99fd47c3-1e4e-40cf-8894-b6d2d9879dab",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "ŞEHİTKAMİL / SANAYİ MAHALLESİ",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "ŞEHİTKAMİL'DE DEHŞET",
+          "headline_white": "SANAYİ MAHALLESİ'NDE",
+          "headline_accent": "KADIN CİNAYETİ VE İNTİHAR",
+          "subheadline": "İş yerinin üst katında tartıştığı Şaziye Yasemin Serengil'i av tüfeğiyle katleden Rıdvan Sayan, ardından aynı silahla yaşamına son verdi.",
+          "background_image": "https://image.hurimg.com/i/hurriyet/90/0x0/6b257124052c311acfb5f0fb.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "Sanayi Mahallesi",
+              "body_text": "Olay iş yerinin üst katındaki odada gerçekleşti."
+            },
+            {
+              "icon": "bell",
+              "highlight_title": "Av Tüfeğiyle Vurdu",
+              "body_text": "Serengil'i vuran Sayan aynı silahla intihar etti."
+            },
+            {
+              "icon": "gavel",
+              "highlight_title": "Geniş Tahkikat",
+              "body_text": "Cenazeler Adli Tıp Kurumu morguna kaldırıldı."
+            }
+          ]
+        },
+        "background_image": "https://image.hurimg.com/i/hurriyet/90/0x0/6b257124052c311acfb5f0fb.jpg",
+        "title": "Gaziantep’te kadın cinayeti: Tartıştığı erkek tarafından öldürüldü - Cumhuriyet",
+        "category": "ASAYIS",
+        "district": "Şehitkamil",
+        "neighborhood": "Sanayi Mahallesi",
+        "urgency_score": 9,
+        "explore_score": 63.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_23532555.jpg"
+        ],
+        "source_urls": [
+          "https://www.hurriyet.com.tr/gundem/gaziantepte-dehset-anlari-tartistigi-kadini-av-tufegi-ile-oldurup-intihar-etti-43419229"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_23532555.jpg",
+      "caption": "Gaziantep'in Şehitkamil ilçesine bağlı Sanayi Mahallesi'nde akşam saatlerinde kan donduran bir olay meydana geldi. Bir iş yerinin üst katında bir araya gelen Rıdvan Sayan ile Şaziye Yasemin Serengil arasında henüz bilinmeyen bir nedenle tartışma çıktı.\n\nTartışmanın büyümesi üzerine Rıdvan Sayan, odada bulunan av tüfeğini alarak Serengil'e peş peşe ateş açtı. Vücuduna isabet eden saçmalarla ağır yaralanan Şaziye Yasemin Serengil olay yerinde hayatını kaybetti. Genç kadının öldüğünü gören Sayan, aynı tüfeği kendisine doğrultup ateşleyerek intihar etti.\n\nSilah seslerini duyan çevredekilerin ihbarı üzerine adrese çok sayıda polis ve sağlık ekibi sevk edildi. Olay yerine gelen ekipler her iki şahsın da hayatını kaybettiğini belirledi. Cenazeler, cumhuriyet savcısı ve olay yeri inceleme ekiplerinin çalışmalarının ardından otopsi yapılmak üzere Gaziantep Adli Tıp Kurumu morguna kaldırıldı. Emniyet güçlerinin başlattığı geniş çaplı soruşturma sürüyor.\n\nYaşanan bu trajik olay hakkında ne düşünüyorsunuz?\n\n📰 Kaynak: Hürriyet\n\n#gaziantep #şehitkamil #sanayimahallesi #sondakika #asayiş #kadıncinayeti #gaziantephaber",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-19T12:31:41.830748+00:00"
     }
   },
   "seen_articles": {
@@ -7428,7 +7364,11 @@
     "fa68f709b8e427bbc13daeccba815478": "2026-12-19T09:31:53.392432+00:00",
     "f6af8f66b419141835ca97e5159944d5": "2026-12-19T09:31:53.392432+00:00",
     "54bb34315f66ee33669922c0e400ee11": "2026-12-19T09:31:53.392432+00:00",
-    "82e45f992125d846c064df64e5c69408": "2026-12-19T09:31:53.392432+00:00"
+    "82e45f992125d846c064df64e5c69408": "2026-12-19T09:31:53.392432+00:00",
+    "25b86d5edae6494ba0852f857c73ba04": "2026-12-19T12:31:44.255312+00:00",
+    "7db952de514f03ba5a5625ce6c4420a4": "2026-12-19T12:31:44.255312+00:00",
+    "32bb77bceec9176505b6af3abb92cb09": "2026-12-19T12:31:44.255312+00:00",
+    "0b5840b3ad4eb858854f1768a69e84ab": "2026-12-19T12:31:44.255312+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
