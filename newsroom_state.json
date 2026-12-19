@@ -1,69 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "580c9a84-e009-4020-a0a4-6e6c7481455c": {
-      "id": "580c9a84-e009-4020-a0a4-6e6c7481455c",
-      "cluster_id": "881765df-2080-4304-b6f8-8e2b7e488a93",
-      "category": "SPOR",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "OCEAN_CIVIC",
-        "trace_id": "7d884e69-6495-46a4-a9ad-a602abbb7932",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "OCEAN_CIVIC",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "GAZİANTEP FK ÖZEL",
-          "headline_white": "KONYA MAÇI HAZIRLIKLARI",
-          "headline_accent": "TAMAMLANDI!",
-          "subheadline": "Gaziantep FK, Süper Lig'in 14. haftasındaki Konyaspor deplasmanı için hazırlıklarını tamamlayarak Konya'ya gitti.",
-          "background_image": "state/media/backgrounds/bg_881765df-2080-4304-b6f8-8e2b7e488a93.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "bolt",
-              "highlight_title": "1 Saat 10 Dakika",
-              "body_text": "Antrenman, teknik direktör Volkan Demirel yönetiminde yüksek tempoda gerçekleşti."
-            },
-            {
-              "icon": "check",
-              "highlight_title": "Taktik Çalışma",
-              "body_text": "İdman ısınma, koordinasyon, pas ve taktik çalışmalarıyla son buldu."
-            },
-            {
-              "icon": "pin",
-              "highlight_title": "Kampa Girildi",
-              "body_text": "Kırmızı-siyahlı ekip akşam saatlerinde Konya'ya hareket ederek kampa girdi."
-            }
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_881765df-2080-4304-b6f8-8e2b7e488a93.jpg",
-        "title": "Gaziantep FK, Konyaspor maçının hazırlıklarını tamamladı - Habertürk",
-        "category": "SPOR",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 6,
-        "explore_score": 62.0,
-        "source_count": 2,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_881765df.jpg"
-        ],
-        "source_urls": [
-          "https://yerel-haberler.haberturk.com/gaziantep-haberleri/gaziantep-fk-konyaspor-macinin-hazirliklarini-tamamladi-119541604",
-          "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOUtQbjB2U19PZmJfSzUyNEI2N1F2aG9CT0M5UWFVNmpMb3U1UkJNUEZ1SWgyeG9TM2cwS01ra2lqUTg1MlVEek5OWVZlVmJPTEZPME9RS0l5NjkyaGcteXVqVFRfV2VzTTdiQkczNU52QVBiRXAzU25MOWNsRjZxNWFwbWJsTVlZaFlLUUFvR2pkOUxLWEVfZnplYjI?oc=5"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_881765df.jpg",
-      "caption": "Gaziantep FK'da Konyaspor maçı hazırlıkları tamamlandı! ⚽🔴⚪\n\nTeknik direktör Volkan Demirel yönetiminde son idmanını gerçekleştiren kırmızı-siyahlı ekibimiz, galibiyet için Konya'da kampa girdi.\n\nSizce Gaziantep FK bu deplasmandan 3 puanla dönebilecek mi? Skor tahminlerinizi alalım! 👇\n\n📰 Kaynak: Habertürk, Canlı Gaste\n\n#GaziantepFK #Gaziantep #Şahinbey #Konyaspor #SüperLig #Futbol #VolkanDemirel #MaçGünü #SonDakika #ŞahinbeySonDakika",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-05T05:31:53.607790+00:00"
-    },
     "90ac6ab0-bdfc-424c-9deb-9a97a5529b81": {
       "id": "90ac6ab0-bdfc-424c-9deb-9a97a5529b81",
       "cluster_id": "7731c71c-e940-4213-ad9c-1be1e9edd381",
@@ -6893,6 +6830,71 @@
       "instagram_media_id": "18106523231532985",
       "published_at": "2026-12-19T05:01:46.864543+00:00",
       "created_at": "2026-12-19T05:01:46.864634+00:00"
+    },
+    "611bb213-4b92-4d8d-ba07-2793a7d79f28": {
+      "id": "611bb213-4b92-4d8d-ba07-2793a7d79f28",
+      "cluster_id": "58692864-1429-4d1e-a9ee-1eff07892a7d",
+      "category": "ELEKTRIK",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "AMBER_UTILITY",
+        "trace_id": "6e7b816b-30e6-4628-99d3-b8c696888cb2",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "AMBER_UTILITY",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "ŞAHİNBEY / İSTİKLAL",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "ELEKTRİK KESİNTİSİ",
+          "headline_white": "ŞAHİNBEY VE 5 İLÇEDE",
+          "headline_accent": "GENİŞ ÇAPLI KESİNTİ",
+          "subheadline": "İstiklal Mahallesi'ndeki arıza sonrası Toroslar EDAŞ 19 Aralık Cumartesi günü için kentin kritik noktalarında bakım çalışması duyurdu.",
+          "background_image": "state/media/backgrounds/bg_58692864-1429-4d1e-a9ee-1eff07892a7d.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "bolt",
+              "highlight_title": "İstiklal'de Arıza",
+              "body_text": "76086 no'lu sokakta plansız kesinti meydana geldi."
+            },
+            {
+              "icon": "calendar",
+              "highlight_title": "6 İlçede Çalışma",
+              "body_text": "19 Aralık Cumartesi günü kapsamlı bakım yapılacak."
+            },
+            {
+              "icon": "road",
+              "highlight_title": "Kritik Arterler",
+              "body_text": "Gazi Muhtar Paşa ve Lefkoşe caddeleri etkilenecek."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_58692864-1429-4d1e-a9ee-1eff07892a7d.jpg",
+        "title": "18 Aralık Cuma - 2026 Şahinbey-Gaziantep Elektrik Kesintisi Hakkında - Güncel Kesintiler",
+        "category": "ELEKTRIK",
+        "district": "Şahinbey",
+        "neighborhood": "İstiklal",
+        "urgency_score": 8,
+        "explore_score": 90.0,
+        "source_count": 4,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_58692864.jpg"
+        ],
+        "source_urls": [
+          "https://guncelkesintiler.com/gaziantep/sahinbey/elektrik/18-12-2026-cuma-gaziantep-sahinbey-elektrik-kesinti-haberi/",
+          "https://www.gazianteppostasi.com/gundem/gaziantep-te-6-i-lceye-elektrik-kesintisi-uyarisi-19-aralik-2026",
+          "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZUkzeEVMbzJvUWN0OTRnaWNrdXd2NzROUVRtTVp0LVVsNHdiekd2RHFtanoxanAwdFA1VWpPbUJJWnZ6YXdRSXZhVjNLNXFYTFU0T0JsYkdJcDNaZExzQ1c3OVNzcGxNUVktUGNmbFdsWFYwZkhCYWY2WENtYmowbFM3ZEFTQk5YWGliU0Rkb3NOZzltYms0LUtaZGdYUWhQQ1BQa1huRkU2NzRPaHY2LTFaYnhxRUprTWJZYW9UR3F0RWFnTkF2UWZDdlNmWE1TekVSQ29LbWlPVng0MjdyOWhn?oc=5",
+          "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLTRwZnhWREk1d2Y4eFlleFM4QlAtQmNSMXRMM1ZXajB0T08tYk9xQ3lwSU5wUHUwVUliUXFNZmxINmpxdElQZUUzQUw5bTlOSHg0b0RlZTlLYl85S2FoMkJERm44ekUtS2NZcEVzbnRQUTkxLTZrZlJ5QXV2OFpXcnpKUzV1bE96cnNxbzdETmV5dmd5UWpPb1hGcE5lSzZlalA1RGRjeVpBLUI3bEZSOTh4NA?oc=5"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_58692864.jpg",
+      "caption": "Toroslar Elektrik Dağıtım A.Ş. (EDAŞ) verilerine göre, Şahinbey ilçesi İstiklal Mahallesi 76086 no'lu sokakta 18 Aralık 2026 Cuma günü saat 13:24'te şebeke arızası nedeniyle plansız elektrik kesintisi meydana geldi.\n\nArıza müdahaleleri sürerken, 19 Aralık 2026 Cumartesi günü Gaziantep genelinde çok daha geniş kapsamlı bir kesinti programı uygulanacağı bildirildi. Şahinbey, Şehitkamil, Nizip, Oğuzeli, İslahiye ve Yavuzeli ilçelerinde yürütülecek şebeke iyileştirme çalışmaları kapsamında sabahtan akşama kadar enerji verilemeyecek.\n\nPlanlı kesintilerden Abdulkadir Ateş, Ali İhsan Göğüş, Vehbi Dinçerler, Kürşat Tüzmen, Abdulkadir Aksu, İbrahimli Yolu, Gazi Muhtar Paşa, Ali Fuat Cebesoy, Lefkoşe ve Şehit İbrahim Karaoğlanoğlu caddeleri ile çok sayıda sokak etkilenecek. Yetkililer vatandaşların elektronik cihazlar ve planlamaları konusunda tedbirli olmalarını istedi.\n\nSizin mahallenizde kesinti yaşanıyor mu?\n\n📰 Kaynak: Toroslar EDAŞ, Gaziantep Postası, Milli Gazete\n\n#gaziantep #sahinbey #sehitkamil #elektrikkesintisi #toroslaredas #sondakikagaziantep #istiklalmahallesi #gaziantephaber",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-19T05:31:59.327384+00:00"
     }
   },
   "seen_articles": {
@@ -7348,7 +7350,17 @@
     "9753cb566384d5ffa2026cf3d0133e98": "2026-12-18T17:32:26.429736+00:00",
     "b9d84aac84de4b36946c099df9c0e15e": "2026-12-18T17:32:26.429736+00:00",
     "115b4634c18928423c5adf96a50b1063": "2026-12-18T17:32:26.429736+00:00",
-    "1853d487fda872693ddaaf387bd227c9": "2026-12-18T17:32:26.429736+00:00"
+    "1853d487fda872693ddaaf387bd227c9": "2026-12-18T17:32:26.429736+00:00",
+    "7707faf936f297faf082cfb5c1f05697": "2026-12-19T05:32:01.414641+00:00",
+    "157e51f4f464a6d319c3c4101f50dd8e": "2026-12-19T05:32:01.414641+00:00",
+    "c1e8ea5d66558a815283cc58cd381f67": "2026-12-19T05:32:01.414641+00:00",
+    "b189e1e181baf7d148c14a2630635edb": "2026-12-19T05:32:01.414641+00:00",
+    "bfc56634cb1025680963fbf6636f35b3": "2026-12-19T05:32:01.414641+00:00",
+    "f73d7f4fd81e38ca878e34b0cc8f5f6b": "2026-12-19T05:32:01.414641+00:00",
+    "2fde6cc543952d7aba325ebcfed79aa5": "2026-12-19T05:32:01.414641+00:00",
+    "f113d94f1d1a6fdc62d82d7768f468d9": "2026-12-19T05:32:01.414641+00:00",
+    "0dd18b5dc735b30e365df6ad3cd0ed60": "2026-12-19T05:32:01.414641+00:00",
+    "830b64aec082359aeb549e6b59181cf4": "2026-12-19T05:32:01.414641+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
