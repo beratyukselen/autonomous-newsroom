@@ -6895,6 +6895,69 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-19T05:31:59.327384+00:00"
+    },
+    "2543c711-05d6-4784-982d-d7fb951a112a": {
+      "id": "2543c711-05d6-4784-982d-d7fb951a112a",
+      "cluster_id": "f17d3919-e7f8-43e0-a095-16ed01afc904",
+      "category": "SPOR",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "af921222-5b1b-4388-b410-4c0de04659d6",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SÜPER LİG",
+          "headline_white": "GAZİANTEP FK",
+          "headline_accent": "SAMSUN'DA ÇIKIŞ ARIYOR",
+          "subheadline": "Trendyol Süper Lig'in 16. haftasında Gaziantep FK, 20 Aralık Pazar günü saat 16.00'da deplasmanda Samsunspor ile karşı karşıya gelecek.",
+          "background_image": "state/media/backgrounds/bg_f17d3919-e7f8-43e0-a095-16ed01afc904.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "calendar",
+              "highlight_title": "Maç Günü & Saat",
+              "body_text": "20 Aralık Pazar 16.00 / Samsun Yeni 19 Mayıs Stadı"
+            },
+            {
+              "icon": "pin",
+              "highlight_title": "Hakem Kadrosu",
+              "body_text": "Çağdaş Altay düdük çalacak, yardımcısı Mazlum ve İlitangil"
+            },
+            {
+              "icon": "trophy",
+              "highlight_title": "Puan Durumu",
+              "body_text": "Gaziantep FK 8 puanla 17., Samsunspor 13 puanla 16. sırada"
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_f17d3919-e7f8-43e0-a095-16ed01afc904.jpg",
+        "title": "Gaziantep FK yarın Samsunspor'a konuk olacak - Habertürk",
+        "category": "SPOR",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 6,
+        "explore_score": 62.0,
+        "source_count": 2,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_f17d3919.jpg"
+        ],
+        "source_urls": [
+          "https://yerel-haberler.haberturk.com/gaziantep-haberleri/gaziantep-fk-yarin-samsunspora-konuk-olacak-119556334",
+          "https://www.samsungazetesi.com/samsunsporda-hedef-3-puan-ates-hattindan-cikmak-istiyor"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_f17d3919.jpg",
+      "caption": "Trendyol Süper Lig'in 16. haftasında Gaziantep FK, 20 Aralık Pazar günü saat 16.00'da Samsun Yeni 19 Mayıs Stadyumu'nda Samsunspor'a konuk oluyor. Karşılaşmada hakem Çağdaş Altay düdük çalacak; Altay'ın yardımcılıklarını Mehmet Salih Mazlum ve Kerem İlitangil, dördüncü hakemliğini ise Adnan Deniz Kayatepe yapacak.\n\nLigde geride kalan 15 haftada 8 puan toplayarak 17. sırada bulunan Gaziantep FK, teknik direktör Volkan Demirel yönetiminde çıktığı 4 maçı da kaybederek son 10 haftalık mağlubiyet serisine girdi. Kırmızı-siyahlı ekip bu zorlu randevuda puan hasretine nokta koymak istiyor. İki ekibin Süper Lig'deki önceki 6 mücadelesinde Samsunspor 2, Gaziantep FK 1 galibiyet almış, 3 maç ise beraberlikle sonuçlanmıştı.\n\n15 haftada topladığı 13 puanla 16. basamakta yer alan Nenad Bjelica yönetimindeki Samsunspor'da ise sakatlığı süren Celil Yüksel ile kırmızı kart cezalısı Joe Mendes kadroda yer alamayacak.\n\nSizce Gaziantep FK bu zorlu deplasmandan puanla dönebilir mi? Skor tahmininiz nedir?\n\n📰 Kaynak: Habertürk, Samsun Gazetesi\n\n#gaziantepfk #samsunspor #süperlig #trendyolsüperlig #gaziantep #volkandemirel #sahinbey #futbol",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-19T09:31:51.341740+00:00"
     }
   },
   "seen_articles": {
@@ -7360,7 +7423,12 @@
     "2fde6cc543952d7aba325ebcfed79aa5": "2026-12-19T05:32:01.414641+00:00",
     "f113d94f1d1a6fdc62d82d7768f468d9": "2026-12-19T05:32:01.414641+00:00",
     "0dd18b5dc735b30e365df6ad3cd0ed60": "2026-12-19T05:32:01.414641+00:00",
-    "830b64aec082359aeb549e6b59181cf4": "2026-12-19T05:32:01.414641+00:00"
+    "830b64aec082359aeb549e6b59181cf4": "2026-12-19T05:32:01.414641+00:00",
+    "d7ab577c7c2565a09c9f99ad92c9b8a4": "2026-12-19T09:31:53.392432+00:00",
+    "fa68f709b8e427bbc13daeccba815478": "2026-12-19T09:31:53.392432+00:00",
+    "f6af8f66b419141835ca97e5159944d5": "2026-12-19T09:31:53.392432+00:00",
+    "54bb34315f66ee33669922c0e400ee11": "2026-12-19T09:31:53.392432+00:00",
+    "82e45f992125d846c064df64e5c69408": "2026-12-19T09:31:53.392432+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
