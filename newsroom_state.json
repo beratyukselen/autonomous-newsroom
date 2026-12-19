@@ -1,70 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "1e2f1e9d-7df9-4c8b-920c-dc5ba6bd55ba": {
-      "id": "1e2f1e9d-7df9-4c8b-920c-dc5ba6bd55ba",
-      "cluster_id": "33a25f4b-7059-4c98-a7c2-6c33bebb4e9b",
-      "category": "SPOR",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "OCEAN_CIVIC",
-        "trace_id": "b7650d7e-ba25-48fa-aa9e-e9ac78fd29de",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "OCEAN_CIVIC",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "GAZİANTEP FK YİNE KAZANAMADI",
-          "headline_accent": "KONYA'DA HÜSRAN: 2-0",
-          "subheadline": "Volkan Demirel yönetimindeki Gaziantep FK deplasmanda Konyaspor'a 2-0 mağlup olarak galibiyet hasretini sürdürdü ve düşme hattından çıkamadı.",
-          "background_image": "https://foto.sondakika.com/crop/1210x0/haber/2026/12/05/volkan-demirelin-gaziantep-fksi-yine-kazanamadi-20494585_3406_sd.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "clock",
-              "highlight_title": "Maç Skoru",
-              "body_text": "Konyaspor sahasında Gaziantep FK'yı 2-0 mağlup etti."
-            },
-            {
-              "icon": "bolt",
-              "highlight_title": "Goller",
-              "body_text": "Ev sahibinin gollerini Muleka (52') ve Emir Bars (90+3') kaydetti."
-            },
-            {
-              "icon": "info",
-              "highlight_title": "Puan Durumu",
-              "body_text": "8 puanda kalan kırmızı-siyahlılar düşme hattından kurtulamadı."
-            }
-          ]
-        },
-        "background_image": "https://foto.sondakika.com/crop/1210x0/haber/2026/12/05/volkan-demirelin-gaziantep-fksi-yine-kazanamadi-20494585_3406_sd.jpg",
-        "title": "Volkan Demirel'in Gaziantep FK'sı yine kazanamadı - Son Dakika",
-        "category": "SPOR",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 6,
-        "explore_score": 74.0,
-        "source_count": 3,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_33a25f4b.jpg"
-        ],
-        "source_urls": [
-          "https://www.sondakika.com/amp/haber-volkan-demirelin-gaziantep-fksi-yine-kazanamadi-20494586/",
-          "https://news.google.com/rss/articles/CBMifEFVX3lxTE9IVkxKdG1sS3hDaEdKeWRiR0owWW84dkI0ZFVNdTZqVkMzcEQxWF84cmRMQkRKbnowRlhaeVFGbkg3WWV6blBWQ096UUloWXctc052ZWd4MkNNYXVmUkdFQjRhX2ZPVEFtU2NES2RxUUxRQUhZbDJ4VWFSYkPSAXxBVV95cUxPSFZMSnRtbEt4Q2hHSnlkYkdKMFlvOHZCNGRVTXU2alZDM3BEMVhfOHJkTEJESm56MEZYWnlRRm5IN1llem5QVkNPelFJaFl3LXNOdmVneDJDTWF1ZlJHRUI0YV9mT1RBbVNjREtkcVFMUUFIWWwyeFVhUmJD?oc=5",
-          "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYkxVZFFOUWpPVlIySUl5MTN5TXlZcWdSQXItSmtCaGZSS19vUXZoTjZmSDdVT1FZQU9CT1pHbEdzMS1jV2ZSOG1qMHhlYndwcGhQbnZvaTdlLTVIMHpLRjRrUy1rVXQ1clVjalloZG5ZWDhtU0d3QU9BZVBqdUIxdWw3VUVBalYxQ2o1cmxrWkZFQmFHU1HSAZgBQVVfeXFMT0JoYWluRWh6UlNicWFpMy1pZUx3SFFMX2lrdDFIa09ZOFEtNWZ2eUtaY3dadkdOcTNVdDJJNk80YlhRb0M4aS1mTEh6aU5mTjVXMEFqd0otRklmTjN1Zlp3RTRtQm9kODFJdWZqVmdxajR1SEtmYWpWejFlSHJVMWptOVJBS3l2UjdCUjRIdWRDaGw3ZElMTmk?oc=5"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_33a25f4b.jpg",
-      "caption": "Trendyol Süper Lig'de Volkan Demirel yönetimindeki Gaziantep FK, Konyaspor deplasmanından da puansız döndü! 🔴⚪ Düşme hattından çıkma mücadelesi veren kırmızı-siyahlılar, sahadan 2-0 mağlup ayrıldı ve galibiyet hasretini sürdürdü.\n\nSizce Gaziantep FK'nın bu gidişatı durdurmak için ne yapması gerekiyor? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: SonDakika.com, Gaziantep Haber, Sabah\n\n#GaziantepFK #Şahinbey #Gaziantep #Konyaspor #VolkanDemirel #SüperLig #SonDakika #Futbol #Spor",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-05T17:31:15.595891+00:00"
-    },
     "42ff39ce-40df-4c16-aed9-342c6634e9f1": {
       "id": "42ff39ce-40df-4c16-aed9-342c6634e9f1",
       "cluster_id": "b0c356ff-403e-4d63-bdbb-c6b39d2c48d1",
@@ -6835,6 +6771,68 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-19T15:31:24.155242+00:00"
+    },
+    "72287146-7bad-4156-a8da-c2aac4f8a046": {
+      "id": "72287146-7bad-4156-a8da-c2aac4f8a046",
+      "cluster_id": "1ac907e1-995b-44dd-a84a-04912ff98006",
+      "category": "ASAYIS",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "cff0cbf9-4562-45cc-ab4e-4f82e9b6744c",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "ŞEHİTKAMİL / SACIR MAHALLESİ",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "GÜPEGÜNDÜZ HIRSIZLIK",
+          "headline_white": "İNŞAAT BARIYERLERİNİ AŞIP",
+          "headline_accent": "GÜPEGÜNDÜZ ÇALDILAR",
+          "subheadline": "Şehitkamil Sacır Mahallesi'nde bir inşaata giren 2 şüpheli, tahta kalıp malzemelerini araçlarına yükleyip kaçtı. O anlar kameraya yansıdı.",
+          "background_image": "https://img.saraymedya.com/buyuk/2026/12/gaziantep-te-insaat-alanindan-kalip-malzemesi-calindi-1797697375.webp",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "ŞEHİTKAMİL",
+              "body_text": "Sacır Mahallesi'nde inşaat alanı hedef alındı"
+            },
+            {
+              "icon": "user",
+              "highlight_title": "2 ŞÜPHELİ",
+              "body_text": "Kalıp tahtalarını araca yükleyip kaçtılar"
+            },
+            {
+              "icon": "bell",
+              "highlight_title": "KAMERADA",
+              "body_text": "Polis kimlikleri belirlenen şahısların peşinde"
+            }
+          ]
+        },
+        "background_image": "https://img.saraymedya.com/buyuk/2026/12/gaziantep-te-insaat-alanindan-kalip-malzemesi-calindi-1797697375.webp",
+        "title": "Gaziantep’te inşaattan güpegündüz pes dedirten hırsızlık - dikGAZETE.com",
+        "category": "ASAYIS",
+        "district": "Şehitkamil",
+        "neighborhood": "Sacır Mahallesi",
+        "urgency_score": 8,
+        "explore_score": 58.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_1ac907e1.jpg"
+        ],
+        "source_urls": [
+          "https://www.saraymedya.com/haber/gaziantep-te-insaat-alanindan-kalip-malzemesi-calindi_336177/"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_1ac907e1.jpg",
+      "caption": "Gaziantep’in Şehitkamil ilçesine bağlı Sacır Mahallesi’nde yer alan bir inşaat alanında güpegündüz pes dedirten bir hırsızlık olayı gerçekleşti. Öğle saatlerinde araçlarıyla inşaat sahasına gelen kimliği belirsiz 2 şüpheli, bir süre çevreyi gözetleyerek keşif yaptı.\n\nArdından inşaatın arka tarafındaki bariyerleri aşarak içeri giren şüpheliler, alanda bulunan tahta kalıp malzemelerini son derece rahat tavırlarla araçlarına yükledi. Malzemeleri çalan şahıslar hızla bölgeden uzaklaşırken, hırsızlık anı ve şüphelilerin yüzleri güvenlik kameralarınca anbean kaydedildi.\n\nİnşaat yetkililerinin durumu fark edip ihbarda bulunması üzerine olay yerine polis ekipleri sevk edildi. Güvenlik kamerası kayıtlarını incelemeye alan emniyet güçleri, kaçan şüphelileri yakalamak için geniş çaplı çalışma başlattı.\n\nSizce inşaat ve iş yerlerinde bu tür gündüz hırsızlıklarına karşı ne gibi önlemler artırılmalı?\n\n📰 Kaynak: Saray Medya\n\n#Gaziantep #Şehitkamil #SacırMahallesi #GaziantepHaber #Asayiş #Hırsızlık #SondakikaGaziantep",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-19T17:31:42.409976+00:00"
     }
   },
   "seen_articles": {
@@ -7312,7 +7310,9 @@
     "0b5840b3ad4eb858854f1768a69e84ab": "2026-12-19T12:31:44.255312+00:00",
     "c003791d2d7d665540520aa912320bea": "2026-12-19T15:31:26.370442+00:00",
     "36e586d3768ae5e03c6dc876ac9b2a1c": "2026-12-19T15:31:26.370442+00:00",
-    "13b47b97ade6034ed8054a00abf9bc5f": "2026-12-19T15:31:26.370442+00:00"
+    "13b47b97ade6034ed8054a00abf9bc5f": "2026-12-19T15:31:26.370442+00:00",
+    "9346823c81f861e0c078dec52bcaac93": "2026-12-19T17:31:44.384085+00:00",
+    "5ccf6ed9b3179aba90416ef1e491bd7f": "2026-12-19T17:31:44.384085+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
