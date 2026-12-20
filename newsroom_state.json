@@ -1,262 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "e1466036-ced8-42ae-ba56-3352f0a01a78": {
-      "id": "e1466036-ced8-42ae-ba56-3352f0a01a78",
-      "cluster_id": "5982811f-f19c-4ea5-b341-741356ae11ca",
-      "category": "SPOR",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "EMERALD_GOOD",
-        "trace_id": "b76c7442-4afc-439d-b2ae-5450fe475f6f",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "EMERALD_GOOD",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "GAZİANTEP FK'DA",
-          "headline_accent": "10 MAÇLIK KÂBUS!",
-          "subheadline": "Süper Lig'de galibiyete hasret kalan kırmızı-siyahlılar, Volkan Demirel yönetiminde de çıkış arıyor ancak sonuç alamıyor.",
-          "background_image": "https://iasbh.tmgrup.com.tr/6738e8/1200/675/0/213/2048/1365?u=https://isbh.tmgrup.com.tr/sbh/2026/12/06/gaziantep-fk-super-ligde-10-mactir-galibiyete-hasret-1796540054318.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "clock",
-              "highlight_title": "10 Maçtır Hasret",
-              "body_text": "Son galibiyetini 4. haftada alan ekip, 10 maçtır 3 puana hasret kaldı."
-            },
-            {
-              "icon": "user",
-              "highlight_title": "Demirel'in Kötü Başlangıcı",
-              "body_text": "Teknik direktör Volkan Demirel yönetimindeki ilk 3 maç da mağlubiyetle bitti."
-            },
-            {
-              "icon": "info",
-              "highlight_title": "17. Sırada Kaldı",
-              "body_text": "Kırmızı-siyahlılar topladığı 8 puanla ligin düşme hattında yer alıyor."
-            }
-          ]
-        },
-        "background_image": "https://iasbh.tmgrup.com.tr/6738e8/1200/675/0/213/2048/1365?u=https://isbh.tmgrup.com.tr/sbh/2026/12/06/gaziantep-fk-super-ligde-10-mactir-galibiyete-hasret-1796540054318.jpg",
-        "title": "Gaziantep FK, Süper Lig'de 10 maçtır galibiyete hasret - Sabah",
-        "category": "SPOR",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 7,
-        "explore_score": 67.0,
-        "source_count": 2,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_5982811f.jpg"
-        ],
-        "source_urls": [
-          "https://www.sabah.com.tr/spor/futbol/2026/12/06/gaziantep-fk-super-ligde-10-mactir-galibiyete-hasret",
-          "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcjdWMnhIVURfMnNFbi1DNHl0Z1pZY0JFc3RFZ1ZoMWRKYUZSWGRvNHZQV2ZuZDliTjRXR1FhcHpVWlo0SHVxTXA1blQwX0FWaDVpMERzTUpZWllfSWxqY1V1VVl3c3VLQnhQWVctOWozVDNPeko1eWE4ZndqNTByUkxoSTN4WUZNNWtqRHdnbw?oc=5"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_5982811f.jpg",
-      "caption": "Gaziantep FK'da işler yolunda gitmiyor! Süper Lig'de galibiyet hasreti 10 maça çıkan kırmızı-siyahlılarda teknik direktör Volkan Demirel yönetimindeki kötü gidişat taraftarı endişelendiriyor. 17. sırada yer alan temsilcimiz, 14 Aralık'ta Beşiktaş'ı konuk edecek.\n\nSizce takım bu kötü gidişata nasıl dur diyecek? Görüşlerinizi yorumlarda paylaşın! 👇\n\n📰 Kaynak: Sabah, Yeni Şafak\n\n#Şahinbey #Gaziantep #GaziantepFK #SüperLig #VolkanDemirel #Futbol #SonDakika #ŞahinbeySonDakika",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-06T13:40:29.498637+00:00"
-    },
-    "cff36301-7b67-4056-97af-108152c5d171": {
-      "id": "cff36301-7b67-4056-97af-108152c5d171",
-      "cluster_id": "126eab16-e598-472c-a581-4c5545b07c68",
-      "category": "HAVA",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "d1997d61-4f8d-4941-a408-62a50f9e6600",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "GAZİANTEP'TE KAR YAĞIŞI",
-          "headline_accent": "DONDURUCU SOĞUK KAPIDA!",
-          "subheadline": "Gaziantep genelinde mevsimin ilk karı başladı, Sof Dağı beyaza büründü! Yetkililer buzlanma riskine karşı uyardı.",
-          "background_image": "https://cdn.olaymedya.com/news/149852.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "snowflake",
-              "highlight_title": "İLK KAR",
-              "body_text": "Gaziantep genelinde mevsimin ilk kar yağışı etkisini gösterdi."
-            },
-            {
-              "icon": "pin",
-              "highlight_title": "SOF DAĞI",
-              "body_text": "Yüksek kesimlerden Sof Dağı Yaylası tamamen beyaza büründü."
-            },
-            {
-              "icon": "alert",
-              "highlight_title": "DİKKAT",
-              "body_text": "Bölgede dondurucu soğuklar ve buzlanma riskine karşı uyarı yapıldı."
-            }
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_cff36301_v1.jpg",
-        "title": "SON DAKİKA | Gaziantep'te Kar Yağışı Başladı: Dondurucu Soğuk Kapıda",
-        "category": "HAVA",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 72.0,
-        "source_count": 2,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_cff36301_v1.jpg"
-        ],
-        "source_urls": [
-          "https://www.olaymedya.com/yasam/17425267/son-dakika-gaziantepte-kar-yagisi-basladi-dondurucu-soguk-kapida",
-          "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CR1lENGpUVnFDUkctZmJ2V19UTE12ZDdrQWkyWUo2R0N2SmRkajUtTmVxSWlXWnBXUFlvbzJPd3plUzNseXIwWlNDcVA4bGlvODVDYnlTQWdoMGowV01zNHJnUURwQmVRSldHc0FCbDA?oc=5"
-        ],
-        "regen_attempt": 1
-      },
-      "rendered_image_path": "state/media/sahinbey_cff36301_v1.jpg",
-      "caption": "Gaziantep'te beklenen kar yağışı başladı! ❄️ Sof Dağı beyaza bürünürken dondurucu soğuklar da kapıya dayandı. Yetkililer buzlanma riskine karşı uyardı. Sizce bu kış Şahinbey'e kar ne zaman yağacak? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: Olay Medya, Narkoz Haber\n\n#Gaziantep #Şahinbey #SonDakika #KarYağışı #HavaDurumu #SofDağı #Kış #GaziantepHaber",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-06T13:45:17.452293+00:00"
-    },
-    "f62d327b-532d-493a-a945-d63148c120c8": {
-      "id": "f62d327b-532d-493a-a945-d63148c120c8",
-      "cluster_id": "cf8fd773-e110-43b5-9d82-7000ab2158f3",
-      "category": "ECZANE",
-      "template_type": "PHARMACY_DUTY",
-      "template_payload": {
-        "card_payload": {
-          "template_type": "PHARMACY_DUTY",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "city_badge": "GAZİANTEP",
-          "district_title": "ŞAHİNBEY",
-          "slogan": "Sağlığınız Her Zaman Önceliğimiz",
-          "duty_start_label": "6 ARALIK 2026 PAZAR AKŞAMINDAN",
-          "duty_end_label": "7 ARALIK 2026 PAZARTESİ SABAHINA KADAR",
-          "background_image": null,
-          "pharmacies": [
-            {
-              "name": "T.SEPIN ECZANESI",
-              "address": "Yavuzlar Mah., Şehit Mehmet Özen Cd., No: 42, 100. Yıl Tüneli Şehreküstü Girişi Civarı, Kılınçoğlu Semt Pazarı Karşısı",
-              "phone": "0 (501) 330-43-94"
-            },
-            {
-              "name": "ISTIKLAL ENES ECZANESI",
-              "address": "İstiklal Mah. 97 nolu Sok. No:34 (Kafadar Sağ.Ocağı Karşısı)",
-              "phone": "0 (342) 339-57-00"
-            },
-            {
-              "name": "TUNA ALBAYRAM",
-              "address": "Serinevler Mahallesi 99040 Nolu Sokak No:8/B (Serinevler Sağlık Ocağının Üst Sokağı, Perilikaya Toki Konutları Arkası)",
-              "phone": "0 (553) 910-41-78"
-            },
-            {
-              "name": "AKYOL ECZANESİ",
-              "address": "BİNEVLER MAHALLESİ 81067 NOLU SOKAK NO:16/A (RASAF YOLU SHELL PETROL KARŞI SOKAĞI - BİNEVLER MERAY KURUYEMİŞ ARKA SOKAĞI)",
-              "phone": "0 (540) 001-45-46"
-            },
-            {
-              "name": "AKKENT DEMET ECZANESİ",
-              "address": "Akkent mahallesi, 134023 nolu sokak (Akkent camii civarı, Soma Evler karşısı, My Park Teras sitesi altı) No 2C/G Şahinbey",
-              "phone": "0 (342) 999-11-97"
-            },
-            {
-              "name": "PARLAR ECZANESİ",
-              "address": "Bülbülzade Mah. Yeşilvadi Bulv. No: 171 B/D (KARATAŞ ERDEM KOLEJ KARŞISI)",
-              "phone": "0 (342) 371-51-75"
-            },
-            {
-              "name": "KARAKOYUNLU ECZANESİ",
-              "address": "Deniz Mah. 83039 Nolu Sk. No:34/A (Deniz Semt Pazarı Civarı, Yeni İşkur Binası Çaprazı, M. Ali Özkara Asm Karşısı)",
-              "phone": "0 (545) 179-77-27"
-            },
-            {
-              "name": "GÜL ECZANESİ",
-              "address": "Bülbülzade Mahallesi Su Yolu Caddesi No: 140 D (Güneş Karataş Yolu Cergibozanların İlerisi)",
-              "phone": "0 (536) 589-11-91"
-            }
-          ]
-        },
-        "title": "6 ARALIK 2026 PAZAR AKŞAMINDAN — Şahinbey Nöbetçi Eczaneler",
-        "category": "ECZANE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 60.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_pharmacy_20261206_1731.jpg"
-        ],
-        "source_urls": [
-          "https://www.gaziantepeo.org.tr/nobetci-eczaneler"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_pharmacy_20261206_1731.jpg",
-      "caption": "💊 6 ARALIK 2026 PAZAR AKŞAMINDAN — Gaziantep Şahinbey Nöbetçi Eczaneleri\n\nŞahinbey ilçemizde bugün nöbetçi olan 8 eczanenin güncel adres ve telefon bilgileri görselde yer almaktadır. 🏥\n\nAcil şifalar dileriz. İhtiyacı olabilecek sevdiklerinizle paylaşmayı ve kaydetmeyi unutmayın! 👇\n\n📰 Kaynak: Gaziantep Eczacı Odası\n\n#şahinbey #gaziantep #nöbetçieczane #şahinbeynöbetçieczane #sahinbeysondakika",
-      "approval_status": "AUTO_APPROVED",
-      "instagram_media_id": "18124310704953747",
-      "published_at": "2026-12-06T14:31:51.453931+00:00",
-      "created_at": "2026-12-06T14:31:42.050919+00:00"
-    },
-    "d2ab1699-4bb1-4dbd-89a8-3fbf847d5329": {
-      "id": "d2ab1699-4bb1-4dbd-89a8-3fbf847d5329",
-      "cluster_id": "515aebdc-d077-4a34-ad51-2fef20edb69d",
-      "category": "VEFAT_TAZIYE",
-      "template_type": "MEMORIAL_CARD",
-      "template_payload": {
-        "theme": "NOIR_MEMORIAL",
-        "trace_id": "2191f759-0b83-467c-854d-46f417e68744",
-        "card_payload": {
-          "template_type": "MEMORIAL_CARD",
-          "theme": "NOIR_MEMORIAL",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "header_badge": "BAŞIMIZ SAĞ OLSUN",
-          "person_name": "GAZİANTEP'TE ACI VEDA:",
-          "person_subtitle": "106 YAŞINDAKİ FATMA NİNE HAYATINI KAYBETTİ",
-          "portrait_image": null,
-          "message_body": "Asırlık çınar Fatma nine yaşamını yitirdi, sevenlerini yasa boğdu.",
-          "funeral_info": "Gaziantep'te uzun ömrüyle çevresindekilerin sevgisini kazanan 106 yaşındaki Fatma nine hayatını kaybetti."
-        },
-        "title": "Gaziantep'te 106 yaşındaki kadın hayatını kaybetti - Habertürk",
-        "category": "VEFAT_TAZIYE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 4,
-        "explore_score": 40.0,
-        "source_count": 2,
-        "has_real_media": false,
-        "rendered_paths": [
-          "state/media/sahinbey_515aebdc.jpg"
-        ],
-        "source_urls": [
-          "https://news.google.com/rss/articles/CBMitwFBVV95cUxObGVYX2laaHkzNjhKUE8xNmpfTmJQNzZ4NzY1dFZ4WEpqVjVzb2FzY2lGNjZ3VnVhZFFxVlBOcjNWZ2FxTktFWlpudFFDWDI3N21DRHlISEV2MUt5bFlYUUFMZWxWeWdlV3JSd0thTlo5UV9keHpsLXRxdDF1ay0wX2hvdldWWVYtSDRfUi1RX2JadTlXRVp1NEF0Ykd6Z2c5S0Q2Tl9FREF2cWEtRGdWbkJPdUxUakU?oc=5",
-          "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSW1nSkVpRW03dTF2VjBPZFJDSWtkT1NOX2VESGVmNlBvRTR6bmhiLXNlWF9VY3hOU19XalFmS2ZZYUxweFlkSS1UOS1udHRlNklSOUhXRkdIWWNaX1NXWGZUdl82U3ZBTzVGRDVQZ0JycGMyZVR2MTVkSEJRZHA5N080SGZCMDlTN0ppb3loWWFiWjI2Z3ZtWmZmaFRTcGtLNVE?oc=5"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_515aebdc.jpg",
-      "caption": "Gaziantep'te asırlık çınar Fatma nine 106 yaşında hayata gözlerini yumdu. Ailesine ve tüm sevenlerine sabır ve başsağlığı diliyoruz.\n\nSizce uzun ve sağlıklı bir yaşamın sırrı nedir? Yorumlarda buluşalım.\n\n📰 Kaynak: Habertürk, Yeni Şafak\n\n#Gaziantep #Şahinbey #SonDakika #Vefat #Başsağlığı #FatmaNine #Haber #GaziantepHaber",
-      "approval_status": "REJECTED",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-06T15:31:22.938331+00:00"
-    },
     "f87eeebb-50b8-4b52-8fb8-fd7c0c4e29f5": {
       "id": "f87eeebb-50b8-4b52-8fb8-fd7c0c4e29f5",
       "cluster_id": "84c6d44d-6628-44ae-b731-0a400df3f0df",
@@ -6900,6 +6644,71 @@
       "instagram_media_id": "18138557068667647",
       "published_at": "2026-12-20T14:31:32.334460+00:00",
       "created_at": "2026-12-20T14:31:23.356151+00:00"
+    },
+    "a6a991a1-53a1-4cfb-a121-be2c60edcd97": {
+      "id": "a6a991a1-53a1-4cfb-a121-be2c60edcd97",
+      "cluster_id": "5f7d7544-78d2-4383-87fc-524a1e2a7eb8",
+      "category": "SPOR",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "097e8286-1570-4c80-921f-63bb9d3401fb",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / SON DAKİKA",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SÜPER LİG",
+          "headline_white": "GAZİANTEP FK DEPLASMANDA",
+          "headline_accent": "89'DA HAYAT BULDU!",
+          "subheadline": "Kırmızı-siyahlılar, Samsunspor deplasmanında 89. dakikada Myenty Abena'nın golüyle 1-1 berabere kalarak Volkan Demirel yönetimindeki ilk puanını aldı.",
+          "background_image": "https://cdn.olaymedya.com/news/150270.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "trophy",
+              "highlight_title": "Maç Sonucu",
+              "body_text": "Samsunspor 1 - 1 Gaziantep FK"
+            },
+            {
+              "icon": "clock",
+              "highlight_title": "89'da Gelen Gol",
+              "body_text": "Sousa'ya Abena kafa golüyle yanıt verdi"
+            },
+            {
+              "icon": "star",
+              "highlight_title": "Volkan Demirel",
+              "body_text": "5. lig maçında ilk puanını kazandı"
+            }
+          ]
+        },
+        "background_image": "https://cdn.olaymedya.com/news/150270.jpg",
+        "title": "Gaziantep FK Haftalar Sonra Puan Aldı! Samsunspor 1-1 Gaziantep FK",
+        "category": "SPOR",
+        "district": "Gaziantep",
+        "neighborhood": null,
+        "urgency_score": 6,
+        "explore_score": 66.0,
+        "source_count": 4,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_5f7d7544.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/spor/17425649/gaziantep-fk-haftalar-sonra-puan-aldi-samsunspor-1-1-gaziantep-fk",
+          "https://www.cnnturk.com/spor/futbol/samsunspor-ile-gaziantep-fk-6-puanlik-macta-yenisemedi-3509783",
+          "https://www.sabah.com.tr/spor/futbol/2026/12/20/samsunspor-ile-gaziantep-fk-yenisemedi-volkan-demirel-bir-ilki-yasadi",
+          "https://news.google.com/rss/articles/CBMilwFBVV95cUxObGFXUWVZQ3RkM3RwbWQ2cG93d2ViY0wyWEhEWjRZVlo4RjRFWUt0WTVxRUpIOTBFTlNDVlpTeko0emI5NTdjaEV4ZzdDcWIwVGpxWFY1bVJ2MFItei1YMmJDdmhJTEdMaVhLTHdFUDVkVkZrWjBobTVIRW9oazd6STRhVlk5OFNqX0RNRGF1Y3lfMUFvOGhZ0gGWAUFVX3lxTE9EcmNnZk9uS0pVRGtoeDk5d0ZuWktzZmFDRFpoUDdJSExqRVgtTVNwZnVlRXRmTmxmMmZ6LS1XeUMtQkJ0SmNQYWszTmRKSjgyMFdLMW9RSUliRjVYZVprOV9pWTY4QlBZQ1IwTHkzRjVBOWoxcFFuVjNxNG9YOElPdC15Wi1hQlBOVy1jU2NIeWYtcW9VUQ?oc=5"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_5f7d7544.jpg",
+      "caption": "Trendyol Süper Lig’in 16. haftasında Gaziantep FK, deplasmanda Samsunspor ile 1-1 berabere kalarak haftalar süren puan hasretine son verdi. Yeni 19 Mayıs Stadı'nda oynanan ve hakem Çağdaş Altay'ın yönettiği kritik mücadelede ev sahibi Samsunspor, 29. dakikada Afonso Sousa'nın ceza yayı üzerinden kaydettiği golle 1-0 öne geçti. Karşılaşmanın 55. dakikasında Samsunsporlu Mohamed Bayo'nun ağlara gönderdiği top ise Sekongo'nun kaleci Ataberk Dadakdeniz'e faul yaptığı gerekçesiyle VAR incelemesi sonucu iptal edildi.\n\nHafta içinde Kulüp Başkanı Memik Yılmaz ve yönetim kurulunun istifasıyla sarsılan Gaziantep FK, teknik direktör Volkan Demirel yönetiminde çıktığı 5. lig maçında mücadeleyi bırakmadı. 89. dakikada sol kanattan bindiren Drissa Camara'nın ortasında arka direkte iyi yükselen Myenty Abena, şık bir kafa vuruşuyla skoru 1-1'e getirdi. Gaziantep FK'da Kerim Çalhanoğlu, Victor Gidado ve Sylla'nın sarı kart gördüğü zorlu randevunun ardından küme düşme hattındaki iki takım da puanını 14'e yükseltti.\n\nSizce Gaziantep FK, bu kritik beraberliğin ardından ligde çıkış yakalayabilir mi?\n\n📰 Kaynak: Olay Medya, CNN Türk, Sabah\n\n#GaziantepFK #Samsunspor #Gaziantep #SüperLig #VolkanDemirel #GaziantepFutbolKulübü #GaziantepHaber",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-20T15:32:04.002082+00:00"
     }
   },
   "seen_articles": {
@@ -7397,7 +7206,14 @@
     "99ae89f6c444b5e6a4a782c7e2f85b49": "2026-12-20T12:32:03.214455+00:00",
     "ca6bcda5da0b5e8f90a44ab1d0e9edec": "2026-12-20T12:32:03.214455+00:00",
     "34bd8a14088808875e3009be3d80bd79": "2026-12-20T12:32:03.214455+00:00",
-    "753e199d77ed6058eb20e3d3e3addf52": "2026-12-20T12:32:03.214455+00:00"
+    "753e199d77ed6058eb20e3d3e3addf52": "2026-12-20T12:32:03.214455+00:00",
+    "13c1db50fa3c31d64c3fea958986b159": "2026-12-20T15:32:06.562919+00:00",
+    "56d9eb4b6919a4b16f257d1ba2d38f77": "2026-12-20T15:32:06.562919+00:00",
+    "35cc26b133f8d21f908a78bee6a53c12": "2026-12-20T15:32:06.562919+00:00",
+    "faf74cffa4d932967636a68f90d690bc": "2026-12-20T15:32:06.562919+00:00",
+    "340925fecf9efb1568170bc7acb2fc79": "2026-12-20T15:32:06.562919+00:00",
+    "67f6d31b51c0dde2b7eb08bb0a556380": "2026-12-20T15:32:06.562919+00:00",
+    "8dbec774f1473339685506c80d13ef7c": "2026-12-20T15:32:06.562919+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
