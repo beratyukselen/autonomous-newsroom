@@ -1,131 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "2899e5cd-bff5-42ad-96ac-a97d84bf6d6a": {
-      "id": "2899e5cd-bff5-42ad-96ac-a97d84bf6d6a",
-      "cluster_id": "661d7461-bf6c-4c79-b482-3f859d12e84b",
-      "category": "ASAYIS",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "add9da6e-9f59-4bf1-83bf-162987090e43",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "GAZİANTEP'TE SALGIN ALARMI!",
-          "headline_accent": "ACİLLER DOLUP TAŞIYOR",
-          "subheadline": "Mevsim geçişiyle birlikte üst solunum yolu enfeksiyonları rekor kırdı, hastanelerin acil servislerinde uzun kuyruklar oluştu.",
-          "background_image": "https://cdn.olaymedya.com/news/149850.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "hospital",
-              "highlight_title": "Yoğunluk",
-              "body_text": "Acil servislerde hasta yoğunluğu üst seviyeye ulaştı."
-            },
-            {
-              "icon": "bolt",
-              "highlight_title": "Mevsim Geçişi",
-              "body_text": "Üst solunum yolu enfeksiyonları hızla yayılıyor."
-            },
-            {
-              "icon": "check",
-              "highlight_title": "Kritik Uyarı",
-              "body_text": "Uzmanlar hijyen ve risk grupları için uyardı."
-            }
-          ]
-        },
-        "background_image": "https://cdn.olaymedya.com/news/149850.jpg",
-        "title": "Gaziantep'te Salgın Var! Aciller DolupTaşıyor...",
-        "category": "ASAYIS",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 60.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_661d7461.jpg"
-        ],
-        "source_urls": [
-          "https://www.olaymedya.com/saglik/17425265/gaziantepte-salgin-var-aciller-doluptasiyor"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_661d7461.jpg",
-      "caption": "Gaziantep'te artan üst solunum yolu enfeksiyonları nedeniyle acil servislerde yoğunluk yaşanıyor. Uzmanlar hijyen ve risk grupları için uyarılarda bulunuyor.\n\nSizce hastanelerdeki bu yoğunluğun en büyük nedeni nedir? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: Olay Medya\n\n#Gaziantep #Şahinbey #SonDakika #GaziantepHaber #Sağlık #Salgın #AcilServis #Haber",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "18114368249576591",
-      "published_at": "2026-12-06T09:32:27.811196+00:00",
-      "created_at": "2026-12-06T09:31:34.857802+00:00"
-    },
-    "841e94bf-ea3c-4c78-9104-ecc2abeee393": {
-      "id": "841e94bf-ea3c-4c78-9104-ecc2abeee393",
-      "cluster_id": "824873b0-f13e-4b97-bd70-899646c70498",
-      "category": "BELEDIYE",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "OCEAN_CIVIC",
-        "trace_id": "b0087095-5eff-4b2b-9a9f-dec2d09ab233",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "OCEAN_CIVIC",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "3 BİN 414 SOSYAL KONUTUN",
-          "headline_accent": "KURASI ÇEKİLDİ!",
-          "subheadline": "Gaziantep'te binlerce ailenin ev sahibi olma hayali gerçeğe dönüşüyor. Hak sahiplerini belirleyecek kura töreni coşkuyla gerçekleştirildi.",
-          "background_image": "state/media/backgrounds/bg_824873b0-f13e-4b97-bd70-899646c70498.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "home",
-              "highlight_title": "Konut Sayısı",
-              "body_text": "Toplam 3 bin 414 sosyal konutun hak sahipleri kura ile belirlendi."
-            },
-            {
-              "icon": "calendar",
-              "highlight_title": "Tören Tarihi",
-              "body_text": "Gaziantep'te merakla beklenen kura çekilişi bugün tamamlandı."
-            },
-            {
-              "icon": "check",
-              "highlight_title": "Yeni Yuvalar",
-              "body_text": "Hak sahipleri evlerine kavuşmak için gün saymaya başladı."
-            }
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_824873b0-f13e-4b97-bd70-899646c70498.jpg",
-        "title": "3 bin 414 sosyal konutun kurası çekildi - Gaziantep Sabah Gazetesi",
-        "category": "BELEDIYE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 7,
-        "explore_score": 55.0,
-        "source_count": 2,
-        "has_real_media": false,
-        "rendered_paths": [
-          "state/media/sahinbey_824873b0.jpg"
-        ],
-        "source_urls": [
-          "https://news.google.com/rss/articles/CBMihwFBVV95cUxNekJaSWJDaUFEeTY3ZmZmaVpsaTVqRG5naHM4dGppdXZpSHdWZ3FUQmNSaHF4cWVtRUdZWUdSamJOdWx3dWR3VWZqZUV2THZCblA5MlU3ZzFnWFZUQkU1TVJ4Tk85OVhIZ2x1bDg0emczWEFFdUhyczZjOW9qQ2tiZnNLY3ZjT2M?oc=5",
-          "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbGhPX3VHTGtsOS1lNk5GdUNsX1ZTQWZLOTFDQkFaNE9Sb0VVc0liSXBFNVFzckN0NUEtMVRUZXJ6RGhhOWFaa1RHOEpRNXR2Q0Zod3ZwM1A5ZlRzVnFIUzNGOU1wU3padUdVclNNNjhuWW9henhSTXRmdURCQUZHNVVoVk9uUVBWakU1Z0NHUE9iTGZlajBvd1NMLXFkT1g5NEI5QmlrNEzSAbgBQVVfeXFMT3paOFYtelJfVWhzbmE0MWw4T0VxbnB1LUxsLVkydHcwbU94N0RrTnNMbk1NVUFwQk5DcWwyckNLY0FwR3pERnlZNnNoa0dwODZuTWlGTjROLWlxQnZtNVZHTmNxOFJRRWhCZG5Vd2N6d1R4R2VuMWlrQ2lLRVlOM2NLQ1hFaUVnV1ozSmZSd09zc18yeUo1VDBNODVCNjNXWjlHTlZQV0JkOUZPdjJIT1h6QmQteDdIXw?oc=5"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_824873b0.jpg",
-      "caption": "Gaziantep'te ev sahibi olma hayali kuran binlerce vatandaş için mutlu son! 🏡 3 bin 414 sosyal konutun hak sahipleri noter huzurunda gerçekleştirilen kura töreniyle belirlendi. \n\nSiz bu projeler hakkında ne düşünüyorsunuz? Yeni yuvasına kavuşan tüm hemşehrilerimize hayırlı olsun dileklerinizi iletmeyi unutmayın! 👇\n\n📰 Kaynak: Gaziantep Sabah Gazetesi, Habername.com\n\n#Şahinbey #Gaziantep #SosyalKonut #KuraÇekimi #SonDakika #GaziantepHaber #ŞahinbeySonDakika",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-06T12:31:47.465621+00:00"
-    },
     "e1466036-ced8-42ae-ba56-3352f0a01a78": {
       "id": "e1466036-ced8-42ae-ba56-3352f0a01a78",
       "cluster_id": "5982811f-f19c-4ea5-b341-741356ae11ca",
@@ -6793,6 +6668,143 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-20T09:31:52.938983+00:00"
+    },
+    "c64be173-fd5c-4298-b45c-81be30887561": {
+      "id": "c64be173-fd5c-4298-b45c-81be30887561",
+      "cluster_id": "e6aefd3e-5f11-47f8-afdb-76c512dcdaa2",
+      "category": "SPOR",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "EMERALD_GOOD",
+        "trace_id": "9b32f574-cbac-4d34-8e39-3c5adc561135",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "EMERALD_GOOD",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞEHİTKAMİL",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "PARKEDE GÖVDE GÖSTERİSİ",
+          "headline_white": "GAZİANTEP BASKETBOL ANKARA'DA DAĞITTI:",
+          "headline_accent": "TED ANKARA'YA 95-55'LİK ŞOK!",
+          "subheadline": "Türkiye Basketbol Ligi 16. haftasında fırtına gibi esen kırmızı-siyahlılar, deplasmanda rakibini ezici bir farkla mağlup ederek Süper Lig yürüyüşünü sürdürdü.",
+          "background_image": "https://foto.sondakika.com/crop/1210x0/haber/2026/12/20/gaziantep-basketbol-ted-ankara-yi-95-55-yenip-20543935_sd.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "trophy",
+              "highlight_title": "Farklı Tarife",
+              "body_text": "Gaziantep Basketbol deplasmanda TED Ankara'yı 95-55 yendi."
+            },
+            {
+              "icon": "star",
+              "highlight_title": "Hedef Süper Lig",
+              "body_text": "Şehitkamil Bld. Bşk. Umut Yılmaz maçı tribünden izledi."
+            },
+            {
+              "icon": "calendar",
+              "highlight_title": "Nisan Sözü",
+              "body_text": "Umut Yılmaz: 'Nisan ayında Süper Lig'deyiz, sözümüzü tutacağız.'"
+            }
+          ]
+        },
+        "background_image": "https://foto.sondakika.com/crop/1210x0/haber/2026/12/20/gaziantep-basketbol-ted-ankara-yi-95-55-yenip-20543935_sd.jpg",
+        "title": "Gaziantep Basketbol, TED Ankara'yı 95-55 yenip 16. haftada 38 sayı farkla kazandı - Son Dakika",
+        "category": "SPOR",
+        "district": "Şehitkamil",
+        "neighborhood": null,
+        "urgency_score": 6,
+        "explore_score": 42.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_e6aefd3e.jpg"
+        ],
+        "source_urls": [
+          "https://www.sondakika.com/spor/haber-gaziantep-basketbol-ted-ankara-yi-95-55-yenip-16-20543935/"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_e6aefd3e.jpg",
+      "caption": "Türkiye Basketbol Ligi'nin 16. haftasında Gaziantep Basketbol, deplasmanda konuk olduğu TED Ankara karşısında adeta gövde gösterisi yaptı. Karşılaşma boyunca parkede üstün bir performans sergileyen kırmızı-siyahlı temsilcimiz, mücadeleyi 95-55'lik skorla ezici bir farkla kazanarak şampiyonluk iddiasını güçlü şekilde sürdürdü.\n\nZorlu deplasmanda takımı yalnız bırakmayan ve maçı Ankara'da tribünden takip eden Gaziantep Basketbol Onursal Başkanı ve Şehitkamil Belediye Başkanı Umut Yılmaz, maç sonu büyük mutluluk yaşadı. Net galibiyetten dolayı sporcuları ve teknik heyeti tebrik eden Yılmaz, hedeflerinin mutlak Süper Lig olduğunu vurguladı.\n\nŞampiyonluk sözünü yineleyen Umut Yılmaz, 'Çok değil, Nisan ayında Süper Lig'deyiz. Sözümüzü tutacağız' ifadelerini kullandı.\n\nSizce Gaziantep Basketbol sezon sonunda Süper Lig biletini doğrudan alabilir mi?\n\n📰 Kaynak: SonDakika.com\n\n#GaziantepBasketbol #TBL #Gaziantep #Şehitkamil #UmutYılmaz #TEDAnkara #Basketbol #GaziantepSpor",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-20T12:32:01.198420+00:00"
+    },
+    "c11449eb-835f-479c-8d09-4892a45a2a5c": {
+      "id": "c11449eb-835f-479c-8d09-4892a45a2a5c",
+      "cluster_id": "28a2fcc5-b814-42d3-8c30-0dcade84009a",
+      "category": "BELEDIYE",
+      "template_type": "VIRAL_CAROUSEL",
+      "template_payload": {
+        "media_kind": "REEL",
+        "quiz_topic": "tarih",
+        "voice_engine": "gemini-aoede",
+        "video_path": "state/media/sahinbey_quiz_tarih_20261220_1532.mp4",
+        "cover_image_path": "state/media/sahinbey_quiz_tarih_20261220_1532_cover.jpg",
+        "duration_seconds": 83.90929166666666,
+        "question_count": 10,
+        "quiz_questions": [
+          {
+            "question": "\"Cesedimi çiğnemeden Antep'e giremezsiniz\" diyen kahramanımız kimdir?",
+            "answer": "Şahin Bey"
+          },
+          {
+            "question": "Annesinin örtüsüne uzanan ellere karşı can veren çocuk şehidimiz kimdir?",
+            "answer": "Şehitkamil"
+          },
+          {
+            "question": "Asıl adı Molla Mehmet olan efsanevi Antep kahramanı kimdir?",
+            "answer": "Karayılan"
+          },
+          {
+            "question": "Antep'e Meclis tarafından hangi yıl Gazi unvanı verildi?",
+            "answer": "1921"
+          },
+          {
+            "question": "Gaziantep'in düşman işgalinden kurtuluş günü hangi tarihtir?",
+            "answer": "25 Aralık"
+          },
+          {
+            "question": "Zeugma Mozaik Müzesi'nin dünyaca ünlü simge eseri hangisidir?",
+            "answer": "Çingene Kızı"
+          },
+          {
+            "question": "Fransızlardan önce Antep'i ilk işgal eden yabancı devlet hangisidir?",
+            "answer": "İngiltere"
+          },
+          {
+            "question": "Antep Savunması'nda halkı teşkilatlandıran ünlü Kuva-yi Milliye komutanı kimdir?",
+            "answer": "Özdemir Bey"
+          },
+          {
+            "question": "Çekiç sesleriyle yankılanan kentin en ünlü tarihi çarşısı hangisidir?",
+            "answer": "Bakırcılar Çarşısı"
+          },
+          {
+            "question": "Eski adı Meryem Ana Kilisesi olan görkemli tarihi ibadethane hangisidir?",
+            "answer": "Kurtuluş Camii"
+          }
+        ],
+        "title": "🎬 GAZİANTEP TARİHİ — Gaziantep tarihini ne kadar biliyorsun?",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 60.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_quiz_tarih_20261220_1532_cover.jpg"
+        ],
+        "source_urls": []
+      },
+      "rendered_image_path": "state/media/sahinbey_quiz_tarih_20261220_1532_cover.jpg",
+      "caption": "Gaziantep tarihi soru-cevap:\n10 soruda Gazi şehrin tarihi.\n\nSen kaçını bildin? Skorunu yoruma yaz, arkadaşını etiketle! 👇\n📲 Daha fazlası için @sahinbeysondakika hesabını takip et!\n\n#gazianteptarihi #antepsavunması #şahinbey #gaziantep #şahinbeysondakika #gaziantephaber #bilgiyarışması #sorucevap #keşfet",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-20T12:33:58.972904+00:00"
     }
   },
   "seen_articles": {
@@ -7284,7 +7296,13 @@
     "b4bcf4fb6c4463ade56a04e7e225fc7c": "2026-12-20T09:31:54.607920+00:00",
     "4a824acd63aaf9c2ccb898a8940eda54": "2026-12-20T09:31:54.607920+00:00",
     "2fc5a00b3b8f666d83dada0d1d6c22c9": "2026-12-20T09:31:54.607920+00:00",
-    "8b8d50b1fec560aac027d9866c4201c1": "2026-12-20T09:31:54.607920+00:00"
+    "8b8d50b1fec560aac027d9866c4201c1": "2026-12-20T09:31:54.607920+00:00",
+    "eb071474c54174dc27fd3fb947c9144b": "2026-12-20T12:32:03.214455+00:00",
+    "9b8e9c7bcb2185eec13183b91378f404": "2026-12-20T12:32:03.214455+00:00",
+    "99ae89f6c444b5e6a4a782c7e2f85b49": "2026-12-20T12:32:03.214455+00:00",
+    "ca6bcda5da0b5e8f90a44ab1d0e9edec": "2026-12-20T12:32:03.214455+00:00",
+    "34bd8a14088808875e3009be3d80bd79": "2026-12-20T12:32:03.214455+00:00",
+    "753e199d77ed6058eb20e3d3e3addf52": "2026-12-20T12:32:03.214455+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
@@ -7312,16 +7330,28 @@
     "pharmacy:20261218": "be38b830-edf0-4758-b495-830d0d8fc4ac",
     "morning_brief:20261219": "1ccfcf84-25b5-4861-85bf-4b76c4d9ac74",
     "pharmacy:20261219": "4fc43612-a1f0-4c2c-89ca-5eba56df64f8",
-    "morning_brief:20261220": "0cde83a6-0daa-4421-839f-82aaf150c1a8"
+    "morning_brief:20261220": "0cde83a6-0daa-4421-839f-82aaf150c1a8",
+    "quiz_reel:20261220": "c11449eb-835f-479c-8d09-4892a45a2a5c"
   },
   "pending_edits": {},
   "quiz_history": {
     "topics": [
+      "tarih",
       "yemek",
       "sive",
       "sahinbey"
     ],
     "answers": [
+      "Şahin Bey",
+      "Şehitkamil",
+      "Karayılan",
+      "1921",
+      "25 Aralık",
+      "Çingene Kızı",
+      "İngiltere",
+      "Özdemir Bey",
+      "Bakırcılar Çarşısı",
+      "Kurtuluş Camii",
       "Beyran",
       "Baklava",
       "Yuvalama",
