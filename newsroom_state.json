@@ -1,133 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "42ff39ce-40df-4c16-aed9-342c6634e9f1": {
-      "id": "42ff39ce-40df-4c16-aed9-342c6634e9f1",
-      "cluster_id": "b0c356ff-403e-4d63-bdbb-c6b39d2c48d1",
-      "category": "BELEDIYE",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "OCEAN_CIVIC",
-        "trace_id": "d7d9992b-266e-4ce1-a425-5621870e649c",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "OCEAN_CIVIC",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "ŞAHİNBEY / GÜNEYŞEHİR",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "GÜNEYŞEHİR'DE",
-          "headline_accent": "3 BİN 414 KONUTUN KURA ÇEKİMİ YAPILDI!",
-          "subheadline": "Şahinbey Belediyesi tarafından Güneyşehir'de tamamlanan sosyal konutların hak sahipleri için heyecan dolu kat kura çekimi gerçekleştirildi.",
-          "background_image": "https://cdn.olaymedya.com/news/149843.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "home",
-              "highlight_title": "Proje Tamamlandı",
-              "body_text": "Şahinbey Belediyesi'nin Güneyşehir'deki modern konutları hak sahipleri için hazır."
-            },
-            {
-              "icon": "check",
-              "highlight_title": "Kat Kurası Çekildi",
-              "body_text": "Toplam 3 bin 414 sosyal konutun kat kura sonuçları belirlendi."
-            },
-            {
-              "icon": "bell",
-              "highlight_title": "Heyecanlı Bekleyiş",
-              "body_text": "Hak sahipleri sonuçları öğrenmek için sistem üzerinden sorgulama yapıyor."
-            }
-          ]
-        },
-        "background_image": "https://cdn.olaymedya.com/news/149843.jpg",
-        "title": "Şahinbey'de 3 Bin 414 Konutun Kura Sonucu...",
-        "category": "BELEDIYE",
-        "district": "Şahinbey",
-        "neighborhood": "Güneyşehir",
-        "urgency_score": 7,
-        "explore_score": 85.0,
-        "source_count": 4,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_b0c356ff.jpg"
-        ],
-        "source_urls": [
-          "https://www.olaymedya.com/gaziantephaberler-gaziantep/17425258/sahinbeyde-3-bin-414-konutun-kura-sonucu",
-          "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVmVYTnhyYmh2eEdQcUZtVFpZUW5LVGFPVmcwUVBPQkQ1eTRQakpOTmNhQ1hBR0JaQnQteGdxWl9VOGhxSllJMlNqU3lMM3ptQWhTek9TaFFIYXVjWUpkRTJuYWVBblRkblpielc3TTg0WHFxVU9WOGh6eFdzTmVEZ3F4YnRLRlQ3RTAtZjc2REpiVkNn0gGUAUFVX3lxTE5WZVhOeHJiaHZ4R1BxRm1UWllRbktUYU9WZzBRUE9CRDV5NFBqSk5OY2FDWEFHQlpCdC14Z3FaX1U4aHFKWUkyU2pTeUwzem1BaFN6T1NoUUhhdWNZSmRFMm5hZUFuVGRuWmJ6VzdNODRYcXFVT1Y4aHp4V3NOZURncXhidEtGVDdFMC1mNzZESmJWQ2c?oc=5",
-          "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdzdkendSdE1jakk1SGVRSTlpdVROUHc1QXdFOUxobVJxdXkxOGJucWpleHc5RlhXN3VFWU5qTkZTUFdTbXFuZ09Pc3hVc1pobGNrLVNRTjJzeEQyTFF2eVMwbURETEo3VURTQjVfemRvSlN6WVVEb3BIZUstUG1uamJ6Zw?oc=5",
-          "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWHZVZHRyUFdUbDRuNVRxaXJJSXJSRFNCZDhuLWpVcDNKVThDZ2RSc2U0aV93Z2h3TVphTVNROUVETmRaeGZucFNMVzdycTFpZ2tzMUhoLWxYUFZUTlJDMVpEeUdQMFViZ2NHVHdERzFuQkRxSUNrUGxtMHRuYjRrR1MyakZPNmZiek1nQkRFdG1OdlE?oc=5"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_b0c356ff.jpg",
-      "caption": "Şahinbey Belediyesi'nden ev sahibi olmayı bekleyen binlerce vatandaşı heyecanlandıran gelişme! Güneyşehir'de tamamlanan 3 bin 414 sosyal konutun kat kura çekimi tamamlandı. Yeni yuvalarına kavuşacak olan komşularımızı şimdiden tebrik ediyoruz. Sizce Güneyşehir bölgesi Şahinbey'in değerini nasıl değiştirecek? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: Olay Medya, Gaziantep Haber, Gaziantep Postası\n\n#Şahinbey #Güneyşehir #Gaziantep #ŞahinbeyBelediyesi #KuraÇekimi #SosyalKonut #SonDakika #GaziantepHaber",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-05T20:14:37.674731+00:00"
-    },
-    "b159e4eb-d925-45fc-a184-082bf9e37bfe": {
-      "id": "b159e4eb-d925-45fc-a184-082bf9e37bfe",
-      "cluster_id": "1058db27-6ca5-463d-be3b-8cdcacdb9ba8",
-      "category": "SPOR",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "EMERALD_GOOD",
-        "trace_id": "912e2cce-8f0a-4fcb-aa6d-bf0ebfc0dbf2",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "EMERALD_GOOD",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "GAZİANTEP FK",
-          "headline_accent": "TRANSFER BOMBALARI",
-          "subheadline": "Gaziantep FK'nın yeni transfer hamleleri ve son dakika spor gelişmeleri yankı uyandırmaya devam ediyor!",
-          "background_image": "state/media/backgrounds/bg_1058db27-6ca5-463d-be3b-8cdcacdb9ba8.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "bolt",
-              "highlight_title": "Son Dakika",
-              "body_text": "Gaziantep FK transfer gelişmeleri Fotomaç'ta."
-            },
-            {
-              "icon": "star",
-              "highlight_title": "Gündem",
-              "body_text": "Kırmızı-siyahlı ekipte yeni sezon hazırlıkları."
-            },
-            {
-              "icon": "info",
-              "highlight_title": "Taraftar",
-              "body_text": "Gözler yönetimin yapacağı yeni açıklamalarda."
-            }
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_1058db27-6ca5-463d-be3b-8cdcacdb9ba8.jpg",
-        "title": "GAZİANTEP HABERLERİ – Gaziantep Transfer Haberleri, Son Dakika Gelişmeler - Fotomaç",
-        "category": "SPOR",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 6,
-        "explore_score": 38.0,
-        "source_count": 1,
-        "has_real_media": false,
-        "rendered_paths": [
-          "state/media/sahinbey_1058db27.jpg"
-        ],
-        "source_urls": [
-          "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1zNGhiTlNTckx1N0lKNkdqX1QxSjNRNW9KeU1lVzQ4aVJSdWNjOUw2TnA1LUJtdzdPbHIxYUM4WUhnd1h1djFkOU9SNkY?oc=5"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_1058db27.jpg",
-      "caption": "Gaziantep FK'da transfer hareketliliği devam ediyor! Kulübün son durumu ve transfer gelişmeleri taraftarları heyecanlandırıyor. Sizce takımımıza hangi bölgeye takviye yapılmalı? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: Fotomaç\n\n#GaziantepFK #Gaziantep #Şahinbey #Sondakika #SporHaberleri #Fotomaç #KırmızıSiyah #Transfer",
-      "approval_status": "REJECTED",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-06T05:31:47.852246+00:00"
-    },
     "0aa5c431-b3e7-4254-a06e-a1e4db3b641c": {
       "id": "0aa5c431-b3e7-4254-a06e-a1e4db3b641c",
       "cluster_id": "6da0c8d0-02af-4d94-881c-33b251d951cf",
@@ -6859,6 +6732,68 @@
       "instagram_media_id": "18189238642386800",
       "published_at": "2026-12-20T05:01:46.418020+00:00",
       "created_at": "2026-12-20T05:01:46.418102+00:00"
+    },
+    "04442205-4c17-4434-960b-78e31cccef7a": {
+      "id": "04442205-4c17-4434-960b-78e31cccef7a",
+      "cluster_id": "868a5ea9-881f-4dc3-aca6-6c1c582053be",
+      "category": "ASAYIS",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "38db2430-7b51-4443-95d0-d254b640e09a",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "ŞAHİNBEY / BEY MAHALLESİ",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "6. KATTAN DÜŞEN GENÇ KIZ",
+          "headline_accent": "YAŞAM SAVAŞI VERİYOR",
+          "subheadline": "Bey Mahallesi'nde erkek arkadaşıyla tartıştığı öne sürülen F.T., 6. kattan düşerek ağır yaralandı. Polis 'atladı mı, itildi mi?' sorusunu aydınlatmak için tahkikat başlattı.",
+          "background_image": "state/media/backgrounds/bg_868a5ea9-881f-4dc3-aca6-6c1c582053be.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "Bey Mahallesi",
+              "body_text": "Şahinbey'de bir apartmanın 6. katında meydana geldi."
+            },
+            {
+              "icon": "hospital",
+              "highlight_title": "Ağır Yaralı",
+              "body_text": "Yerde kanlar içinde bulunan genç kız hastaneye kaldırıldı."
+            },
+            {
+              "icon": "info",
+              "highlight_title": "Soruşturma Sürüyor",
+              "body_text": "İntihar mı yoksa aşağı itilme mi olduğu araştırılıyor."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_868a5ea9-881f-4dc3-aca6-6c1c582053be.jpg",
+        "title": "Gaziantep'te Genç Kadın İntihar mı Etti? 6. Kattan Düşüp Ağır Yaralandı",
+        "category": "ASAYIS",
+        "district": "Şahinbey",
+        "neighborhood": "Bey Mahallesi",
+        "urgency_score": 8,
+        "explore_score": 66.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_868a5ea9.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/asayis/17425623/gaziantepte-genc-kadin-intihar-mi-etti-6-kattan-dusup-agir-yaralandi"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_868a5ea9.jpg",
+      "caption": "Gaziantep'in Şahinbey ilçesine bağlı Bey Mahallesi'nde yürekleri ağza getiren feci bir olay yaşandı. Edinilen bilgilere göre, Şanlıurfa'da ikamet eden Suriye uyruklu F.T. isimli genç kız, Gaziantep'te yaşayan erkek arkadaşının yanına geldi. İddiaya göre ikili arasında evde henüz belirlenemeyen bir sebeple şiddetli bir tartışma çıktı.\n\nTartışmanın hemen ardından genç kız, binanın 6. katındaki daireden beton zemine düştü. Çevredeki vatandaşların yerde kanlar içinde yatan F.T.'yi görerek 112 Acil Çağrı Merkezi'ne ihbarda bulunması üzerine adrese ivedilikle polis ve sağlık ekipleri sevk edildi. Sağlık ekiplerinin olay yerindeki ilk müdahalesinin ardından durumu ağır olan F.T., ambulansla hastaneye kaldırılarak yoğun bakıma alındı.\n\nPolis ekipleri, olayın bir intihar girişimi mi yoksa biri tarafından aşağı itilme vakası mı olduğunu netleştirmek amacıyla olay yerinde ve bina çevresinde çok yönlü geniş çaplı inceleme başlattı.\n\nSizce bu tür şüpheli olayların hızla aydınlatılması ve benzer trajedilerin önlenmesi için hangi güvenlik tedbirleri artırılmalı?\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #sahinbey #beymahallesi #gaziantepsondakika #asayis #sondakika #gaziantephaber",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-20T05:32:10.130762+00:00"
     }
   },
   "seen_articles": {
@@ -7338,7 +7273,12 @@
     "36e586d3768ae5e03c6dc876ac9b2a1c": "2026-12-19T15:31:26.370442+00:00",
     "13b47b97ade6034ed8054a00abf9bc5f": "2026-12-19T15:31:26.370442+00:00",
     "9346823c81f861e0c078dec52bcaac93": "2026-12-19T17:31:44.384085+00:00",
-    "5ccf6ed9b3179aba90416ef1e491bd7f": "2026-12-19T17:31:44.384085+00:00"
+    "5ccf6ed9b3179aba90416ef1e491bd7f": "2026-12-19T17:31:44.384085+00:00",
+    "18b59730782733bc24d1ee7dcf2bfc6b": "2026-12-20T05:32:15.211896+00:00",
+    "0b2140bf58a401d7a7476e263ad32ba7": "2026-12-20T05:32:15.211896+00:00",
+    "bfcbf4b5e6b8b9d895e0648d4fca4bc6": "2026-12-20T05:32:15.211896+00:00",
+    "b9ff5af655f0916cb497e672b43a2010": "2026-12-20T05:32:15.211896+00:00",
+    "983bf6b47000d63d37187d1f333c5bf0": "2026-12-20T05:32:15.211896+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
