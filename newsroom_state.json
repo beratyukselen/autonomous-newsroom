@@ -1,114 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "f87eeebb-50b8-4b52-8fb8-fd7c0c4e29f5": {
-      "id": "f87eeebb-50b8-4b52-8fb8-fd7c0c4e29f5",
-      "cluster_id": "84c6d44d-6628-44ae-b731-0a400df3f0df",
-      "category": "VEFAT_TAZIYE",
-      "template_type": "MEMORIAL_CARD",
-      "template_payload": {
-        "theme": "NOIR_MEMORIAL",
-        "trace_id": "7dd8ce33-3542-458f-8ecc-59e1dee9f06c",
-        "card_payload": {
-          "template_type": "MEMORIAL_CARD",
-          "theme": "NOIR_MEMORIAL",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / İSLAHİYE",
-          "logo_path": "assets/logo.jpg",
-          "header_badge": "BAŞIMIZ SAĞ OLSUN",
-          "person_name": "Kıbrıs Gazisi",
-          "person_subtitle": "Hüseyin Kırmacı Vefat Etti",
-          "portrait_image": null,
-          "message_body": "Gaziantep'in İslahiye ilçesinde yaşayan Kıbrıs gazisi Hüseyin Kırmacı 73 yaşında hayatını kaybetti.",
-          "funeral_info": "Gaziantep'in İslahiye ilçesinden acı haber geldi. Kıbrıs gazisi Hüseyin Kırmacı, 73 yaşında hayatını kaybetti."
-        },
-        "title": "Gaziantepli Kıbrıs gazisi 73 yaşında hayatını kaybetti",
-        "category": "VEFAT_TAZIYE",
-        "district": "İslahiye",
-        "neighborhood": null,
-        "urgency_score": 7,
-        "explore_score": 59.0,
-        "source_count": 2,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_84c6d44d.jpg"
-        ],
-        "source_urls": [
-          "https://www.olaymedya.com/gaziantephaberler-gaziantep/17425272/gaziantepli-kibris-gazisi-73-yasinda-hayatini-kaybetti",
-          "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVXhsY3ZyOUZGQWVuZ0JBeEl4ZDVjbGV2VjBGMUtEc3R1c0F6YlFmTU5qb1ZZbGtWeWhVaC14NmdtQTV5VHdSWjJHNTlRZlFSNjhzR3VXaWl2c0NGQnlnT2Q1Sm5Kbk1QSmktUmFLZHM4TnAzVnY5SUJPMnBaV2E1LTB2VkF4YUhMcXVNTnBvbmZockN0NC1XYXBMZ2Y2OExuTW1GTXpEV1k3Z3pBQXZVSzZJOUZWTXVKLUxsUUQ1VnlzSTlNRUtkUU5Na3hXQnhMRUE?oc=5"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_84c6d44d.jpg",
-      "caption": "Vatanımız için canını hiçe sayan gazilerimizi unutmuyoruz. İslahiye'de yaşayan Kıbrıs gazimiz Hüseyin Kırmacı'ya Allah'tan rahmet, kederli ailesine ve yakınlarına sabırlar diliyoruz. Kahramanımızın ruhu şad olsun.\n\nSiz de şehitlerimizi ve gazilerimizi anmak için düşüncelerinizi yorumlarda paylaşabilirsiniz.\n\n📰 Kaynak: Olay Medya, Habertürk\n\n#Gaziantep #İslahiye #KıbrısGazisi #HüseyinKırmacı #SonDakika #Vefat #Başsağlığı #ŞahinbeySonDakika",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "18129667006928387",
-      "published_at": "2026-12-06T15:33:11.275978+00:00",
-      "created_at": "2026-12-06T15:31:32.227019+00:00"
-    },
-    "e7abc400-7722-483b-9b7b-4676331308fc": {
-      "id": "e7abc400-7722-483b-9b7b-4676331308fc",
-      "cluster_id": "725229a9-ad78-4a58-b732-fca36cb6a5ea",
-      "category": "ASAYIS",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "OCEAN_CIVIC",
-        "trace_id": "13921dde-7b24-4119-85a3-a47226cc7ee8",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "OCEAN_CIVIC",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "ŞAHİNBEY / AYDINBABA",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "ŞAHİNBEY'DE KORKUTAN",
-          "headline_accent": "ALEVLER!",
-          "subheadline": "Gaziantep'te bir mahallede çıkan yangın paniğe neden olurken, itfaiye ekiplerinin zamanında müdahalesi olası bir facianın önüne geçti.",
-          "background_image": "state/media/backgrounds/bg_725229a9-ad78-4a58-b732-fca36cb6a5ea.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "flame",
-              "highlight_title": "ANİ YANGIN",
-              "body_text": "Kısa sürede büyüyen alevler mahalleyi sarstı."
-            },
-            {
-              "icon": "bell",
-              "highlight_title": "HIZLI İHBAR",
-              "body_text": "Vatandaşların erken uyarısı faciayı önledi."
-            },
-            {
-              "icon": "check",
-              "highlight_title": "KONTROL ALTINDA",
-              "body_text": "İtfaiyenin müdahalesiyle yangın söndürüldü."
-            }
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_725229a9-ad78-4a58-b732-fca36cb6a5ea.jpg",
-        "title": "Gaziantep'te yangın: Mahalleli korkulu anlar yaşadı - Gaziantep Haber",
-        "category": "ASAYIS",
-        "district": "Şahinbey",
-        "neighborhood": "Aydınbaba",
-        "urgency_score": 9,
-        "explore_score": 59.0,
-        "source_count": 1,
-        "has_real_media": false,
-        "rendered_paths": [
-          "state/media/sahinbey_e7abc400_v1.jpg"
-        ],
-        "source_urls": [
-          "https://www.memohaber.com/amp/gaziantepte-yangin-mahalleli-korkulu-anlar-yasadi-84236"
-        ],
-        "regen_attempt": 1
-      },
-      "rendered_image_path": "state/media/sahinbey_e7abc400_v1.jpg",
-      "caption": "Gaziantep'in Şahinbey ilçesinde mahalle sakinlerine korku dolu anlar yaşatan yangın, itfaiyenin hızlı müdahalesiyle büyümeden söndürüldü. \n\nEvinizde veya mahallenizde olası bir tehlikeyi fark ettiğinizde ilk olarak hangi numarayı arıyorsunuz? Yorumlarda buluşalım 👇\n\n📰 Kaynak: Gaziantep Haber\n\n#Şahinbey #Gaziantep #Aydınbaba #SonDakika #GaziantepHaber #Yangın #İtfaiye #Asayiş #ŞahinbeySonDakika",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-06T17:31:22.682654+00:00"
-    },
     "f4347963-70b9-4275-b6ba-5121083b8528": {
       "id": "f4347963-70b9-4275-b6ba-5121083b8528",
       "cluster_id": "e818c0da-6e9c-4b09-aeb6-b5d3ddd55249",
@@ -6709,6 +6601,68 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-20T15:32:04.002082+00:00"
+    },
+    "7db4c3e4-c725-4117-bd9d-d141c1ae6e72": {
+      "id": "7db4c3e4-c725-4117-bd9d-d141c1ae6e72",
+      "cluster_id": "c946c676-10f1-4423-9942-115081568e51",
+      "category": "EKONOMI",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "eca20a3f-246d-4023-ad27-bb814eca7059",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "TÜRKİYE / SON DAKİKA",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "YILIN SON KABİNESİ TOPLANIYOR",
+          "headline_accent": "EMEKLİ VE ASGARİ ÜCRET MASADA",
+          "subheadline": "Cumhurbaşkanlığı Kabinesi Beştepe'de toplanıyor: Emekliye yaş ve prim kriterli refah payı, asgari ücretteki son durum ve kritik diplomasi başlıkları karara bağlanacak.",
+          "background_image": "https://images.ntv.com.tr/images/kabine-925856.jpg?format=webp&width=1200&height=630",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "calendar",
+              "highlight_title": "Yılın Son Zirvesi",
+              "body_text": "Cumhurbaşkanı Erdoğan başkanlığında Beştepe'de yılın son toplantısı yapılıyor."
+            },
+            {
+              "icon": "user",
+              "highlight_title": "Emekliye Refah Payı",
+              "body_text": "65 yaş üstü ve prim günü yüksek olanlara öncelikli artış formülü görüşülecek."
+            },
+            {
+              "icon": "info",
+              "highlight_title": "Asgari Ücret ve S-400",
+              "body_text": "Yeni asgari ücret dengesi, S-400 devri ve F-35 programı süreci masaya yatırılacak."
+            }
+          ]
+        },
+        "background_image": "https://images.ntv.com.tr/images/kabine-925856.jpg?format=webp&width=1200&height=630",
+        "title": "Yılın son kabine toplantısı yarın. Emekli maaşlarına ve asgari ücrete yapılacak zam masada - NTV Haber",
+        "category": "EKONOMI",
+        "district": "Türkiye",
+        "neighborhood": null,
+        "urgency_score": 9,
+        "explore_score": 57.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_c946c676.jpg"
+        ],
+        "source_urls": [
+          "https://www.ntv.com.tr/turkiye/yilin-son-kabine-toplantisi-yarin-emekli-maaslarina-ve-asgari-ucrete-yapilacak-zam-masada-1756440"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_c946c676.jpg",
+      "caption": "Cumhurbaşkanlığı Kabinesi, Cumhurbaşkanı Recep Tayyip Erdoğan başkanlığında yılın son toplantısı için Beştepe'de toplanıyor. Toplantının ana gündem maddelerinde milyonlarca çalışanı ve emekliyi ilgilendiren kritik kararlar bulunuyor.\n\nMasadaki en önemli başlıklardan biri emeklilere yönelik refah payı düzenlemesi olacak. Planlanan çalışmada yaş ve prim gün sayısının baz alınması, özellikle 65 yaş üzeri ya da yüksek prim ödemiş emeklilere daha yüksek oranda iyileştirme yapılması öngörülüyor. Aynı zamanda asgari ücret tespit sürecindeki son veriler, enflasyon rakamları, iş gücü piyasası ve işveren maliyetleri kapsamlı şekilde ele alınacak.\n\nToplantıda ayrıca savunma sanayisinde S-400 sistemlerinin devri ve F-35 programına dönüş alternatifleri ile terör örgütünün silah bırakma sürecine dair güvenlik raporları değerlendirilecek.\n\nSizce emekli maaşları ve yeni asgari ücrette beklentileri karşılayacak oran ne olmalı? Yorumlarda düşüncelerinizi paylaşın.\n\n📰 Kaynak: NTV Haber\n\n#kabinetoplantısı #emeklimaasi #asgariücret #refahpayı #sondakika #ekonomi #beştepe #gündem",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-20T17:32:01.351802+00:00"
     }
   },
   "seen_articles": {
@@ -7213,7 +7167,9 @@
     "faf74cffa4d932967636a68f90d690bc": "2026-12-20T15:32:06.562919+00:00",
     "340925fecf9efb1568170bc7acb2fc79": "2026-12-20T15:32:06.562919+00:00",
     "67f6d31b51c0dde2b7eb08bb0a556380": "2026-12-20T15:32:06.562919+00:00",
-    "8dbec774f1473339685506c80d13ef7c": "2026-12-20T15:32:06.562919+00:00"
+    "8dbec774f1473339685506c80d13ef7c": "2026-12-20T15:32:06.562919+00:00",
+    "d9ecec8ac27776be23cba30fe187e3a9": "2026-12-20T17:32:05.291849+00:00",
+    "bbf2154253b5e248dbad196a4b8a96f0": "2026-12-20T17:32:05.291849+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
