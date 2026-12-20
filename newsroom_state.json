@@ -5439,13 +5439,16 @@
         "rendered_paths": [
           "state/media/sahinbey_quiz_yemek_20261217_1659_cover.jpg"
         ],
-        "source_urls": []
+        "source_urls": [],
+        "story_media_id": "18478172764188231",
+        "story_published_at": "2026-12-20T14:03:40.293394+00:00",
+        "story_image_path": "state/media/sahinbey_quiz_yemek_20261217_1659_cover_story.jpg"
       },
       "rendered_image_path": "state/media/sahinbey_quiz_yemek_20261217_1659_cover.jpg",
       "caption": "Gaziantep mutfağı soru-cevap:\n10 soruda Antep lezzetleri.\n\nSen kaçını bildin? Skorunu yoruma yaz, arkadaşını etiketle! 👇\n📲 Daha fazlası için @sahinbeysondakika hesabını takip et!\n\n#gaziantepmutfağı #gaziantepyemekleri #gaziantep #şahinbey #şahinbeysondakika #gaziantephaber #bilgiyarışması #sorucevap #keşfet",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
+      "approval_status": "APPROVED",
+      "instagram_media_id": "18104701577391431",
+      "published_at": "2026-12-20T14:03:27.391510+00:00",
       "created_at": "2026-12-17T14:01:13.490643+00:00"
     },
     "056714ce-a306-4db2-92fc-c121aea9227b": {
