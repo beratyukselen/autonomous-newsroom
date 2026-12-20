@@ -1,69 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "0aa5c431-b3e7-4254-a06e-a1e4db3b641c": {
-      "id": "0aa5c431-b3e7-4254-a06e-a1e4db3b641c",
-      "cluster_id": "6da0c8d0-02af-4d94-881c-33b251d951cf",
-      "category": "ELEKTRIK",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "AMBER_UTILITY",
-        "trace_id": "c5fa062e-4d4e-4ec4-a6ef-abbc91787046",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "AMBER_UTILITY",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "ŞAHİNBEY'DE ELEKTRİK KESİNTİSİ",
-          "headline_white": "6 ARALIK 2026",
-          "headline_accent": "PLANLI ELEKTRİK KESİNTİSİ",
-          "subheadline": "Şebeke iyileştirme ve bakım çalışmaları nedeniyle Gaziantep genelinde ve Şahinbey'de elektrik kesintisi uygulanacak.",
-          "background_image": "https://www.gazianteppostasi.com/uploads/news/2026/12/6b142a336b786_1796483635.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "calendar",
-              "highlight_title": "Tarih",
-              "body_text": "6 Aralık 2026 tarihinde planlı olarak gerçekleştirilecektir."
-            },
-            {
-              "icon": "clock",
-              "highlight_title": "Saat Aralıkları",
-              "body_text": "Kesintiler 09:30 - 17:30 ve 10:15 - 18:00 saatleri arasında uygulanacaktır."
-            },
-            {
-              "icon": "bolt",
-              "highlight_title": "Neden",
-              "body_text": "Şebeke iyileştirme ve altyapı bakım çalışmaları yapılmaktadır."
-            }
-          ]
-        },
-        "background_image": "https://www.gazianteppostasi.com/uploads/news/2026/12/6b142a336b786_1796483635.jpg",
-        "title": "Gaziantep’te o bölgelerde alarm! İşte 6 Aralık 2026 tarihli elektrik kesintisinin detayları - Gaziantep Postası",
-        "category": "ELEKTRIK",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 72.0,
-        "source_count": 2,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_6da0c8d0.jpg"
-        ],
-        "source_urls": [
-          "https://www.gazianteppostasi.com/gundem/gaziantep-te-o-bolgelerde-alarm-i-ste-6-aralik-2026-tarihli-elektrik-kesintisinin-detaylari",
-          "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS1Qwcm5Sb2JPek9zZFlWRHp2LWZtT3A1R094VUN2clB0WXB2SUlrZlM5TU1kVksxT1ZtbWRlU1p4NmsxVEcxc2VFNjhia2wzaFpvV2ZsdXdvLXJDeXlaVHFVWHlMZ0pjTTRWOHA2NExZamJSTmE5cXBXY2pGMlhoTEZ2dWF0UFVFamxJZUxGQjFKR1FyY0lXSlRBVdIBoAFBVV95cUxPMWxWWlRHblVjTDVaS01LaHZjNnR4OHFFRzlEQ0dIR1JYZUs1NFdUVXB4T2pPekQ3SzJ1ZmpPN1JjeHdmNl9QMlZ4cUczNC1PSXhEU2FwdVl6SjFjSDNCd0NDM0RrLU5LVDc1U085eHR4ZkdMaGZVQ0JBZXBzS2swTDYwcDZyME9raEVTZl95U3BycExKNHRSOWRLeE9JWHZi?oc=5"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_6da0c8d0.jpg",
-      "caption": "Şahinbey ve çevre bölgelerde yaşanacak planlı elektrik kesintisine dikkat! 6 Aralık 2026 tarihinde şebeke iyileştirme çalışmaları nedeniyle bazı cadde ve sokaklarda enerji kesintisi uygulanacak. Hazırlığınızı yapın.\n\nSizin mahallenizde kesinti var mı? Tedbirinizi aldınız mı?\n\n📰 Kaynak: Gaziantep Postası, Gaziantep Oluşum Gazetesi\n\n#Gaziantep #Şahinbey #ElektrikKesintisi #SonDakika #GaziantepSonDakika #ŞahinbeySondakika #6Aralık2026",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-06T09:29:24.235742+00:00"
-    },
     "2899e5cd-bff5-42ad-96ac-a97d84bf6d6a": {
       "id": "2899e5cd-bff5-42ad-96ac-a97d84bf6d6a",
       "cluster_id": "661d7461-bf6c-4c79-b482-3f859d12e84b",
@@ -6794,6 +6731,68 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-20T05:32:10.130762+00:00"
+    },
+    "b6e8a75d-37f5-4a56-93cb-1671545acdcb": {
+      "id": "b6e8a75d-37f5-4a56-93cb-1671545acdcb",
+      "cluster_id": "2e3b64c8-e8c5-4149-bc73-4714cb39f2b9",
+      "category": "HAVA",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "b36b5648-1fb9-4526-b28b-eebc00c27999",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "TÜRKİYE / SON DAKİKA",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "VAN'DA 5.7 BÜYÜKLÜĞÜNDE",
+          "headline_accent": "KORKUTAN DEPREM!",
+          "subheadline": "Muradiye'de market rafları devrildi, evlerde hasar oluştu. Uzmanlar bölgedeki fay hatları için peş peşe kritik açıklamalarda bulundu.",
+          "background_image": "state/media/backgrounds/bg_2e3b64c8-e8c5-4149-bc73-4714cb39f2b9.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "VAN VE MURADİYE",
+              "body_text": "5,7 büyüklüğündeki depremde bazı evlerde hasar meydana geldi."
+            },
+            {
+              "icon": "bell",
+              "highlight_title": "7.5 RİSKİNE DİKKAT",
+              "body_text": "Prof. Dr. Ahmet Ercan, bölgedeki 4 fay hattı nedeniyle uyarı yaptı."
+            },
+            {
+              "icon": "info",
+              "highlight_title": "FARKLI DEĞERLENDİRME",
+              "body_text": "Dr. Sacit Mutlu, sarsıntının büyük depremin öncüsü denemeyeceğini belirtti."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_2e3b64c8-e8c5-4149-bc73-4714cb39f2b9.jpg",
+        "title": "Van'da 5,7 büyüklüğünde deprem - Anadolu Ajansı",
+        "category": "HAVA",
+        "district": "Türkiye",
+        "neighborhood": null,
+        "urgency_score": 9,
+        "explore_score": 45.0,
+        "source_count": 1,
+        "has_real_media": false,
+        "rendered_paths": [
+          "state/media/sahinbey_2e3b64c8.jpg"
+        ],
+        "source_urls": [
+          "https://www.aa.com.tr/tr/gundem/vanda-5-7-buyuklugunde-deprem/4164844"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_2e3b64c8.jpg",
+      "caption": "Van genelinde korkutan 5,7 büyüklüğünde bir deprem meydana geldi! Sarsıntı bölgede büyük paniğe yol açarken, özellikle Muradiye ilçesinde güvenlik kameralarına yansıyan anlarda market raflarının yerle bir olduğu ve bazı evlerde hasar oluştuğu bildirildi.\n\nDepremin ardından alanında uzman isimlerden dikkat çeken açıklamalar geldi. Prof. Dr. Ahmet Ercan, Van ve çevresindeki dört ayrı fay hattına dikkat çekerek bölgenin tetikte olduğunu ve 7,5 büyüklüğüne varabilecek bir risk taşıdığını vurguladı. Buna karşın Dr. Öğr. Üyesi Sacit Mutlu ise meydana gelen bu sarsıntının daha büyük bir depremin doğrudan öncüsü olarak nitelendirilmesinin bilimsel açıdan doğru olmayacağını ifade etti.\n\nBölgede artçı sarsıntı endişesi sürerken siz deprem uzmanlarının bu farklı değerlendirmeleri hakkında ne düşünüyorsunuz?\n\n📰 Kaynak: Anadolu Ajansı\n\n#Van #Deprem #SonDakika #Muradiye #AhmetErcan #Afet #Haber #Gündem",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-20T09:31:52.938983+00:00"
     }
   },
   "seen_articles": {
@@ -7278,7 +7277,14 @@
     "0b2140bf58a401d7a7476e263ad32ba7": "2026-12-20T05:32:15.211896+00:00",
     "bfcbf4b5e6b8b9d895e0648d4fca4bc6": "2026-12-20T05:32:15.211896+00:00",
     "b9ff5af655f0916cb497e672b43a2010": "2026-12-20T05:32:15.211896+00:00",
-    "983bf6b47000d63d37187d1f333c5bf0": "2026-12-20T05:32:15.211896+00:00"
+    "983bf6b47000d63d37187d1f333c5bf0": "2026-12-20T05:32:15.211896+00:00",
+    "43ada2f9edc41d72419ac37944751b8a": "2026-12-20T09:31:54.607920+00:00",
+    "23bf413b9f0ca7cf5ab505d5f938e858": "2026-12-20T09:31:54.607920+00:00",
+    "2e648ae53a525e234df61ea0fbf8d1b7": "2026-12-20T09:31:54.607920+00:00",
+    "b4bcf4fb6c4463ade56a04e7e225fc7c": "2026-12-20T09:31:54.607920+00:00",
+    "4a824acd63aaf9c2ccb898a8940eda54": "2026-12-20T09:31:54.607920+00:00",
+    "2fc5a00b3b8f666d83dada0d1d6c22c9": "2026-12-20T09:31:54.607920+00:00",
+    "8b8d50b1fec560aac027d9866c4201c1": "2026-12-20T09:31:54.607920+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
