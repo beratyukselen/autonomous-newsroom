@@ -1,130 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "f4347963-70b9-4275-b6ba-5121083b8528": {
-      "id": "f4347963-70b9-4275-b6ba-5121083b8528",
-      "cluster_id": "e818c0da-6e9c-4b09-aeb6-b5d3ddd55249",
-      "category": "HAVA",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "d618578d-8954-41c6-8d4b-06cf17e01512",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "GAZİANTEP'E KAR GELİYOR!",
-          "headline_accent": "METEOROLOJİDEN KRİTİK UYARI",
-          "subheadline": "Sıcaklıklar sert düşüyor! 7-11 Aralık tarihleri arasında Gaziantep'te yağmur, ayaz ve kar yağışı bekleniyor.",
-          "background_image": "https://cdn.olaymedya.com/news/149858.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "calendar",
-              "highlight_title": "Tarih Aralığı",
-              "body_text": "Uyarı 7 ile 11 Aralık tarihleri arasındaki dönemi kapsıyor."
-            },
-            {
-              "icon": "bolt",
-              "highlight_title": "Sert Düşüş",
-              "body_text": "Gaziantep genelinde hava sıcaklıklarında ani ve keskin bir düşüş yaşanacak."
-            },
-            {
-              "icon": "bell",
-              "highlight_title": "Beklenen Olaylar",
-              "body_text": "Yağmur, şiddetli ayaz ve lapa lapa kar yağışı ihtimaline karşı tedbirli olunmalı."
-            }
-          ]
-        },
-        "background_image": "https://cdn.olaymedya.com/news/149858.jpg",
-        "title": "Gaziantep'e lapa lapa kar yağacak! Meterolojiden Uyarı",
-        "category": "HAVA",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 9,
-        "explore_score": 65.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_e818c0da.jpg"
-        ],
-        "source_urls": [
-          "https://www.olaymedya.com/gaziantephaberler-gaziantep/17425273/gaziantepe-lapa-lapa-kar-yagacak-meterolojiden-uyari"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_e818c0da.jpg",
-      "caption": "Gaziantep için kış alarmı verildi! ❄️ Meteoroloji uyardı, sıcaklıklar çakılıyor.\n\n7-11 Aralık tarihleri arasında ilimiz genelinde yağmur, şiddetli ayaz ve kar yağışı bekleniyor. Şahinbey'de hazırlıklar başlarken, siz kışa hazır mısınız? Kar yağışını özlediniz mi, yoksa soğuktan nefret mi ediyorsunuz? Yorumlarda buluşalım! 👇\n\n#Gaziantep #Şahinbey #SonDakika #HavaDurumu #KarYağışı #Meteoroloji #GaziantepHaber\n\n📰 Kaynak: Olay Medya\n\n#Gaziantep #Şahinbey #SonDakika #HavaDurumu #KarYağışı #Meteoroloji #GaziantepHaber #Güncel #Kış",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-06T18:08:01.266715+00:00"
-    },
-    "fd551d9e-38db-405f-a096-3cf0b348d527": {
-      "id": "fd551d9e-38db-405f-a096-3cf0b348d527",
-      "cluster_id": "4911b59a-2e42-4903-a9c7-61909e52d314",
-      "category": "BELEDIYE",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "OCEAN_CIVIC",
-        "trace_id": "2dc53a8c-a1df-4b2b-8d04-7fc24b4821f6",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "OCEAN_CIVIC",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "ŞAHİNBEY'DE 17 YIL",
-          "headline_white": "Mehmet Tahmazoğlu",
-          "headline_accent": "18. Hizmet Yılında",
-          "subheadline": "Şahinbey Belediye Başkanı Mehmet Tahmazoğlu, 17 yıllık görev süresini geride bırakarak ilçeye değer katan dev projelerle 18. hizmet yılına girdi.",
-          "background_image": "state/media/backgrounds/bg_4911b59a-2e42-4903-a9c7-61909e52d314.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "calendar",
-              "highlight_title": "29 Mart 2009",
-              "body_text": "Göreve başladığı günden bu yana kesintisiz hizmet sürüyor."
-            },
-            {
-              "icon": "trophy",
-              "highlight_title": "17 Yıllık Eser",
-              "body_text": "Türkiye genelinde örnek gösterilen projelere imza atıldı."
-            },
-            {
-              "icon": "check",
-              "highlight_title": "Dev Yatırımlar",
-              "body_text": "Şahinbey'in çehresini değiştiren yatırımlar hayata geçirildi."
-            }
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_4911b59a-2e42-4903-a9c7-61909e52d314.jpg",
-        "title": "17 Yıllık Hizmet, Bitmeyen Projeler: Mehmet Tahmazoğlu - Gaziantep Postası",
-        "category": "BELEDIYE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 4,
-        "explore_score": 40.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_4911b59a.jpg"
-        ],
-        "source_urls": [
-          "https://www.gazianteppostasi.com/gundem/17-yillik-hizmet-bitmeyen-projeler-mehmet-tahmazoglu"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_4911b59a.jpg",
-      "caption": "Şahinbey Belediye Başkanı Mehmet Tahmazoğlu, 17 yıllık hizmet süresini geride bırakarak 18. hizmet yılına adım attı! Şahinbey'in çehresini değiştiren projeler ve yatırımlar hakkında ne düşünüyorsunuz? Görüşlerinizi yorumlarda bizimle paylaşın! 👇\n\n📰 Kaynak: Gaziantep Postası\n\n#Şahinbey #MehmetTahmazoğlu #Gaziantep #SonDakika #ŞahinbeyBelediyesi #Hizmet #Proje #GaziantepPostası #Başkan",
-      "approval_status": "REJECTED",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-06T21:30:44.374702+00:00"
-    },
     "26c80b06-8a05-4ec2-805b-6729fd4cf11f": {
       "id": "26c80b06-8a05-4ec2-805b-6729fd4cf11f",
       "cluster_id": "fd87ba1e-2c4f-4e71-bc81-04dee7eeebb9",
@@ -6689,6 +6565,69 @@
       "instagram_media_id": "18082925111767893",
       "published_at": "2026-12-21T05:01:39.242695+00:00",
       "created_at": "2026-12-21T05:01:39.242779+00:00"
+    },
+    "fd6023a4-3cf7-4ca6-a3be-c16f3bbbebb1": {
+      "id": "fd6023a4-3cf7-4ca6-a3be-c16f3bbbebb1",
+      "cluster_id": "ede0bfcf-35c9-4fdd-aac0-d3b8d0b8fc60",
+      "category": "ASAYIS",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "8cd8f8e4-ecad-4f91-b2c6-ef3608c6bc26",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "NİZİP / KOCATEPE MAHALLESİ",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "NİZİP'TE KORKUTAN OLAY:",
+          "headline_accent": "11 YAŞINDAKİ ÇOCUK 130 METRELİK KUYUYA DÜŞTÜ",
+          "subheadline": "Kocatepe Mahallesi'ndeki zeytinlikte oynarken 50 cm genişliğindeki kuyuya düşen Harun Efe Bozkurt için AFAD, UMKE ve itfaiye ekipleri seferber oldu.",
+          "background_image": "https://image.milimaj.com/i/milliyet/75/0x0/6b27fcb7f90bdab6f5c480fc.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "Olay Yeri",
+              "body_text": "Nizip Kocatepe Mahallesi'ndeki zeytinlik alan"
+            },
+            {
+              "icon": "info",
+              "highlight_title": "Kuyu Boyutu",
+              "body_text": "130 metre derinlik, 50 santimetre genişlik"
+            },
+            {
+              "icon": "bell",
+              "highlight_title": "Müdahale",
+              "body_text": "Özel kamera sarkıtılarak kurtarma çalışması başlatıldı"
+            }
+          ]
+        },
+        "background_image": "https://image.milimaj.com/i/milliyet/75/0x0/6b27fcb7f90bdab6f5c480fc.jpg",
+        "title": "Gaziantep'te 11 Yaşındaki Çocuk Dehşeti... 130 Metrelik Kuyu",
+        "category": "ASAYIS",
+        "district": "Nizip",
+        "neighborhood": "Kocatepe Mahallesi",
+        "urgency_score": 10,
+        "explore_score": 80.0,
+        "source_count": 2,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_ede0bfcf.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/gaziantephaberler-gaziantep/17425653/gaziantepte-11-yasindaki-cocuk-dehseti-130-metrelik-kuyu",
+          "https://www.milliyet.com.tr/gundem/gaziantepte-11-yasindaki-cocuk-130-metrelik-kuyuya-dustu-ekipler-seferber-oldu-7725800"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_ede0bfcf.jpg",
+      "caption": "Gaziantep'in Nizip ilçesi Kocatepe Mahallesi'nde yürekleri ağza getiren bir olay yaşandı. Bir zeytin bahçesinde kuzeniyle oynadığı sırada su aramak için açılmış olan yaklaşık 130 metre derinliğinde ve 50 santimetre genişliğindeki kuyuya düşen 11 yaşındaki Harun Efe Bozkurt için zamana karşı yarış başladı.\n\nİhbar üzerine bölgeye çok sayıda AFAD, UMKE, itfaiye ve jandarma ekibi sevk edildi. Kuyunun ağzının dar olması nedeniyle müdahale güçlükle yürütülürken, ekipler Harun Efe'nin bulunduğu derinliği belirlemek ve sağlık durumunu netleştirmek amacıyla kuyuya özel kamera ve ses sistemleri sarkıttı.\n\nKuyu çevresinde geniş güvenlik önlemleri alınırken, Bozkurt ailesi ve yakınlarının umutlu ve endişeli bekleyişi sürüyor. Kurtarma operasyonu aralıksız devam ediyor.\n\nDualarımız küçük Harun Efe ile... Sizce kontrolsüz açılan bu derin su kuyularına karşı nasıl bir önlem alınmalı?\n\n📰 Kaynak: Olay Medya, Milliyet\n\n#gaziantep #nizip #sondakika #afad #kocatepe #kurtarma #asayis #gaziantephaber",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-21T05:31:43.019137+00:00"
     }
   },
   "seen_articles": {
@@ -7195,7 +7134,14 @@
     "67f6d31b51c0dde2b7eb08bb0a556380": "2026-12-20T15:32:06.562919+00:00",
     "8dbec774f1473339685506c80d13ef7c": "2026-12-20T15:32:06.562919+00:00",
     "d9ecec8ac27776be23cba30fe187e3a9": "2026-12-20T17:32:05.291849+00:00",
-    "bbf2154253b5e248dbad196a4b8a96f0": "2026-12-20T17:32:05.291849+00:00"
+    "bbf2154253b5e248dbad196a4b8a96f0": "2026-12-20T17:32:05.291849+00:00",
+    "c3bab0a6734ad6d9951f7f97cdb16300": "2026-12-21T05:31:44.798078+00:00",
+    "ebc143a1c9762eee8436a791a7c7c088": "2026-12-21T05:31:44.798078+00:00",
+    "f9d3e1117480b4782e06b88849bd784b": "2026-12-21T05:31:44.798078+00:00",
+    "f0be6e1a8ddd2ba4a20a935abd8112db": "2026-12-21T05:31:44.798078+00:00",
+    "9c222556b459235b45384a65639c5a34": "2026-12-21T05:31:44.798078+00:00",
+    "f135499ef48f2a0235043854ba5866ae": "2026-12-21T05:31:44.798078+00:00",
+    "65e79bc8ae9b04353126895e6d7c0da8": "2026-12-21T05:31:44.798078+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
