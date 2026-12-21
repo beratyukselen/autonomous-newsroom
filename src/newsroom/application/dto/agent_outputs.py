@@ -7,10 +7,15 @@ from pydantic import BaseModel, Field
 from newsroom.application.dto.visual_cards import (
     BaseCardPayload,
     BreakingNewsCardPayload,
+    ComparisonCardPayload,
     IconSummaryItem,
     MemorialCardPayload,
     QuoteVoicePayload,
     ViralCarouselPayload,
+)
+from newsroom.domain.content_safety import (
+    sanitize_hashtags_for_instagram,
+    sanitize_text_for_instagram,
 )
 from newsroom.domain.enums import EventCategory, TemplateType, VisualTheme
 
@@ -44,6 +49,8 @@ class FactCheckSynthesis(BaseModel):
     conflict_notes: str | None = None
     is_stale_event: bool = False
     stale_reason: str | None = None
+    is_meta_policy_blocked: bool = False
+    meta_block_reason: str | None = None
 
 
 class EditorialClassification(BaseModel):
@@ -109,9 +116,10 @@ class ArtDirectionPackage(BaseModel):
             if len(merged_tags) >= 10:
                 break
 
-        if not merged_tags:
+        safe_tags, _ = sanitize_hashtags_for_instagram(merged_tags)
+        if not safe_tags:
             return clean_body
-        return f"{clean_body}\n\n{' '.join(merged_tags)}"
+        return f"{clean_body}\n\n{' '.join(safe_tags)}"
 
     def to_card_payload(
         self,
@@ -191,3 +199,82 @@ class ArtDirectionPackage(BaseModel):
             background_image=background_image,
             summary_items=self.summary_boxes,
         )
+
+
+def sanitize_card_payload_for_instagram(
+    payload: BaseCardPayload,
+) -> tuple[BaseCardPayload, tuple[str, ...]]:
+    """Deep-sanitize all OCR-visible text fields on a 1080x1350 card DTO before rendering."""
+    applied: list[str] = []
+
+    def _clean(value: str, *, max_len: int | None = None) -> str:
+        res = sanitize_text_for_instagram(value)
+        for item in res.replacements:
+            if item not in applied:
+                applied.append(item)
+        out = res.text
+        if max_len is not None and len(out) > max_len:
+            out = out[:max_len].rstrip()
+        return out
+
+    if isinstance(payload, BreakingNewsCardPayload):
+        clean_items = [
+            IconSummaryItem(
+                icon=item.icon,
+                highlight_title=_clean(item.highlight_title, max_len=28),
+                body_text=_clean(item.body_text, max_len=95),
+            )
+            for item in payload.summary_items
+        ]
+        updated = payload.model_copy(
+            update={
+                "kicker": _clean(payload.kicker, max_len=36),
+                "headline_white": _clean(payload.headline_white, max_len=64),
+                "headline_accent": _clean(payload.headline_accent, max_len=64),
+                "subheadline": (
+                    _clean(payload.subheadline, max_len=220) if payload.subheadline else None
+                ),
+                "summary_items": clean_items,
+            }
+        )
+        return updated, tuple(applied)
+
+    if isinstance(payload, ViralCarouselPayload):
+        updated_vc = payload.model_copy(
+            update={
+                "hook_headline": _clean(payload.hook_headline, max_len=96),
+                "hook_subheadline": _clean(payload.hook_subheadline, max_len=140),
+                "detail_lead": _clean(payload.detail_lead, max_len=240),
+                "detail_paragraphs": [_clean(p, max_len=480) for p in payload.detail_paragraphs],
+            }
+        )
+        return updated_vc, tuple(applied)
+
+    if isinstance(payload, QuoteVoicePayload):
+        updated_q = payload.model_copy(
+            update={
+                "badge_label": _clean(payload.badge_label, max_len=40),
+                "quote_text": _clean(payload.quote_text, max_len=240),
+            }
+        )
+        return updated_q, tuple(applied)
+
+    if isinstance(payload, ComparisonCardPayload):
+        updated_c = payload.model_copy(
+            update={
+                "kicker": _clean(payload.kicker, max_len=40),
+                "headline_white": _clean(payload.headline_white, max_len=64),
+                "headline_accent": _clean(payload.headline_accent, max_len=64),
+            }
+        )
+        return updated_c, tuple(applied)
+
+    if isinstance(payload, MemorialCardPayload):
+        updated_m = payload.model_copy(
+            update={
+                "message_body": _clean(payload.message_body, max_len=220),
+            }
+        )
+        return updated_m, tuple(applied)
+
+    return payload, ()

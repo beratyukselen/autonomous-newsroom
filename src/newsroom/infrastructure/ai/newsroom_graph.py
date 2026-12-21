@@ -12,6 +12,10 @@ from newsroom.application.dto.agent_outputs import (
     EditorialClassification,
     FactCheckSynthesis,
 )
+from newsroom.domain.content_safety import (
+    evaluate_content_safety,
+    sanitize_image_prompt_for_instagram,
+)
 from newsroom.domain.interfaces.ai import (
     ImageGeneratorPort,
     LLMOpsTracerPort,
@@ -35,7 +39,13 @@ FACT_CHECKER_SYSTEM_PROMPT = (
     "mahkeme/savcılık/resmi kurum kararı, tutukluluk/ceza durumu, kişi/kurum/işletme/fırın "
     "adları, TAM ADRESLER (mahalle, cadde, sokak, kapı no), tarih ve saat aralıkları, fiyat/"
     "rakam detayları — eksiksiz olarak `verified_summary` ve `key_facts` içine aktar. "
-    "Kaynakta somut bilgi varken ASLA 'yaşananlar dikkat çekti' gibi muğlak ifadelerle atlama."
+    "Kaynakta somut bilgi varken ASLA 'yaşananlar dikkat çekti' gibi muğlak ifadelerle atlama. "
+    "META / INSTAGRAM TOPLULUK KURALLARI GÜVENLİK DENETİMİ (`is_meta_policy_blocked`): "
+    "Eğer haberin konusu İNTİHAR / kendine zarar verme (intihar, canına kıyma, köprüden/balkondan "
+    "atlama), CİNSEL ŞİDDET / çocuk istismarı / tecavüz / fuhuş / müstehcenlik veya AŞIRI VAHŞET "
+    "(kafa/boğaz kesme, işkence, terör propagandası) içeriyorsa `is_meta_policy_blocked=True` ve "
+    "`meta_block_reason` alanına kısa sebep yaz — bu haberler Instagram hesabını kapatma riski "
+    "taşıdığı için ASLA paylaşılmaz."
 )
 
 CLASSIFIER_SYSTEM_PROMPT = (
@@ -79,6 +89,18 @@ ART_DIRECTOR_SYSTEM_PROMPT = (
     "ASLA yarım bırakma (kaynakta gerçekten yoksa uydurma). "
     "HASHTAG KURALI: `instagram_caption` metninin içine ASLA `#hashtag` YAZMA! Tüm hashtag'leri "
     "yalnızca `hashtags` listesine (en fazla 8 adet, tekil) koy. "
+    "INSTAGRAM İHLAL KORUMA DİLİ (ÇOK ÖNEMLİ — HEM KART BAŞLIĞINDA HEM AÇIKLAMADA UYGULA): "
+    "Instagram'ın yapay zeka moderasyonu ve görsel OCR tarayıcısı şiddet, silah ve yasaklı madde "
+    "kelimelerini görürse hesaba ihlal verir. Asayiş/adliye haberlerinde ASLA yıldızlı sansür "
+    "(`b*çak`, `ö*ldür`) KULLANMA; bunun yerine temiz ve nötr gazetecilik dili yaz: "
+    "'uyuşturucu/esrar/eroin/metamfetamin' yerine 'yasaklı madde', 'cinayet/öldürüldü/katletti' "
+    "yerine 'ağır olay / yaşamını yitirdi', 'ceset' yerine 'naaş / yaşamını yitiren şahıs', "
+    "'bıçakladı/bıçaklı' yerine 'kesici aletle yaraladı / kesici aletli', 'silah/tabanca/tüfek' "
+    "yerine 'ruhsatsız materyal / ateşli olay', 'yasa dışı bahis' yerine 'izinsiz bahis' kullan. "
+    "Hashtag listesinde ASLA `#cinayet`, `#intihar`, `#uyuşturucu`, `#silah`, `#bıçak`, `#ölüm`, "
+    "`#bahis` gibi kelimeler koyma. `image_generation_prompt` içinde ASLA kan, silah, bıçak, "
+    "uyuşturucu, ceset veya şiddet sahnesi tarif etme; asayiş haberlerinde yalnızca uzaktan "
+    "polis ışıkları, adliye binası veya sakin Gaziantep gece caddesi tarif et. "
     "Gerçek fotoğraf yoksa veya AI_ARKAPLAN_GEREKLI=True ise, haberdeki somut olayı (ör. yangın/"
     "itfaiye, kar yağışı, sosyal konut apartmanları, hastane acil, trafik, stadyum vb.) "
     "Gaziantep/Türkiye atmosferinde 35mm haber fotoğrafçılığı tarzında tarif eden, kesinlikle "
@@ -233,7 +255,16 @@ class NewsroomMultiAgentGraph:
         state: NewsroomGraphState,
     ) -> Literal["skip_post", "geo_classifier"]:
         fc = state["fact_check"]
-        if fc.is_stale_event or fc.confidence_score < self.min_confidence_score:
+        if (
+            fc.is_stale_event
+            or fc.is_meta_policy_blocked
+            or fc.confidence_score < self.min_confidence_score
+        ):
+            return "skip_post"
+        safety = evaluate_content_safety(
+            f"{state['canonical_title']}\n{fc.verified_summary}\n{' '.join(fc.key_facts)}"
+        )
+        if safety.is_blocked:
             return "skip_post"
         return "geo_classifier"
 
@@ -264,6 +295,17 @@ class NewsroomMultiAgentGraph:
         if fc.is_stale_event:
             detail = fc.stale_reason or "Haberdeki olay tarihi güncel değil (arşiv haber)."
             reason = f"Skipped stale/archived event: {detail}"
+        elif fc.is_meta_policy_blocked:
+            detail = fc.meta_block_reason or "Instagram topluluk kurallarına aykırı hassas içerik."
+            reason = f"Blocked by Meta safety policy: {detail}"
+        elif (
+            safety := evaluate_content_safety(
+                f"{state['canonical_title']}\n{fc.verified_summary}\n{' '.join(fc.key_facts)}"
+            )
+        ).is_blocked:
+            reason = (
+                f"Blocked by Meta safety policy ({','.join(safety.categories)}): {safety.reason}"
+            )
         elif cls is not None:
             reason = (
                 f"Skipped low-priority or low-confidence cluster "
@@ -333,11 +375,16 @@ class NewsroomMultiAgentGraph:
     async def _genai_background_node(self, state: NewsroomGraphState) -> dict[str, Any]:
         art = state["art_direction"]
         cls = state["classification"]
-        base_prompt = art.image_generation_prompt or (
+        raw_prompt = art.image_generation_prompt or (
             f"Editorial cinematic photojournalism backdrop in Gaziantep Turkey, "
             f"no text: {state['canonical_title']}"
         )
-        prompt = f"[CATEGORY:{cls.category.value}] {base_prompt} | {state['canonical_title']}"
+        base_prompt = sanitize_image_prompt_for_instagram(raw_prompt) or raw_prompt
+        safe_title = sanitize_image_prompt_for_instagram(state["canonical_title"])
+        title_suffix = (
+            f" | {state['canonical_title']}" if safe_title == state["canonical_title"] else ""
+        )
+        prompt = f"[CATEGORY:{cls.category.value}] {base_prompt}{title_suffix}"
         bg_dir = Path(state.get("output_dir", "output/backgrounds"))
         bg_path = bg_dir / f"bg_{state['cluster_id']}.jpg"
         generated = await self.image_generator.generate_background(prompt, bg_path)
