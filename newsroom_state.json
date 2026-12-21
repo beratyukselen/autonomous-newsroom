@@ -1,130 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "26c80b06-8a05-4ec2-805b-6729fd4cf11f": {
-      "id": "26c80b06-8a05-4ec2-805b-6729fd4cf11f",
-      "cluster_id": "fd87ba1e-2c4f-4e71-bc81-04dee7eeebb9",
-      "category": "EKONOMI",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "AMBER_UTILITY",
-        "trace_id": "d64acfc6-92a3-4384-a2f6-bb67cc5df2d5",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "AMBER_UTILITY",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "ŞAHİNBEY / BEŞTEPE",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "EMEKLİ ZAMMINDA",
-          "headline_accent": "5'Lİ FORMÜL MASADA!",
-          "subheadline": "5 aylık enflasyon farkıyla %9,49 zam kesinleşti. En düşük emekli maaşı 25.787 TL'ye yükseliyor, refah payı düzenlemesi Meclis'e geliyor.",
-          "background_image": "https://iasbh.tmgrup.com.tr/1b113b/1200/675/0/0/1662/935?u=https://isbh.tmgrup.com.tr/sb/album/2026/12/06/emekli-zammi-son-dakika-emekliye-yuzde-949-zam-cepte-iste-ek-zam-icin-masadaki-senaryo-1796541209426.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "check",
-              "highlight_title": "%9,49 ZAM CEBTE",
-              "body_text": "5 aylık kümülatif enflasyon farkı kesinleşti."
-            },
-            {
-              "icon": "info",
-              "highlight_title": "EN DÜŞÜK MAAŞ",
-              "body_text": "23.552 TL olan taban maaş 25.787 TL'ye çıkacak."
-            },
-            {
-              "icon": "calendar",
-              "highlight_title": "MECLİS YOLUNDA",
-              "body_text": "Refah payı paketi Aralık ayı bitmeden Meclis'te."
-            }
-          ]
-        },
-        "background_image": "https://iasbh.tmgrup.com.tr/1b113b/1200/675/0/0/1662/935?u=https://isbh.tmgrup.com.tr/sb/album/2026/12/06/emekli-zammi-son-dakika-emekliye-yuzde-949-zam-cepte-iste-ek-zam-icin-masadaki-senaryo-1796541209426.jpg",
-        "title": "EMEKLİ ZAMMI SON DAKİKA! Emekliye çifte zam için 5’li formül! Yüzde 9,49 cepte, işte masadaki senaryolar - Sabah",
-        "category": "EKONOMI",
-        "district": "Şahinbey",
-        "neighborhood": "Beştepe",
-        "urgency_score": 9,
-        "explore_score": 71.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_fd87ba1e.jpg"
-        ],
-        "source_urls": [
-          "https://www.sabah.com.tr/trend/galeri/ekonomi/emekli-zammi-son-dakika-emekliye-cifte-zam-icin-5li-formul-yuzde-949-cepte-iste-masadaki-senaryolar"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_fd87ba1e.jpg",
-      "caption": "🚨 EMEKLİ ZAMMINDA YENİ GELİŞME!\n\nKasım ayı enflasyon rakamlarıyla birlikte SSK ve Bağ-Kur emeklilerinin 5 aylık zam oranı %9,49 olarak kesinleşti! 📊\n\nMasada ise emekliler için hazırlanan 5 farklı formül var. En düşük emekli maaşının 23.552 TL'den en az 25.787 TL'ye yükselmesi ve refah payı düzenlemesinin Aralık ayında Meclis'e sunulması bekleniyor.\n\nSizce emekli maaşlarına yapılması planlanan bu zam ve refah payı yeterli mi? Düşüncelerinizi yorumlarda paylaşın! 👇\n\n📰 Kaynak: Sabah\n\n#gaziantep #sahinbey #bestepe #emeklizammi #ekonomi #sondakika #sahinbeysondakika #enflasyon #emekli #maaşzammi",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "18135333289881266",
-      "published_at": "2026-12-07T08:35:51.608504+00:00",
-      "created_at": "2026-12-07T05:32:06.710534+00:00"
-    },
-    "fb75d3d6-72cc-4cbf-93b5-0eb61c8198ef": {
-      "id": "fb75d3d6-72cc-4cbf-93b5-0eb61c8198ef",
-      "cluster_id": "31ef2077-e7ab-4500-99f9-c023e22f65fc",
-      "category": "ELEKTRIK",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "AMBER_UTILITY",
-        "trace_id": "ca05a18c-0f19-4047-8d4e-5b57c36e53df",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "AMBER_UTILITY",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "ŞAHİNBEY / BURÇ ESENTEPE",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "PLANLI / ARIZA KESİNTİSİ",
-          "headline_white": "ŞAHİNBEY'DE ELEKTRİK KESİNTİSİ",
-          "headline_accent": "TOROSLAR EDAŞ AÇIKLADI",
-          "subheadline": "Şahinbey ilçesine bağlı Burç Esentepe mahallesinde şebeke arızası nedeniyle elektrik kesintisi yaşanıyor.",
-          "background_image": "state/media/backgrounds/bg_31ef2077-e7ab-4500-99f9-c023e22f65fc.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "calendar",
-              "highlight_title": "Tarih",
-              "body_text": "07 Aralık 2026 Pazartesi"
-            },
-            {
-              "icon": "clock",
-              "highlight_title": "Başlangıç",
-              "body_text": "Saat 03:13 itibarıyla"
-            },
-            {
-              "icon": "pin",
-              "highlight_title": "Bölge",
-              "body_text": "Burç Esentepe Mahallesi"
-            }
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_31ef2077-e7ab-4500-99f9-c023e22f65fc.jpg",
-        "title": "Şahinbey 07 Aralık Pazartesi Tarihli Elektrik Kesintisi (Toroslar EDAŞ) - Güncel Kesintiler",
-        "category": "ELEKTRIK",
-        "district": "Şahinbey",
-        "neighborhood": "Burç Esentepe",
-        "urgency_score": 8,
-        "explore_score": 66.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_31ef2077.jpg"
-        ],
-        "source_urls": [
-          "https://guncelkesintiler.com/gaziantep/sahinbey/elektrik/sahinbey-07-aralik-pazartesi-tarihli-elektrik-kesintisi-toroslar-edas/"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_31ef2077.jpg",
-      "caption": "Şahinbey'de elektrik kesintisi! Toroslar EDAŞ ekipleri Burç Esentepe Mahallesi'nde yaşanan şebeke arızası için sahada çalışmalara devam ediyor. Enerjinin ne zaman geleceğini düşünüyorsunuz? Yorumlarda buluşalım! ⚡👇\n\n📰 Kaynak: Toroslar EDAŞ\n\n#Şahinbey #Gaziantep #ElektrikKesintisi #ToroslarEDAŞ #BurçEsentepe #SonDakika #GaziantepHaber",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-07T08:37:31.893017+00:00"
-    },
     "f5d184f4-3462-478a-8886-128bf0afc42d": {
       "id": "f5d184f4-3462-478a-8886-128bf0afc42d",
       "cluster_id": "2af3a581-3365-425f-b21e-04b59ae128ee",
@@ -6628,6 +6504,70 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-21T05:31:43.019137+00:00"
+    },
+    "63520813-780f-453c-8303-cfb497af09d2": {
+      "id": "63520813-780f-453c-8303-cfb497af09d2",
+      "cluster_id": "589435d9-f1be-480e-b4a6-3f65064a2bef",
+      "category": "ELEKTRIK",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "AMBER_UTILITY",
+        "trace_id": "39fea17e-e10e-43b5-9a1e-296c3840a652",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "AMBER_UTILITY",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "ŞAHİNBEY / ÇAMTEPE",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "TOROSLAR EDAŞ DUYURDU",
+          "headline_white": "GAZİANTEP'TE 6 İLÇEDE",
+          "headline_accent": "3 GÜN ELEKTRİK KESİNTİSİ",
+          "subheadline": "Şebeke bakım ve yenileme çalışmaları kapsamında Şahinbey, Şehitkamil ve 4 ilçede 8 saate varan 44 planlı kesinti uygulanacak.",
+          "background_image": "state/media/backgrounds/bg_589435d9-f1be-480e-b4a6-3f65064a2bef.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "calendar",
+              "highlight_title": "21-22-23 ARALIK",
+              "body_text": "Gaziantep genelinde 6 ilçede toplam 44 ayrı planlı kesinti programı uygulanacak."
+            },
+            {
+              "icon": "clock",
+              "highlight_title": "8 SAATİ BULACAK",
+              "body_text": "Bakım ve onarım çalışmaları ağırlıklı olarak 09.00 ile 17.30 saatleri arasında sürecek."
+            },
+            {
+              "icon": "bolt",
+              "highlight_title": "ETKİLENEN MAHALLELER",
+              "body_text": "Şahinbey Çamtepe, Durantaş; Şehitkamil Değirmiçem ve Mücahitler kesintiden etkilenecek."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_589435d9-f1be-480e-b4a6-3f65064a2bef.jpg",
+        "title": "Gaziantep elektrik kesintisi 21-22-23 Aralık Toroslar Elektrik (Şahinbey, İslahiye, Şehitkamil, Nizip, Oğuzeli, Nurdağı) - Türkiye Gazetesi",
+        "category": "ELEKTRIK",
+        "district": "Şahinbey",
+        "neighborhood": "Çamtepe",
+        "urgency_score": 8,
+        "explore_score": 90.0,
+        "source_count": 3,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_589435d9.jpg"
+        ],
+        "source_urls": [
+          "https://www.turkiyegazetesi.com.tr/haberler/gaziantep-elektrik-kesintisi-21-22-23-aralik-toroslar-elektrik-sahinbey-islahiye-sehi-1837275",
+          "https://dokuzeylul.com/gaziantepte-21-aralik-elektrik-kesintisi-alti-ilcede-calisma",
+          "https://www.sabirgazetesi.com/gaziantepte-21-23-aralik-elektrik-kesintisi-nerelerde"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_589435d9.jpg",
+      "caption": "Toroslar EDAŞ, Gaziantep genelinde elektrik şebekesini güçlendirme, bakım ve onarım faaliyetleri kapsamında 21, 22 ve 23 Aralık tarihlerinde 6 ilçede toplam 44 planlı kesinti yapılacağını açıkladı.\n\nKesintilerden Şahinbey'de Çamtepe, Durantaş, Bayramlı ve Düztepe; Şehitkamil'de Değirmiçem, Mücahitler (Ali Fuat Cebesoy Caddesi çevresi), 8 Şubat ve Karacaoğlan mahalleleri etkilenecek. Ayrıca İslahiye, Nizip, Nurdağı ve Oğuzeli kırsalında yer alan onlarca mahallede bakım çalışmaları nedeniyle 09.00-17.30 saatleri arasında 8 saate varan enerji kesintileri yaşanacak.\n\nYetkililer, cihazların korunması için tedbir alınmasını ve anlık sokak bazlı durumun ALO 186 hattı üzerinden sorgulanabileceğini bildirdi.\n\nSizin mahallenizde de kesinti görünüyor mu, hazırlıklarınızı yaptınız mı?\n\n📰 Kaynak: Toroslar EDAŞ\n\n#gaziantep #sahinbey #sehitkamil #elektrikkesintisi #toroslaredas #gaziantephaber #sondakika #nizip",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-21T09:31:45.970191+00:00"
     }
   },
   "seen_articles": {
@@ -7141,7 +7081,12 @@
     "f0be6e1a8ddd2ba4a20a935abd8112db": "2026-12-21T05:31:44.798078+00:00",
     "9c222556b459235b45384a65639c5a34": "2026-12-21T05:31:44.798078+00:00",
     "f135499ef48f2a0235043854ba5866ae": "2026-12-21T05:31:44.798078+00:00",
-    "65e79bc8ae9b04353126895e6d7c0da8": "2026-12-21T05:31:44.798078+00:00"
+    "65e79bc8ae9b04353126895e6d7c0da8": "2026-12-21T05:31:44.798078+00:00",
+    "a22174ca3124b609200c70b6e69db0a8": "2026-12-21T09:31:47.788813+00:00",
+    "bbff8fbeb48c0f57b12dc757a985dbb8": "2026-12-21T09:31:47.788813+00:00",
+    "7e6aba05f7c5c7ce94cb63724fd612e8": "2026-12-21T09:31:47.788813+00:00",
+    "0dd9af0f9bffe8a4e115f833b31386c6": "2026-12-21T09:31:47.788813+00:00",
+    "88c37fc890f0ae449c9fb8d1082bbf92": "2026-12-21T09:31:47.788813+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
