@@ -11,7 +11,11 @@ from zoneinfo import ZoneInfo
 
 import structlog
 
-from newsroom.application.dto.agent_outputs import ArtDirectionPackage, _tr_upper
+from newsroom.application.dto.agent_outputs import (
+    ArtDirectionPackage,
+    _tr_upper,
+    sanitize_card_payload_for_instagram,
+)
 from newsroom.application.dto.visual_cards import (
     BaseCardPayload,
     BreakingNewsCardPayload,
@@ -24,6 +28,11 @@ from newsroom.application.dto.visual_cards import (
     ViralCarouselPayload,
 )
 from newsroom.core.config import TenantProfile
+from newsroom.domain.content_safety import (
+    evaluate_content_safety,
+    sanitize_caption_for_instagram,
+    sanitize_image_prompt_for_instagram,
+)
 from newsroom.domain.entities import GeneratedPostEntity
 from newsroom.domain.enums import ApprovalStatus, EventCategory, TemplateType, VisualTheme
 from newsroom.domain.interfaces.ai import ImageGeneratorPort, StructuredLLMClientPort
@@ -84,7 +93,12 @@ _REGEN_ART_DIRECTOR_PROMPT = (
     "no text, no words, no logos, no watermark' ifadesini içermelidir. "
     "summary_boxes içindeki icon alanı yalnızca şu listeden olabilir: pin, phone, clock, "
     "calendar, bolt, droplet, gavel, flame, hospital, user, family, bell, quote, road, info, "
-    "trophy, check, star."
+    "trophy, check, star. "
+    "INSTAGRAM İHLAL KORUMA DİLİ: Başlık ve kutularda ASLA uyuşturucu/esrar/eroin/cinayet/"
+    "öldürüldü/ceset/bıçak/silah/tabanca/intihar kelimeleri veya yıldızlı sansür kullanma; "
+    "'yasaklı madde', 'ağır olay', 'yaşamını yitirdi', 'kesici alet', 'ateşli olay' gibi nötr "
+    "gazetecilik ifadeleri yaz. AI görsel promptunda ASLA kan, silah, bıçak, uyuşturucu veya "
+    "şiddet sahnesi tarif etme."
 )
 
 
@@ -205,6 +219,17 @@ class EditorialPublishingUseCase:
 
     async def _publish_entity(self, post: GeneratedPostEntity) -> PublishedMediaResult:
         allow_fallback = isinstance(self.publisher, DryRunInstagramPublisher)
+        # Final belt-and-suspenders Meta Content Safety Gate before hitting Instagram Graph API
+        title_text = str(post.template_payload.get("title", ""))
+        safety_check = evaluate_content_safety(f"{title_text}\n{post.caption}")
+        if safety_check.is_blocked:
+            msg = (
+                f"Instagram hesap güvenliği nedeniyle yayın engellendi "
+                f"({', '.join(safety_check.categories)}): {safety_check.reason}"
+            )
+            raise ValueError(msg)
+
+        safe_caption = sanitize_caption_for_instagram(post.caption).text
         if self._is_reel_post(post):
             video_urls = resolve_public_media_urls(
                 [self._extract_video_path(post)],
@@ -212,7 +237,7 @@ class EditorialPublishingUseCase:
                 allow_local_fallback=allow_fallback,
                 convert_local_png_to_jpeg=False,
             )
-            result = await self.publisher.publish_reel(video_urls[0], post.caption)
+            result = await self.publisher.publish_reel(video_urls[0], safe_caption)
         else:
             image_urls = resolve_public_media_urls(
                 self._extract_image_paths(post),
@@ -220,7 +245,7 @@ class EditorialPublishingUseCase:
                 allow_local_fallback=allow_fallback,
                 convert_local_png_to_jpeg=not allow_fallback,
             )
-            result = await self.publisher.publish_post(image_urls, post.caption)
+            result = await self.publisher.publish_post(image_urls, safe_caption)
         await self.repository.mark_published(
             post.id,
             instagram_media_id=result.media_id,
@@ -562,10 +587,26 @@ class EditorialPublishingUseCase:
             if not new_caption or not new_caption.strip():
                 return "⚠️ Yeni açıklama boş olamaz."
             cleaned_caption = new_caption.strip()
-            await self.repository.update_caption(post_id, cleaned_caption)
+            edit_safety = evaluate_content_safety(cleaned_caption)
+            if edit_safety.is_blocked:
+                terms = ", ".join(edit_safety.matched_terms) or "yasaklı ifade"
+                return (
+                    "🛡️ <b>Instagram Hesap Koruması — Açıklama Kaydedilmedi!</b>\n"
+                    f"Metinde sıfır tolerans kapsamındaki ifade tespit edildi "
+                    f"(<code>{html.escape(terms)}</code>). Hesabının ihlal yememesi için "
+                    "bu ifadeyi çıkarıp tekrar gönderebilirsin."
+                )
+            sanitized_edit = sanitize_caption_for_instagram(cleaned_caption)
+            await self.repository.update_caption(post_id, sanitized_edit.text)
+            safety_note = (
+                "\n\n🛡️ <i>Meta uyumu için otomatik düzeltildi: "
+                f"{html.escape(', '.join(sanitized_edit.replacements[:5]))}</i>"
+                if sanitized_edit.was_modified
+                else ""
+            )
             return (
                 "✏️ <b>Açıklama güncellendi (Tam Metin):</b>\n\n"
-                f"<i>{html.escape(cleaned_caption)}</i>\n\n"
+                f"<i>{html.escape(sanitized_edit.text)}</i>{safety_note}\n\n"
                 "Aşağıdaki butonlardan hemen paylaşabilir veya sıraya ekleyebilirsin."
             )
 
@@ -595,6 +636,17 @@ class EditorialPublishingUseCase:
                     "Instagram'dan silip yeni bir görselle tekrar paylaşmak istiyorsan önce "
                     "<b>🎨 Görseli Yenile</b> butonuna basıp yeni gelen karttan paylaşabilirsin."
                 )
+            pub_safety = evaluate_content_safety(
+                f"{post.template_payload.get('title', '')}\n{post.caption}"
+            )
+            if pub_safety.is_blocked:
+                terms = ", ".join(pub_safety.matched_terms) or "sıfır tolerans içerik"
+                return (
+                    "🛡️ <b>Instagram Hesap Koruması — Yayın Durduruldu!</b>\n"
+                    f"Bu taslakta Instagram hesap kapatma riski taşıyan ifade bulundu "
+                    f"(<code>{html.escape(terms)}</code>).\n"
+                    "<i>Hesabını korumak için bu gönderiyi ❌ Reddet ile kapatmanı öneririm.</i>"
+                )
             published = await self._publish_entity(post)
             mode_tag = " (DRY-RUN)" if published.dry_run else ""
             link_line = f"\n🔗 {published.permalink}" if published.permalink else ""
@@ -611,6 +663,20 @@ class EditorialPublishingUseCase:
                     f"ℹ️ Bu gönderi hem akışta (<code>{existing_feed_id}</code>) "
                     f"hem hikayede (<code>{existing_story_id}</code>) zaten paylaşılmış."
                 )
+
+            if not existing_feed_id:
+                ps_safety = evaluate_content_safety(
+                    f"{post.template_payload.get('title', '')}\n{post.caption}"
+                )
+                if ps_safety.is_blocked:
+                    terms = ", ".join(ps_safety.matched_terms) or "sıfır tolerans içerik"
+                    return (
+                        "🛡️ <b>Instagram Hesap Koruması — Yayın Durduruldu!</b>\n"
+                        f"Bu taslakta Instagram hesap kapatma riski taşıyan ifade bulundu "
+                        f"(<code>{html.escape(terms)}</code>).\n"
+                        "<i>Hesabını korumak için bu gönderiyi ❌ Reddet ile "
+                        "kapatmanı öneririm.</i>"
+                    )
 
             feed_result: PublishedMediaResult | None = None
             if not existing_feed_id:
@@ -740,10 +806,14 @@ class EditorialPublishingUseCase:
                     f"cinematic natural newsroom lighting, variation angle {attempt}, "
                     f"no text, no words, no logos, no watermark."
                 )
+            safe_ai_scene = sanitize_image_prompt_for_instagram(ai_scene) or ai_scene
+            safe_title_part = (
+                f" | {title}" if sanitize_image_prompt_for_instagram(title) == title else ""
+            )
             unique_seed = int(datetime.now(UTC).timestamp()) % 1_000_000 + attempt * 9_973
             generated_bg = await self.image_generator.generate_background(
                 f"[CATEGORY:{category.value}] [VARIANT:{attempt}] [SEED:{unique_seed}] "
-                f"{ai_scene} | {title}",
+                f"{safe_ai_scene}{safe_title_part}",
                 bg_path,
             )
             background_image = str(generated_bg)
@@ -847,6 +917,8 @@ class EditorialPublishingUseCase:
                     ],
                 )
 
+        card_payload, _ = sanitize_card_payload_for_instagram(card_payload)
+        safe_regen_caption = sanitize_caption_for_instagram(post.caption).text
         prefix = f"{self.profile.profile_id}_{str(post.id)[:8]}_v{attempt}"
         new_paths = await self.renderer.render_card(
             payload=card_payload,
@@ -870,7 +942,7 @@ class EditorialPublishingUseCase:
             template_type=card_payload.template_type,
             template_payload=meta,
             rendered_image_path=str(new_paths[0]),
-            caption=post.caption,
+            caption=safe_regen_caption,
             approval_status=ApprovalStatus.PENDING,
             instagram_media_id=None,
             published_at=None,
@@ -890,7 +962,7 @@ class EditorialPublishingUseCase:
             explore_score=float(meta.get("explore_score", 60.0)),
             template_type=card_payload.template_type,
             image_paths=new_paths,
-            caption=post.caption,
+            caption=safe_regen_caption,
             source_urls=source_urls,
         )
         await self.reviewer.send_for_approval(review_req)
