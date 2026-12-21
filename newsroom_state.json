@@ -1,315 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "ba66ec98-f7b5-45a7-8b27-90db3deb8a0b": {
-      "id": "ba66ec98-f7b5-45a7-8b27-90db3deb8a0b",
-      "cluster_id": "b662a62b-fe8f-48a7-bac1-a70f18e17534",
-      "category": "BELEDIYE",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "OCEAN_CIVIC",
-        "trace_id": "2d48b52a-1151-42da-b5d3-c26f682a6543",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "OCEAN_CIVIC",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "UNUTULMAZ ANLAR",
-          "headline_white": "41 YILLIK ULU ÇINARLAR",
-          "headline_accent": "MEMLEKETE DÖNDÜ!",
-          "subheadline": "Gaziantep Büyükşehir Belediyesi'nin organizasyonuyla kutsal topraklara giden emektar çiftler, Umre ibadetini tamamlayıp dualarla karşılandı.",
-          "background_image": "state/media/backgrounds/bg_ba66ec98_v3.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "family",
-              "highlight_title": "41 Yıllık Birliktelik",
-              "body_text": "Evlilikte 41 yılı tamamlayan emektar çiftler kutsal topraklarda buluştu."
-            },
-            {
-              "icon": "pin",
-              "highlight_title": "Havalimanında Coşku",
-              "body_text": "7'nci kafilenin ilk grupları Gaziantep Havalimanı'nda dualarla karşılandı."
-            },
-            {
-              "icon": "star",
-              "highlight_title": "Örnek Sosyal Proje",
-              "body_text": "Aile kurumunu güçlendiren proje vatandaşlardan büyük takdir topluyor."
-            }
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_ba66ec98_v3.jpg",
-        "title": "Gaziantep'te \"41 Yıllık Evli Ulu Çınarlarımızı Kutsal Topraklarla Buluşturuyoruz\" projesi sürüyor - Habertürk",
-        "category": "BELEDIYE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 5,
-        "explore_score": 45.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_ba66ec98_v3.jpg"
-        ],
-        "source_urls": [
-          "https://yerel-haberler.haberturk.com/gaziantep-haberleri/gaziantepte-41-yillik-evli-ulu-cinarlarimizi-kutsal-topraklarla-bulusturuyoruz-projesi-119544436"
-        ],
-        "regen_attempt": 3
-      },
-      "rendered_image_path": "state/media/sahinbey_ba66ec98_v3.jpg",
-      "caption": "Gaziantep Büyükşehir Belediyesi'nin evlilikte 41 yılını dolduran emektar çiftlere yönelik başlattığı 'Ulu Çınarlar Kutsal Topraklarda' projesinde mutlu sona erildi! 🤲✨\n\nKura ile belirlenen 7'nci kafilenin ilk iki grubu, Mekke ve Medine'deki kutsal görevlerini tamamlayarak Gaziantep'e döndü. Gaziantep Havalimanı'nda törenle karşılanan ulu çınarlarımız, dualarla memleketlerine kavuştu.\n\nBüyükşehir Belediyesi'nin aile kurumunu destekleyen bu projesi hakkında siz ne düşünüyorsunuz? Düşüncelerinizi yorumlarda paylaşın! 👇\n\n📰 Kaynak: Habertürk\n\n#Gaziantep #Sahinbey #GaziantepBüyükşehir #Umre #UluÇınarlar #GaziantepHaber #SonDakika #FatmaŞahin #GaziantepHavalimanı",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "18082288238431495",
-      "published_at": "2026-12-07T12:43:16.924799+00:00",
-      "created_at": "2026-12-07T12:37:25.641583+00:00"
-    },
-    "d0e98543-58a2-44bb-84a3-58ec9f535b26": {
-      "id": "d0e98543-58a2-44bb-84a3-58ec9f535b26",
-      "cluster_id": "b662a62b-fe8f-48a7-bac1-a70f18e17534",
-      "category": "BELEDIYE",
-      "template_type": "VIRAL_CAROUSEL",
-      "template_payload": {
-        "theme": "EMERALD_GOOD",
-        "trace_id": "2d48b52a-1151-42da-b5d3-c26f682a6543",
-        "card_payload": {
-          "template_type": "VIRAL_CAROUSEL",
-          "theme": "EMERALD_GOOD",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "cover_image": "state/media/backgrounds/bg_ba66ec98_v4.jpg",
-          "hook_headline": "41 Yıllık Yuvada Kutsal Buluşma Mutluluğu!",
-          "hook_subheadline": "ÖMÜRLÜK SEVDALAR",
-          "detail_lead": "Gaziantep'in emektar çiftleri, yarım asra yakın sevgilerini taçlandırdıkları kutsal topraklardaki umre ibadetlerini tamamlayarak gözyaşları ve dualarla memleketlerine döndü.",
-          "detail_paragraphs": [
-            "Gaziantep Büyükşehir Belediyesi'nin evlilikte 41 yılını dolduran emektar çiftlere yönelik hayata geçirdiği 'Ulu Çınarlar Kutsal Topraklarda' projesi aralıksız sürüyor.",
-            "Kura ile belirlenen 7'nci kafilenin ilk iki grubu, kutsal topraklarındaki manevi görevlerini eksiksiz yerine getirerek Gaziantep Havalimanı'na iniş yaptı.",
-            "Yılların verdiği sevgi ve sadakati kutsal topraklarla buluşturan yaşlı çiftler, yakınları tarafından gözyaşları ve dualarla karşılandı.",
-            "Belediyenin aile kurumunu güçlendirmeyi ve vefayı önceleyen bu anlamlı projesi, vatandaşlardan büyük takdir topluyor."
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_ba66ec98_v4.jpg",
-        "title": "Gaziantep'te \"41 Yıllık Evli Ulu Çınarlarımızı Kutsal Topraklarla Buluşturuyoruz\" projesi sürüyor - Habertürk",
-        "category": "BELEDIYE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 5,
-        "explore_score": 45.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_ba66ec98_v4_01.jpg",
-          "state/media/sahinbey_ba66ec98_v4_02.jpg"
-        ],
-        "source_urls": [
-          "https://yerel-haberler.haberturk.com/gaziantep-haberleri/gaziantepte-41-yillik-evli-ulu-cinarlarimizi-kutsal-topraklarla-bulusturuyoruz-projesi-119544436"
-        ],
-        "regen_attempt": 4,
-        "parent_post_id": "ba66ec98-f7b5-45a7-8b27-90db3deb8a0b"
-      },
-      "rendered_image_path": "state/media/sahinbey_ba66ec98_v4_01.jpg",
-      "caption": "Gaziantep Büyükşehir Belediyesi'nin evlilikte 41 yılını dolduran emektar çiftlere yönelik başlattığı 'Ulu Çınarlar Kutsal Topraklarda' projesinde mutlu sona erildi! 🤲✨\n\nKura ile belirlenen 7'nci kafilenin ilk iki grubu, Mekke ve Medine'deki kutsal görevlerini tamamlayarak Gaziantep'e döndü. Gaziantep Havalimanı'nda törenle karşılanan ulu çınarlarımız, dualarla memleketlerine kavuştu.\n\nBüyükşehir Belediyesi'nin aile kurumunu destekleyen bu projesi hakkında siz ne düşünüyorsunuz? Düşüncelerinizi yorumlarda paylaşın! 👇\n\n📰 Kaynak: Habertürk\n\n#Gaziantep #Sahinbey #GaziantepBüyükşehir #Umre #UluÇınarlar #GaziantepHaber #SonDakika #FatmaŞahin #GaziantepHavalimanı",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-07T13:24:26.318540+00:00"
-    },
-    "c964daf7-2b80-4866-8536-b234e6a3d89a": {
-      "id": "c964daf7-2b80-4866-8536-b234e6a3d89a",
-      "cluster_id": "b662a62b-fe8f-48a7-bac1-a70f18e17534",
-      "category": "BELEDIYE",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "AMBER_UTILITY",
-        "trace_id": "2d48b52a-1151-42da-b5d3-c26f682a6543",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "AMBER_UTILITY",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "ULU ÇINARLAR DÖNDÜ",
-          "headline_white": "41 YILLIK EMEKTAR ÇİFTLER",
-          "headline_accent": "MEMLEKETE KAVUŞTU!",
-          "subheadline": "Gaziantep Büyükşehir Belediyesi'nin Umre projesi kapsamında kutsal topraklara gönderilen 7'nci kafile, ibadetlerini tamamlayarak Gaziantep Havalimanı'nda dualarla karşılandı.",
-          "background_image": "state/media/backgrounds/bg_d0e98543_v5.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "family",
-              "highlight_title": "41 Yıllık Evlilik",
-              "body_text": "Örnek emektar çiftler Mekke ve Medine'deki Umre görevlerini tamamladı."
-            },
-            {
-              "icon": "pin",
-              "highlight_title": "Sıcak Karşılama",
-              "body_text": "7'nci kafile Gaziantep Havalimanı'nda aileleri ve yetkililerce karşılandı."
-            },
-            {
-              "icon": "star",
-              "highlight_title": "Örnek Proje",
-              "body_text": "Büyükşehir Belediyesi'nin aile yapısını destekleyen hizmeti sürüyor."
-            }
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_d0e98543_v5.jpg",
-        "title": "Gaziantep'te \"41 Yıllık Evli Ulu Çınarlarımızı Kutsal Topraklarla Buluşturuyoruz\" projesi sürüyor - Habertürk",
-        "category": "BELEDIYE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 5,
-        "explore_score": 45.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_d0e98543_v5.jpg"
-        ],
-        "source_urls": [
-          "https://yerel-haberler.haberturk.com/gaziantep-haberleri/gaziantepte-41-yillik-evli-ulu-cinarlarimizi-kutsal-topraklarla-bulusturuyoruz-projesi-119544436"
-        ],
-        "regen_attempt": 5,
-        "parent_post_id": "d0e98543-58a2-44bb-84a3-58ec9f535b26"
-      },
-      "rendered_image_path": "state/media/sahinbey_d0e98543_v5.jpg",
-      "caption": "Gaziantep Büyükşehir Belediyesi'nin evlilikte 41 yılını dolduran emektar çiftlere yönelik başlattığı 'Ulu Çınarlar Kutsal Topraklarda' projesinde mutlu sona erildi! 🤲✨\n\nKura ile belirlenen 7'nci kafilenin ilk iki grubu, Mekke ve Medine'deki kutsal görevlerini tamamlayarak Gaziantep'e döndü. Gaziantep Havalimanı'nda törenle karşılanan ulu çınarlarımız, dualarla memleketlerine kavuştu.\n\nBüyükşehir Belediyesi'nin aile kurumunu destekleyen bu projesi hakkında siz ne düşünüyorsunuz? Düşüncelerinizi yorumlarda paylaşın! 👇\n\n📰 Kaynak: Habertürk\n\n#Gaziantep #Sahinbey #GaziantepBüyükşehir #Umre #UluÇınarlar #GaziantepHaber #SonDakika #FatmaŞahin #GaziantepHavalimanı",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-07T13:25:47.893120+00:00"
-    },
-    "4b8c0d8c-37fc-4b41-8ba4-98577fe5864e": {
-      "id": "4b8c0d8c-37fc-4b41-8ba4-98577fe5864e",
-      "cluster_id": "51563ceb-715c-45bc-b142-ff8555730693",
-      "category": "BELEDIYE",
-      "template_type": "QUOTE_VOICE",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "1963dbdf-159b-4b68-9f02-9935df31409d",
-        "card_payload": {
-          "template_type": "QUOTE_VOICE",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "badge_label": "ŞAHİNBEY BELEDİYESİ",
-          "quote_text": "Halk sağlığı bizim kırmızı çizgimizdir; vatandaşımızın sofrasına uzanan hiçbir ihmale ve tarihi geçmiş ürün satışına asla müsamaha göstermeyeceğiz.",
-          "speaker_name": "Mehmet Tahmazoğlu",
-          "speaker_role": "Şahinbey Belediye Başkanı",
-          "background_image": "https://www.mersinhaber.com/cropp/1200x675/Depo/haber/870082/org/870082.webp",
-          "portrait_image": null,
-          "call_to_action": "Mahallenizdeki sorunları DM üzerinden bize iletebilirsiniz."
-        },
-        "background_image": "https://www.mersinhaber.com/cropp/1200x675/Depo/haber/870082/org/870082.webp",
-        "title": "Gaziantep Şahinbey'de GAP Gross Marketi Tarihi Geçmiş Ürünler Sebebiyle Kapatıldı - Mersin Haber",
-        "category": "BELEDIYE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 9,
-        "explore_score": 65.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_51563ceb.jpg"
-        ],
-        "source_urls": [
-          "https://www.mersinhaber.com/haber-gaziantep-sahinbeyde-gap-gross-marketi-tarihi-gecmis-urunler-sebebiyle-kapatildi/870082"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_51563ceb.jpg",
-      "caption": "Şahinbey Belediyesi'nden halk sağlığını tehdit eden işletmelere geçit yok! 🚨 Yapılan denetimlerde tarihi geçmiş ürünler satan GAP Gross marketinin faaliyetleri 3 gün süreyle durduruldu. Şahinbey Belediye Başkanı Mehmet Tahmazoğlu, vatandaşların güvenilir gıdaya ulaşması için denetimlerin kararlılıkla süreceğini belirtti.\n\nSizce halk sağlığını tehlikeye atan işletmelere uygulanan bu cezalar yeterli mi? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: Mersin Haber\n\n#Şahinbey #Gaziantep #MehmetTahmazoğlu #SonDakika #Zabıta #HalkSağlığı #Denetim #GaziantepSonDakika #ŞahinbeyBelediyesi",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "18111263948342688",
-      "published_at": "2026-12-07T14:14:22.393517+00:00",
-      "created_at": "2026-12-07T14:12:39.408189+00:00"
-    },
-    "470e2d7b-cc8b-4c76-b2ce-e1bda8a5da89": {
-      "id": "470e2d7b-cc8b-4c76-b2ce-e1bda8a5da89",
-      "cluster_id": "31f0df70-9b6e-44e0-b4de-ac5a8e31cfce",
-      "category": "ECZANE",
-      "template_type": "PHARMACY_DUTY",
-      "template_payload": {
-        "card_payload": {
-          "template_type": "PHARMACY_DUTY",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "city_badge": "GAZİANTEP",
-          "district_title": "ŞAHİNBEY",
-          "slogan": "Sağlığınız Her Zaman Önceliğimiz",
-          "duty_start_label": "7 ARALIK 2026 PAZARTESİ AKŞAMINDAN",
-          "duty_end_label": "8 ARALIK 2026 SALI SABAHINA KADAR",
-          "background_image": null,
-          "pharmacies": [
-            {
-              "name": "YAKAR ECZANESİ",
-              "address": "Eyüpoğlu Mah. (Şahinbey Diş Hastanesi karşısı Dr. Ersin ARSLAN Devlet Hastanesi Civarı-Sevgi Hastanesi Yanı)",
-              "phone": "0 (506) 999-25-27"
-            },
-            {
-              "name": "ERAY ECZANESI",
-              "address": "ONUR MAHALLESİ 117 NO’LU CADDE NO:51/B (Su Deposu Civarı, ONUR SAĞLIK OCAĞI KARŞISI)",
-              "phone": "0 (342) 332-00-00"
-            },
-            {
-              "name": "HELİN ECZANESİ",
-              "address": "Ocaklar Mh.Hasipdürrü Cd.N: 252/A (Ocaklar Polis Karakolu Civarı)",
-              "phone": "0 (342) 271-03-89"
-            },
-            {
-              "name": "KEVSER ECZANESI",
-              "address": "Binevler Mh. 14 Cd. N:29/A (Binevler Sağlık Ocağı Karşısı)",
-              "phone": "0 (342) 336-33-31"
-            },
-            {
-              "name": "ERENGÜL ZORKİRİŞCİ ECZANESİ",
-              "address": "İbni Sina Mahallesi 190011 Nolu Cadde D Blok No:3D (Gaziantep Şehir Hastanesi Acil Karşısı)",
-              "phone": "0 (532) 213-99-02"
-            },
-            {
-              "name": "TOPRAK ECZANESI",
-              "address": "Karataş 1 Bölge Oska Civarı (Karataş merkez tramvay durağı Kavaklık Rotary sağlık ocağı karşısı Işıl sitesi altı.)",
-              "phone": "0 (342) 371-28-62"
-            },
-            {
-              "name": "LEMAN ECZANESİ",
-              "address": "23 Nisan Mahallesi Üniversite Bul.No:317/C (Gaziantep Tıp Fakültesi Karşısı)",
-              "phone": "0 (342) 360-46-43"
-            },
-            {
-              "name": "KARAÇAM ECZANESİ",
-              "address": "Ertuğrulgazi Mahallesi 189026 Nolu Cadde No:4/A",
-              "phone": "0 (342) 503-74-34"
-            }
-          ]
-        },
-        "title": "7 ARALIK 2026 PAZARTESİ AKŞAMINDAN — Şahinbey Nöbetçi Eczaneler",
-        "category": "ECZANE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 60.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_pharmacy_20261207_1731.jpg"
-        ],
-        "source_urls": [
-          "https://www.gaziantepeo.org.tr/nobetci-eczaneler"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_pharmacy_20261207_1731.jpg",
-      "caption": "💊 7 ARALIK 2026 PAZARTESİ AKŞAMINDAN — Gaziantep Şahinbey Nöbetçi Eczaneleri\n\nŞahinbey ilçemizde bugün nöbetçi olan 8 eczanenin güncel adres ve telefon bilgileri görselde yer almaktadır. 🏥\n\nAcil şifalar dileriz. İhtiyacı olabilecek sevdiklerinizle paylaşmayı ve kaydetmeyi unutmayın! 👇\n\n📰 Kaynak: Gaziantep Eczacı Odası\n\n#şahinbey #gaziantep #nöbetçieczane #şahinbeynöbetçieczane #sahinbeysondakika",
-      "approval_status": "AUTO_APPROVED",
-      "instagram_media_id": "18035573762914628",
-      "published_at": "2026-12-07T14:31:57.708375+00:00",
-      "created_at": "2026-12-07T14:31:45.500735+00:00"
-    },
     "16e91cc5-7fa1-4110-925e-572e8c5dd646": {
       "id": "16e91cc5-7fa1-4110-925e-572e8c5dd646",
       "cluster_id": "21de4a9f-66b6-4741-8218-9ef574fbd563",
@@ -6658,6 +6349,68 @@
       "instagram_media_id": "18420476008095078",
       "published_at": "2026-12-21T14:31:37.626078+00:00",
       "created_at": "2026-12-21T14:31:29.581858+00:00"
+    },
+    "2f773925-6b7e-4afc-8f61-e5648b30f3dd": {
+      "id": "2f773925-6b7e-4afc-8f61-e5648b30f3dd",
+      "cluster_id": "955252bc-fccc-479e-9a53-6b7aafd222cc",
+      "category": "ELEKTRIK",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "AMBER_UTILITY",
+        "trace_id": "1a25eae4-ecca-4274-841c-eb9c55325c61",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "AMBER_UTILITY",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "GAZİANTEP'TEKİ KESİNTİ ÇİLESİ",
+          "headline_accent": "TBMM GÜNDEMİNE TAŞINDI!",
+          "subheadline": "Toroslar EDAŞ'ın Şahinbey dahil 7 ilçede 8 saate varan elektrik kesintileri Meclis'e taşındı: Cihaza bağlı hastalar tehlikede, esnaf mağdur!",
+          "background_image": "https://sirinnar.net/pictures/resim_x1200w/ozturkmen-elektrik-antep130566.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "bolt",
+              "highlight_title": "7 İlçede 8 Saat",
+              "body_text": "Şahinbey, Şehitkamil, Nizip, İslahiye, Nurdağı, Oğuzeli ve Yavuzeli'nde gün boyu süren kesintiler yaşanıyor."
+            },
+            {
+              "icon": "hospital",
+              "highlight_title": "Hayati Tehlike",
+              "body_text": "Evde tıbbi cihaza bağlı hastalar risk altına girerken esnafın cihazları ve ürünleri zarar görüyor."
+            },
+            {
+              "icon": "gavel",
+              "highlight_title": "Bakanlığa Soru",
+              "body_text": "Toroslar EDAŞ'a uygulanan cezalar ve vatandaşa ödenen tazminatlar Bakan Bayraktar'a soruldu."
+            }
+          ]
+        },
+        "background_image": "https://sirinnar.net/pictures/resim_x1200w/ozturkmen-elektrik-antep130566.jpg",
+        "title": "Gaziantep’te Elektrik Kesintileri Meclis Gündeminde - Şirinnar",
+        "category": "ELEKTRIK",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 60.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_955252bc.jpg"
+        ],
+        "source_urls": [
+          "https://sirinnar.net/detay/gaziantep-te-elektrik-kesintileri-meclis-gundeminde.html"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_955252bc.jpg",
+      "caption": "Gaziantep genelinde haftalardır süren ve günlük yaşamı felç eden elektrik kesintileri Türkiye Büyük Millet Meclisi gündemine taşındı. Gaziantep Milletvekili Öztürkmen, Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar’ın yanıtlaması istemiyle kapsamlı bir soru önergesi hazırlayarak Toroslar EDAŞ'ın uygulamalarını Meclis'e taşıdı.\n\nVerilen önergede; Toroslar EDAŞ’ın 'şebeke iyileştirme' gerekçesiyle Şahinbey, Şehitkamil, Nizip, İslahiye, Nurdağı, Oğuzeli ve Yavuzeli olmak üzere 7 ilçede 8 saate varan planlı kesintiler yaptığı vurgulandı. Kış ortasında gün boyu elektriksiz kalan vatandaşların ısınma sorunu yaşadığı, esnafın bozulan ürünler ve hasar gören elektrikli cihazlar nedeniyle zarara uğradığı, en önemlisi de evde solunum ve diyaliz gibi tıbbi cihazlara bağlı yaşayan hastaların ciddi hayati risk altında kaldığı kaydedildi.\n\nBakanlıktan son 3 yılda Gaziantep'te yaşanan planlı ve plansız kesinti sayıları, şirkete kesilen idari cezalar, cihaz hasarı başvuruları ve limit aşımı nedeniyle abonelere ödenen tazminat tutarlarının kamuoyuna açıklanması istendi.\n\nSizin mahallenizde de saatlerce süren elektrik kesintileri yaşanıyor mu, en çok hangi mağduriyeti yaşıyorsunuz?\n\n📰 Kaynak: Toroslar EDAŞ\n\n#gaziantep #sahinbey #sehitkamil #elektrikkesintisi #toroslaredas #gaziantephaber #sondakikagaziantep #tbmm",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-21T15:31:47.582471+00:00"
     }
   },
   "seen_articles": {
@@ -7181,7 +6934,10 @@
     "f905c15f6de025c05dfc39f4b1b35fdd": "2026-12-21T12:31:33.918959+00:00",
     "40fc565a97d6e296fe0ec8398161a326": "2026-12-21T12:31:33.918959+00:00",
     "2e423d4d1272d9f9a820e331f35b1ff4": "2026-12-21T12:31:33.918959+00:00",
-    "d1d604ea822ee14ae2744acc66abdfc8": "2026-12-21T12:31:33.918959+00:00"
+    "d1d604ea822ee14ae2744acc66abdfc8": "2026-12-21T12:31:33.918959+00:00",
+    "b0c721db687b096c77c06184e0982496": "2026-12-21T15:31:50.147828+00:00",
+    "ab86e8a635ecbba24e0f346bf33e4006": "2026-12-21T15:31:50.147828+00:00",
+    "ac79a22e5271749ea71afba5a447061e": "2026-12-21T15:31:50.147828+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
