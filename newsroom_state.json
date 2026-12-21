@@ -1,55 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "16e91cc5-7fa1-4110-925e-572e8c5dd646": {
-      "id": "16e91cc5-7fa1-4110-925e-572e8c5dd646",
-      "cluster_id": "21de4a9f-66b6-4741-8218-9ef574fbd563",
-      "category": "VATANDAS_IHBAR",
-      "template_type": "VIRAL_CAROUSEL",
-      "template_payload": {
-        "theme": "EMERALD_GOOD",
-        "trace_id": "4fb98589-0926-490d-9c11-78710346ebe0",
-        "card_payload": {
-          "template_type": "VIRAL_CAROUSEL",
-          "theme": "EMERALD_GOOD",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "cover_image": "https://foto.sondakika.com/crop/550x345/webp/haber/2026/12/07/gaziantep-te-ogretmen-soluk-borusuna-misir-kacan-20500842_7188_sd.jpg",
-          "hook_headline": "MISIR NEFES KESTİ ÖĞRETMENİ HEIMLICH İLE KURTARDI!",
-          "hook_subheadline": "ŞAHİNBEY'DE KORKU DOLU ANLAR",
-          "detail_lead": "Şahinbey Emine Konukoğlu Anadolu Lisesinde soluk borusuna patlamış mısır kaçan 9. sınıf öğrencisi Zümra, matematik öğretmeninin Heimlich manevrasıyla hayata tutundu.",
-          "detail_paragraphs": [
-            "Gaziantep'in Şahinbey ilçesindeki Emine Konukoğlu Anadolu Lisesinde korku dolu anlar yaşandı. 9. sınıf öğrencisi Zümra Kındıra, teneffüs esnasında yediği patlamış mısırın soluk borusuna kaçması sonucu nefessiz kaldı.",
-            "Öğrencisinin fenalaştığını ve nefes alamadığını fark eden matematik öğretmeni Özgür Ersin Keskin, saniyeler içinde müdahale ederek Heimlich manevrası uyguladı. İki hamlede mısır tanesini çıkartan öğretmen, öğrencisini ölümden döndürdü.",
-            "Kahraman öğretmen Keskin, bu kritik müdahaleyi Milli Eğitim Müdürlüğü tarafından verilen ilk yardım eğitimi sayesinde gerçekleştirdiğini vurgulayarak ilk yardımın önemine dikkat çekti."
-          ]
-        },
-        "background_image": "https://foto.sondakika.com/crop/550x345/webp/haber/2026/12/07/gaziantep-te-ogretmen-soluk-borusuna-misir-kacan-20500842_7188_sd.jpg",
-        "title": "Bir avuç mısır az daha canından ediyordu! İmdadına öğretmeni yetişti",
-        "category": "VATANDAS_IHBAR",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 60.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_21de4a9f_01.jpg",
-          "state/media/sahinbey_21de4a9f_02.jpg"
-        ],
-        "source_urls": [
-          "https://www.sondakika.com/3-sayfa/haber-gaziantep-te-nefes-borusu-tikanan-ogrenciyi-20500843/"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_21de4a9f_01.jpg",
-      "caption": "🚨 Şahinbey'de nefes kesen anlar! Emine Konukoğlu Anadolu Lisesinde teneffüste patlamış mısır yiyen 9. sınıf öğrencisi Zümra Kındıra'nın soluk borusuna mısır kaçtı.\n\nÖğrencisinin tıkanıp nefessiz kaldığını gören matematik öğretmeni Özgür Ersin Keskin, soğukkanlılıkla Heimlich manevrası uyguladı. İki doğru hamleyle öğrencisini yeniden hayata bağlayan kahraman öğretmen, bu hayat kurtaran yöntemi MEB'in ilk yardım kursunda öğrendiğini belirtti.\n\nOkullarda ve günlük hayatta ilk yardım eğitiminin ne kadar hayati olduğunu bir kez daha gördük. Sizce her vatandaşın ilk yardım eğitimi alması zorunlu olmalı mı? Yorumlarda düşüncelerinizi paylaşın! 👇\n\n📰 Kaynak: SonDakika.com\n\n#gaziantep #sahinbey #sahinbeysondakika #gaziantephaber #heimlichmanevrasi #ilkyardim #kahramanogretmen #sondakikagaziantep",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "17941730274128493",
-      "published_at": "2026-12-07T15:37:24.058966+00:00",
-      "created_at": "2026-12-07T15:33:07.283142+00:00"
-    },
     "1f4189c0-2221-4317-9675-1b29f3bafa9b": {
       "id": "1f4189c0-2221-4317-9675-1b29f3bafa9b",
       "cluster_id": "e6d06162-e82a-4a2f-ac94-3b2d79fea637",
@@ -6414,6 +6365,52 @@
       "instagram_media_id": "17956508436346998",
       "published_at": "2026-12-21T15:33:51.330466+00:00",
       "created_at": "2026-12-21T15:31:47.582471+00:00"
+    },
+    "9d37a455-8c33-4cb2-99c3-8557e3500f6f": {
+      "id": "9d37a455-8c33-4cb2-99c3-8557e3500f6f",
+      "cluster_id": "d9e19f82-8ee3-4042-8b92-6ebfbe8285da",
+      "category": "ASAYIS",
+      "template_type": "QUOTE_VOICE",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "b452414c-be40-4490-9689-20942e36b08b",
+        "card_payload": {
+          "template_type": "QUOTE_VOICE",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "ŞAHİNBEY / GÜZELVADİ MAHALLESİ",
+          "logo_path": "assets/logo.jpg",
+          "badge_label": "GÜZELVADİ CİNAYETİ",
+          "quote_text": "“Sürekli tehdit ediliyordum, kaçsam arkamdan vuracaklardı. Bıçağı sadece kendimi korumak ve tedbir için yanıma aldım!”",
+          "speaker_name": "Vedat G.",
+          "speaker_role": "Tutuklu Sanık",
+          "background_image": "state/media/backgrounds/bg_d9e19f82-8ee3-4042-8b92-6ebfbe8285da.jpg",
+          "portrait_image": null,
+          "call_to_action": "Mahallenizdeki sorunları DM üzerinden bize iletebilirsiniz."
+        },
+        "background_image": "state/media/backgrounds/bg_d9e19f82-8ee3-4042-8b92-6ebfbe8285da.jpg",
+        "title": "Gaziantep’teki Cinayet Davasında Çarpıcı Savunma: “Bıçağı Tedbir İçin Aldım”",
+        "category": "ASAYIS",
+        "district": "Şahinbey",
+        "neighborhood": "Güzelvadi Mahallesi",
+        "urgency_score": 8,
+        "explore_score": 66.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_d9e19f82.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/asayis/17425677/gaziantepteki-cinayet-davasinda-carpici-savunma-bicagi-tedbir-icin-aldim"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_d9e19f82.jpg",
+      "caption": "Gaziantep'in Şahinbey ilçesine bağlı Güzelvadi Mahallesi'nde 2 Eylül gecesi çıkan, 21 yaşındaki Yusuf Yürgüç'ün bıçaklanarak hayatını kaybettiği ve Vedat G.'nin silahla yaralandığı kanlı olayın ilk duruşması Gaziantep 1. Ağır Ceza Mahkemesi'nde görüldü. Duruşmaya sanıklar, maktulün yakınları ve taraf avukatları katıldı.\n\nHakim karşısına çıkan tutuklu müşteki sanık Vedat G., husumetlileri tarafından organize şekilde tehdit edildiğini iddia ederek, 'Kaçmaya çalışsam arkamdan vuracaklardı. Bıçağı sadece kendimi savunmak ve tedbir için yanıma aldım' şeklinde savunma yaptı. Diğer tutuklu sanık Yunus Emre Z. ise Vedat G.'nin bıçağı rastgele savurduğunu öne sürdü. Duruşmada tanık olarak dinlenen S.S., maktul Yusuf Yürgüç'ün olay öncesinde telefonla birini arayıp 'Bana silahı hazırla' dediğini iddia etti.\n\nCumhuriyet savcısının mütalaası sonrası ara kararını açıklayan mahkeme heyeti, sanıklar Vedat G. ve Yunus Emre Z.'nin tutukluluk hallerinin devamına ve eksik tedavi evraklarının tamamlanmasına karar vererek duruşmayı erteledi. Sokak aralarında ölümle sonuçlanan bu tür kavgaların ve bireysel silahlanmanın önüne geçmek için sizce hangi tedbirler alınmalı?\n\n📰 Kaynak: Olay Medya\n\n#Gaziantep #Şahinbey #Güzelvadi #GaziantepAdliyesi #SonDakikaGaziantep #Asayiş #Mahkeme",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-21T17:32:00.526062+00:00"
     }
   },
   "seen_articles": {
@@ -6940,7 +6937,12 @@
     "d1d604ea822ee14ae2744acc66abdfc8": "2026-12-21T12:31:33.918959+00:00",
     "b0c721db687b096c77c06184e0982496": "2026-12-21T15:31:50.147828+00:00",
     "ab86e8a635ecbba24e0f346bf33e4006": "2026-12-21T15:31:50.147828+00:00",
-    "ac79a22e5271749ea71afba5a447061e": "2026-12-21T15:31:50.147828+00:00"
+    "ac79a22e5271749ea71afba5a447061e": "2026-12-21T15:31:50.147828+00:00",
+    "6e596f0796c38824954da7f5d6c6e0d5": "2026-12-21T17:32:02.215311+00:00",
+    "037ba2a2f3f58967a279cce68fa6206a": "2026-12-21T17:32:02.215311+00:00",
+    "15c6d0bb048997c89f0572c687c12247": "2026-12-21T17:32:02.215311+00:00",
+    "cf1172486ed45781cd9c6d97f1abed1d": "2026-12-21T17:32:02.215311+00:00",
+    "29c34d83c8e65b3191187ea468f9db1b": "2026-12-21T17:32:02.215311+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
