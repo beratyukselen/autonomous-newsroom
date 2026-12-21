@@ -24,6 +24,7 @@ from newsroom.application.use_cases import (
 )
 from newsroom.core.config import Settings, TenantProfile, get_settings
 from newsroom.core.logging import configure_logging
+from newsroom.domain.content_safety import evaluate_content_safety
 from newsroom.domain.entities import EventClusterEntity, GeneratedPostEntity, RawArticleEntity
 from newsroom.domain.enums import ApprovalStatus, EventCategory, TemplateType
 from newsroom.domain.interfaces.scrapers import ScrapedArticleData
@@ -362,12 +363,22 @@ async def cmd_news_slot(
     geo_filter = GeoRelevanceFilter(profile)
     candidates = []
     stale_ids: list[str] = []
+    safety_blocked_ids: list[str] = []
     for item in unseen_items:
         # Stage 1 Freshness Gate: immediately drop stale RSS or URL-dated archive items
         if item.has_verified_published_at and not is_article_fresh(
             item.published_at, max_age_hours=max_age_hours
         ):
             stale_ids.append(item.external_id)
+            continue
+        # Stage 1 Meta Content Safety Gate: immediately drop suicide/CSAM/graphic gore
+        safety = evaluate_content_safety(f"{item.title} {item.content}")
+        if safety.is_blocked:
+            safety_blocked_ids.append(item.external_id)
+            print(
+                f"🛡️ Meta ihlal riski nedeniyle elendi ({','.join(safety.categories)}): "
+                f"{item.title[:60]}"
+            )
             continue
         geo = geo_filter.evaluate(item.title, item.content, source_name=item.source_name)
         if not geo.is_relevant:
@@ -488,7 +499,7 @@ async def cmd_news_slot(
         print(f"🧹 {len(cross_run_dup_ids)} haber son 48 saatte benzeri işlendiği için atlandı.")
     if not clusters:
         print("ℹ️ Son 48 saatlik tekrar filtresinden sonra yeni haber kalmadı.")
-        repo.mark_articles_seen([*stale_ids, *cross_run_dup_ids])
+        repo.mark_articles_seen([*stale_ids, *safety_blocked_ids, *cross_run_dup_ids])
         if notify_empty:
             await workflow.reviewer.notify_status(
                 f"ℹ️ {source_count_label} tarandı; gelen yeni haberler son 48 saatte zaten "
@@ -573,6 +584,11 @@ async def cmd_news_slot(
             for candidate_url in (a.url or a.external_id,)
             if candidate_url and candidate_url.startswith(("http://", "https://"))
         ]
+        safety_review_note = (
+            "🛡️ Meta İhlal Kalkanı — temizlenen ifadeler:\n• " + "\n• ".join(pkg.safety_notes[:8])
+            if pkg.safety_notes
+            else None
+        )
         outcome = await workflow.submit_post(
             cluster_id=cluster.id,
             title=cluster.canonical_title,
@@ -591,6 +607,7 @@ async def cmd_news_slot(
             has_real_media=any(bool(a.media_urls) for a in articles),
             source_urls=source_urls,
             template_payload=template_payload,
+            review_notes=safety_review_note,
         )
         if outcome.approval_status == ApprovalStatus.REJECTED:
             print(
@@ -605,7 +622,7 @@ async def cmd_news_slot(
             f"| explore={outcome.explore_score} | msg={outcome.telegram_message_id}"
         )
 
-    repo.mark_articles_seen([*stale_ids, *cross_run_dup_ids, *seen_ids])
+    repo.mark_articles_seen([*stale_ids, *safety_blocked_ids, *cross_run_dup_ids, *seen_ids])
     repo.prune_old_records(keep_days=14, media_dir=media_dir)
     if submitted == 0 and notify_empty:
         await workflow.reviewer.notify_status(

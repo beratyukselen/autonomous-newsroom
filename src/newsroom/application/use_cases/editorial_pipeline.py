@@ -7,9 +7,14 @@ from newsroom.application.dto.agent_outputs import (
     EditorialClassification,
     FactCheckSynthesis,
     _tr_upper,
+    sanitize_card_payload_for_instagram,
 )
 from newsroom.application.dto.visual_cards import BaseCardPayload
 from newsroom.core.config import TenantProfile
+from newsroom.domain.content_safety import (
+    evaluate_content_safety,
+    sanitize_caption_for_instagram,
+)
 from newsroom.domain.entities import EventClusterEntity, RawArticleEntity
 from newsroom.domain.interfaces import CardRendererPort
 from newsroom.domain.rules import (
@@ -36,6 +41,7 @@ class ProducedPostPackage:
     card_payload: BaseCardPayload | None = None
     rendered_paths: list[Path] = field(default_factory=list)
     caption: str = ""
+    safety_notes: list[str] = field(default_factory=list)
 
 
 class ProducePostFromClusterUseCase:
@@ -63,6 +69,20 @@ class ProducePostFromClusterUseCase:
         source_texts = [f"{a.title}. {a.content}".strip() for a in source_articles] or [
             cluster.canonical_title
         ]
+
+        # Pre-LLM Zero-Tolerance Meta Safety Gate (drop suicide/CSAM/gore immediately)
+        pre_safety = evaluate_content_safety("\n".join([cluster.canonical_title, *source_texts]))
+        if pre_safety.is_blocked:
+            return ProducedPostPackage(
+                cluster_id=str(cluster.id),
+                trace_id="pre-safety-block",
+                should_publish=False,
+                executed_nodes=["meta_safety_pre_filter"],
+                skip_reason=(
+                    f"Blocked by Meta safety policy ({','.join(pre_safety.categories)}): "
+                    f"{pre_safety.reason}"
+                ),
+            )
 
         media_urls: list[str] = []
         for article in source_articles:
@@ -114,12 +134,13 @@ class ProducePostFromClusterUseCase:
 
         classification = state["classification"]
         art_direction = state["art_direction"]
-        card_payload = art_direction.to_card_payload(
+        raw_card_payload = art_direction.to_card_payload(
             classification=classification,
             background_image=state.get("selected_background", ""),
             brand_name=_tr_upper(profile.display_name),
             instagram_handle=profile.instagram_handle,
         )
+        card_payload, card_sanitizations = sanitize_card_payload_for_instagram(raw_card_payload)
 
         prefix = f"{profile.profile_id}_{str(cluster.id)[:8]}"
         rendered_paths = await self.renderer.render_card(
@@ -141,10 +162,12 @@ class ProducePostFromClusterUseCase:
                 for a in source_articles
             ]
         )
-        final_caption = append_source_attribution(
+        raw_caption = append_source_attribution(
             art_direction.full_caption_with_hashtags(),
             source_labels,
         )
+        sanitized_caption = sanitize_caption_for_instagram(raw_caption)
+        safety_notes = list(dict.fromkeys([*card_sanitizations, *sanitized_caption.replacements]))
 
         return ProducedPostPackage(
             cluster_id=str(cluster.id),
@@ -155,5 +178,6 @@ class ProducePostFromClusterUseCase:
             classification=classification,
             card_payload=card_payload,
             rendered_paths=rendered_paths,
-            caption=final_caption,
+            caption=sanitized_caption.text,
+            safety_notes=safety_notes,
         )
