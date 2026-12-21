@@ -1,69 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "f5d184f4-3462-478a-8886-128bf0afc42d": {
-      "id": "f5d184f4-3462-478a-8886-128bf0afc42d",
-      "cluster_id": "2af3a581-3365-425f-b21e-04b59ae128ee",
-      "category": "ASAYIS",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "5ee573a2-7a8c-435f-b5d1-54faf9b36930",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "GAZİANTEP'TE SOBA KABUSU!",
-          "headline_accent": "6 KİŞİ ETKİLENDİ",
-          "subheadline": "Şahinbey ilçesinde sobadan sızan karbonmonoksit gazından zehirlenen vatandaşlar hastaneye kaldırıldı.",
-          "background_image": "state/media/backgrounds/bg_2af3a581-3365-425f-b21e-04b59ae128ee.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "pin",
-              "highlight_title": "BÖLGE",
-              "body_text": "Şahinbey ilçesi Muhacirosman Mahallesi."
-            },
-            {
-              "icon": "hospital",
-              "highlight_title": "DURUM",
-              "body_text": "Zehirlenen vatandaşlar tedavi altına alındı."
-            },
-            {
-              "icon": "info",
-              "highlight_title": "UYARI",
-              "body_text": "Lodos ve baca zehirlenmelerine karşı dikkat!"
-            }
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_2af3a581-3365-425f-b21e-04b59ae128ee.jpg",
-        "title": "Gaziantep'te soba zehirlenmesi: 6 kişi hastaneye kaldırıldı - Gaziantep Postası",
-        "category": "ASAYIS",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 72.0,
-        "source_count": 2,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_2af3a581.jpg"
-        ],
-        "source_urls": [
-          "https://www.gazianteppostasi.com/asayis/gaziantep-te-soba-zehirlenmesi-6-kisi-hastaneye-kaldirildi",
-          "https://news.google.com/rss/articles/CBMiowFBVV95cUxORlQ5VEFHTG52eXVDYkpjQ3dlMkc4TGRwN0psd21FY0FjdklaRHdnSVlnRGV0Sl9vMUN5NXBSSndaUmdZZ25TT2Ntdm1CVGZDZG95NkpTdUFBV0ZncUtXbEY5ZnF4ZWZHSjdyTGlCYi0yMWNDMnkwUkF2WGJCU3l6ZmR2YzNndHZTeTA2WjhXSk5IbHh6TVBWbEhsYzBCZkdYUWtv?oc=5"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_2af3a581.jpg",
-      "caption": "Gaziantep Şahinbey'den acil haber! Soba zehirlenmesi vakasıyla ilgili ekipler sevk edildi. Detaylar ve gelişmeler için takipte kalın. Siz bu konuda ne düşünüyorsunuz?\n\n📰 Kaynak: Gaziantep Postası\n\n#Gaziantep #Şahinbey #SonDakika #SobaZehirlenmesi #Haber #GaziantepHaber #Asayiş",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "18117532370151264",
-      "published_at": "2026-12-07T09:37:25.590103+00:00",
-      "created_at": "2026-12-07T09:32:06.707234+00:00"
-    },
     "ba66ec98-f7b5-45a7-8b27-90db3deb8a0b": {
       "id": "ba66ec98-f7b5-45a7-8b27-90db3deb8a0b",
       "cluster_id": "b662a62b-fe8f-48a7-bac1-a70f18e17534",
@@ -6568,6 +6505,69 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-21T09:31:45.970191+00:00"
+    },
+    "56745b75-7687-4879-97c8-c16cb0f47c52": {
+      "id": "56745b75-7687-4879-97c8-c16cb0f47c52",
+      "cluster_id": "120d1cd8-01cf-46d1-bd33-7f773a2f63f3",
+      "category": "ASAYIS",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "069356b4-3bcd-4a0a-b54f-eb2d572048e7",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "ŞAHİNBEY'DE OPERASYON",
+          "headline_white": "17 YIL KESİNLEŞMİŞ HAPİSLE ARANIYORDU",
+          "headline_accent": "JASAT KISKIVRAK YAKALADI!",
+          "subheadline": "Uyuşturucu ticaretinden 17 yıl 1 ay 5 gün hapis cezası olan firari A.C., Şahinbey'de JASAT ekiplerinin operasyonuyla yakalanıp cezaevine gönderildi.",
+          "background_image": "https://foto.sondakika.com/crop/1210x0/haber/2026/12/21/gaziantep-te-uyusturucudan-17-yil-cezayla-ara-20546582_sd.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "gavel",
+              "highlight_title": "17 YIL HAPİS",
+              "body_text": "Uyuşturucu ticareti suçundan 17 yıl 1 ay 5 gün kesinleşmiş cezası vardı."
+            },
+            {
+              "icon": "pin",
+              "highlight_title": "ŞAHİNBEY'DE YAKALANDI",
+              "body_text": "Cumhuriyet Başsavcılığı ve JASAT takibiyle adresi tespit edilip yakalandı."
+            },
+            {
+              "icon": "check",
+              "highlight_title": "TUTUKLANDI",
+              "body_text": "Jandarmadaki işlemlerinin ardından cezaevine teslim edildi."
+            }
+          ]
+        },
+        "background_image": "https://foto.sondakika.com/crop/1210x0/haber/2026/12/21/gaziantep-te-uyusturucudan-17-yil-cezayla-ara-20546582_sd.jpg",
+        "title": "Uyuşturucudan 17 yıl hapis cezası kesinleşen şahıs Gaziantep'te tutuklandı - Son Dakika",
+        "category": "ASAYIS",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 72.0,
+        "source_count": 2,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_120d1cd8.jpg"
+        ],
+        "source_urls": [
+          "https://www.sondakika.com/3-sayfa/haber-uyusturucudan-17-yil-hapis-cezasi-kesinlesen-sahis-20546583/",
+          "https://www.cumhuriyet.com.tr/turkiye/17-yil-cezayla-araniyordu-gaziantep-te-yakalandi-2566837"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_120d1cd8.jpg",
+      "caption": "Gaziantep İl Jandarma Komutanlığı ve Cumhuriyet Başsavcılığı koordinesinde aranan şahısların yakalanmasına yönelik yürütülen çalışmalar aralıksız sürüyor. Şahinbey ilçesinde gerçekleştirilen operasyonda JASAT (Jandarma Suç Araştırma Timi) ekipleri firari bir hükümlüyü takibe aldı.\n\nHakkında 'uyuşturucu ve uyarıcı madde ticareti yapma' suçundan 17 yıl 1 ay 5 gün kesinleşmiş hapis cezası bulunan A.C. isimli şahıs, jandarma timlerinin titiz takibi sonucunda Şahinbey'de yakalanarak gözaltına alındı.\n\nİl Jandarma Komutanlığı'ndaki resmi işlemleri tamamlanan hükümlü, çıkarıldığı adli makamlarca tutuklanarak cezaevine gönderildi.\n\nGüvenlik güçlerimizin uyuşturucu tacirlerine ve firarilere karşı yürüttüğü bu kararlı operasyonlar hakkında ne düşünüyorsunuz?\n\n📰 Kaynak: SonDakika.com, Cumhuriyet\n\n#gaziantep #sahinbey #sondakika #jasat #gaziantepasayis #uyusturucuilemucadele #jandarma #gaziantephaber",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-21T12:31:31.987663+00:00"
     }
   },
   "seen_articles": {
@@ -7086,7 +7086,12 @@
     "bbff8fbeb48c0f57b12dc757a985dbb8": "2026-12-21T09:31:47.788813+00:00",
     "7e6aba05f7c5c7ce94cb63724fd612e8": "2026-12-21T09:31:47.788813+00:00",
     "0dd9af0f9bffe8a4e115f833b31386c6": "2026-12-21T09:31:47.788813+00:00",
-    "88c37fc890f0ae449c9fb8d1082bbf92": "2026-12-21T09:31:47.788813+00:00"
+    "88c37fc890f0ae449c9fb8d1082bbf92": "2026-12-21T09:31:47.788813+00:00",
+    "681ae043fa5785494e159a6efc3d2bff": "2026-12-21T12:31:33.918959+00:00",
+    "f905c15f6de025c05dfc39f4b1b35fdd": "2026-12-21T12:31:33.918959+00:00",
+    "40fc565a97d6e296fe0ec8398161a326": "2026-12-21T12:31:33.918959+00:00",
+    "2e423d4d1272d9f9a820e331f35b1ff4": "2026-12-21T12:31:33.918959+00:00",
+    "d1d604ea822ee14ae2744acc66abdfc8": "2026-12-21T12:31:33.918959+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
