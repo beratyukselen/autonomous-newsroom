@@ -6469,6 +6469,68 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-22T17:32:04.703319+00:00"
+    },
+    "f03e2f47-2e62-4a76-acae-8535b3b8b40a": {
+      "id": "f03e2f47-2e62-4a76-acae-8535b3b8b40a",
+      "cluster_id": "ab16de32-85c6-41a1-9abb-b67804f8319b",
+      "category": "EKONOMI",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "ef4bc150-7892-4321-abf4-6eb0b63107f6",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / SON DAKİKA",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "EKONOMİ",
+          "headline_white": "YENİ ASGARİ ÜCRET AÇIKLANDI:",
+          "headline_accent": "NET 36 BİN 521 LİRA!",
+          "subheadline": "Bakan Vedat Işıkhan, asgari ücrete yüzde 30 oranında zam yapıldığını ve yeni tutarın 36 bin 521 TL olarak belirlendiğini resmen duyurdu.",
+          "background_image": "state/media/backgrounds/bg_ab16de32-85c6-41a1-9abb-b67804f8319b.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "info",
+              "highlight_title": "YENİ MAAŞ",
+              "body_text": "Net 36 bin 521 TL"
+            },
+            {
+              "icon": "check",
+              "highlight_title": "ZAM ORANI",
+              "body_text": "Yüzde 30 artış yapıldı"
+            },
+            {
+              "icon": "user",
+              "highlight_title": "AÇIKLAMA",
+              "body_text": "Bakan Vedat Işıkhan duyurdu"
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_ab16de32-85c6-41a1-9abb-b67804f8319b.jpg",
+        "title": "Gaziantep'te Asgari Ücret ŞOKU: 36 bin 521 TL!",
+        "category": "EKONOMI",
+        "district": "Gaziantep",
+        "neighborhood": null,
+        "urgency_score": 9,
+        "explore_score": 57.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_ab16de32.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/ekonomi/17425713/gaziantepte-asgari-ucret-soku-36-bin-521-tl"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_ab16de32.jpg",
+      "caption": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, Asgari Ücret Tespit Komisyonu toplantılarının tamamlanmasının ardından kameralar karşısına geçerek 2027 yılı için geçerli olacak yeni asgari ücreti resmen açıkladı. Yapılan açıklamaya göre asgari ücrete yüzde 30 oranında zam uygulanarak yeni tutar net 36 bin 521 TL olarak belirlendi.\n\nSanayi kenti Gaziantep'te çalışan binlerce asgari ücretli emekçi, yaşam maliyetleri ve çarşı pazar fiyatları karşısında açıklanan bu rakamın beklentileri karşılamadığını belirterek karara tepki gösterdi.\n\nSizce 36 bin 521 TL olarak belirlenen yeni asgari ücret Gaziantep'te bir ailenin geçimi için yeterli mi? Yorumlarda düşüncelerinizi paylaşın.\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #sahinbey #sehitkamil #asgariucret #ekonomi #gaziantephaber #maas",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-22T23:38:44.557985+00:00"
     }
   },
   "seen_articles": {
@@ -7033,7 +7095,13 @@
     "72c558be1492dac8a927daedf45a0fd2": "2026-12-22T15:32:32.230771+00:00",
     "3817889c4d1d4d90b34f35150ed7b324": "2026-12-22T17:32:07.365372+00:00",
     "42ac4c5c088366e32553dfac35ab07f9": "2026-12-22T17:32:07.365372+00:00",
-    "f4b867355028874008e541a74f54631b": "2026-12-22T17:32:07.365372+00:00"
+    "f4b867355028874008e541a74f54631b": "2026-12-22T17:32:07.365372+00:00",
+    "a909c2729712f08f4c216775c229b872": "2026-12-22T23:38:46.657099+00:00",
+    "03934a0482d3730c5185413b855c14c0": "2026-12-22T23:38:46.657099+00:00",
+    "766537cfdb845879fc8826bf7460340a": "2026-12-22T23:38:46.657099+00:00",
+    "3ff2f4f158bd6d7609896e46ea2a2f4e": "2026-12-22T23:38:46.657099+00:00",
+    "ccf4225ae768b091a54262922bafb39f": "2026-12-22T23:38:46.657099+00:00",
+    "4fbf82438b08b8377f583fc283212b98": "2026-12-22T23:38:46.657099+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
