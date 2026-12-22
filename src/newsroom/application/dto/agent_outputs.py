@@ -139,8 +139,8 @@ class ArtDirectionPackage(BaseModel):
         else:
             location = f"GAZİANTEP / {district_upper}"
 
-        # Safety invariant: sensitive/memorial events ALWAYS use respectful Noir Memorial card
-        if (
+        # Safety invariant: Noir Memorial ('BAŞIMIZ SAĞ OLSUN') is ONLY for VEFAT_TAZIYE
+        if classification.category == EventCategory.VEFAT_TAZIYE and (
             classification.is_sensitive_memorial
             or classification.recommended_template == TemplateType.MEMORIAL_CARD
         ):
@@ -175,13 +175,14 @@ class ArtDirectionPackage(BaseModel):
             )
 
         if classification.recommended_template == TemplateType.QUOTE_VOICE:
+            cleaned_quote = self.subheadline.strip().strip("\"“”'«»").strip()
             return QuoteVoicePayload(
                 theme=classification.recommended_theme,
                 brand_name=brand_name,
                 instagram_handle=instagram_handle,
                 location_badge=location,
                 badge_label=self.kicker,
-                quote_text=self.subheadline,
+                quote_text=cleaned_quote or self.subheadline.strip(),
                 speaker_name=self.headline_white,
                 speaker_role=self.headline_accent,
                 background_image=background_image,

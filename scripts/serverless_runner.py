@@ -157,6 +157,35 @@ def _significant_title_tokens(title: str) -> set[str]:
     }
 
 
+_BREAKING_OUTCOME_MILESTONES: tuple[str, ...] = (
+    "tutuklandı",
+    "tutuklama",
+    "gözaltına",
+    "acı haber",
+    "cansız beden",
+    "yaşamını yitirdi",
+    "hayatını kaybetti",
+    "öldü",
+    "ölümü",
+    "kurtarıldı",
+    "bulundu",
+    "karar çıktı",
+    "müebbet",
+    "tahliye",
+    "sonuçlandı",
+)
+
+
+def _is_major_breaking_update(candidate_title: str, recent_fingerprint: str) -> bool:
+    """Allow major follow-up milestones (e.g. 'acı haber geldi', '3 kişi tutuklandı') past dedup."""
+    cand_low = candidate_title.replace("İ", "i").replace("I", "ı").lower()
+    rec_low = recent_fingerprint.replace("İ", "i").replace("I", "ı").lower()
+    return any(
+        milestone in cand_low and milestone not in rec_low
+        for milestone in _BREAKING_OUTCOME_MILESTONES
+    )
+
+
 def _is_duplicate_of_recent_title(
     candidate_title: str,
     candidate_vec: list[float],
@@ -166,23 +195,29 @@ def _is_duplicate_of_recent_title(
 ) -> bool:
     """Return True if candidate matches a story already sent to Telegram within 48 hours."""
     cand_tokens = _significant_title_tokens(candidate_title)
-    for _, rec_tokens, rec_vec in recent_entries:
+    for rec_text, rec_tokens, rec_vec in recent_entries:
+        is_match = False
         if cosine_similarity(candidate_vec, rec_vec) >= similarity_threshold:
-            return True
-        if cand_tokens and rec_tokens:
+            is_match = True
+        elif cand_tokens and rec_tokens:
             shared = cand_tokens & rec_tokens
             union = cand_tokens | rec_tokens
             if len(shared) >= 3 and (len(shared) / len(union)) >= 0.45:
-                return True
-            # Also catch identical distinctive stats + topic (e.g. "3 bin 414 sosyal konut"),
-            # while ignoring calendar years (2020-2035) and day numbers (1-31) that collide easily.
-            shared_nums = {
-                t
-                for t in shared
-                if t.isdigit() and len(t) >= 2 and not (2020 <= int(t) <= 2035) and int(t) > 31
-            }
-            if shared_nums and len(shared) >= 2:
-                return True
+                is_match = True
+            else:
+                # Also catch identical distinctive stats + topic (e.g. "3 bin 414 sosyal konut"),
+                # while ignoring calendar years (2020-2035) and day numbers (1-31).
+                shared_nums = {
+                    t
+                    for t in shared
+                    if t.isdigit() and len(t) >= 2 and not (2020 <= int(t) <= 2035) and int(t) > 31
+                }
+                if shared_nums and len(shared) >= 2:
+                    is_match = True
+        if is_match:
+            if _is_major_breaking_update(candidate_title, rec_text):
+                continue
+            return True
     return False
 
 
@@ -549,6 +584,8 @@ async def cmd_news_slot(
         if not verified_articles:
             continue
         articles = verified_articles
+        if all(a.title != cluster.canonical_title for a in articles):
+            cluster.canonical_title = articles[0].title
 
         try:
             pkg = await producer.execute(

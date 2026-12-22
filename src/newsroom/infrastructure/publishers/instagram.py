@@ -223,6 +223,55 @@ class MetaInstagramGraphPublisher:
             return None
         return None
 
+    async def _publish_container_with_retry(
+        self,
+        client: httpx.AsyncClient,
+        creation_id: str,
+        *,
+        max_attempts: int = 4,
+    ) -> dict[str, Any]:
+        """Call `media_publish` with settle wait + backoff retry for Meta 2207006 propagation."""
+        if self.poll_interval_seconds > 0:
+            await asyncio.sleep(min(1.5, self.poll_interval_seconds))
+
+        retryable_markers = (
+            "2207006",
+            "2207027",
+            "9007",
+            "does not exist",
+            "not available",
+            '"is_transient":true',
+            '"is_transient": true',
+        )
+        last_exc: Exception | None = None
+        for attempt in range(1, max(1, max_attempts) + 1):
+            try:
+                return await self._post_json(
+                    client,
+                    f"{self.business_account_id}/media_publish",
+                    {"creation_id": creation_id},
+                )
+            except RuntimeError as exc:
+                last_exc = exc
+                err_text = str(exc)
+                is_retryable = any(marker in err_text for marker in retryable_markers)
+                if not is_retryable or attempt >= max_attempts:
+                    raise
+                delay = (2.0 * attempt) if self.poll_interval_seconds > 0 else 0.0
+                logger.warning(
+                    "instagram.media_publish_retry",
+                    creation_id=creation_id,
+                    attempt=attempt,
+                    max_attempts=max_attempts,
+                    delay_seconds=delay,
+                    error=err_text[:180],
+                )
+                if delay > 0:
+                    await asyncio.sleep(delay)
+
+        assert last_exc is not None  # pragma: no cover
+        raise last_exc
+
     async def publish_single(self, image_url: str, caption: str) -> PublishedMediaResult:
         """Publish a single-image Instagram feed post via the 2-step container API."""
         async with self._build_client() as client:
@@ -234,11 +283,7 @@ class MetaInstagramGraphPublisher:
             creation_id = str(container["id"])
             await self._wait_for_container_ready(client, creation_id)
 
-            published = await self._post_json(
-                client,
-                f"{self.business_account_id}/media_publish",
-                {"creation_id": creation_id},
-            )
+            published = await self._publish_container_with_retry(client, creation_id)
             media_id = str(published["id"])
             permalink = await self._fetch_permalink(client, media_id)
 
@@ -297,11 +342,7 @@ class MetaInstagramGraphPublisher:
             carousel_id = str(parent["id"])
             await self._wait_for_container_ready(client, carousel_id)
 
-            published = await self._post_json(
-                client,
-                f"{self.business_account_id}/media_publish",
-                {"creation_id": carousel_id},
-            )
+            published = await self._publish_container_with_retry(client, carousel_id)
             media_id = str(published["id"])
             permalink = await self._fetch_permalink(client, media_id)
 
@@ -350,11 +391,7 @@ class MetaInstagramGraphPublisher:
             creation_id = str(container["id"])
             await self._wait_for_container_ready(client, creation_id)
 
-            published = await self._post_json(
-                client,
-                f"{self.business_account_id}/media_publish",
-                {"creation_id": creation_id},
-            )
+            published = await self._publish_container_with_retry(client, creation_id)
             media_id = str(published["id"])
             permalink = await self._fetch_permalink(client, media_id)
 
@@ -413,11 +450,7 @@ class MetaInstagramGraphPublisher:
                 poll_interval_seconds=reel_poll_interval,
             )
 
-            published = await self._post_json(
-                client,
-                f"{self.business_account_id}/media_publish",
-                {"creation_id": creation_id},
-            )
+            published = await self._publish_container_with_retry(client, creation_id)
             media_id = str(published["id"])
             permalink = await self._fetch_permalink(client, media_id)
 
