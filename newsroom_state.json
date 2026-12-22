@@ -6559,6 +6559,70 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-22T09:31:27.477683+00:00"
+    },
+    "59970b8d-c5e6-4fc6-bb50-24c58e98101b": {
+      "id": "59970b8d-c5e6-4fc6-bb50-24c58e98101b",
+      "cluster_id": "45f5acd3-9bd6-4fc5-b030-34fe93840a0a",
+      "category": "TRAFIK",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "OCEAN_CIVIC",
+        "trace_id": "63b99ad8-c2f8-4661-bbf8-e8107e0acbb0",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "OCEAN_CIVIC",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "ŞAHİNBEY / KARATAŞ",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "ÇEVRE YOLUNDA",
+          "headline_accent": "KORKUTAN KAZA",
+          "subheadline": "Üniversite-Karataş bağlantı güzergahında meydana gelen şiddetli kazada yaralananlar hastaneye kaldırıldı.",
+          "background_image": "state/media/backgrounds/bg_c32d6260_v1.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "road",
+              "highlight_title": "Kaza Noktası",
+              "body_text": "Çevre Yolu Karataş bağlantı güzergahı ulaşıma kapandı."
+            },
+            {
+              "icon": "hospital",
+              "highlight_title": "Acil Sevk",
+              "body_text": "Yaralılar ambulanslarla şehirdeki hastanelere götürüldü."
+            },
+            {
+              "icon": "bell",
+              "highlight_title": "Ekipler Bölgede",
+              "body_text": "Polis ve itfaiye yolu güvenli hale getirmek için çalıştı."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_c32d6260_v1.jpg",
+        "title": "Gaziantep Çevre Yolu’nda Trafik Kazası: Ağır Yaralılar Var",
+        "category": "TRAFIK",
+        "district": "Şahinbey",
+        "neighborhood": "Karataş",
+        "urgency_score": 9,
+        "explore_score": 71.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_c32d6260_v1.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/gaziantephaberler-gaziantep/17425693/gaziantep-cevre-yolunda-trafik-kazasi-agir-yaralilar-var"
+        ],
+        "regen_attempt": 1,
+        "parent_post_id": "c32d6260-b4eb-4ca7-9482-742842ff3409"
+      },
+      "rendered_image_path": "state/media/sahinbey_c32d6260_v1.jpg",
+      "caption": "Gaziantep Çevre Yolu'nun Üniversite ile Karataş istikametindeki bağlantı güzergahında araçların karıştığı şiddetli bir trafik kazası meydana geldi. Çarpışmanın etkisiyle araçlarda büyük hasar oluşurken güzergahın bir bölümü kısa süreliğine ulaşıma kapandı.\n\nİhbar üzerine olay yerine çok sayıda polis, itfaiye ve sağlık ekibi sevk edildi. Araçlarda sıkışan ve ağır yaralanan vatandaşlar, ekiplerin müdahalesinin ardından ambulanslarla kentteki çeşitli hastanelere sevk edilerek tedavi altına alındı.\n\nPolis ekipleri kazayla ilgili geniş çaplı inceleme başlatırken, çevre yolunu kullanan sürücülerin dikkatli ve kontrollü seyretmesi istendi. Sizce çevre yolunda bu tip kazaların önüne geçmek için hangi önlemler artırılmalı?\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #sahinbey #karatas #sondakika #gazianteptrafik #trafikkazasi #cevreyolu #asayis",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-22T09:36:03.545850+00:00"
     }
   },
   "seen_articles": {
