@@ -1,68 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "1f4189c0-2221-4317-9675-1b29f3bafa9b": {
-      "id": "1f4189c0-2221-4317-9675-1b29f3bafa9b",
-      "cluster_id": "e6d06162-e82a-4a2f-ac94-3b2d79fea637",
-      "category": "EKONOMI",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "c0da71f3-88c6-4fb3-a03f-ee9338fe1202",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "GAZİANTEP'TE ÇAY VE SİMİT",
-          "headline_accent": "BİLE HARAM OLDU!",
-          "subheadline": "Üretim maliyetleri ile satış fiyatları arasındaki uçurum büyüyor, fahiş artışlar cepleri yakıyor.",
-          "background_image": "state/media/backgrounds/bg_e6d06162-e82a-4a2f-ac94-3b2d79fea637.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "bolt",
-              "highlight_title": "Fahiş Artış",
-              "body_text": "Temel tüketim maddelerindeki fiyatlar tırmanıyor."
-            },
-            {
-              "icon": "info",
-              "highlight_title": "Maliyet Uçurumu",
-              "body_text": "Üretim maliyeti ile satış fiyatı arasında büyük fark var."
-            },
-            {
-              "icon": "check",
-              "highlight_title": "Kalem Kalem",
-              "body_text": "Simit, çay ve kahve fiyatları listelenerek inceleniyor."
-            }
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_e6d06162-e82a-4a2f-ac94-3b2d79fea637.jpg",
-        "title": "Gaziantep'e Çay ve Simit Bile Haram!",
-        "category": "EKONOMI",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 9,
-        "explore_score": 65.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_e6d06162.jpg"
-        ],
-        "source_urls": [
-          "https://www.olaymedya.com/ekonomi/17425305/gaziantepe-cay-ve-simit-bile-haram"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_e6d06162.jpg",
-      "caption": "Gaziantep'te çay, simit ve temel gıda ürünlerindeki fahiş fiyat artışları vatandaşın tepkisini çekiyor! Üretim maliyetleri ile satış fiyatları arasındaki bu büyük uçurumu nasıl değerlendiriyorsunuz? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: Olay Medya\n\n#Gaziantep #Şahinbey #SonDakika #Ekonomi #Simit #Çay #FiyatArtışı #GaziantepHaber #Haber #Gündem",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "18016526819766469",
-      "published_at": "2026-12-08T09:34:14.827972+00:00",
-      "created_at": "2026-12-08T05:32:06.473026+00:00"
-    },
     "a5b6925e-90d0-4ea6-8c47-6f428ce9b2d3": {
       "id": "a5b6925e-90d0-4ea6-8c47-6f428ce9b2d3",
       "cluster_id": "1daba323-4fb3-4c1f-af20-aa6d48699b1e",
@@ -125,68 +63,6 @@
       "instagram_media_id": "18124798883069432",
       "published_at": "2026-12-08T12:34:14.370312+00:00",
       "created_at": "2026-12-08T09:31:21.319403+00:00"
-    },
-    "9098fca8-2ccd-49a0-a0c1-a59f79e7b5ad": {
-      "id": "9098fca8-2ccd-49a0-a0c1-a59f79e7b5ad",
-      "cluster_id": "e42abfbf-fd21-4693-8b82-78478b4a702b",
-      "category": "BELEDIYE",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "OCEAN_CIVIC",
-        "trace_id": "219f17cf-cc68-4ba0-a0a7-a7d4e678dd84",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "OCEAN_CIVIC",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "GÜNCEL REHBER",
-          "headline_white": "GAZİANTEP'TE SEMT PAZARLARI",
-          "headline_accent": "Hangi Gün Nerede Kuruluyor?",
-          "subheadline": "Şahinbey ve Şehitkamil ilçelerinde mahalle mahalle güncel semt pazarı takvimi açıklandı.",
-          "background_image": "https://cdn.olaymedya.com/news/149904.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "calendar",
-              "highlight_title": "GÜNCEL LİSTE",
-              "body_text": "Hangi pazarın hangi gün kurulduğu duyuruldu."
-            },
-            {
-              "icon": "pin",
-              "highlight_title": "İLÇE DAĞILIMI",
-              "body_text": "Şahinbey ve Şehitkamil'deki tüm noktalar belirlendi."
-            },
-            {
-              "icon": "info",
-              "highlight_title": "ADRES REHBERİ",
-              "body_text": "Mahalle bazlı pazar yerlerine kolayca ulaşın."
-            }
-          ]
-        },
-        "background_image": "https://cdn.olaymedya.com/news/149904.jpg",
-        "title": "Gaziantep'te Semt Pazarları Hangi Gün, Nerede Kuruluyor?",
-        "category": "BELEDIYE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 6,
-        "explore_score": 50.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_e42abfbf.jpg"
-        ],
-        "source_urls": [
-          "https://www.olaymedya.com/gaziantephaberler-gaziantep/17425317/gaziantepte-semt-pazarlari-hangi-gun-nerede-kuruluyor"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_e42abfbf.jpg",
-      "caption": "Gaziantep'te semt pazarlarının gün ve adres listesi açıklandı! Şahinbey ve Şehitkamil'de hangi pazar hangi gün kuruluyor? Tüm detaylar rehberimizde.\n\nSiz alışverişlerinizde semt pazarlarını mı yoksa marketleri mi tercih ediyorsunuz? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: Olay Medya\n\n#Gaziantep #Şahinbey #Şehitkamil #SemtPazarı #GaziantepPazar #ŞahinbeyBelediyesi #GüncelRehber #Haber #SonDakika #GaziantepYaşam",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-08T09:33:32.593609+00:00"
     },
     "cc70b3ac-8a35-4dbc-9f7b-3924ef7064bc": {
       "id": "cc70b3ac-8a35-4dbc-9f7b-3924ef7064bc",
@@ -6626,6 +6502,126 @@
       "instagram_media_id": "17913120918600313",
       "published_at": "2026-12-22T09:37:19.964159+00:00",
       "created_at": "2026-12-22T09:36:03.545850+00:00"
+    },
+    "b36b765b-b33c-49ac-a088-d62e924431cf": {
+      "id": "b36b765b-b33c-49ac-a088-d62e924431cf",
+      "cluster_id": "a6543373-6aa4-4a37-9672-096b42b01aea",
+      "category": "ASAYIS",
+      "template_type": "MEMORIAL_CARD",
+      "template_payload": {
+        "theme": "NOIR_MEMORIAL",
+        "trace_id": "65582ffa-87c7-4cc9-89b5-8e2af73b3fb9",
+        "card_payload": {
+          "template_type": "MEMORIAL_CARD",
+          "theme": "NOIR_MEMORIAL",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "ŞEHİTKAMİL / 15 TEMMUZ MAHALLESİ",
+          "logo_path": "assets/logo.jpg",
+          "header_badge": "BAŞIMIZ SAĞ OLSUN",
+          "person_name": "ŞEHİTKAMİL'DE İŞ MERKEZİNDE",
+          "person_subtitle": "KORKUTAN YANGIN",
+          "portrait_image": null,
+          "message_body": "15 Temmuz Mahallesi'ndeki ofis binasında çıkan yangında yoğun dumandan etkilenen 1'i çocuk 3 kişi ekiplerce tahliye edilerek hastaneye kaldırıldı.",
+          "funeral_info": "Gaziantep'in Şehitkamil ilçesi 15 Temmuz Mahallesi'nde bulunan bir iş merkezinde henüz belirlenemeyen bir sebeple yangın meydana geldi. İçerisinde çalışma ofisleri, terapi merkezi ile zayıflama merkezinin bulunduğu binada yükselen yoğun dumanlar paniğe yol açtı."
+        },
+        "title": "GÜNCELLEME - Gaziantep'te ofiste çıkan yangında 3 kişi öldü - Habertürk",
+        "category": "ASAYIS",
+        "district": "Şehitkamil",
+        "neighborhood": "15 Temmuz Mahallesi",
+        "urgency_score": 9,
+        "explore_score": 75.0,
+        "source_count": 2,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_a6543373.jpg"
+        ],
+        "source_urls": [
+          "https://www.mersinhabermerkezi.com/gaziantepte-is-merkezinde-yangin-faciasi-3-kisi-agir-yaralandi",
+          "https://www.olaymedya.com/asayis/17425699/gaziantepte-is-merkezinde-yangin-faciasi-3-kisi-agir-yaralandi"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_a6543373.jpg",
+      "caption": "Gaziantep'in Şehitkamil ilçesine bağlı 15 Temmuz Mahallesi'nde yer alan bir iş merkezinde henüz belirlenemeyen bir nedenle yangın çıktı. İçerisinde ofisler, terapi ve zayıflama merkezlerinin faaliyet gösterdiği binada dumanlar kısa sürede tüm katları sardı.\n\nOlay yerine hızla intikal eden itfaiye ekipleri, binada mahsur kalarak yoğun dumandan etkilenen 1'i çocuk toplam 3 kişiyi tahliye etti. Sağlık ekiplerince olay yerinde ilk müdahalesi yapılan yaralılar, ambulanslarla Gaziantep Üniversitesi Hastanesi ve Gaziantep Çocuk Hastanesi'ne sevk edildi.\n\nYangın ekiplerin yoğun çalışmasıyla söndürülürken olayla ilgili resmi inceleme başlatıldı. Yaralılara acil şifalar diliyoruz.\n\nİş yerlerinde yangın güvenliği tedbirlerinin yeterli olduğunu düşünüyor musunuz?\n\n📰 Kaynak: Mersin Haber Merkezi, Olay Medya\n\n#gaziantep #şehitkamil #sondakika #gaziantephaber #15temmuzmahallesi #itfaiye #asayis",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-22T12:32:05.372509+00:00"
+    },
+    "aa9518fb-2217-4aa5-a009-49f57c4ee269": {
+      "id": "aa9518fb-2217-4aa5-a009-49f57c4ee269",
+      "cluster_id": "a8e68be8-6d7c-4be7-9c74-86f8f5ff62ab",
+      "category": "BELEDIYE",
+      "template_type": "VIRAL_CAROUSEL",
+      "template_payload": {
+        "media_kind": "REEL",
+        "quiz_topic": "gaziantep",
+        "voice_engine": "gemini-aoede",
+        "video_path": "state/media/sahinbey_quiz_gaziantep_20261222_1532.mp4",
+        "cover_image_path": "state/media/sahinbey_quiz_gaziantep_20261222_1532_cover.jpg",
+        "duration_seconds": 83.51295833333332,
+        "question_count": 10,
+        "quiz_questions": [
+          {
+            "question": "Gaziantep'in plaka kodu kaçtır?",
+            "answer": "27"
+          },
+          {
+            "question": "Gaziantep Hayvanat Bahçesi hangi meşhur tabiat ormanının içindedir?",
+            "answer": "Burç Ormanı"
+          },
+          {
+            "question": "1635'ten beri açık olan Gaziantep'in en eski kahvehanesi hangisidir?",
+            "answer": "Tahmis Kahvesi"
+          },
+          {
+            "question": "Gaziantep'in kuruluk ve baharatlarıyla ünlü tarihi çarşısı hangisidir?",
+            "answer": "Elmacı Pazarı"
+          },
+          {
+            "question": "Antik kentiyle de bilinen Gaziantep'in en eski mesire alanı neresidir?",
+            "answer": "Dülükbaba"
+          },
+          {
+            "question": "Zeugma Antik Kenti Gaziantep'in hangi ilçesi sınırlarında yer alır?",
+            "answer": "Nizip"
+          },
+          {
+            "question": "Gaziantep'e özgü, padişah kaftanı da dikilen meşhur ipekli dokuma nedir?",
+            "answer": "Kutnu kumaşı"
+          },
+          {
+            "question": "Şahinbey Parkı içinde raylar üzerinde kayılan eğlenceli aktivite nedir?",
+            "answer": "Dağ Kızağı"
+          },
+          {
+            "question": "Gaziantep mutfağında ekşi tat veren ham üzüme ne ad verilir?",
+            "answer": "Goruk"
+          },
+          {
+            "question": "Havalimanının bulunduğu, narıyla meşhur Gaziantep ilçesi hangisidir?",
+            "answer": "Oğuzeli"
+          }
+        ],
+        "title": "🎬 GAZİANTEP SORU-CEVAP — Gaziantep'i ne kadar tanıyorsun?",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 60.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_quiz_gaziantep_20261222_1532_cover.jpg"
+        ],
+        "source_urls": []
+      },
+      "rendered_image_path": "state/media/sahinbey_quiz_gaziantep_20261222_1532_cover.jpg",
+      "caption": "Gaziantep soru-cevap:\n10 soruda Gaziantep.\n\nSen kaçını bildin? Skorunu yoruma yaz, arkadaşını etiketle! 👇\n📲 Daha fazlası için @sahinbeysondakika hesabını takip et!\n\n#gaziantep #şahinbey #gaziantepsorucevap #gaziantephaber #şahinbeysondakika #bilgiyarışması #sorucevap #keşfet",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-22T12:33:38.597421+00:00"
     }
   },
   "seen_articles": {
@@ -7170,7 +7166,12 @@
     "99bd2022b8dfb42d7cc4ea3fd1ec909b": "2026-12-22T09:31:29.713525+00:00",
     "08c8f87101879e9fdfbbd56f613bfe64": "2026-12-22T09:31:29.713525+00:00",
     "5820618e8ce48571c0969a937d4dcc4d": "2026-12-22T09:31:29.713525+00:00",
-    "03d28e65f3571b611f7f46d5bab060fe": "2026-12-22T09:31:29.713525+00:00"
+    "03d28e65f3571b611f7f46d5bab060fe": "2026-12-22T09:31:29.713525+00:00",
+    "6190f856cd4d4fdb84fce73adf195b21": "2026-12-22T12:32:07.137053+00:00",
+    "eef0c70bdac436da50ea26223cfdc810": "2026-12-22T12:32:07.137053+00:00",
+    "3b52314490776cccc7e15754707bb298": "2026-12-22T12:32:07.137053+00:00",
+    "e70790b9e56347e61401880caf21d910": "2026-12-22T12:32:07.137053+00:00",
+    "d6049257add1837efb9cb1550d5c1f40": "2026-12-22T12:32:07.137053+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
@@ -7203,17 +7204,29 @@
     "pharmacy:20261220": "e2df3c87-1250-46fe-809c-c623d7758f4f",
     "morning_brief:20261221": "53b83180-d9bc-48e7-b3de-89662cd1e409",
     "pharmacy:20261221": "ea49a56a-24c1-4605-8ecc-c801cce0c552",
-    "morning_brief:20261222": "cb3341e4-3467-4547-ad28-15f6c5bf5bec"
+    "morning_brief:20261222": "cb3341e4-3467-4547-ad28-15f6c5bf5bec",
+    "quiz_reel:20261222": "aa9518fb-2217-4aa5-a009-49f57c4ee269"
   },
   "pending_edits": {},
   "quiz_history": {
     "topics": [
+      "gaziantep",
       "tarih",
       "yemek",
       "sive",
       "sahinbey"
     ],
     "answers": [
+      "27",
+      "Burç Ormanı",
+      "Tahmis Kahvesi",
+      "Elmacı Pazarı",
+      "Dülükbaba",
+      "Nizip",
+      "Kutnu kumaşı",
+      "Dağ Kızağı",
+      "Goruk",
+      "Oğuzeli",
       "Şahin Bey",
       "Şehitkamil",
       "Karayılan",
