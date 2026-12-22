@@ -212,3 +212,62 @@ def test_major_breaking_update_escapes_48h_dedup() -> None:
         runner._is_duplicate_of_recent_title(arrest_update, [0.95, 0.05, 0.0], recent_entries)
         is False
     )
+
+
+@pytest.mark.asyncio
+async def test_pharmacy_story_only_mode_skips_feed_and_publishes_story(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    import cv2
+    import numpy as np
+
+    from newsroom.application.dto.visual_cards import PharmacyDutyPayload, PharmacyItem
+    from newsroom.infrastructure.publishers.instagram import DryRunInstagramPublisher
+    from newsroom.infrastructure.publishers.telegram_bot import DryRunTelegramNotifier
+
+    runner = _load_serverless_runner()
+    profile = Settings(active_profile="sahinbey").load_tenant_profile()
+    assert profile.publishing.pharmacy_story_only is True
+    assert "22:00" in profile.publishing.publish_slots
+
+    def _write_png(p: Path) -> Path:
+        p.parent.mkdir(parents=True, exist_ok=True)
+        img = np.zeros((32, 32, 3), dtype=np.uint8)
+        ok, enc = cv2.imencode(".png", img)
+        assert ok
+        p.write_bytes(enc.tobytes())
+        return p
+
+    class _FakeScraper:
+        async def fetch_duty_card(self, *, district: str) -> PharmacyDutyPayload:
+            return PharmacyDutyPayload(
+                duty_start_label="22 ARALIK 2026 SALI AKŞAMINDAN",
+                duty_end_label="23 ARALIK 2026 ÇARŞAMBA SABAHINA KADAR",
+                pharmacies=[
+                    PharmacyItem(name="Test Eczanesi", address="Karataş Mah.", phone="03420000000")
+                ],
+            )
+
+    class _FakeRenderer:
+        async def render_card(
+            self, *, payload: Any, output_dir: Path, filename_prefix: str
+        ) -> list[Path]:
+            return [_write_png(output_dir / f"{filename_prefix}.png")]
+
+        async def render_story_reshare(self, *, output_path: Path, **kwargs: Any) -> Path:
+            assert kwargs["cta_primary"] == "NÖBETÇİ ECZANELER"
+            return _write_png(output_path)
+
+    fake_pub = DryRunInstagramPublisher()
+    fake_tg = DryRunTelegramNotifier()
+    monkeypatch.setattr(runner, "GaziantepPharmacyScraper", lambda: _FakeScraper())
+    monkeypatch.setattr(runner, "PlaywrightCardRenderer", lambda: _FakeRenderer())
+    monkeypatch.setattr(runner, "create_instagram_publisher", lambda _s: fake_pub)
+    monkeypatch.setattr(runner, "create_telegram_notifier", lambda _s: fake_tg)
+
+    await runner.cmd_pharmacy(tmp_path)
+    assert len(fake_pub.published_history) == 1
+    assert fake_pub.published_history[0].get("is_story") is True
+    assert "Hikayede Otomatik Yayınlandı" in fake_tg.status_messages[0]
+    assert "ana akış temiz" in fake_tg.status_messages[0]

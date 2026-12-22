@@ -47,6 +47,7 @@ class PublishingPolicyConfig(BaseModel):
 
     max_daily_ai_posts: int = Field(default=5, ge=1, le=20)
     include_daily_pharmacy: bool = True
+    pharmacy_story_only: bool = True
     min_gap_minutes: int = Field(default=120, ge=0, le=720)
     min_explore_urgency: int = Field(default=5, ge=1, le=10)
     breaking_override_urgency: int = Field(default=9, ge=1, le=10)

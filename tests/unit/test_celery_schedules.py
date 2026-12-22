@@ -52,6 +52,7 @@ def test_beat_schedule_matches_sahinbey_profile() -> None:
         "editorial-slot-1530",
         "editorial-slot-1830",
         "editorial-slot-2030",
+        "editorial-slot-2200",
     }
     assert beat["daily-pharmacy-duty"]["task"] == "newsroom.generate_daily_pharmacy_card"
     assert beat["daily-pharmacy-duty"]["schedule"]._orig_hour == "17"
