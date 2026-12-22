@@ -1,279 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "a5b6925e-90d0-4ea6-8c47-6f428ce9b2d3": {
-      "id": "a5b6925e-90d0-4ea6-8c47-6f428ce9b2d3",
-      "cluster_id": "1daba323-4fb3-4c1f-af20-aa6d48699b1e",
-      "category": "ASAYIS",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "e527b367-6ceb-41f4-9887-a747f5a87cd8",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "ŞAHİNBEY / SANAYİ MAHALLESİ",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "POLİS ARACI İLE ŞÜPHELİ OTOMOBİL",
-          "headline_accent": "Kafa Kafaya Çarpıştı: 8 Yaralı!",
-          "subheadline": "Gaziantep Şahinbey'de hırsızlık şüphelilerini kovalayan sivil polis aracı kaza yaptı, 2'si polis 8 kişi yaralandı.",
-          "background_image": "state/media/backgrounds/bg_1daba323-4fb3-4c1f-af20-aa6d48699b1e.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "road",
-              "highlight_title": "Sanayi Mahallesi",
-              "body_text": "Sabah erken saatlerde meydana geldi."
-            },
-            {
-              "icon": "hospital",
-              "highlight_title": "8 Yaralı",
-              "body_text": "2'si polis memuru hastanelere kaldırıldı."
-            },
-            {
-              "icon": "gavel",
-              "highlight_title": "Geniş Çaplı Soruşturma",
-              "body_text": "Olayla ilgili soruşturma başlatıldı."
-            }
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_1daba323-4fb3-4c1f-af20-aa6d48699b1e.jpg",
-        "title": "Gaziantep’te Hırsızlık Şüphelileriyle Polis Aracı Kafa Kafaya Çarpıştı! 8 yaralı - Gaziantep Haber",
-        "category": "ASAYIS",
-        "district": "Şahinbey",
-        "neighborhood": "Sanayi Mahallesi",
-        "urgency_score": 9,
-        "explore_score": 83.0,
-        "source_count": 2,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_1daba323.jpg"
-        ],
-        "source_urls": [
-          "https://www.memohaber.com/amp/gaziantepte-hirsizlik-suphelileriyle-polis-araci-kafa-kafaya-carpisti-8-yarali-84255",
-          "https://www.olaymedya.com/asayis/17425312/gaziantepte-hirsizlik-kovalamacasi-kanli-bitti-ikisi-polis-8-yarali"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_1daba323.jpg",
-      "caption": "Gaziantep'in Şahinbey ilçesinde nefes kesen kovalamaca kaza ile bitti! Sanayi Mahallesi'nde hırsızlık şüphelilerini takip eden sivil polis aracı ile şüpheli otomobil kafa kafaya çarpıştı. Kazada 2'si polis memuru olmak üzere toplam 8 kişi yaralandı. Yaralılar hastaneye kaldırılırken olayla ilgili soruşturma başlatıldı.\n\nSizce şehir içi takip ve operasyonlarda bu tür kazaları önlemek için hangi güvenlik önlemleri alınmalı? Yorumlarda buluşalım 👇\n\n#Gaziantep #Şahinbey #SanayiMahallesi #SonDakika #Asayiş #Polis #Kaza #GaziantepHaber\n\n📰 Kaynak: Gaziantep Haber, Olay Medya\n\n#Gaziantep #Şahinbey #SanayiMahallesi #SonDakika #Asayiş #Polis #Kaza #GaziantepHaber #Haber #Gündem",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "18124798883069432",
-      "published_at": "2026-12-08T12:34:14.370312+00:00",
-      "created_at": "2026-12-08T09:31:21.319403+00:00"
-    },
-    "cc70b3ac-8a35-4dbc-9f7b-3924ef7064bc": {
-      "id": "cc70b3ac-8a35-4dbc-9f7b-3924ef7064bc",
-      "cluster_id": "972d423c-26fa-4bf5-80c3-8846891c2378",
-      "category": "BELEDIYE",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "0f3e6024-0152-479d-8e7e-c6cf19e5fdf5",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "HALK SAĞLIĞINI TEHDİT EDEN",
-          "headline_accent": "MARKETE KAPATMA CEZASI!",
-          "subheadline": "Gaziantep'in Şahinbey ilçesinde yapılan denetimlerde halk sağlığını riske attığı tespit edilen bir markete mühür vurularak kapatma cezası uygulandı.",
-          "background_image": "state/media/backgrounds/bg_972d423c-26fa-4bf5-80c3-8846891c2378.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "pin",
-              "highlight_title": "ŞAHİNBEY",
-              "body_text": "İlçe genelinde market denetimi gerçekleştirildi."
-            },
-            {
-              "icon": "gavel",
-              "highlight_title": "CEZA UYGULANDI",
-              "body_text": "Sağlığı tehdit eden market mühürlendi."
-            },
-            {
-              "icon": "info",
-              "highlight_title": "DENETİMLER",
-              "body_text": "Halk sağlığı için incelemeler sürecek."
-            }
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_972d423c-26fa-4bf5-80c3-8846891c2378.jpg",
-        "title": "Şahinbey’de halk sağlığıyla oynayan markete kapatma cezası! - Haber 342",
-        "category": "BELEDIYE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 48.0,
-        "source_count": 1,
-        "has_real_media": false,
-        "rendered_paths": [
-          "state/media/sahinbey_972d423c.jpg"
-        ],
-        "source_urls": [
-          "https://www.haber342.com/amp/haber/29295171/sahinbeyde-halk-sagligiyla-oynayan-markete-kapatma-cezasi?__cf_chl_rt_tk=CjQ6rzfq3aUFgP_URWW5qtJV-SOcEUyBF004fDQWyASMItMZ6k1zRr0eeSfD-evPbVSj_D5cA1yhi_oRafoCdMqgNnXrECjCZ12Zm_fPTpBPE58peRy58kBk9lYwd1w4x51LL8qGDT5VnYcs6yYyytJxaq_m34tPEjU"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_972d423c.jpg",
-      "caption": "🚨 Şahinbey'de halk sağlığına geçit yok!\n\nŞahinbey ilçesinde gerçekleştirilen denetimlerde vatandaşların sağlığını tehlikeye attığı belirlenen bir markete mühür vurularak kapatma cezası uygulandı.\n\nEkiplerin ilçe genelinde gıda satışı yapan işletmelere yönelik sıkı denetimlerini sürdüreceği bildirildi.\n\n💬 Alışveriş yaptığınız marketlerde son kullanma tarihi ve hijyen kurallarına dikkat ediyor musunuz? Yorumlarda düşüncelerinizi paylaşın!\n\n📰 Kaynak: Haber 342\n\n#Gaziantep #Şahinbey #ŞahinbeyHaber #GaziantepHaber #SonDakikaGaziantep #HalkSağlığı #ZabıtaDenetimi #GaziantepSonDakika",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-08T12:33:57.927363+00:00"
-    },
-    "23489ce6-5e01-4381-ab67-bee8e7ebb60d": {
-      "id": "23489ce6-5e01-4381-ab67-bee8e7ebb60d",
-      "cluster_id": "972d423c-26fa-4bf5-80c3-8846891c2378",
-      "category": "BELEDIYE",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "OCEAN_CIVIC",
-        "trace_id": "0f3e6024-0152-479d-8e7e-c6cf19e5fdf5",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "OCEAN_CIVIC",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "HALK SAĞLIĞINI TEHDİT EDEN",
-          "headline_accent": "MARKETE KAPATMA CEZASI!",
-          "subheadline": "Gaziantep'in Şahinbey ilçesinde yapılan denetimlerde halk sağlığını riske attığı tespit edilen bir markete mühür vurularak kapatma cezası uygulandı.",
-          "background_image": "state/media/backgrounds/bg_cc70b3ac_v1.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "pin",
-              "highlight_title": "ŞAHİNBEY",
-              "body_text": "İlçe genelinde market denetimi gerçekleştirildi."
-            },
-            {
-              "icon": "gavel",
-              "highlight_title": "CEZA UYGULANDI",
-              "body_text": "Sağlığı tehdit eden market mühürlendi."
-            },
-            {
-              "icon": "info",
-              "highlight_title": "DENETİMLER",
-              "body_text": "Halk sağlığı için incelemeler sürecek."
-            }
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_cc70b3ac_v1.jpg",
-        "title": "Şahinbey’de halk sağlığıyla oynayan markete kapatma cezası! - Haber 342",
-        "category": "BELEDIYE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 48.0,
-        "source_count": 1,
-        "has_real_media": false,
-        "rendered_paths": [
-          "state/media/sahinbey_cc70b3ac_v1.jpg"
-        ],
-        "source_urls": [
-          "https://www.haber342.com/amp/haber/29295171/sahinbeyde-halk-sagligiyla-oynayan-markete-kapatma-cezasi?__cf_chl_rt_tk=CjQ6rzfq3aUFgP_URWW5qtJV-SOcEUyBF004fDQWyASMItMZ6k1zRr0eeSfD-evPbVSj_D5cA1yhi_oRafoCdMqgNnXrECjCZ12Zm_fPTpBPE58peRy58kBk9lYwd1w4x51LL8qGDT5VnYcs6yYyytJxaq_m34tPEjU"
-        ],
-        "regen_attempt": 1,
-        "parent_post_id": "cc70b3ac-8a35-4dbc-9f7b-3924ef7064bc"
-      },
-      "rendered_image_path": "state/media/sahinbey_cc70b3ac_v1.jpg",
-      "caption": "🚨 Şahinbey'de halk sağlığına geçit yok!\n\nŞahinbey ilçesinde gerçekleştirilen denetimlerde vatandaşların sağlığını tehlikeye attığı belirlenen bir markete mühür vurularak kapatma cezası uygulandı.\n\nEkiplerin ilçe genelinde gıda satışı yapan işletmelere yönelik sıkı denetimlerini sürdüreceği bildirildi.\n\n💬 Alışveriş yaptığınız marketlerde son kullanma tarihi ve hijyen kurallarına dikkat ediyor musunuz? Yorumlarda düşüncelerinizi paylaşın!\n\n📰 Kaynak: Haber 342\n\n#Gaziantep #Şahinbey #ŞahinbeyHaber #GaziantepHaber #SonDakikaGaziantep #HalkSağlığı #ZabıtaDenetimi #GaziantepSonDakika",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-08T12:38:47.636743+00:00"
-    },
-    "50e411ad-74fa-4d39-a0ba-1ed5d1c24a0e": {
-      "id": "50e411ad-74fa-4d39-a0ba-1ed5d1c24a0e",
-      "cluster_id": "3d67c509-9cb4-42ad-9367-7e8e14406f07",
-      "category": "ECZANE",
-      "template_type": "PHARMACY_DUTY",
-      "template_payload": {
-        "card_payload": {
-          "template_type": "PHARMACY_DUTY",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "city_badge": "GAZİANTEP",
-          "district_title": "ŞAHİNBEY",
-          "slogan": "Sağlığınız Her Zaman Önceliğimiz",
-          "duty_start_label": "8 ARALIK 2026 SALI AKŞAMINDAN",
-          "duty_end_label": "9 ARALIK 2026 ÇARŞAMBA SABAHINA KADAR",
-          "background_image": null,
-          "pharmacies": [
-            {
-              "name": "GÖKÇE AĞAR ECZANESİ",
-              "address": "Ünaldı mahallesi hasip dürri caddesi no 48/a (ulucanlar cami-sağlık ocağı karşısı)",
-              "phone": "0 (342) 225-77-81"
-            },
-            {
-              "name": "UGUR ECZANESI",
-              "address": "İstiklal Mh 62 Nolu Sk.N:95/B (Kafadar Sağlık Ocağı Karşısı)",
-              "phone": "0 (342) 338-11-10"
-            },
-            {
-              "name": "HÜRRIYET ECZANESİ",
-              "address": "Barak Mh.Hasipdürrü Cd.N:283 (Ocaklar Sağlık Ocağıyanı)",
-              "phone": "0 (342) 225-96-97"
-            },
-            {
-              "name": "KEREM ECZANESİ",
-              "address": "Binevler Mahallesi Üniversite Bulvarı No:156/F (Akademi Hastanesi Yanı)",
-              "phone": "0 (342) 225-26-26"
-            },
-            {
-              "name": "SEHER BALCI ECZANESİ",
-              "address": "İbni Sina Mahallesi 190011 Nolu Sokak Vip Life Sitesi E Blok No:3EG (Şehir Hastanesi Karşısı)",
-              "phone": "0 (546) 915-13-25"
-            },
-            {
-              "name": "YILMAZ ECZANESİ",
-              "address": "Güneykent Mah. 282 Nolu Sok. No:7/B (500 Evler Sağlık Ocağı Bitişiği-Sembol Market Karşısı)",
-              "phone": "0 (549) 132-47-46"
-            },
-            {
-              "name": "NECIP DEMIR ECZANESI",
-              "address": "Gaziantep Üniversite Hastanesi Karşısı.Üst Geçit Yanı",
-              "phone": "0 (342) 323-85-85"
-            },
-            {
-              "name": "KARATAŞ BERAT ECZANESİ",
-              "address": "Şahintepe mah. 133394 nolu cad no:10C/A-B (karataş 2. Bölge Evkur'un 100 metre ilerisi Ergün elektrik yanı)",
-              "phone": "0 (342) 343-10-11"
-            }
-          ]
-        },
-        "title": "8 ARALIK 2026 SALI AKŞAMINDAN — Şahinbey Nöbetçi Eczaneler",
-        "category": "ECZANE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 60.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_pharmacy_20261208_1731.jpg"
-        ],
-        "source_urls": [
-          "https://www.gaziantepeo.org.tr/nobetci-eczaneler"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_pharmacy_20261208_1731.jpg",
-      "caption": "💊 8 ARALIK 2026 SALI AKŞAMINDAN — Gaziantep Şahinbey Nöbetçi Eczaneleri\n\nŞahinbey ilçemizde bugün nöbetçi olan 8 eczanenin güncel adres ve telefon bilgileri görselde yer almaktadır. 🏥\n\nAcil şifalar dileriz. İhtiyacı olabilecek sevdiklerinizle paylaşmayı ve kaydetmeyi unutmayın! 👇\n\n📰 Kaynak: Gaziantep Eczacı Odası\n\n#şahinbey #gaziantep #nöbetçieczane #şahinbeynöbetçieczane #sahinbeysondakika",
-      "approval_status": "AUTO_APPROVED",
-      "instagram_media_id": "18121787269901002",
-      "published_at": "2026-12-08T14:31:50.294775+00:00",
-      "created_at": "2026-12-08T14:31:42.215084+00:00"
-    },
     "1393dfc7-3e27-4541-b067-125d25529b48": {
       "id": "1393dfc7-3e27-4541-b067-125d25529b48",
       "cluster_id": "72bb0fb5-c977-45fb-a26a-48d193eec755",
@@ -6709,6 +6436,52 @@
       "instagram_media_id": "18116242433266409",
       "published_at": "2026-12-22T14:31:38.848645+00:00",
       "created_at": "2026-12-22T14:31:30.667922+00:00"
+    },
+    "6d138ddf-6e90-4044-a523-1fc9ea14d536": {
+      "id": "6d138ddf-6e90-4044-a523-1fc9ea14d536",
+      "cluster_id": "3b9c44a8-1fb1-4db4-8a8a-fe46306a3057",
+      "category": "BELEDIYE",
+      "template_type": "QUOTE_VOICE",
+      "template_payload": {
+        "theme": "OCEAN_CIVIC",
+        "trace_id": "06093fe7-2a57-42bb-90e5-72f7a0f61fd2",
+        "card_payload": {
+          "template_type": "QUOTE_VOICE",
+          "theme": "OCEAN_CIVIC",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "ŞEHİTKAMİL / ÇIKSORUT",
+          "logo_path": "assets/logo.jpg",
+          "badge_label": "ŞEHİTKAMİL BELEDİYESİ",
+          "quote_text": "\"Gaziantep FK birkaç kişinin değil, bu şehrin ortak değeridir. Gelin hep birlikte tribünleri dolduralım, takımımıza sahip çıkalım.\"",
+          "speaker_name": "Umut Yılmaz",
+          "speaker_role": "Şehitkamil Belediye Başkanı",
+          "background_image": "https://cdn.olaymedya.com/news/150331.jpg",
+          "portrait_image": null,
+          "call_to_action": "Mahallenizdeki sorunları DM üzerinden bize iletebilirsiniz."
+        },
+        "background_image": "https://cdn.olaymedya.com/news/150331.jpg",
+        "title": "Yılmaz’dan Gaziantep FK’ya destek çağrısı",
+        "category": "BELEDIYE",
+        "district": "Şehitkamil",
+        "neighborhood": "Çıksorut",
+        "urgency_score": 5,
+        "explore_score": 43.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_3b9c44a8.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/spor/17425703/yilmazdan-gaziantep-fkya-destek-cagrisi"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_3b9c44a8.jpg",
+      "caption": "Şehitkamil Belediye Başkanı Umut Yılmaz, saha çalışmaları doğrultusunda Çıksorut ve Göllüce mahallelerinde esnaf ve vatandaşlarla bir araya geldi. Görev süresinde bir belediye başkanının 8-9 yılda yapacağı hizmetleri 1 yıla sığdırdıklarını ifade eden Yılmaz, kırsal mahallelere futbol sahaları, düğün alanları ve meydanlar kazandırdıklarını, Karşıyaka'daki sosyal kompleksin daha büyüğünü ise Gazikent Mahallesi'ne inşa edeceklerini duyurdu. Belediyenin uygun fiyatlı sosyal tesis hamleleriyle esnafla değil, fırsatçılıkla mücadele ettiklerini vurguladı.\n\nZiyaretinde şehrin spor markası Gaziantep FK için de açık çağrıda bulunan Başkan Yılmaz, maçlara katılımın yaklaşık 200 kişiye kadar düşmesini üzüntüyle karşıladıklarını belirterek kulübün birkaç şahsın değil tüm kentin ortak değeri olduğunu söyledi. Takımın ligde güçlü kalabilmesi adına belediye olarak ellerinden gelen desteği vereceklerini kaydeden Yılmaz, tüm Gazianteplileri tribünleri doldurmaya ve takıma sahip çıkmaya davet etti.\n\nSizce Gaziantep FK'nın maçlarında tribünleri doldurmak için neler yapılmalı?\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #sehitkamil #umutyilmaz #gaziantepfk #ciksorut #golluce #gazikent #sahinbeysondakika",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-22T15:32:30.233937+00:00"
     }
   },
   "seen_articles": {
@@ -7258,7 +7031,19 @@
     "eef0c70bdac436da50ea26223cfdc810": "2026-12-22T12:32:07.137053+00:00",
     "3b52314490776cccc7e15754707bb298": "2026-12-22T12:32:07.137053+00:00",
     "e70790b9e56347e61401880caf21d910": "2026-12-22T12:32:07.137053+00:00",
-    "d6049257add1837efb9cb1550d5c1f40": "2026-12-22T12:32:07.137053+00:00"
+    "d6049257add1837efb9cb1550d5c1f40": "2026-12-22T12:32:07.137053+00:00",
+    "369047adc02240770f261a74aaf010b3": "2026-12-22T15:32:32.230771+00:00",
+    "ae7a51de465ceb6fc866f1a7f2104966": "2026-12-22T15:32:32.230771+00:00",
+    "ca3df13f322c45f3dd0b71e2b4dd851a": "2026-12-22T15:32:32.230771+00:00",
+    "ef2bead3cca8b542da08657fa870e926": "2026-12-22T15:32:32.230771+00:00",
+    "b1d2275dd88cce68d0a12c5c1fdf07be": "2026-12-22T15:32:32.230771+00:00",
+    "2a4731efe763bec18f884c8c285dfdfa": "2026-12-22T15:32:32.230771+00:00",
+    "bd2039277e3a6850e9b684f422ffe3c7": "2026-12-22T15:32:32.230771+00:00",
+    "6077ea3e81cde1214d018b7750480069": "2026-12-22T15:32:32.230771+00:00",
+    "2139a4bf71552ffe3151c24d8acb8bd3": "2026-12-22T15:32:32.230771+00:00",
+    "09bd09c9f755f395e44aadca8949be70": "2026-12-22T15:32:32.230771+00:00",
+    "282c403f056ebcf239ac9a31ced2ccce": "2026-12-22T15:32:32.230771+00:00",
+    "72c558be1492dac8a927daedf45a0fd2": "2026-12-22T15:32:32.230771+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
