@@ -16,6 +16,7 @@ from newsroom.domain.content_safety import (
     evaluate_content_safety,
     sanitize_image_prompt_for_instagram,
 )
+from newsroom.domain.enums import EventCategory, TemplateType, VisualTheme
 from newsroom.domain.interfaces.ai import (
     ImageGeneratorPort,
     LLMOpsTracerPort,
@@ -61,8 +62,12 @@ CLASSIFIER_SYSTEM_PROMPT = (
     "kentsel dönüşüm) veya Gaziantep FK önemli maç/transfer gelişmeleri. "
     "(2-4 puan — DÜŞÜK KEŞFET): Rutin protokol ziyaretleri ('Vali'yi ziyaret etti', 'makamında "
     "kabul etti'), kurumsal eğitim/seminer, sıradan plaket/yarışma/toplantı bültenleri. "
-    "Vefat/şehit/taziye haberlerinde is_sensitive_memorial=True ve NOIR_MEMORIAL tema seçmek "
-    "zorunludur. QUOTE_VOICE şablonunu yalnızca haberde dikkat çekici doğrudan bir konuşma/"
+    "VEFAT/TAZİYE KARTI KURALI (ÇOK ÖNEMLİ): `MEMORIAL_CARD` ('BAŞIMIZ SAĞ OLSUN') ve "
+    "`is_sensitive_memorial=True` YALNIZCA tekil bir şehit veya bilinen bir kişinin vefat/cenaze "
+    "ilanı haberlerinde (`category=VEFAT_TAZIYE`) seçilebilir! Yangın, trafik kazası, asayiş, "
+    "iş kazası veya yaralı haberlerinde (vefat olsa dahi, hele ki sadece yaralı/tahliye varsa "
+    "ASLA!) `MEMORIAL_CARD` seçme; bu haberlerde her zaman `BREAKING_NEWS` veya `VIRAL_CAROUSEL` "
+    "seç. QUOTE_VOICE şablonunu yalnızca haberde dikkat çekici doğrudan bir konuşma/"
     "açıklama alıntısı varsa seç; aksi halde BREAKING_NEWS veya VIRAL_CAROUSEL tercih et. "
     "Eğer haber Gaziantep/Şahinbey dışı olup ILCE=Türkiye olarak geliyorsa: YALNIZCA tüm "
     "Türkiye'yi derinden ilgilendiren çok kritik ulusal olaylarda (5.0+ büyük deprem, savaş/"
@@ -87,6 +92,11 @@ ART_DIRECTOR_SYSTEM_PROMPT = (
     "yaz. Kaynakta bilgi varken 'mahkemede yaşananlar dikkat çekti', 'şoke eden detay', "
     "'yerel bir esnaf', 'o fırın', 'belirtilen adres' gibi içi boş clickbait ifadelerle haberi "
     "ASLA yarım bırakma (kaynakta gerçekten yoksa uydurma). "
+    "DOĞAL YEREL MUHABİR DİLİ (YAPAY ZEKA KLİŞELERİ YASAK): Açıklamaya ASLA 'yürekleri ağza "
+    "getiren', 'Edinilen bilgilere göre', 'büyük paniğe yol açtı', 'kan donduran', 'şoke eden "
+    "detay', 'feci bir olay yaşandı' gibi basmakalıp yapay zeka ifadeleriyle BAŞLAMA! İlk cümlede "
+    "doğrudan olayın ne olduğunu, nerede ve ne zaman yaşandığını sade, akıcı, gerçek bir yerel "
+    "gazeteci diliyle yaz. "
     "HASHTAG KURALI: `instagram_caption` metninin içine ASLA `#hashtag` YAZMA! Tüm hashtag'leri "
     "yalnızca `hashtags` listesine (en fazla 8 adet, tekil) koy. "
     "INSTAGRAM İHLAL KORUMA DİLİ (ÇOK ÖNEMLİ — HEM KART BAŞLIĞINDA HEM AÇIKLAMADA UYGULA): "
@@ -237,18 +247,39 @@ class NewsroomMultiAgentGraph:
             user_prompt=user_prompt,
             response_model=EditorialClassification,
         )
+        cls = res.parsed
+        # Hard guard: MEMORIAL_CARD ('BAŞIMIZ SAĞ OLSUN') is strictly reserved for confirmed
+        # VEFAT_TAZIYE notices — never fires, accidents, crime, or injury-only stories.
+        if cls.is_sensitive_memorial or cls.recommended_template == TemplateType.MEMORIAL_CARD:
+            summary_low = fact_check.verified_summary.replace("İ", "i").replace("I", "ı").lower()
+            has_confirmed_memorial = cls.category == EventCategory.VEFAT_TAZIYE and any(
+                cue in summary_low
+                for cue in ("vefat", "şehit", "cenaze", "taziye", "başımız sağ", "toprağa ver")
+            )
+            if not has_confirmed_memorial:
+                cls = cls.model_copy(
+                    update={
+                        "is_sensitive_memorial": False,
+                        "recommended_template": TemplateType.BREAKING_NEWS,
+                        "recommended_theme": (
+                            VisualTheme.CRIMSON_ALERT
+                            if cls.recommended_theme == VisualTheme.NOIR_MEMORIAL
+                            else cls.recommended_theme
+                        ),
+                    }
+                )
         await self.tracer.record_generation(
             trace_id=state["trace_id"],
             agent_name="geo_classifier",
             model_name=res.model_name,
             input_preview=user_prompt,
-            output_preview=res.parsed.model_dump_json(),
+            output_preview=cls.model_dump_json(),
             prompt_tokens=res.prompt_tokens,
             completion_tokens=res.completion_tokens,
             latency_ms=res.latency_ms,
         )
         nodes = [*state.get("executed_nodes", []), "geo_classifier"]
-        return {"classification": res.parsed, "executed_nodes": nodes}
+        return {"classification": cls, "executed_nodes": nodes}
 
     def _route_after_fact_check(
         self,
