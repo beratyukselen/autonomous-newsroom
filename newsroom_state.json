@@ -6434,6 +6434,69 @@
       "instagram_media_id": "18103406588536384",
       "published_at": "2026-12-22T05:01:57.438336+00:00",
       "created_at": "2026-12-22T05:01:57.438424+00:00"
+    },
+    "52d32a20-bcd6-4a6e-8a6b-a7d825be2a97": {
+      "id": "52d32a20-bcd6-4a6e-8a6b-a7d825be2a97",
+      "cluster_id": "a3146b6a-1990-41f1-bac7-13b076b7a434",
+      "category": "BELEDIYE",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "EMERALD_GOOD",
+        "trace_id": "4bf3a8bb-ec42-4782-a24a-601b14a25fe3",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "EMERALD_GOOD",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "ŞAHİNBEY'DE AİLEYE DEV DESTEK",
+          "headline_white": "581 ÇİFT MEZUN OLDU",
+          "headline_accent": "EVLİLİK VE ÇOCUK DESTEKLERİ AÇIKLANDI",
+          "subheadline": "Evlilik Okulu'nda eğitim alan 581 çift sertifikalarına kavuştu. Başkan Mehmet Tahmazoğlu, evleneceklere nakdi destek ve çocuk yardımlarının detaylarını açıkladı.",
+          "background_image": "https://www.sahinbey.bel.tr/upload/tr/resim/haberyonetimi/21122026160620_1095_582_id_11090.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "family",
+              "highlight_title": "581 Çift Mezun",
+              "body_text": "Bugüne kadar projeden toplam 72 bin 607 kişi yararlandı."
+            },
+            {
+              "icon": "star",
+              "highlight_title": "250 Bin TL'ye Kadar",
+              "body_text": "50 bin TL hibe ve yaş grubuna göre evlilik kredisi desteği."
+            },
+            {
+              "icon": "check",
+              "highlight_title": "Çocuk Yardımları",
+              "body_text": "3. çocukta aylık 10 bin TL destek ve 1 yıl bebek bezi karşılanıyor."
+            }
+          ]
+        },
+        "background_image": "https://www.sahinbey.bel.tr/upload/tr/resim/haberyonetimi/21122026160620_1095_582_id_11090.jpg",
+        "title": "Şahinbey'de 581 Çift Evlilik Okulu'ndan Sertifika Aldı",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 7,
+        "explore_score": 67.0,
+        "source_count": 2,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_a3146b6a.jpg"
+        ],
+        "source_urls": [
+          "https://www.sahinbey.bel.tr/haber/1/11090/sahinbeyde-581-cift-evlilik-okulundan-sertifika-aldi.aspx",
+          "https://sirinnar.net/detay/sahinbey-de-581-cift-evlilik-okulu-ndan-sertifika-aldi.html"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_a3146b6a.jpg",
+      "caption": "Şahinbey Belediyesi'nin 2009 yılında başlattığı ve marka tescili bulunan Evlilik Okulu Projesi'nde eğitimlerini tamamlayan 581 çift, düzenlenen törenle sertifikalarını teslim aldı. Böylece projeden yararlanan toplam kişi sayısı 72 bin 607'ye ulaştı.\n\nTörende konuşan Şahinbey Belediye Başkanı Mehmet Tahmazoğlu, evlenecek çiftlere belediye olarak 50 bin TL nakdi hibe verdiklerini açıkladı. Hükümetin sağladığı 2 yıl geri ödemesiz faizsiz evlilik kredisiyle birleştiğinde, 25 yaşına kadar evlenen çiftlere toplam 250 bin TL, 25-30 yaş arasındaki çiftlere ise 200 bin TL destek imkânı sunuluyor.\n\nAilelere yönelik genişletilen sosyal destekleri de paylaşan Tahmazoğlu; ikinci çocuktan itibaren 3 yıl boyunca aylık 1.500 TL (devlet katkısıyla 5 yıl) nakdi destek ödendiğini, üçüncü çocuk sahibi olan ailelere belediye ve devletin 5'er bin liralık katkısıyla aylık toplam 10 bin TL yardım sağlandığını aktardı. Ayrıca ikinci ve sonraki çocukların 1 yıllık bebek bezi belediye tarafından karşılanırken, ilçe genelinde 29 bin üniversite öğrencisine de nakdi destek veriliyor.\n\nSizce gençlerin yuva kurması ve ailelerin desteklenmesi için sunulan bu yardımlar yeterli mi?\n\n📰 Kaynak: Şahinbey Belediyesi, Şirinnar\n\n#sahinbey #gaziantep #mehmettahmazoglu #evlilikokulu #sahinbeybelediyesi #sosyalyardim #ailevesosyalhizmetler #gaziantephaber",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-22T05:31:42.808904+00:00"
     }
   },
   "seen_articles": {
@@ -6965,7 +7028,14 @@
     "037ba2a2f3f58967a279cce68fa6206a": "2026-12-21T17:32:02.215311+00:00",
     "15c6d0bb048997c89f0572c687c12247": "2026-12-21T17:32:02.215311+00:00",
     "cf1172486ed45781cd9c6d97f1abed1d": "2026-12-21T17:32:02.215311+00:00",
-    "29c34d83c8e65b3191187ea468f9db1b": "2026-12-21T17:32:02.215311+00:00"
+    "29c34d83c8e65b3191187ea468f9db1b": "2026-12-21T17:32:02.215311+00:00",
+    "e0bcd22a8078d523a9d4a3cfa5642f89": "2026-12-22T05:31:44.804982+00:00",
+    "7f725c0ba8bb1332f943ba4ea976c576": "2026-12-22T05:31:44.804982+00:00",
+    "af4be61ef793d9e39ebf98a5d06bf3f2": "2026-12-22T05:31:44.804982+00:00",
+    "c1cfc58e8d46ac515cbfba011d4aa368": "2026-12-22T05:31:44.804982+00:00",
+    "2f41477b2da00149d0f5afe74699ffbb": "2026-12-22T05:31:44.804982+00:00",
+    "32338261643adcaf8d32edd661498a70": "2026-12-22T05:31:44.804982+00:00",
+    "95c03699e7125f7ef458d104d0bb5eb3": "2026-12-22T05:31:44.804982+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
