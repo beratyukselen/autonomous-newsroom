@@ -25,8 +25,8 @@
  * Cloudflare Cron Triggers (UTC -> Istanbul = UTC+3):
  *   - "45 4 * * *"             -> 07:45 Istanbul (morning-brief: Gaziantep weather+FX+fuel Story)
  *   - "0 5 * * *"              -> 08:00 Istanbul (outages: GASKİ water outage auto-publish)
- *   - "30 5,9,12,15,17 * * *"  -> 08:30, 12:30, 15:30, 18:30, 20:30 Istanbul (news-slot)
- *   - "30 14 * * *"            -> 17:30 Istanbul (pharmacy: Şahinbey on-duty pharmacies + Story)
+ *   - "30 5,9,12,15,17,19 * * *" -> 08:30, 12:30, 15:30, 18:30, 20:30, 22:30 Istanbul (news-slot)
+ *   - "30 14 * * *"              -> 17:30 Istanbul (pharmacy: Şahinbey on-duty pharmacies Story)
  */
 
 const ACK_LABELS = {
@@ -43,6 +43,7 @@ const CRON_TASK_MAP = {
   "0 5 * * *": "outages",
   "30 14 * * *": "pharmacy",
   "30 5,9,12,15,17 * * *": "news-slot",
+  "30 5,9,12,15,17,19 * * *": "news-slot",
 };
 
 function toBase64Utf8(text) {

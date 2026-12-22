@@ -322,9 +322,11 @@ def test_publishing_policy_api_endpoint() -> None:
     data = resp.json()
     assert data["max_daily_ai_posts"] == 5
     assert data["include_daily_pharmacy"] is True
+    assert data["pharmacy_story_only"] is True
     assert data["min_gap_minutes"] == 120
     assert data["breaking_override_urgency"] == 9
-    assert len(data["publish_slots"]) == 5
+    assert len(data["publish_slots"]) == 6
+    assert "22:00" in data["publish_slots"]
 
 
 class _StubCardRenderer:
