@@ -15,6 +15,7 @@ from zoneinfo import ZoneInfo
 
 import structlog
 
+from newsroom.application.dto.agent_outputs import _tr_upper
 from newsroom.application.use_cases import (
     EditorialPublishingUseCase,
     ProducePostFromClusterUseCase,
@@ -543,12 +544,33 @@ async def cmd_news_slot(
             )
         return
 
-    # Rank by viral Explore score + multi-source corroboration bonus (+14 per extra outlet)
+    # Rank by viral Explore score + multi-source corroboration (+14/outlet) + authentic real photo
+    # priority (+18 when cluster has a real newsroom photo, minimizing artificial AI drawings).
+    def _has_authentic_non_agency_photo(cluster_articles: list[RawArticleEntity]) -> bool:
+        from newsroom.domain.rules import is_agency_protected_media
+
+        for art in cluster_articles:
+            txt = f"{art.title} {art.content}"
+            for img_url in art.media_urls:
+                if (
+                    img_url
+                    and not is_placeholder_or_logo_media(img_url)
+                    and not is_agency_protected_media(
+                        img_url,
+                        source_name=art.source_name or "",
+                        article_text=txt,
+                    )
+                ):
+                    return True
+        return False
+
     clusters.sort(
         key=lambda row: (
-            row[3] + min(len(row[1]) - 1, 3) * 14.0,
+            row[3]
+            + min(len(row[1]) - 1, 3) * 14.0
+            + (18.0 if _has_authentic_non_agency_photo(row[1]) else 0.0),
+            _has_authentic_non_agency_photo(row[1]),
             len(row[1]),
-            any(bool(a.media_urls) for a in row[1]),
         ),
         reverse=True,
     )
@@ -669,7 +691,7 @@ async def cmd_news_slot(
 
 
 async def cmd_pharmacy(state_dir: Path) -> None:
-    """Render today's live Şahinbey on-duty pharmacy card and auto-publish (or HITL)."""
+    """Render today's live Şahinbey on-duty pharmacy card and publish (Story-only or Feed+Story)."""
     settings = get_settings()
     profile = settings.load_tenant_profile()
     now_local = datetime.now(ZoneInfo(profile.timezone))
@@ -686,7 +708,8 @@ async def cmd_pharmacy(state_dir: Path) -> None:
 
     district = profile.region.primary_district
     payload = await GaziantepPharmacyScraper().fetch_duty_card(district=district)
-    png_paths = await PlaywrightCardRenderer().render_card(
+    renderer = PlaywrightCardRenderer()
+    png_paths = await renderer.render_card(
         payload=payload,
         output_dir=media_dir,
         filename_prefix=f"{profile.profile_id}_pharmacy_{date_slug}_{time_slug}",
@@ -701,6 +724,93 @@ async def cmd_pharmacy(state_dir: Path) -> None:
     auto_publish = TemplateType.PHARMACY_DUTY.value in set(
         profile.publishing.auto_approve_templates
     )
+
+    # Story-only mode keeps the main Instagram profile grid clean (no daily routine low-like cards)
+    # while still delivering every on-duty pharmacy to followers' 9:16 Stories every evening.
+    if auto_publish and profile.publishing.pharmacy_story_only:
+        publisher = create_instagram_publisher(settings)
+        notifier = create_telegram_notifier(settings)
+        allow_fallback = isinstance(publisher, DryRunInstagramPublisher)
+        story_jpegs: list[Path] = []
+        for idx, card_jpg in enumerate(jpg_paths, start=1):
+            story_png = (
+                media_dir / f"{profile.profile_id}_pharmacy_{date_slug}_{time_slug}_story_{idx}.png"
+            )
+            await renderer.render_story_reshare(
+                post_image=card_jpg,
+                output_path=story_png,
+                instagram_handle=profile.instagram_handle,
+                brand_name=_tr_upper(profile.display_name),
+                location_badge=f"GAZİANTEP / {_tr_upper(district)}",
+                slide_count=len(jpg_paths),
+                cta_primary="NÖBETÇİ ECZANELER",
+                cta_secondary="KAYDET & PAYLAŞ",
+                footer_chip="NÖBETÇİ ECZANE",
+            )
+            story_jpegs.append(_export_jpegs([story_png])[0])
+            # Clean up intermediate 4:5 card JPEG once framed into 9:16 Story JPEG
+            card_jpg.unlink(missing_ok=True)
+
+        try:
+            if not allow_fallback:
+                await sync_media_to_git_cdn(
+                    state_dir=state_dir,
+                    media_paths=story_jpegs,
+                    public_media_base_url=settings.public_media_base_url,
+                )
+            story_urls = resolve_public_media_urls(
+                story_jpegs,
+                settings.public_media_base_url,
+                allow_local_fallback=allow_fallback,
+                convert_local_png_to_jpeg=False,
+            )
+            published_ids: list[str] = []
+            last_res = None
+            for s_url in story_urls:
+                last_res = await publisher.publish_story(s_url)
+                published_ids.append(last_res.media_id)
+        except Exception as exc:
+            with contextlib.suppress(Exception):
+                await notifier.notify_status(
+                    "⚠️ <b>Nöbetçi Eczane otomatik hikayesi başarısız oldu:</b>\n"
+                    f"<code>{html.escape(str(exc)[:300])}</code>"
+                )
+            raise
+
+        assert last_res is not None
+        entity = GeneratedPostEntity(
+            cluster_id=uuid4(),
+            template_type=TemplateType.PHARMACY_DUTY,
+            template_payload={
+                "title": f"{payload.duty_start_label} — {district} Nöbetçi Eczaneler",
+                "is_story_only": True,
+                "utility_kind": "PHARMACY_STORY",
+                "rendered_paths": [str(p) for p in story_jpegs],
+                "story_image_path": str(story_jpegs[0]),
+                "story_media_id": published_ids[0],
+                "story_media_ids": published_ids,
+            },
+            rendered_image_path=str(story_jpegs[0]),
+            caption=caption,
+            approval_status=ApprovalStatus.AUTO_APPROVED,
+            instagram_media_id=published_ids[0],
+            published_at=last_res.published_at,
+        )
+        saved = await repo.create_post(entity, category=EventCategory.ECZANE)
+        repo.set_daily_marker(marker, str(saved.id))
+        mode_tag = " [DRY-RUN]" if last_res.dry_run else ""
+        ids_str = ", ".join(f"<code>{mid}</code>" for mid in published_ids)
+        await notifier.notify_status(
+            f"💊 <b>Nöbetçi Eczaneler Hikayede Otomatik Yayınlandı{mode_tag}!</b>\n"
+            f"🏥 {len(payload.pharmacies)} eczane ({len(story_jpegs)} hikaye — ana akış temiz)\n"
+            f"🆔 Hikaye ID: {ids_str}"
+        )
+        print(
+            f"💊 Nöbetçi eczane kartı yalnızca Hikayede yayınlandı: "
+            f"stories={published_ids} | pharmacies={len(payload.pharmacies)}"
+        )
+        return
+
     workflow = _build_workflow(
         settings,
         profile,

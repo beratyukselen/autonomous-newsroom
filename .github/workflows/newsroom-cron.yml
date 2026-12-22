@@ -1,6 +1,9 @@
 name: 24/7 Serverless Newsroom (0 TL Cron)
 
 on:
+  schedule:
+    # 22:00 Istanbul (19:00 UTC) late evening breaking-news sweep (catches evening developments)
+    - cron: "0 19 * * *"
   repository_dispatch:
     types:
       - scheduled_newsroom_slot

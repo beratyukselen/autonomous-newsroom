@@ -152,6 +152,7 @@ schedules:
 publishing:
   max_daily_ai_posts: 5
   include_daily_pharmacy: true
+  pharmacy_story_only: true
   min_gap_minutes: 120
   min_explore_urgency: 5
   breaking_override_urgency: 9
@@ -163,6 +164,7 @@ publishing:
     - "15:30"
     - "18:30"
     - "20:30"
+    - "22:00"
   auto_approve_templates:
     - "PHARMACY_DUTY"
     - "POWER_OUTAGE"
