@@ -6497,6 +6497,68 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-22T05:31:42.808904+00:00"
+    },
+    "c32d6260-b4eb-4ca7-9482-742842ff3409": {
+      "id": "c32d6260-b4eb-4ca7-9482-742842ff3409",
+      "cluster_id": "45f5acd3-9bd6-4fc5-b030-34fe93840a0a",
+      "category": "TRAFIK",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "63b99ad8-c2f8-4661-bbf8-e8107e0acbb0",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "ŞAHİNBEY / KARATAŞ",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "ÇEVRE YOLUNDA FECİ KAZA:",
+          "headline_accent": "AĞIR YARALILAR VAR",
+          "subheadline": "Üniversite ile Karataş bağlantı güzergahında araçların karıştığı şiddetli kazada ağır yaralılar hastaneye kaldırıldı, yol bir süre kapandı.",
+          "background_image": "state/media/backgrounds/bg_45f5acd3-9bd6-4fc5-b030-34fe93840a0a.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "Kaza Noktası",
+              "body_text": "Üniversite - Karataş istikameti çevre yolu bağlantısı"
+            },
+            {
+              "icon": "hospital",
+              "highlight_title": "Sağlık Durumu",
+              "body_text": "Ağır yaralanan vatandaşlar ambulanslarla hastanelere sevk edildi"
+            },
+            {
+              "icon": "road",
+              "highlight_title": "Trafik Durumu",
+              "body_text": "Bölgede ekiplerin müdahalesi sonrası ulaşım kontrollü sağlanıyor"
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_45f5acd3-9bd6-4fc5-b030-34fe93840a0a.jpg",
+        "title": "Gaziantep Çevre Yolu’nda Trafik Kazası: Ağır Yaralılar Var",
+        "category": "TRAFIK",
+        "district": "Şahinbey",
+        "neighborhood": "Karataş",
+        "urgency_score": 9,
+        "explore_score": 71.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_45f5acd3.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/gaziantephaberler-gaziantep/17425693/gaziantep-cevre-yolunda-trafik-kazasi-agir-yaralilar-var"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_45f5acd3.jpg",
+      "caption": "Gaziantep Çevre Yolu'nun Üniversite ile Karataş istikametindeki bağlantı güzergahında araçların karıştığı şiddetli bir trafik kazası meydana geldi. Çarpışmanın etkisiyle araçlarda büyük hasar oluşurken güzergahın bir bölümü kısa süreliğine ulaşıma kapandı.\n\nİhbar üzerine olay yerine çok sayıda polis, itfaiye ve sağlık ekibi sevk edildi. Araçlarda sıkışan ve ağır yaralanan vatandaşlar, ekiplerin müdahalesinin ardından ambulanslarla kentteki çeşitli hastanelere sevk edilerek tedavi altına alındı.\n\nPolis ekipleri kazayla ilgili geniş çaplı inceleme başlatırken, çevre yolunu kullanan sürücülerin dikkatli ve kontrollü seyretmesi istendi. Sizce çevre yolunda bu tip kazaların önüne geçmek için hangi önlemler artırılmalı?\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #sahinbey #karatas #sondakika #gazianteptrafik #trafikkazasi #cevreyolu #asayis",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-22T09:31:27.477683+00:00"
     }
   },
   "seen_articles": {
@@ -7035,7 +7097,13 @@
     "c1cfc58e8d46ac515cbfba011d4aa368": "2026-12-22T05:31:44.804982+00:00",
     "2f41477b2da00149d0f5afe74699ffbb": "2026-12-22T05:31:44.804982+00:00",
     "32338261643adcaf8d32edd661498a70": "2026-12-22T05:31:44.804982+00:00",
-    "95c03699e7125f7ef458d104d0bb5eb3": "2026-12-22T05:31:44.804982+00:00"
+    "95c03699e7125f7ef458d104d0bb5eb3": "2026-12-22T05:31:44.804982+00:00",
+    "1d98c4f5ab4aa0c6e78a77a305929733": "2026-12-22T09:31:29.713525+00:00",
+    "f254d5050fd1c1623bb9f02795b04f04": "2026-12-22T09:31:29.713525+00:00",
+    "99bd2022b8dfb42d7cc4ea3fd1ec909b": "2026-12-22T09:31:29.713525+00:00",
+    "08c8f87101879e9fdfbbd56f613bfe64": "2026-12-22T09:31:29.713525+00:00",
+    "5820618e8ce48571c0969a937d4dcc4d": "2026-12-22T09:31:29.713525+00:00",
+    "03d28e65f3571b611f7f46d5bab060fe": "2026-12-22T09:31:29.713525+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
