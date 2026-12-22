@@ -1,68 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "1393dfc7-3e27-4541-b067-125d25529b48": {
-      "id": "1393dfc7-3e27-4541-b067-125d25529b48",
-      "cluster_id": "72bb0fb5-c977-45fb-a26a-48d193eec755",
-      "category": "ELEKTRIK",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "AMBER_UTILITY",
-        "trace_id": "a98d99ff-1ee9-4750-8502-f29331795635",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "AMBER_UTILITY",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "NURDAĞI / İÇERİ̇SU",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "NURDAĞI'NDA KESİNTİ",
-          "headline_white": "NURDAĞI'NDA DİKKAT",
-          "headline_accent": "ELEKTRİKLER KESİLECEK",
-          "subheadline": "10 Aralık Perşembe günü Nurdağı'nda şebeke iyileştirme çalışmaları nedeniyle planlı elektrik kesintisi uygulanacak.",
-          "background_image": "state/media/backgrounds/bg_72bb0fb5-c977-45fb-a26a-48d193eec755.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "clock",
-              "highlight_title": "SAAT ARALIĞI",
-              "body_text": "10:00 - 12:30 (2.5 Saat)"
-            },
-            {
-              "icon": "pin",
-              "highlight_title": "ETKİLENEN BÖLGE",
-              "body_text": "İçerisu & Salmanobası İçerisu"
-            },
-            {
-              "icon": "bolt",
-              "highlight_title": "KESİNTİ NEDENİ",
-              "body_text": "Şebeke İyileştirme Çalışması"
-            }
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_72bb0fb5-c977-45fb-a26a-48d193eec755.jpg",
-        "title": "Nurdağı Gaziantep 10-12-2026 Elektrik Kesintisi Hakkında Detaylar - Güncel Kesintiler",
-        "category": "ELEKTRIK",
-        "district": "Nurdağı",
-        "neighborhood": "İçeri̇su",
-        "urgency_score": 8,
-        "explore_score": 58.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_72bb0fb5.jpg"
-        ],
-        "source_urls": [
-          "https://guncelkesintiler.com/gaziantep/nurdagi/elektrik/nurdagi-gaziantep-10-12-2026-elektrik-kesintisi-hakkinda-detaylar/"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_72bb0fb5.jpg",
-      "caption": "⚡ Nurdağı'nda Yaşayanların Dikkatine!\n\nToroslar EDAŞ tarafından paylaşılan verilere göre, 10 Aralık 2026 tarihinde Nurdağı ilçemizde şebeke iyileştirme çalışmaları sebebiyle planlı elektrik kesintisi yaşanacaktır.\n\n📍 Etkilenen Yerler: İçerisu ve Salmanobası İçerisu Mahalleleri\n⏰ Kesinti Süresi: 10:00 - 12:30 (Yaklaşık 2.5 saat)\n🔧 Çalışma Nedeni: Şebeke iyileştirme\n\nCihazlarınızın zarar görmemesi için kesinti öncesinde gerekli önlemleri almayı unutmayın.\n\nBulunduğunuz mahallede son zamanlarda elektrik kesintileri sıklaştı mı? Görüşlerinizi yorumlarda paylaşın!\n\n📰 Kaynak: Toroslar EDAŞ\n\n#gaziantep #nurdağı #nurdagielektrik #elektrikkesintisi #gaziantephaber #sahinbeysondakika #toroslaredaş",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-08T15:35:10.940374+00:00"
-    },
     "d0422687-5a2d-46cb-be09-48a85c6814a3": {
       "id": "d0422687-5a2d-46cb-be09-48a85c6814a3",
       "cluster_id": "972d423c-26fa-4bf5-80c3-8846891c2378",
@@ -6482,6 +6420,55 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-22T15:32:30.233937+00:00"
+    },
+    "dc0ffcd4-e460-40ac-8dd2-14b88fc14804": {
+      "id": "dc0ffcd4-e460-40ac-8dd2-14b88fc14804",
+      "cluster_id": "6516926e-9fed-48bf-b553-8b72f714a74e",
+      "category": "BELEDIYE",
+      "template_type": "VIRAL_CAROUSEL",
+      "template_payload": {
+        "theme": "OCEAN_CIVIC",
+        "trace_id": "ee2d5a47-c93e-4d7b-9766-27dbfbc78a1d",
+        "card_payload": {
+          "template_type": "VIRAL_CAROUSEL",
+          "theme": "OCEAN_CIVIC",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞEHİTKAMİL",
+          "logo_path": "assets/logo.jpg",
+          "cover_image": "state/media/backgrounds/bg_6516926e-9fed-48bf-b553-8b72f714a74e.jpg",
+          "hook_headline": "AZERİN GAZİANTEP'TE ŞEHİTKAMİL'DE ÜCRETSİZ KONSER",
+          "hook_subheadline": "KURTULUŞUN 105. YILI",
+          "detail_lead": "Gaziantep'in kurtuluşunun 105. yılı etkinlikleri kapsamında sanatçı Azerin, Devlet Tiyatroları Şehitkamil Sahnesi'nde ücretsiz halk konseri verecek.",
+          "detail_paragraphs": [
+            "25 Aralık Gaziantep'in Düşman İşgalinden Kurtuluşu'nun 105. yıl dönümü Şehitkamil'de anlamlı bir programla kutlanıyor.",
+            "Azerbaycanlı ünlü sanatçı Azerin, 23 Aralık 2026 Çarşamba günü saat 20.00'de Devlet Tiyatroları Şehitkamil Sahnesi'nde Gazianteplilerle buluşacak.",
+            "Şehitkamil Belediye Başkanı Umut Yılmaz, kardeş ülke Azerbaycan ile ortak tarih bağına vurgu yaparak tüm vatandaşları davet etti."
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_6516926e-9fed-48bf-b553-8b72f714a74e.jpg",
+        "title": "Azerin konserine davet",
+        "category": "BELEDIYE",
+        "district": "Şehitkamil",
+        "neighborhood": null,
+        "urgency_score": 5,
+        "explore_score": 37.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_6516926e_01.jpg",
+          "state/media/sahinbey_6516926e_02.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/magazin/17425710/azerin-konserine-davet"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_6516926e_01.jpg",
+      "caption": "Gaziantep’in düşman işgalinden kurtuluşunun 105. yıl dönümü anma etkinlikleri kapsamında Azerbaycanlı ünlü sanatçı Azerin kente geliyor. Şehitkamil Belediyesi organizasyonuyla düzenlenen konser, 23 Aralık 2026 Çarşamba günü saat 20.00'de Devlet Tiyatroları Şehitkamil Sahnesi'nde gerçekleştirilecek.\n\nGaziantep ile Azerbaycan arasındaki sarsılmaz kardeşlik bağına ve ortak milli değerlere dikkat çeken Şehitkamil Belediye Başkanı Umut Yılmaz, kurtuluş coşkusunu hep birlikte paylaşmak adına tüm Gazianteplileri bu anlamlı geceye davet etti. Programa katılım tamamen ücretsiz olacak.\n\nKurtuluş haftasında düzenlenecek bu konsere katılmayı düşünüyor musunuz?\n\n📰 Kaynak: Olay Medya\n\n#Gaziantep #Şehitkamil #Azerin #ŞehitkamilBelediyesi #GaziantepHaber #GaziantepEtkinlik #UmutYılmaz #KurtuluşKutlaması",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-22T17:32:04.703319+00:00"
     }
   },
   "seen_articles": {
@@ -7043,7 +7030,10 @@
     "2139a4bf71552ffe3151c24d8acb8bd3": "2026-12-22T15:32:32.230771+00:00",
     "09bd09c9f755f395e44aadca8949be70": "2026-12-22T15:32:32.230771+00:00",
     "282c403f056ebcf239ac9a31ced2ccce": "2026-12-22T15:32:32.230771+00:00",
-    "72c558be1492dac8a927daedf45a0fd2": "2026-12-22T15:32:32.230771+00:00"
+    "72c558be1492dac8a927daedf45a0fd2": "2026-12-22T15:32:32.230771+00:00",
+    "3817889c4d1d4d90b34f35150ed7b324": "2026-12-22T17:32:07.365372+00:00",
+    "42ac4c5c088366e32553dfac35ab07f9": "2026-12-22T17:32:07.365372+00:00",
+    "f4b867355028874008e541a74f54631b": "2026-12-22T17:32:07.365372+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
