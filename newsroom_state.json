@@ -6625,6 +6625,90 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-22T12:33:38.597421+00:00"
+    },
+    "9dbb0032-1596-4540-8ade-2544e34c9dd1": {
+      "id": "9dbb0032-1596-4540-8ade-2544e34c9dd1",
+      "cluster_id": "4e24ee16-d71d-4373-ae48-a69707e346f7",
+      "category": "ECZANE",
+      "template_type": "PHARMACY_DUTY",
+      "template_payload": {
+        "card_payload": {
+          "template_type": "PHARMACY_DUTY",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "city_badge": "GAZİANTEP",
+          "district_title": "ŞAHİNBEY",
+          "slogan": "Sağlığınız Her Zaman Önceliğimiz",
+          "duty_start_label": "22 ARALIK 2026 SALI AKŞAMINDAN",
+          "duty_end_label": "23 ARALIK 2026 ÇARŞAMBA SABAHINA KADAR",
+          "background_image": null,
+          "pharmacies": [
+            {
+              "name": "T.SEPIN ECZANESI",
+              "address": "Yavuzlar Mah., Şehit Mehmet Özen Cd., No: 42, 100. Yıl Tüneli Şehreküstü Girişi Civarı, Kılınçoğlu Semt Pazarı Karşısı",
+              "phone": "0 (501) 330-43-94"
+            },
+            {
+              "name": "CANLAR ECZANESİ",
+              "address": "ULAŞ MAHALLESİ 24 NOLU CADDE NO21/A (kurbanbaba gençlik merkezi arkası kurbanbaba sağlık ocağı karşısı)",
+              "phone": "0 (342) 250-64-00"
+            },
+            {
+              "name": "ŞULE (ŞAHİNBY)",
+              "address": "Perilikaya mahallesi 98105 nolu sokak no :4C (ABDÜLKADİR YÜKSEL DEVLET HASTANESİ ACİLİ YANI)",
+              "phone": "0 (501) 177-05-02"
+            },
+            {
+              "name": "AYBÜKE ECZANESİ",
+              "address": "Öğretmenevleri Mah. Ordu Caddesi No:120/E BİNEVLER POSTANESİ CİVARI ARENA OTEL İLERİSİ ASKERİYENİN KARŞISI",
+              "phone": "0 (501) 686-27-00"
+            },
+            {
+              "name": "MERVE ÇOLAK ECZANESİ",
+              "address": "İbni Sina Mahallesi 190011 Nolu Cadde No:3/FD (Şehir Hastanesi Poliklinikler Karşısı)",
+              "phone": "0 (342) 343-88-27"
+            },
+            {
+              "name": "GÖRGÜN ECZANESİ",
+              "address": "Güneykent Mah. 102282 No.lu Sok. No:2 (Beşyüzevler Sağlık Ocağı Karşısı Sembol Market Yakını)",
+              "phone": "0 (342) 324-24-11"
+            },
+            {
+              "name": "AYDINER ECZANESI",
+              "address": "Deniz Mh.40 Nolu Cd.N:18 (Üçler Halı Saha-M.Ali Özkara Asm Yanı)",
+              "phone": "0 (342) 360-30-99"
+            },
+            {
+              "name": "ABACI ECZANESİ",
+              "address": "Bülbülzade Mahallesi Şehit Oğuzhan Tekerek Caddesi No:31/A",
+              "phone": "0 (532) 331-10-27"
+            }
+          ]
+        },
+        "title": "22 ARALIK 2026 SALI AKŞAMINDAN — Şahinbey Nöbetçi Eczaneler",
+        "category": "ECZANE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 60.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_pharmacy_20261222_1731.jpg"
+        ],
+        "source_urls": [
+          "https://www.gaziantepeo.org.tr/nobetci-eczaneler"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_pharmacy_20261222_1731.jpg",
+      "caption": "💊 22 ARALIK 2026 SALI AKŞAMINDAN — Gaziantep Şahinbey Nöbetçi Eczaneleri\n\nŞahinbey ilçemizde bugün nöbetçi olan 8 eczanenin güncel adres ve telefon bilgileri görselde yer almaktadır. 🏥\n\nAcil şifalar dileriz. İhtiyacı olabilecek sevdiklerinizle paylaşmayı ve kaydetmeyi unutmayın! 👇\n\n📰 Kaynak: Gaziantep Eczacı Odası\n\n#şahinbey #gaziantep #nöbetçieczane #şahinbeynöbetçieczane #sahinbeysondakika",
+      "approval_status": "AUTO_APPROVED",
+      "instagram_media_id": "18116242433266409",
+      "published_at": "2026-12-22T14:31:38.848645+00:00",
+      "created_at": "2026-12-22T14:31:30.667922+00:00"
     }
   },
   "seen_articles": {
@@ -7208,7 +7292,8 @@
     "morning_brief:20261221": "53b83180-d9bc-48e7-b3de-89662cd1e409",
     "pharmacy:20261221": "ea49a56a-24c1-4605-8ecc-c801cce0c552",
     "morning_brief:20261222": "cb3341e4-3467-4547-ad28-15f6c5bf5bec",
-    "quiz_reel:20261222": "aa9518fb-2217-4aa5-a009-49f57c4ee269"
+    "quiz_reel:20261222": "aa9518fb-2217-4aa5-a009-49f57c4ee269",
+    "pharmacy:20261222": "9dbb0032-1596-4540-8ade-2544e34c9dd1"
   },
   "pending_edits": {},
   "quiz_history": {
