@@ -6681,6 +6681,68 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-23T09:31:44.670187+00:00"
+    },
+    "6b60586f-d2ac-490a-8634-8b0f79d20a1c": {
+      "id": "6b60586f-d2ac-490a-8634-8b0f79d20a1c",
+      "cluster_id": "8d835716-3e27-468c-92b2-e4a913f5d0ef",
+      "category": "ASAYIS",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "a0d400b9-a7d4-4d5b-9cb1-824a8a2a426e",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "ŞEHİTKAMİL / SANAYİ MAHALLESİ",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "ŞEHİTKAMİL / GATEM",
+          "headline_white": "GATEM VE ET BORSASI ÇEVRESİNDE",
+          "headline_accent": "ESNAFTAN DENETİM ÇAĞRISI",
+          "subheadline": "Sabah saatlerinde yaşanan ve 1 kişinin yaralandığı belirtilen asayiş olayının ardından bölge esnafı güvenlik önlemlerinin artırılmasını istedi.",
+          "background_image": "state/media/backgrounds/bg_8d835716-3e27-468c-92b2-e4a913f5d0ef.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "Olay Yeri",
+              "body_text": "Sanayi Mahallesi GATEM ve Et Borsası civarı"
+            },
+            {
+              "icon": "hospital",
+              "highlight_title": "1 Yaralı",
+              "body_text": "Sabah saatlerindeki gerginlikte 1 kişi yaralandı"
+            },
+            {
+              "icon": "bell",
+              "highlight_title": "Esnafın Talebi",
+              "body_text": "Giriş-çıkış saatlerinde denetimlerin artırılması"
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_8d835716-3e27-468c-92b2-e4a913f5d0ef.jpg",
+        "title": "Gaziantep’in Ticaret Merkezinde Neler Oluyor? Esnaf Tedirgin!",
+        "category": "ASAYIS",
+        "district": "Şehitkamil",
+        "neighborhood": "Sanayi Mahallesi",
+        "urgency_score": 8,
+        "explore_score": 58.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_8d835716.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/asayis/17425727/gaziantepin-ticaret-merkezinde-neler-oluyor-esnaf-tedirgin"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_8d835716.jpg",
+      "caption": "Gaziantep’in Şehitkamil ilçesi Sanayi Mahallesi’nde yer alan GATEM ve Et Borsası çevresinde sabah saatlerinde meydana gelen asayiş olayında 1 kişinin yaralandığı bildirildi.\n\nKentin en yoğun ticaret merkezlerinden biri olan ve her gün binlerce esnaf ile vatandaşın giriş-çıkış yaptığı bölgede sabahın erken saatlerinde duyulan sesler çevrede tedirginliğe yol açtı. İhbar üzerine bölgeye güvenlik güçleri yönlendirilirken, olayda yaralanan 1 kişi sağlık ekiplerince hastaneye ulaştırıldı.\n\nBölgede son dönemde yaşanan asayiş hadiselerinden dolayı can güvenliklerinden endişe ettiklerini belirten çarşı esnafı, ticaret hayatının olumsuz etkilenmemesi için yetkililere çağrıda bulundu. Esnaf ve çevre sakinleri, özellikle sabah ve akşam giriş-çıkış saatlerinde denetimlerin artırılmasını ve sabit devriyelerin görevlendirilmesini talep ediyor.\n\nSizce GATEM ve toptancılar sitesi çevresinde güvenlik tedbirleri nasıl artırılmalı?\n\n📰 Kaynak: Olay Medya\n\n#Gaziantep #Şehitkamil #GATEM #EtBorsası #SanayiMahallesi #GaziantepHaber #GaziantepEsnaf #GaziantepSonDakika",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-23T12:31:37.668189+00:00"
     }
   },
   "seen_articles": {
@@ -7259,7 +7321,10 @@
     "a98b4adebd0cc3114b9c70491a5b32e2": "2026-12-23T09:31:46.662744+00:00",
     "b4955244a981a991c3299d89c31fa571": "2026-12-23T09:31:46.662744+00:00",
     "afb8798dd5cf65772adb39772b9b6885": "2026-12-23T09:31:46.662744+00:00",
-    "2c982be77aa17f845a9c1cb2d060fedc": "2026-12-23T09:31:46.662744+00:00"
+    "2c982be77aa17f845a9c1cb2d060fedc": "2026-12-23T09:31:46.662744+00:00",
+    "3f8cc6c474c8e25897ebecf7ebeaf7b2": "2026-12-23T12:31:39.623335+00:00",
+    "2b1c03c805c30da56eeb8a71040948f9": "2026-12-23T12:31:39.623335+00:00",
+    "786be18ece610462b04acfbca8f8ef7d": "2026-12-23T12:31:39.623335+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
