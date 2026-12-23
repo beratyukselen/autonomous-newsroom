@@ -1,523 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "d0422687-5a2d-46cb-be09-48a85c6814a3": {
-      "id": "d0422687-5a2d-46cb-be09-48a85c6814a3",
-      "cluster_id": "972d423c-26fa-4bf5-80c3-8846891c2378",
-      "category": "BELEDIYE",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "EMERALD_GOOD",
-        "trace_id": "0f3e6024-0152-479d-8e7e-c6cf19e5fdf5",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "EMERALD_GOOD",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "HALK SAĞLIĞINI TEHDİT EDEN",
-          "headline_accent": "MARKETE KAPATMA CEZASI!",
-          "subheadline": "Gaziantep'in Şahinbey ilçesinde yapılan denetimlerde halk sağlığını riske attığı tespit edilen bir markete mühür vurularak kapatma cezası uygulandı.",
-          "background_image": "state/media/backgrounds/bg_23489ce6_v2.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "pin",
-              "highlight_title": "ŞAHİNBEY",
-              "body_text": "İlçe genelinde market denetimi gerçekleştirildi."
-            },
-            {
-              "icon": "gavel",
-              "highlight_title": "CEZA UYGULANDI",
-              "body_text": "Sağlığı tehdit eden market mühürlendi."
-            },
-            {
-              "icon": "info",
-              "highlight_title": "DENETİMLER",
-              "body_text": "Halk sağlığı için incelemeler sürecek."
-            }
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_23489ce6_v2.jpg",
-        "title": "Şahinbey’de halk sağlığıyla oynayan markete kapatma cezası! - Haber 342",
-        "category": "BELEDIYE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 48.0,
-        "source_count": 1,
-        "has_real_media": false,
-        "rendered_paths": [
-          "state/media/sahinbey_23489ce6_v2.jpg"
-        ],
-        "source_urls": [
-          "https://www.haber342.com/amp/haber/29295171/sahinbeyde-halk-sagligiyla-oynayan-markete-kapatma-cezasi?__cf_chl_rt_tk=CjQ6rzfq3aUFgP_URWW5qtJV-SOcEUyBF004fDQWyASMItMZ6k1zRr0eeSfD-evPbVSj_D5cA1yhi_oRafoCdMqgNnXrECjCZ12Zm_fPTpBPE58peRy58kBk9lYwd1w4x51LL8qGDT5VnYcs6yYyytJxaq_m34tPEjU"
-        ],
-        "regen_attempt": 2,
-        "parent_post_id": "23489ce6-5e01-4381-ab67-bee8e7ebb60d"
-      },
-      "rendered_image_path": "state/media/sahinbey_23489ce6_v2.jpg",
-      "caption": "🚨 Şahinbey'de halk sağlığına geçit yok!\n\nŞahinbey ilçesinde gerçekleştirilen denetimlerde vatandaşların sağlığını tehlikeye attığı belirlenen bir markete mühür vurularak kapatma cezası uygulandı.\n\nEkiplerin ilçe genelinde gıda satışı yapan işletmelere yönelik sıkı denetimlerini sürdüreceği bildirildi.\n\n💬 Alışveriş yaptığınız marketlerde son kullanma tarihi ve hijyen kurallarına dikkat ediyor musunuz? Yorumlarda düşüncelerinizi paylaşın!\n\n📰 Kaynak: Haber 342\n\n#Gaziantep #Şahinbey #ŞahinbeyHaber #GaziantepHaber #SonDakikaGaziantep #HalkSağlığı #ZabıtaDenetimi #GaziantepSonDakika",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "17970476559212222",
-      "published_at": "2026-12-09T17:57:55.583794+00:00",
-      "created_at": "2026-12-09T00:00:33.547461+00:00"
-    },
-    "958f1732-6519-4e29-8504-6a4d07f581b4": {
-      "id": "958f1732-6519-4e29-8504-6a4d07f581b4",
-      "cluster_id": "ea3f446d-c20b-484d-88f1-5aa25463435d",
-      "category": "ASAYIS",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "7e6b72bf-24d7-40b0-b2b2-f988ba9bd0b2",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / NURDAĞI",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "NURDAĞI'NDA NEFES KESEN KOVALAMACA",
-          "headline_accent": "27 YIL HAPİS CEZASIYLA YAKALANDI!",
-          "subheadline": "Gaziantep Nurdağı otoyolunda polisin 'dur' ihtarına uymeyarak kaçan zanlı, jandarma ekiplerinin film sahnelerini aratmayan takibiyle kıskıvrak yakalandı.",
-          "background_image": "https://cdn.olaymedya.com/news/149941.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "road",
-              "highlight_title": "Olay Yeri",
-              "body_text": "Gaziantep Nurdağı otoyolu uygulama noktası."
-            },
-            {
-              "icon": "check",
-              "highlight_title": "Suç Kaydı",
-              "body_text": "Şahsın dosyasında 27 ayrı suç kaydı çıktı."
-            },
-            {
-              "icon": "gavel",
-              "highlight_title": "Kesinleşmiş Ceza",
-              "body_text": "27 yıl 6 ay 3 gün hapis cezasıyla tutuklandı."
-            }
-          ]
-        },
-        "background_image": "https://cdn.olaymedya.com/news/149941.jpg",
-        "title": "Gaziantep'te yol kontrolünden kaçtı, 27 suç kaydı ortaya çıktı",
-        "category": "ASAYIS",
-        "district": "Nurdağı",
-        "neighborhood": null,
-        "urgency_score": 9,
-        "explore_score": 57.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_ea3f446d.jpg"
-        ],
-        "source_urls": [
-          "https://www.olaymedya.com/asayis/17425354/gaziantepte-yol-kontrolunden-kacti-27-suc-kaydi-ortaya-cikti"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_ea3f446d.jpg",
-      "caption": "Gaziantep Nurdağı'nda yol kontrolünden kaçan firari, jandarma ekiplerinin nefes kesen operasyonuyla yakalandı! 27 ayrı suç kaydı ve 27 yıl kesinleşmiş hapis cezası bulunan şahıs cezaevine gönderildi. Güvenlik güçlerimizin bu başarılı operasyonu hakkında ne düşünüyorsunuz? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: Olay Medya\n\n#Gaziantep #Nurdağı #SonDakika #Asayiş #Jandarma #Operasyon #GaziantepSonDakika #ŞahinbeySonDakika #Haber #Gündem",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "18118255595037175",
-      "published_at": "2026-12-09T17:59:12.567027+00:00",
-      "created_at": "2026-12-09T17:57:39.526085+00:00"
-    },
-    "630198f2-e18a-4a8b-9ed4-89d1025bd290": {
-      "id": "630198f2-e18a-4a8b-9ed4-89d1025bd290",
-      "cluster_id": "ea3f446d-c20b-484d-88f1-5aa25463435d",
-      "category": "ASAYIS",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "OCEAN_CIVIC",
-        "trace_id": "7e6b72bf-24d7-40b0-b2b2-f988ba9bd0b2",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "OCEAN_CIVIC",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / NURDAĞI",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "NURDAĞI'NDA FİRARİ OPERASYONU",
-          "headline_white": "KONTROLDEN KAÇTI",
-          "headline_accent": "27 YIL CEZASI ÇIKTI!",
-          "subheadline": "Nurdağı'nda jandarmanın dur ihtarına uymayıp kaçan şahsın 27 ayrı suçtan kaydı ve 27 yıl kesinleşmiş hapis cezası olduğu belirlendi. Yakalanan firari cezaevine gönderildi.",
-          "background_image": "state/media/backgrounds/bg_958f1732_v1.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "road",
-              "highlight_title": "YOL KONTROLÜ",
-              "body_text": "Nurdağı'nda ekiplerin 'dur' ihtarına uymayarak kaçmaya çalıştı."
-            },
-            {
-              "icon": "gavel",
-              "highlight_title": "27 YIL HAPİS",
-              "body_text": "27 ayrı suç kaydı ve kesinleşmiş ağır hapis cezası tespit edildi."
-            },
-            {
-              "icon": "check",
-              "highlight_title": "TUTUKLANDI",
-              "body_text": "Jandarma takibiyle yakalanan şahıs adli makamlarca cezaevine gönderildi."
-            }
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_958f1732_v1.jpg",
-        "title": "Gaziantep'te yol kontrolünden kaçtı, 27 suç kaydı ortaya çıktı",
-        "category": "ASAYIS",
-        "district": "Nurdağı",
-        "neighborhood": null,
-        "urgency_score": 9,
-        "explore_score": 57.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_958f1732_v1.jpg"
-        ],
-        "source_urls": [
-          "https://www.olaymedya.com/asayis/17425354/gaziantepte-yol-kontrolunden-kacti-27-suc-kaydi-ortaya-cikti"
-        ],
-        "regen_attempt": 1,
-        "parent_post_id": "958f1732-6519-4e29-8504-6a4d07f581b4"
-      },
-      "rendered_image_path": "state/media/sahinbey_958f1732_v1.jpg",
-      "caption": "Gaziantep Nurdağı'nda yol kontrolünden kaçan firari, jandarma ekiplerinin nefes kesen operasyonuyla yakalandı! 27 ayrı suç kaydı ve 27 yıl kesinleşmiş hapis cezası bulunan şahıs cezaevine gönderildi. Güvenlik güçlerimizin bu başarılı operasyonu hakkında ne düşünüyorsunuz? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: Olay Medya\n\n#Gaziantep #Nurdağı #SonDakika #Asayiş #Jandarma #Operasyon #GaziantepSonDakika #ŞahinbeySonDakika #Haber #Gündem",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-09T18:02:17.831780+00:00"
-    },
-    "ea73ab7f-7248-4b61-b171-63b2b7b80e76": {
-      "id": "ea73ab7f-7248-4b61-b171-63b2b7b80e76",
-      "cluster_id": "1474d1ee-a9a9-41d7-8d03-88af3d401bfb",
-      "category": "BELEDIYE",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "OCEAN_CIVIC",
-        "trace_id": "a644df0a-d54e-4903-a35e-821d6a2b3448",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "OCEAN_CIVIC",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "MÜBAREK GECE",
-          "headline_white": "ŞAHİNBEY'DEN KANDİL",
-          "headline_accent": "MESAJI",
-          "subheadline": "Başkan Mehmet Tahmazoğlu ve Başkan Fatma Şahin'den Regaip Kandili kutlaması.",
-          "background_image": "https://foto.sondakika.com/crop/550x345/webp/haber/2026/12/09/sahinbey-belediye-baskani-tahmazoglu-regaip-20508072_sd.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "bell",
-              "highlight_title": "Üç Aylar",
-              "body_text": "Manevi iklimin müjdecisi üç ayların başlangıcı."
-            },
-            {
-              "icon": "star",
-              "highlight_title": "Kandil Mesajı",
-              "body_text": "İslam alemine hayır, huzur ve barış dileği."
-            },
-            {
-              "icon": "check",
-              "highlight_title": "Birlik ve Beraberlik",
-              "body_text": "Manevi yenilenme ve dayanışma vurgusu."
-            }
-          ]
-        },
-        "background_image": "https://foto.sondakika.com/crop/550x345/webp/haber/2026/12/09/sahinbey-belediye-baskani-tahmazoglu-regaip-20508072_sd.jpg",
-        "title": "Şahinbey Belediye Başkanı Tahmazoğlu, Regaip Kandili mesajını paylaştı",
-        "category": "BELEDIYE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 3,
-        "explore_score": 47.0,
-        "source_count": 2,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_1474d1ee.jpg"
-        ],
-        "source_urls": [
-          "https://www.sondakika.com/yerel/haber-sahinbey-belediye-baskani-tahmazoglu-regaip-20508072/",
-          "https://www.olaymedya.com/yasam/17425355/sahin-regaip-kandili-manevi-yenilenme-ve-iyiligi-paylasmak-icin-kiymetli-bir"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_1474d1ee.jpg",
-      "caption": "Şahinbey Belediye Başkanı Mehmet Tahmazoğlu ve Gaziantep Büyükşehir Belediye Başkanı Fatma Şahin'den Regaip Kandili mesajı! Mübarek üç ayların ve bu özel gecenin tüm İslam alemine huzur getirmesini diliyoruz. \n\nSiz bu mübarek geceyi nasıl değerlendiriyorsunuz? Dualarınızda kimler var?\n\n📰 Kaynak: SonDakika.com, Olay Medya\n\n#Şahinbey #Gaziantep #MehmetTahmazoğlu #FatmaŞahin #RegaipKandili #ÜçAylar #Kandil #SonDakika #GaziantepSonDakika",
-      "approval_status": "REJECTED",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-09T18:21:06.293543+00:00"
-    },
-    "48c1721c-745d-4703-a241-add8513611b8": {
-      "id": "48c1721c-745d-4703-a241-add8513611b8",
-      "cluster_id": "69c84ab1-d00a-4450-9d65-4da5bb470b6d",
-      "category": "BELEDIYE",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "OCEAN_CIVIC",
-        "trace_id": "a012560b-efc9-4a9c-abd9-c34fcf639979",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "OCEAN_CIVIC",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "ÜÇ AYLAR VE REGAİB KANDİLİ",
-          "headline_accent": "BAŞKAN TAHMAZOĞLU'NDAN KUTLAMA MESAJI",
-          "subheadline": "Şahinbey Belediye Başkanı Mehmet Tahmazoğlu, mübarek üç ayların ve Regaib Kandili'nin tüm İslam âlemine huzur ve rahmet getirmesini diledi.",
-          "background_image": "https://www.sahinbey.bel.tr/upload/tr/resim/haberyonetimi/09122026155617_1095_582_id_11081.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "bell",
-              "highlight_title": "Kandil Mesajı",
-              "body_text": "Mübarek üç ayların başlangıcı ve Regaib Kandili dolayısıyla özel kutlama yayımlandı."
-            },
-            {
-              "icon": "calendar",
-              "highlight_title": "Rahmet İklimi",
-              "body_text": "Recep, Şaban ve Ramazan aylarının manevi iklimine vurgu yapıldı."
-            },
-            {
-              "icon": "user",
-              "highlight_title": "Başkan'dan Kutlama",
-              "body_text": "Başkan Mehmet Tahmazoğlu tüm hemşerilerinin ve İslam âleminin kandilini kutladı."
-            }
-          ]
-        },
-        "background_image": "https://www.sahinbey.bel.tr/upload/tr/resim/haberyonetimi/09122026155617_1095_582_id_11081.jpg",
-        "title": "Başkanımızdan Üç Aylar Ve Regaib Kandili Mesajı",
-        "category": "BELEDIYE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 3,
-        "explore_score": 35.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_69c84ab1.jpg"
-        ],
-        "source_urls": [
-          "https://www.sahinbey.bel.tr/haber/1/11081/baskanimizdan-uc-aylar-ve-regaib-kandili-mesaji.aspx"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_69c84ab1.jpg",
-      "caption": "Şahinbey Belediye Başkanı Mehmet Tahmazoğlu, mübarek üç ayların başlangıcı ve Regaib Kandili dolayısıyla bir kutlama mesajı yayımladı. Başkan Tahmazoğlu, bu müstesna günlerin tüm İslam âlemine rahmet, huzur ve bereket getirmesini diledi. \n\nSiz bu mübarek aylarda hangi dualarda bulunuyorsunuz? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: Şahinbey Belediyesi\n\n#Şahinbey #Gaziantep #MehmetTahmazoğlu #RegaibKandili #ÜçAylar #Kandil #SonDakika",
-      "approval_status": "REJECTED",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-09T18:21:21.094267+00:00"
-    },
-    "e6b4ddc3-be17-4ff2-92e4-7d1ceda6d9c4": {
-      "id": "e6b4ddc3-be17-4ff2-92e4-7d1ceda6d9c4",
-      "cluster_id": "e0929d77-8c89-467d-ae15-3899cfbb4542",
-      "category": "BELEDIYE",
-      "template_type": "VIRAL_CAROUSEL",
-      "template_payload": {
-        "theme": "OCEAN_CIVIC",
-        "trace_id": "74f8f71d-77dd-46d9-919e-49ef208a602c",
-        "card_payload": {
-          "template_type": "VIRAL_CAROUSEL",
-          "theme": "OCEAN_CIVIC",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "cover_image": "https://www.sahinbey.bel.tr/upload/tr/resim/haberyonetimi/09122026155048_1095_582_id_11080.jpeg",
-          "hook_headline": "SIFIR ATIK FESTİVALİ BAŞLADI",
-          "hook_subheadline": "ŞAHİNBEY'DEN ÖNCÜ HAMLE",
-          "detail_lead": "Geleceğimiz için geri dönüşüm bilinci Şahinbey'de büyüyor!",
-          "detail_paragraphs": [
-            "Şahinbey Belediyesi ve Doğal Hayatı Koruma Vakfı iş birliğiyle hayata geçirilen Sıfır Atık Festivali, Şahinbey Belediyesi Kongre Merkezi'nde kapılarını açtı.",
-            "İlkokul, ortaokul ve lise öğrencilerinin katılımıyla gerçekleşen etkinliklerde çocuklara çevre bilinci eğlenceli aktivitelerle aktarılıyor.",
-            "5 gün sürecek olan organizasyonda öğrenciler VR deneyimi, planetaryum gösterimleri, akıl oyunları ve atölye çalışmalarına katılıyor."
-          ]
-        },
-        "background_image": "https://www.sahinbey.bel.tr/upload/tr/resim/haberyonetimi/09122026155048_1095_582_id_11080.jpeg",
-        "title": "Belediyemizden Sıfır Atık Festivali",
-        "category": "BELEDIYE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 6,
-        "explore_score": 50.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_e0929d77_01.jpg",
-          "state/media/sahinbey_e0929d77_02.jpg"
-        ],
-        "source_urls": [
-          "https://www.sahinbey.bel.tr/haber/1/11080/belediyemizden-sifir-atik-festivali.aspx"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_e0929d77_01.jpg",
-      "caption": "Geleceğimize sahip çıkıyoruz! 🌍 Şahinbey Belediyesi Kongre Merkezi'nde kapılarını açan Sıfır Atık Festivali'nde binlerce öğrencimiz geri dönüşüm ve çevre bilinciyle buluşuyor. VR deneyimlerinden planetaryuma kadar dolu dolu geçen bu festival hakkında siz ne düşünüyorsunuz? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: Şahinbey Belediyesi\n\n#Şahinbey #SıfırAtık #Gaziantep #GeriDönüşüm #Çevre #Eğitim #ŞahinbeyBelediyesi #SonDakika",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "18020749973987153",
-      "published_at": "2026-12-09T18:23:08.959463+00:00",
-      "created_at": "2026-12-09T18:21:37.040813+00:00"
-    },
-    "efed3503-b510-4f52-a114-6a989c7645ea": {
-      "id": "efed3503-b510-4f52-a114-6a989c7645ea",
-      "cluster_id": "b662a62b-fe8f-48a7-bac1-a70f18e17534",
-      "category": "BELEDIYE",
-      "template_type": "VIRAL_CAROUSEL",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "2d48b52a-1151-42da-b5d3-c26f682a6543",
-        "card_payload": {
-          "template_type": "VIRAL_CAROUSEL",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "cover_image": "state/media/backgrounds/bg_c964daf7_v6.jpg",
-          "hook_headline": "41 Yıllık Hayal Gerçek Oldu",
-          "hook_subheadline": "KUTSAL YOLCULUK",
-          "detail_lead": "Gaziantep'te evlilikte 41 yılı geride bırakan emektar çiftler, Ulu Çınarlar Kutsal Topraklarda projesiyle umre vazifesini tamamlayıp dualarla kente döndü.",
-          "detail_paragraphs": [
-            "Gaziantep'te aile kurumunu güçlendirmek ve vefa duygusunu pekiştirmek amacıyla hayata geçirilen 'Ulu Çınarlar Kutsal Topraklarda' projesi büyük bir manevi mutlulukla devam ediyor.",
-            "Evliliklerinde 41 yılı geride bırakan kıdemli çiftlerin kura ile belirlendiği projede, 7'nci kafilenin ilk iki grubu kutsal topraklardaki ibadetlerini eksiksiz yerine getirdi.",
-            "Mekke ve Medine'de unutulmaz bir manevi iklim yaşayan ulu çınarlar, uçakla Gaziantep Havalimanı'na iniş yaptı.",
-            "Havalimanında düzenlenen karşılama töreninde ailelerin ve yetkililerin yaşadığı coşku ve duygusal anlar kameralara yansıdı."
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_c964daf7_v6.jpg",
-        "title": "Gaziantep'te \"41 Yıllık Evli Ulu Çınarlarımızı Kutsal Topraklarla Buluşturuyoruz\" projesi sürüyor - Habertürk",
-        "category": "BELEDIYE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 5,
-        "explore_score": 45.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_c964daf7_v6_01.jpg",
-          "state/media/sahinbey_c964daf7_v6_02.jpg"
-        ],
-        "source_urls": [
-          "https://yerel-haberler.haberturk.com/gaziantep-haberleri/gaziantepte-41-yillik-evli-ulu-cinarlarimizi-kutsal-topraklarla-bulusturuyoruz-projesi-119544436"
-        ],
-        "regen_attempt": 6,
-        "parent_post_id": "c964daf7-2b80-4866-8536-b234e6a3d89a"
-      },
-      "rendered_image_path": "state/media/sahinbey_c964daf7_v6_01.jpg",
-      "caption": "Gaziantep Büyükşehir Belediyesi'nin evlilikte 41 yılını dolduran emektar çiftlere yönelik başlattığı 'Ulu Çınarlar Kutsal Topraklarda' projesinde mutlu sona erildi! 🤲✨\n\nKura ile belirlenen 7'nci kafilenin ilk iki grubu, Mekke ve Medine'deki kutsal görevlerini tamamlayarak Gaziantep'e döndü. Gaziantep Havalimanı'nda törenle karşılanan ulu çınarlarımız, dualarla memleketlerine kavuştu.\n\nBüyükşehir Belediyesi'nin aile kurumunu destekleyen bu projesi hakkında siz ne düşünüyorsunuz? Düşüncelerinizi yorumlarda paylaşın! 👇\n\n📰 Kaynak: Habertürk\n\n#Gaziantep #Sahinbey #GaziantepBüyükşehir #Umre #UluÇınarlar #GaziantepHaber #SonDakika #FatmaŞahin #GaziantepHavalimanı",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-09T18:24:04.075495+00:00"
-    },
-    "66ceb331-ce19-4ab1-968c-585d28c0b10d": {
-      "id": "66ceb331-ce19-4ab1-968c-585d28c0b10d",
-      "cluster_id": "b662a62b-fe8f-48a7-bac1-a70f18e17534",
-      "category": "BELEDIYE",
-      "template_type": "VIRAL_CAROUSEL",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "2d48b52a-1151-42da-b5d3-c26f682a6543",
-        "card_payload": {
-          "template_type": "VIRAL_CAROUSEL",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "cover_image": "state/media/backgrounds/bg_c964daf7_v6.jpg",
-          "hook_headline": "41 Yıllık Aşkın Kutsal Mutluluğu!",
-          "hook_subheadline": "ŞAHİNBEY'DEN KUTSAL YOLCULUK",
-          "detail_lead": "Gaziantep'te evlilikte 41 yılı geride bırakan ulu çınarlar, umre ibadetlerini tamamlayarak dualar ve gözyaşlarıyla memleketlerine döndü.",
-          "detail_paragraphs": [
-            "Gaziantep'te evliliklerinde 41 yılı geride bırakan emektar çiftler için hayata geçirilen anlamlı proje tüm hızıyla sürüyor.",
-            "Büyükşehir Belediyesi'nin öncülüğünde gerçekleştirilen 'Ulu Çınarlar Kutsal Topraklarda' projesi kapsamında Mekke ve Medine'ye giden 7. kafilenin ilk grupları görevlerini tamamladı.",
-            "Kutsal toprakla buluşmanın heyecanını yaşayan ulu çınarlar, Gaziantep Havalimanı'nda yakınları ve belediye yetkilileri tarafından dualarla karşılandı.",
-            "Aile kurumuna verilen önemi gözler önüne seren bu özel proje, Gazianteplilerden büyük takdir topluyor."
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_c964daf7_v6.jpg",
-        "title": "Gaziantep'te \"41 Yıllık Evli Ulu Çınarlarımızı Kutsal Topraklarla Buluşturuyoruz\" projesi sürüyor - Habertürk",
-        "category": "BELEDIYE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 5,
-        "explore_score": 45.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_c964daf7_v6_01.jpg",
-          "state/media/sahinbey_c964daf7_v6_02.jpg"
-        ],
-        "source_urls": [
-          "https://yerel-haberler.haberturk.com/gaziantep-haberleri/gaziantepte-41-yillik-evli-ulu-cinarlarimizi-kutsal-topraklarla-bulusturuyoruz-projesi-119544436"
-        ],
-        "regen_attempt": 6,
-        "parent_post_id": "c964daf7-2b80-4866-8536-b234e6a3d89a"
-      },
-      "rendered_image_path": "state/media/sahinbey_c964daf7_v6_01.jpg",
-      "caption": "Gaziantep Büyükşehir Belediyesi'nin evlilikte 41 yılını dolduran emektar çiftlere yönelik başlattığı 'Ulu Çınarlar Kutsal Topraklarda' projesinde mutlu sona erildi! 🤲✨\n\nKura ile belirlenen 7'nci kafilenin ilk iki grubu, Mekke ve Medine'deki kutsal görevlerini tamamlayarak Gaziantep'e döndü. Gaziantep Havalimanı'nda törenle karşılanan ulu çınarlarımız, dualarla memleketlerine kavuştu.\n\nBüyükşehir Belediyesi'nin aile kurumunu destekleyen bu projesi hakkında siz ne düşünüyorsunuz? Düşüncelerinizi yorumlarda paylaşın! 👇\n\n📰 Kaynak: Habertürk\n\n#Gaziantep #Sahinbey #GaziantepBüyükşehir #Umre #UluÇınarlar #GaziantepHaber #SonDakika #FatmaŞahin #GaziantepHavalimanı",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-09T18:25:17.278726+00:00"
-    },
-    "a2d89fc4-46af-4fb4-9c79-3ffd13428df3": {
-      "id": "a2d89fc4-46af-4fb4-9c79-3ffd13428df3",
-      "cluster_id": "55d67051-44b9-4f54-9045-ee1c65b2a698",
-      "category": "EKONOMI",
-      "template_type": "VIRAL_CAROUSEL",
-      "template_payload": {
-        "theme": "EMERALD_GOOD",
-        "trace_id": "b17caf43-c2a3-4d67-b1af-399b4ca39e42",
-        "card_payload": {
-          "template_type": "VIRAL_CAROUSEL",
-          "theme": "EMERALD_GOOD",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "cover_image": "state/media/backgrounds/bg_55d67051-44b9-4f54-9045-ee1c65b2a698.jpg",
-          "hook_headline": "GAZİANTEP'TE YARIN EKMEK BEDAVA DAĞITILACAK!",
-          "hook_subheadline": "KANDİL ÖZEL",
-          "detail_lead": "Kandil vesilesiyle örnek bir dayanışmaya imza atan fırıncı esnafı, Perşembe günü gün boyunca vatandaşlara ücretsiz ekmek ikram edeceğini açıkladı.",
-          "detail_paragraphs": [
-            "Gaziantep'te faaliyet gösteren yerel bir işletme, idrak edilecek kandil vesilesiyle anlamlı bir sosyal sorumluluk adımına imza atıyor.",
-            "Yapılan duyuruya göre, 10 Aralık Perşembe günü sabah saatlerinden itibaren tezgaha çıkan ekmekler vatandaşlara bedelsiz olarak takdim edilecek.",
-            "Zorlu ekonomik şartlarda örnek bir yardımlaşma sergileyen esnafın bu davranışı kentte takdirle karşılandı."
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_55d67051-44b9-4f54-9045-ee1c65b2a698.jpg",
-        "title": "Gaziantep'te Yarın Ekmek 'O' Fırında BEDAVA!",
-        "category": "EKONOMI",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 7,
-        "explore_score": 55.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_55d67051_01.jpg",
-          "state/media/sahinbey_55d67051_02.jpg"
-        ],
-        "source_urls": [
-          "https://www.olaymedya.com/gaziantephaberler-gaziantep/17425361/gaziantepte-yarin-ekmek-o-firinda-bedava"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_55d67051_01.jpg",
-      "caption": "Gaziantep'te kandile özel iç ısıtan dayanışma! 🍞 Şahinbey'de bir fırıncı esnafı, 10 Aralık Perşembe günü vatandaşlara ücretsiz ekmek dağıtacağını duyurdu.\n\n📍 Adres: 23 Nisan Mahallesi, Yavuz Sultan Selim Caddesi No:120 (işletme önü)\n🕐 Saat: 12.00 – 19.00 (kesintisiz)\n\nSiz esnafımızın bu anlamlı hareketini nasıl buldunuz? Mahallenizde benzer dayanışmalar görüyor musunuz? Yorumlarda paylaşın! 👇\n\n📰 Kaynak: Olay Medya\n\n#Gaziantep #Şahinbey #23NisanMahallesi #GaziantepHaber #SonDakika #Kandil #Dayanışma #ŞahinbeySonDakika",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "18133609225877535",
-      "published_at": "2026-12-09T18:41:25.045691+00:00",
-      "created_at": "2026-12-09T18:30:52.975794+00:00"
-    },
     "6beed376-7120-4eb6-b22d-28085d161fc0": {
       "id": "6beed376-7120-4eb6-b22d-28085d161fc0",
       "cluster_id": "6db24455-63eb-44a1-ac25-2c112ddeff04",
@@ -6938,6 +6421,69 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-23T17:31:42.857210+00:00"
+    },
+    "8cf43287-7b7b-48c3-9804-b227f5a1d2e9": {
+      "id": "8cf43287-7b7b-48c3-9804-b227f5a1d2e9",
+      "cluster_id": "08f4d2a8-4955-458d-95f7-9c00a1df78dc",
+      "category": "ELEKTRIK",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "AMBER_UTILITY",
+        "trace_id": "1f4721c9-2859-4db8-b982-378e3470aeb8",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "AMBER_UTILITY",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "PLANLI KESİNTİ",
+          "headline_white": "GAZİANTEP'TE ÇOK SAYIDA İLÇEDE",
+          "headline_accent": "SAATLERCE ELEKTRİK KESİNTİSİ",
+          "subheadline": "Toroslar EDAŞ şebeke yenileme çalışmaları nedeniyle Şahinbey, Şehitkamil, Nizip, İslahiye ve diğer ilçelerde planlı kesinti uygulayacak.",
+          "background_image": "state/media/backgrounds/bg_08f4d2a8-4955-458d-95f7-9c00a1df78dc.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "calendar",
+              "highlight_title": "Tarihler",
+              "body_text": "24 ve 25 Aralık tarihlerinde yapılacak"
+            },
+            {
+              "icon": "clock",
+              "highlight_title": "Kesinti Süresi",
+              "body_text": "Bazı bölgelerde 09.00 ile 17.30 arası"
+            },
+            {
+              "icon": "pin",
+              "highlight_title": "Kapsam",
+              "body_text": "Şahinbey, Şehitkamil, Nizip, İslahiye, Oğuzeli"
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_08f4d2a8-4955-458d-95f7-9c00a1df78dc.jpg",
+        "title": "SON DAKİKA | Gaziantep'te yarın Başlıyor! Elektrikler Saatlerce Kesilecek",
+        "category": "ELEKTRIK",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 9,
+        "explore_score": 77.0,
+        "source_count": 2,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_08f4d2a8.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/yasam/17425737/son-dakika-gaziantepte-yarin-basliyor-elektrikler-saatlerce-kesilecek",
+          "https://www.gazianteppostasi.com/gundem/24-aralik-2026-gaziantep-te-elektrikler-kesilecek"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_08f4d2a8.jpg",
+      "caption": "Toroslar EDAŞ tarafından Gaziantep genelinde sürdürülen şebeke yenileme ve hat bakım programı kapsamında, 24 ve 25 Aralık tarihlerinde çok sayıda ilçe ve mahallede planlı elektrik kesintileri uygulanacak.\n\nYetkililerden paylaşılan çalışma takvimine göre; Şehitkamil ilçesinde Adana Yolu, Karadağ Mezrası, Derviş Hacı, Hacı Baba ve Karşıyaka bölgelerinde 09.00 ile 17.00 saatleri arasında kesinti yaşanacak. İslahiye ilçesinde Tandır, Huzurlu Yaylası, Yağızlar ve Güllühüyük mevkilerinde sabah 10.00 ile 17.30 saatleri arasında enerji verilemeyecek. Karkamış'ta Huzurkent ve Alaçalı çevresinde 09.30-12.00, Nizip'te Ada, Yalçın, Prof. Dr. Cahit Tanyol ile E-90 Karayolu hattında 09.30-16.30, Oğuzeli'nde ise Damlacık Yolu ve bağlı kırsal mahallelerde 09.00-17.00 saatleri arasında çalışmalar sürdürülecek.\n\nEv ve iş yerlerinde cihazların zarar görmemesi ve günlük işlerin aksamaması adına vatandaşların gerekli önlemleri alması istendi.\n\nSizin mahallenizde kesinti duyurusu yapıldı mı, hazırlığınızı yaptınız mı?\n\n📰 Kaynak: Olay Medya, Toroslar EDAŞ\n\n#gaziantep #sahinbey #sehitkamil #nizip #islahiye #oguzeli #elektrikkesintisi #gaziantephaber",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-23T23:38:14.780382+00:00"
     }
   },
   "seen_articles": {
@@ -7530,7 +7076,10 @@
     "60c5655764dcff2bb764ed14cd06e8e7": "2026-12-23T15:32:01.020822+00:00",
     "2c9c41f4911cd4ea7ca1f4ac0f7b93a4": "2026-12-23T15:32:01.020822+00:00",
     "e277fd9d09920190f3d186a5ffc59169": "2026-12-23T15:32:01.020822+00:00",
-    "4a73e4cda08a3462f59bf43d8b257ac2": "2026-12-23T17:31:45.381553+00:00"
+    "4a73e4cda08a3462f59bf43d8b257ac2": "2026-12-23T17:31:45.381553+00:00",
+    "91c323eb9ad90b9f3a2d5a4dc53ab60d": "2026-12-23T23:38:16.673800+00:00",
+    "e7365452933e4a4cb4d94327c1aa25d3": "2026-12-23T23:38:16.673800+00:00",
+    "c64a1fca76501402abe173c7f1bf5747": "2026-12-23T23:38:16.673800+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
