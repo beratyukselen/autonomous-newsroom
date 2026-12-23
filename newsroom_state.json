@@ -6743,6 +6743,70 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-23T12:31:37.668189+00:00"
+    },
+    "f803e227-291b-4c5b-9bea-4f7092d62493": {
+      "id": "f803e227-291b-4c5b-9bea-4f7092d62493",
+      "cluster_id": "d9297505-6a5b-407b-9a49-eebc708319de",
+      "category": "SPOR",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "4b7e58d6-9c83-4384-a720-c58d2810d36d",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞEHİTKAMİL",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "ZİRAAT TÜRKİYE KUPASI",
+          "headline_white": "KUPADA KRİTİK RANDEVU",
+          "headline_accent": "HEDEF SON 16 TURU",
+          "subheadline": "Gaziantep FK, Türkiye Kupası 5. turunda sahasında Balıkesirspor'u konuk ediyor. 6 eksikle maça hazırlanan kırmızı-siyahlı ekip kampa girerek maç saatini beklemeye başladı.",
+          "background_image": "https://foto.sondakika.com/crop/1210x0/haber/2026/12/23/gaziantep-fk-balikesirspor-maci-hazirliklarin-20554344_sd.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "clock",
+              "highlight_title": "Saat 13.00",
+              "body_text": "Gaziantep Büyükşehir Stadyumu"
+            },
+            {
+              "icon": "gavel",
+              "highlight_title": "Düdük Gündüz'de",
+              "body_text": "Hakem Yusuf Ziya Gündüz yönetecek"
+            },
+            {
+              "icon": "trophy",
+              "highlight_title": "Tek Maç Usulü",
+              "body_text": "Kazanan adını son 16 turuna yazdıracak"
+            }
+          ]
+        },
+        "background_image": "https://foto.sondakika.com/crop/1210x0/haber/2026/12/23/gaziantep-fk-balikesirspor-maci-hazirliklarin-20554344_sd.jpg",
+        "title": "Gaziantep FK, Balıkesirspor karşılaşması öncesi hazırlığını tamamladı - Son Dakika",
+        "category": "SPOR",
+        "district": "Şehitkamil",
+        "neighborhood": null,
+        "urgency_score": 6,
+        "explore_score": 66.0,
+        "source_count": 3,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_d9297505.jpg"
+        ],
+        "source_urls": [
+          "https://www.sondakika.com/spor/haber-gaziantep-fk-balikesirspor-karsilasmasi-oncesi-20554345/",
+          "https://www.sondakika.com/spor/haber-gaziantep-fk-balikesirspor-u-ziraat-turkiye-kupasi-20553026/",
+          "https://www.sondakika.com/spor/haber-gaziantep-fk-turkiye-kupasi-5-eleme-turunda-yarin-20552583/"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_d9297505.jpg",
+      "caption": "Gaziantep FK, Ziraat Türkiye Kupası 5. eleme turunda yarın Gaziantep Büyükşehir Stadyumu'nda Balıkesirspor ile karşılaşacak. Saat 13.00'te başlayacak tek maç eleme usulü mücadeleyi hakem Yusuf Ziya Gündüz yönetecek. Karşılaşmada normal sürenin eşitlikle tamamlanması halinde uzatma dakikaları ve gerekirse seri penaltı atışlarına geçilecek.\n\nTeknik direktör Volkan Demirel yönetiminde gerçekleştirilen taktik antrenmanla hazırlıklarını tamamlayan kırmızı-siyahlı ekip kulüp tesislerinde kampa girdi. Ev sahibi Gaziantep temsilcisinde sakatlık ve tedavi süreçleri devam eden Fuat Bavuk, Kacper Kozlowski, Arda Stewart, Tobiasz, Perez ve Deian Sorescu bu karşılaşmanın kadrosunda yer almayacak.\n\nKupada bir önceki turda Aliağa Futbol'u 6-0 mağlup eden Gaziantep FK, 1. Lig ekibi İstanbulspor'u eleyerek gelen Balıkesirspor karşısında galip gelerek adını son 16 turuna yazdırmayı amaçlıyor.\n\nSizce Gaziantep FK kupada bu turu rahat geçer mi? Skor tahmininiz nedir?\n\n📰 Kaynak: SonDakika.com\n\n#GaziantepFK #Balıkesirspor #ZiraatTürkiyeKupası #Gaziantep #Şehitkamil #VolkanDemirel #GaziantepSpor #Futbol",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-23T14:26:52.882475+00:00"
     }
   },
   "seen_articles": {
@@ -7324,7 +7388,13 @@
     "2c982be77aa17f845a9c1cb2d060fedc": "2026-12-23T09:31:46.662744+00:00",
     "3f8cc6c474c8e25897ebecf7ebeaf7b2": "2026-12-23T12:31:39.623335+00:00",
     "2b1c03c805c30da56eeb8a71040948f9": "2026-12-23T12:31:39.623335+00:00",
-    "786be18ece610462b04acfbca8f8ef7d": "2026-12-23T12:31:39.623335+00:00"
+    "786be18ece610462b04acfbca8f8ef7d": "2026-12-23T12:31:39.623335+00:00",
+    "bdf30ec9c7a1dc0c58ce312b84aff19d": "2026-12-23T14:26:55.024668+00:00",
+    "d404adba59f7326340ff10beaa118dc4": "2026-12-23T14:26:55.024668+00:00",
+    "bdd7c5488773ba5aadceb576256cacc3": "2026-12-23T14:26:55.024668+00:00",
+    "38d79c4bbb2bf106557406ef1ce1806e": "2026-12-23T14:26:55.024668+00:00",
+    "1c54284ccf3f0500bf2b146bf498a26c": "2026-12-23T14:26:55.024668+00:00",
+    "b648925fd039232425e21910e1852748": "2026-12-23T14:26:55.024668+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
