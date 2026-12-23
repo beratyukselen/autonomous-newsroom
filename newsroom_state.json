@@ -6807,6 +6807,68 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-23T14:26:52.882475+00:00"
+    },
+    "7702a780-5689-4ff4-94c2-cb78964f2dee": {
+      "id": "7702a780-5689-4ff4-94c2-cb78964f2dee",
+      "cluster_id": "4fb36ff1-9691-4e4f-8b32-a543672a45ae",
+      "category": "ASAYIS",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "e4d2ac24-c99f-4042-8e9a-635fad696f95",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "ŞAHİNBEY / ALAYBEY MAHALLESİ",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "ŞAHİNBEY SON DAKİKA",
+          "headline_white": "ALAYBEY MAHALLESİ'NDE EV YANGINI:",
+          "headline_accent": "7 KİŞİ HASTANEYE KALDIRILDI",
+          "subheadline": "Şahinbey'e bağlı Alaybey Mahallesi'nde bir ikamette çıkan yangında dumandan etkilenen 7 vatandaşımız sağlık ekiplerince hastaneye ulaştırıldı.",
+          "background_image": "https://cdn.olaymedya.com/news/150360.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "Olay Yeri",
+              "body_text": "Şahinbey Alaybey Mahallesi'nde bir ikamet"
+            },
+            {
+              "icon": "flame",
+              "highlight_title": "Ekipler Müdahale Etti",
+              "body_text": "İtfaiye yangını kontrol altına aldı"
+            },
+            {
+              "icon": "hospital",
+              "highlight_title": "7 Kişi Tedavide",
+              "body_text": "Dumandan etkilenenler hastanelere sevk edildi"
+            }
+          ]
+        },
+        "background_image": "https://cdn.olaymedya.com/news/150360.jpg",
+        "title": "Gaziantep'te Yangın Kabusu Bitmiyor! Bir Ev Daha Alevlere Teslim Oldu",
+        "category": "ASAYIS",
+        "district": "Şahinbey",
+        "neighborhood": "Alaybey Mahallesi",
+        "urgency_score": 9,
+        "explore_score": 71.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_4fb36ff1.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/gundem/17425730/gaziantepte-yangin-kabusu-bitmiyor-bir-ev-daha-alevlere-teslim-oldu"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_4fb36ff1.jpg",
+      "caption": "Gaziantep'in Şahinbey ilçesi Alaybey Mahallesi'nde bulunan bir evde henüz belirlenemeyen bir sebeple yangın çıktı. Mahalle sakinlerinin durumu fark edip bildirmesi üzerine adrese çok sayıda itfaiye ve sağlık ekibi sevk edildi.\n\nİtfaiye ekipleri kısa sürede alevlere müdahale ederek kontrol altına alırken, yangından etkilenen 7 kişi olay yerindeki ilk kontrollerinin ardından ambulanslarla çevredeki hastanelere kaldırıldı. Yaralıların tedavisi devam ederken yangının çıkış sebebine ilişkin inceleme başlatıldı.\n\nMahallemize ve etkilenen vatandaşlarımıza geçmiş olsun dileklerimizi iletiyoruz. Evlerde yangın güvenliği tedbirleri konusunda neler düşünüyorsunuz?\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #sahinbey #alaybey #sondakika #gaziantephaber #sahinbeysondakika #itfaiye",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-23T14:28:26.258396+00:00"
     }
   },
   "seen_articles": {
@@ -7394,7 +7456,8 @@
     "bdd7c5488773ba5aadceb576256cacc3": "2026-12-23T14:26:55.024668+00:00",
     "38d79c4bbb2bf106557406ef1ce1806e": "2026-12-23T14:26:55.024668+00:00",
     "1c54284ccf3f0500bf2b146bf498a26c": "2026-12-23T14:26:55.024668+00:00",
-    "b648925fd039232425e21910e1852748": "2026-12-23T14:26:55.024668+00:00"
+    "b648925fd039232425e21910e1852748": "2026-12-23T14:26:55.024668+00:00",
+    "82ecbb03e0d958bac1d678b849b438fd": "2026-12-23T14:28:28.015508+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
