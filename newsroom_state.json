@@ -6554,6 +6554,68 @@
       "instagram_media_id": "18186039625451316",
       "published_at": "2026-12-23T05:01:42.615047+00:00",
       "created_at": "2026-12-23T05:01:42.615147+00:00"
+    },
+    "11aa4b2e-3ebb-4eaa-9a09-68d643dc223f": {
+      "id": "11aa4b2e-3ebb-4eaa-9a09-68d643dc223f",
+      "cluster_id": "225e924a-e2f4-4ef3-942f-a5669740f0b0",
+      "category": "ASAYIS",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "9ee1746a-9300-4f2a-9858-7bd34e46d6fb",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "ŞEHİTKAMİL / 15 TEMMUZ MAHALLESİ",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "ACİ HABER",
+          "headline_white": "GÜZELLİK MERKEZİNDE YANGIN:",
+          "headline_accent": "1'İ BEBEK 3 KİŞİ VEFAT ETTİ",
+          "subheadline": "15 Temmuz Mahallesi'ndeki ofiste çıkan yangında dumandan etkilenen 1 yaşındaki Miran Asaf Baran, Güzidenur Kurt ve Zeynep Çakma kurtarılamadı.",
+          "background_image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/whatsapp-image-20261222-at-153556-1jpeg-VGQjieAzCEyexPM6D-ujmQ.jpeg?w=1270&h=675&mode=crop&scale=both",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "flame",
+              "highlight_title": "15 Temmuz Mahallesi",
+              "body_text": "Güzellik merkezi olarak işletilen ofiste öğle saatlerinde yangın çıktı, itfaiye 3 araçla müdaha"
+            },
+            {
+              "icon": "hospital",
+              "highlight_title": "Tüm Müdahalelere Rağmen",
+              "body_text": "Hastaneye kaldırılan 1 yaşındaki Miran Asaf, Güzidenur Kurt (23) ve Zeynep Çakma (30) yaşamını"
+            },
+            {
+              "icon": "info",
+              "highlight_title": "Soruşturma Başlatıldı",
+              "body_text": "Naaşlar Adli Tıp Kurumu morguna sevk edilirken, yangının kesin çıkış sebebi araştırılıyor."
+            }
+          ]
+        },
+        "background_image": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/whatsapp-image-20261222-at-153556-1jpeg-VGQjieAzCEyexPM6D-ujmQ.jpeg?w=1270&h=675&mode=crop&scale=both",
+        "title": "Gaziantep'te güzellik merkezinde korkunç yangın! 1'i çocuk üç kişi hayatını kaybetti - Sözcü Gazetesi",
+        "category": "ASAYIS",
+        "district": "Şehitkamil",
+        "neighborhood": "15 Temmuz Mahallesi",
+        "urgency_score": 10,
+        "explore_score": 68.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_225e924a.jpg"
+        ],
+        "source_urls": [
+          "https://www.sozcu.com.tr/sifa-aradiklari-merkezde-can-verdiler-1-i-cocuk-3-olu-p392741"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_225e924a.jpg",
+      "caption": "Şehitkamil ilçesi 15 Temmuz Mahallesi'nde güzellik merkezi olarak kullanılan bir ofiste öğle saatlerinde yangın çıktı. Olay yerine hızla intikal eden Gaziantep İtfaiye Daire Başkanlığı ekipleri, 3 araç ve 8 personelle alevlere müdahale ederek yangını söndürdü.\n\nYangın sırasında içeride bulunan ve yoğun dumana maruz kalan 1 yaşındaki Miran Asaf Baran, 23 yaşındaki Güzidenur Kurt ve 30 yaşındaki Zeynep Çakma ağır yaralı olarak binadan tahliye edildi. Miran Asaf Baran, Gaziantep Cengiz Gökçek Kadın Doğum ve Çocuk Hastanesine; Güzidenur Kurt ile Zeynep Çakma ise Gaziantep Üniversitesi Şahinbey Araştırma ve Uygulama Hastanesine kaldırıldı. Dumandan zehirlenen 1'i bebek 3 kişi, yapılan tüm tıbbi müdahalelere rağmen kurtarılamayarak yaşamını yitirdi.\n\nHayatını kaybedenlerin naaşları Gaziantep Adli Tıp Kurumu morguna nakledilirken, yangının çıkış nedeninin aydınlatılması amacıyla geniş çaplı inceleme başlatıldı. İş yerlerindeki yangın güvenliği önlemleri hakkında ne düşünüyorsunuz?\n\n📰 Kaynak: Sözcü Gazetesi\n\n#gaziantep #şehitkamil #15temmuzmahallesi #sondakika #gaziantephaber #itfaiye #asayis",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-23T05:32:00.219380+00:00"
     }
   },
   "seen_articles": {
@@ -7124,7 +7186,11 @@
     "766537cfdb845879fc8826bf7460340a": "2026-12-22T23:38:46.657099+00:00",
     "3ff2f4f158bd6d7609896e46ea2a2f4e": "2026-12-22T23:38:46.657099+00:00",
     "ccf4225ae768b091a54262922bafb39f": "2026-12-22T23:38:46.657099+00:00",
-    "4fbf82438b08b8377f583fc283212b98": "2026-12-22T23:38:46.657099+00:00"
+    "4fbf82438b08b8377f583fc283212b98": "2026-12-22T23:38:46.657099+00:00",
+    "cbb4f94ae48741e200967748f6546b81": "2026-12-23T05:32:02.741076+00:00",
+    "791fa9a2a304ffea171fdba3adbaa8cb": "2026-12-23T05:32:02.741076+00:00",
+    "09faf2d7a15f10cd847d08b14ba56359": "2026-12-23T05:32:02.741076+00:00",
+    "b21c1a1682394ab190a36c37dcb16ff6": "2026-12-23T05:32:02.741076+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
