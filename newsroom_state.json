@@ -65,90 +65,6 @@
       "published_at": "2026-12-09T17:57:55.583794+00:00",
       "created_at": "2026-12-09T00:00:33.547461+00:00"
     },
-    "fd670237-9064-4258-9801-fe11e21f30be": {
-      "id": "fd670237-9064-4258-9801-fe11e21f30be",
-      "cluster_id": "056e06c3-9b53-4361-9da0-5a4de999e033",
-      "category": "ECZANE",
-      "template_type": "PHARMACY_DUTY",
-      "template_payload": {
-        "card_payload": {
-          "template_type": "PHARMACY_DUTY",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "city_badge": "GAZİANTEP",
-          "district_title": "ŞAHİNBEY",
-          "slogan": "Sağlığınız Her Zaman Önceliğimiz",
-          "duty_start_label": "9 ARALIK 2026 ÇARŞAMBA AKŞAMINDAN",
-          "duty_end_label": "10 ARALIK 2026 PERŞEMBE SABAHINA KADAR",
-          "background_image": null,
-          "pharmacies": [
-            {
-              "name": "SÜMEYYE POLAT ECZANESİ",
-              "address": "Eyüpoğlu Mahallesi Dr.Rauf Yılmazer Caddesi No:8A (Sevgi Hastanesi Yanı -Şahinbey Diş Hastane Karşısı)",
-              "phone": "0 (553) 765-40-18"
-            },
-            {
-              "name": "Ü. ÖZDEN ECZANESİ",
-              "address": "75.YIL MAH. 140. CAD. 86052. SOK. NO:11 (YEŞİLEVLER CAMİ YANI, ALLEBEN ROTARY SAĞLIK OCAĞI KARŞISI)",
-              "phone": "0 (342) 360-55-25"
-            },
-            {
-              "name": "İHSAN ECZANESİ",
-              "address": "OCAKLAR MAHALLESİ 97181 SOK.12/A (Ocaklar Karakolu Arkası)",
-              "phone": "0 (531) 772-44-79"
-            },
-            {
-              "name": "YETİŞKİN ECZANESİ",
-              "address": "Binevler mahallesi 14 nolu cadde no 29/A Şahinbey (Binevler sağlık Ocağı karşısı)",
-              "phone": "0 (545) 593-00-89"
-            },
-            {
-              "name": "İSTİKLAL ECZANESİ",
-              "address": "ibni Sina Mahallesi 400 Nolu nO:81/CH (Şehir Hastanesi Karşısı)",
-              "phone": "0 (554) 342-37-27"
-            },
-            {
-              "name": "ZEUGMA ECZANESİ",
-              "address": "GÜNEYKENT MAHALLESİ 102208 NOLU CADDE NO:1 (Defalife Hastanesi Yanı)",
-              "phone": "0 (545) 377-77-27"
-            },
-            {
-              "name": "ÖZGEM ECZANESİ",
-              "address": "Yeditepe mahallesi 85280 nolu cadde no 17/c winmar arkası",
-              "phone": "0 (342) 503-44-00"
-            },
-            {
-              "name": "BELGİN ECZANESI",
-              "address": "Karataş Mah.400 nolu cad.no:32A/111-112 Şahinbey/Gaziantep (Bağlarbaşı sağlık ocağı karşısı Barbaros Camii Karşısı Winmar Market Çarprazı)",
-              "phone": "0 (342) 323-00-35"
-            }
-          ]
-        },
-        "title": "9 ARALIK 2026 ÇARŞAMBA AKŞAMINDAN — Şahinbey Nöbetçi Eczaneler",
-        "category": "ECZANE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 60.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_pharmacy_20261209_1731.jpg"
-        ],
-        "source_urls": [
-          "https://www.gaziantepeo.org.tr/nobetci-eczaneler"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_pharmacy_20261209_1731.jpg",
-      "caption": "💊 9 ARALIK 2026 ÇARŞAMBA AKŞAMINDAN — Gaziantep Şahinbey Nöbetçi Eczaneleri\n\nŞahinbey ilçemizde bugün nöbetçi olan 8 eczanenin güncel adres ve telefon bilgileri görselde yer almaktadır. 🏥\n\nAcil şifalar dileriz. İhtiyacı olabilecek sevdiklerinizle paylaşmayı ve kaydetmeyi unutmayın! 👇\n\n📰 Kaynak: Gaziantep Eczacı Odası\n\n#şahinbey #gaziantep #nöbetçieczane #şahinbeynöbetçieczane #sahinbeysondakika",
-      "approval_status": "AUTO_APPROVED",
-      "instagram_media_id": "18662320207006612",
-      "published_at": "2026-12-09T14:31:52.694031+00:00",
-      "created_at": "2026-12-09T14:31:42.597520+00:00"
-    },
     "958f1732-6519-4e29-8504-6a4d07f581b4": {
       "id": "958f1732-6519-4e29-8504-6a4d07f581b4",
       "cluster_id": "ea3f446d-c20b-484d-88f1-5aa25463435d",
@@ -6898,6 +6814,68 @@
       "instagram_media_id": "18047788805891113",
       "published_at": "2026-12-23T14:31:50.654266+00:00",
       "created_at": "2026-12-23T14:31:50.654352+00:00"
+    },
+    "d6a2da14-faed-4aa1-a5da-dec61f0b591a": {
+      "id": "d6a2da14-faed-4aa1-a5da-dec61f0b591a",
+      "cluster_id": "b392d6e9-153f-48a6-9ac6-14426cdd0b16",
+      "category": "ASAYIS",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "866d2e33-a072-4b88-84d9-51b3e54baa97",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "ŞAHİNBEY / 15 TEMMUZ MAHALLESİ",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "ŞAHİNBEY'DE ACI HABER",
+          "headline_white": "GÜZELLİK MERKEZİNDEKİ YANGINDA",
+          "headline_accent": "1'İ BEBEK 3 KİŞİ YAŞAMINI YİTİRDİ",
+          "subheadline": "15 Temmuz Mahallesi'nde bir ofiste çıkan yangında yoğun dumandan etkilenen 1 yaşındaki Miran bebek ile 2 kadın kurtarılamadı.",
+          "background_image": "https://www.rudaw.net/_next/image?url=https%3A%2F%2Fimages.rudaw.net%2Fimages%2Fasset%2Fnews%2Fcrops%2F20261222183247_aa-20261222-43427185-43427182-gaziantepte-ofiste-cikan-yanginda-3-kisi-oldu-16x9-f0b7b39c.jpg&w=1200&q=75",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "15 Temmuz Mah.",
+              "body_text": "148171 Sokak'taki güzellik merkezinde dumanlar yükseldi."
+            },
+            {
+              "icon": "hospital",
+              "highlight_title": "3 Acı Kayıp",
+              "body_text": "1 yaşındaki Miran bebek, Güzidenur Kurt ve Zeynep Çakma kurtarılamadı."
+            },
+            {
+              "icon": "flame",
+              "highlight_title": "Soruşturma Başlatıldı",
+              "body_text": "Yangının kesin çıkış nedeni resmi incelemeyle belirlenecek."
+            }
+          ]
+        },
+        "background_image": "https://www.rudaw.net/_next/image?url=https%3A%2F%2Fimages.rudaw.net%2Fimages%2Fasset%2Fnews%2Fcrops%2F20261222183247_aa-20261222-43427185-43427182-gaziantepte-ofiste-cikan-yanginda-3-kisi-oldu-16x9-f0b7b39c.jpg&w=1200&q=75",
+        "title": "Antep’te güzellik merkezindeki yangın: 1’i bebek, 3 kişi yaşamını yitirdi - Rudaw",
+        "category": "ASAYIS",
+        "district": "Şahinbey",
+        "neighborhood": "15 Temmuz Mahallesi",
+        "urgency_score": 10,
+        "explore_score": 76.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_b392d6e9.jpg"
+        ],
+        "source_urls": [
+          "https://www.rudaw.net/turkish/categories/news/1289638/antep-te-g%C3%BCzellik-merkezindeki-yang%C4%B1n-1-i-bebek-3-ki%C5%9Fi-ya%C5%9Fam%C4%B1n%C4%B1-yitirdi"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_b392d6e9.jpg",
+      "caption": "Gaziantep'in Şahinbey ilçesi 15 Temmuz Mahallesi 148171 Sokak'ta güzellik merkezi olarak kullanılan bir ofiste henüz belirlenemeyen bir nedenle yangın çıktı. Çevredekilerin durumu bildirmesi üzerine adrese 3 araç ve 8 personelden oluşan Gaziantep İtfaiyesi ile çok sayıda sağlık ekibi yönlendirildi.\n\nİtfaiye ekiplerinin müdahalesiyle yangın kontrol altına alınarak söndürülürken, ofis içerisindeki yoğun dumandan ağır şekilde etkilenen 1 yaşındaki Miran Asaf Baran, 23 yaşındaki Güzidenur Kurt ve 30 yaşındaki Zeynep Çakma ilk müdahalelerinin ardından acil servislerle hastanelere sevk edildi.\n\nDumandan etkilenen Miran Asaf Baran kaldırıldığı Cengiz Gökçek Kadın Doğum ve Çocuk Hastanesinde, Güzidenur Kurt ile Zeynep Çakma ise Gaziantep Üniversitesi Şahinbey Araştırma ve Uygulama Hastanesinde doktorların tüm çabasına rağmen kurtarılamayarak yaşamını yitirdi. Yangının çıkış nedeninin belirlenmesi için resmi inceleme başlatıldı.\n\nHayatını kaybeden vatandaşlarımıza Allah'tan rahmet, kederli ailelerine sabır diliyoruz.\n\n📰 Kaynak: Rudaw\n\n#gaziantep #sahinbey #15temmuzmahallesi #sondakika #gaziantephaber #yangin #haberler #sahinbeysondakika",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-23T15:31:58.548205+00:00"
     }
   },
   "seen_articles": {
@@ -7486,7 +7464,10 @@
     "38d79c4bbb2bf106557406ef1ce1806e": "2026-12-23T14:26:55.024668+00:00",
     "1c54284ccf3f0500bf2b146bf498a26c": "2026-12-23T14:26:55.024668+00:00",
     "b648925fd039232425e21910e1852748": "2026-12-23T14:26:55.024668+00:00",
-    "82ecbb03e0d958bac1d678b849b438fd": "2026-12-23T14:28:28.015508+00:00"
+    "82ecbb03e0d958bac1d678b849b438fd": "2026-12-23T14:28:28.015508+00:00",
+    "60c5655764dcff2bb764ed14cd06e8e7": "2026-12-23T15:32:01.020822+00:00",
+    "2c9c41f4911cd4ea7ca1f4ac0f7b93a4": "2026-12-23T15:32:01.020822+00:00",
+    "e277fd9d09920190f3d186a5ffc59169": "2026-12-23T15:32:01.020822+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
