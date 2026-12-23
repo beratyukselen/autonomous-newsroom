@@ -6876,6 +6876,68 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-23T15:31:58.548205+00:00"
+    },
+    "092854bb-979a-48ae-a0bf-6f25cfb46163": {
+      "id": "092854bb-979a-48ae-a0bf-6f25cfb46163",
+      "cluster_id": "f6ea025a-6427-40a1-8030-b6e2d5e43373",
+      "category": "SPOR",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "359acc9e-f7d2-4296-bcda-9f0e7286b11f",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "GAZİANTEP FK GELİŞMESİ",
+          "headline_white": "GAZİANTEP FK'DA DEPREM:",
+          "headline_accent": "YILDIZLAR AYRILMAK İSTİYOR!",
+          "subheadline": "Arda Kızıldağ'ın ardından Kacper Kozlowski'nin de takımdan ayrılmak istediği öne sürüldü. Kuliste ise başkanlık için sürpriz bir isim konuşuluyor.",
+          "background_image": "state/media/backgrounds/bg_f6ea025a-6427-40a1-8030-b6e2d5e43373.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "user",
+              "highlight_title": "2 Futbolcu Gündemde",
+              "body_text": "Arda Kızıldağ ve Kozlowski'nin ayrılık talebinde bulunduğu iddia edildi."
+            },
+            {
+              "icon": "trophy",
+              "highlight_title": "Kritik Süreç",
+              "body_text": "Kırmızı-siyahlı kulüpte saha dışı belirsizlikler ve ayrılık iddiaları tırmanıyor."
+            },
+            {
+              "icon": "info",
+              "highlight_title": "Başkanlık Kulisi",
+              "body_text": "Merhum Mehmet Batallı'nın oğlu Tolga Batallı'nın adı başkanlık için anılıyor."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_f6ea025a-6427-40a1-8030-b6e2d5e43373.jpg",
+        "title": "FLAŞ... FLAŞ... Gaziantep FK'da Neler Oluyor? Futbolcular Adeta Kaçıyor!",
+        "category": "SPOR",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 7,
+        "explore_score": 55.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_f6ea025a.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/spor/17425736/flas-flas-gaziantep-fkda-neler-oluyor-futbolcular-adeta-kaciyor"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_f6ea025a.jpg",
+      "caption": "Gaziantep FK'da son günlerde yaşanan gelişmeler camiada geniş yankı buldu. Kırmızı-siyahlı kulüpte savunma hattının önemli isimlerinden Arda Kızıldağ'ın ardından, Polonyalı orta saha oyuncusu Kacper Kozlowski'nin de takımdan ayrılmak istediği yönündeki iddialar kulisleri hareketlendirdi.\n\nTakımdaki oyuncu hareketliliğinin yanı sıra yönetim düzeyinde de dikkat çeken bir süreç yaşanıyor. Kırmızı-siyahlı kulübün başkanlığı için merhum Gaziantep milletvekili, eski Bakan ve Gaziantepspor'un kurucularından Mehmet Batallı'nın oğlu Tolga Batallı'nın isminin öne çıktığı belirtiliyor.\n\nSizce Gaziantep FK'daki bu belirsizlik ve ayrılık iddiaları takımı nasıl etkiler?\n\n📰 Kaynak: Olay Medya\n\n#GaziantepFK #Gaziantep #GaziantepSpor #SüperLig #KacperKozlowski #ArdaKızıldağ #TolgaBatallı #Şahinbey",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-23T17:31:42.857210+00:00"
     }
   },
   "seen_articles": {
@@ -7467,7 +7529,8 @@
     "82ecbb03e0d958bac1d678b849b438fd": "2026-12-23T14:28:28.015508+00:00",
     "60c5655764dcff2bb764ed14cd06e8e7": "2026-12-23T15:32:01.020822+00:00",
     "2c9c41f4911cd4ea7ca1f4ac0f7b93a4": "2026-12-23T15:32:01.020822+00:00",
-    "e277fd9d09920190f3d186a5ffc59169": "2026-12-23T15:32:01.020822+00:00"
+    "e277fd9d09920190f3d186a5ffc59169": "2026-12-23T15:32:01.020822+00:00",
+    "4a73e4cda08a3462f59bf43d8b257ac2": "2026-12-23T17:31:45.381553+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
