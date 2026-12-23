@@ -6531,6 +6531,29 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-22T23:38:44.557985+00:00"
+    },
+    "3b7c07f7-fcfd-4833-a90d-aa86f5fede1e": {
+      "id": "3b7c07f7-fcfd-4833-a90d-aa86f5fede1e",
+      "cluster_id": "d6bf6c09-753a-46e6-b914-4aa9d30ec7bd",
+      "category": "HAVA",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "title": "23 ARALIK 2026 ÇARŞAMBA — GÜNAYDIN ŞAHİNBEY",
+        "is_story_only": true,
+        "utility_kind": "MORNING_BRIEF",
+        "rendered_paths": [
+          "state/media/sahinbey_morning_20261223.jpg"
+        ],
+        "story_image_path": "state/media/sahinbey_morning_20261223.jpg",
+        "story_media_id": "18186039625451316",
+        "category": "HAVA"
+      },
+      "rendered_image_path": "state/media/sahinbey_morning_20261223.jpg",
+      "caption": "GÜNAYDIN ŞAHİNBEY — 23 ARALIK 2026 ÇARŞAMBA",
+      "approval_status": "AUTO_APPROVED",
+      "instagram_media_id": "18186039625451316",
+      "published_at": "2026-12-23T05:01:42.615047+00:00",
+      "created_at": "2026-12-23T05:01:42.615147+00:00"
     }
   },
   "seen_articles": {
@@ -7136,7 +7159,8 @@
     "pharmacy:20261221": "ea49a56a-24c1-4605-8ecc-c801cce0c552",
     "morning_brief:20261222": "cb3341e4-3467-4547-ad28-15f6c5bf5bec",
     "quiz_reel:20261222": "aa9518fb-2217-4aa5-a009-49f57c4ee269",
-    "pharmacy:20261222": "9dbb0032-1596-4540-8ade-2544e34c9dd1"
+    "pharmacy:20261222": "9dbb0032-1596-4540-8ade-2544e34c9dd1",
+    "morning_brief:20261223": "3b7c07f7-fcfd-4833-a90d-aa86f5fede1e"
   },
   "pending_edits": {},
   "quiz_history": {
