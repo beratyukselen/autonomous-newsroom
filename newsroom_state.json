@@ -1,68 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "6beed376-7120-4eb6-b22d-28085d161fc0": {
-      "id": "6beed376-7120-4eb6-b22d-28085d161fc0",
-      "cluster_id": "6db24455-63eb-44a1-ac25-2c112ddeff04",
-      "category": "ELEKTRIK",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "AMBER_UTILITY",
-        "trace_id": "54caa431-ea32-4471-9941-0b55c7711090",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "AMBER_UTILITY",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "ŞAHİNBEY / DUMLUPINAR",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "PLANLI KESİNTİ",
-          "headline_white": "ŞAHİNBEY'DE ELEKTRİKLER",
-          "headline_accent": "SAAT 18.00'E KADAR KESİK!",
-          "subheadline": "Gaziantep'te 10 Aralık 2026 Perşembe günü 7 ilçeyi kapsayan planlı kesintiler başladı. Şahinbey Dumlupınar Mahallesi'nde bitiş saati duyuruldu.",
-          "background_image": "state/media/backgrounds/bg_6db24455-63eb-44a1-ac25-2c112ddeff04.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "clock",
-              "highlight_title": "Kesinti Saatleri",
-              "body_text": "Şahinbey ilçesindeki çalışmalar 09.30-17.30 ve 10.00-18.00 saat aralıklarında gerçekleştiriliyor."
-            },
-            {
-              "icon": "pin",
-              "highlight_title": "Etkilenen Adresler",
-              "body_text": "Dumlupınar Mahallesi 100. Yıl ile 89047, 89062, 89067 ve 89068 sokakları kesintiden etkileniyor."
-            },
-            {
-              "icon": "phone",
-              "highlight_title": "Bilgi Hattı",
-              "body_text": "Vatandaşlar Toroslar EDAŞ kesinti ekranı veya Alo 186 üzerinden adres bazlı sorgulama yapabilir."
-            }
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_6db24455-63eb-44a1-ac25-2c112ddeff04.jpg",
-        "title": "Gaziantep’te 10 Aralık elektrik kesintisi: 7 ilçenin saatleri, Şahinbey’de son bitiş 18.00 - Boyoz Haber",
-        "category": "ELEKTRIK",
-        "district": "Şahinbey",
-        "neighborhood": "Dumlupınar",
-        "urgency_score": 8,
-        "explore_score": 66.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_6db24455.jpg"
-        ],
-        "source_urls": [
-          "https://dokuzeylul.com/gaziantepte-10-aralik-elektrik-kesintisi-7-ilcenin-saatleri-sahinbeyde-son-bitis-1800"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_6db24455.jpg",
-      "caption": "Gaziantep'te planlı elektrik kesintisi alarmı! ⚡ 10 Aralık 2026 Perşembe günü Araban, İslahiye, Karkamış, Nizip, Nurdağı, Şahinbey ve Şehitkamil ilçelerini kapsayan Toroslar EDAŞ kesintileri duyuruldu.\n\nŞahinbey ilçesi Dumlupınar Mahallesi'nde en geç bitiş saati 18.00 olarak bildirilirken; 100. Yıl ile 89047, 89062, 89067 ve 89068 sokaklarını içeren çalışmalar 09.30-17.30 ile 10.00-18.00 saat aralıklarında gerçekleştiriliyor.\n\nSizin mahallenizde elektrikler kesik mi? Kesinti yaşadığınız bölgeyi yorumlarda bizimle paylaşın!\n\n📰 Kaynak: Toroslar EDAŞ\n\n#Gaziantep #Şahinbey #ElektrikKesintisi #SonDakika #ToroslarEDAŞ #Dumlupınar #GaziantepHaber #Alo186 #Haber",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-10T05:31:27.875360+00:00"
-    },
     "66743ecd-4c03-445e-b886-760c8209a9da": {
       "id": "66743ecd-4c03-445e-b886-760c8209a9da",
       "cluster_id": "2e676c52-6ef9-48f9-8a95-0b6f0cd25c8a",
@@ -6507,6 +6445,68 @@
       "instagram_media_id": "18367842541218950",
       "published_at": "2026-12-24T05:01:53.286943+00:00",
       "created_at": "2026-12-24T05:01:53.287018+00:00"
+    },
+    "261ebf8d-8ccd-4771-8bfa-a1207ba012b6": {
+      "id": "261ebf8d-8ccd-4771-8bfa-a1207ba012b6",
+      "cluster_id": "d09cee05-f10d-43f8-a4eb-2884b6a72c77",
+      "category": "BELEDIYE",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "8ceb696e-c79a-41ec-9e7e-3550c4f024e1",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "ŞANLIURFA / BAĞLARBAŞI",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "HALK SAĞLIĞI",
+          "headline_white": "BAĞLARBAŞI'NDA KASAP DENETİMİ",
+          "headline_accent": "275 BİN TL REKOR CEZA",
+          "subheadline": "Haliliye'de bir kasapta halk sağlığını tehdit eden 25 kilogram bozuk kıyma ele geçirildi; işletmeye 275 bin TL idari para cezası kesildi.",
+          "background_image": "https://cdn.olaymedya.com/news/150370.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "Bağlarbaşı Mahallesi",
+              "body_text": "Haliliye'de faaliyet gösteren kasapta denetim yapıldı."
+            },
+            {
+              "icon": "info",
+              "highlight_title": "25 Kg Bozuk Kıyma",
+              "body_text": "Mevzuata aykırı satılan etlere imha için el konuldu."
+            },
+            {
+              "icon": "gavel",
+              "highlight_title": "275 Bin TL Yaptırım",
+              "body_text": "Halk sağlığını hiçe sayan işletmeye ceza uygulandı."
+            }
+          ]
+        },
+        "background_image": "https://cdn.olaymedya.com/news/150370.jpg",
+        "title": "Şanlıurfa ve Gaziantep BU KASABI KONUŞUYOR! REZİL",
+        "category": "BELEDIYE",
+        "district": "Şanlıurfa",
+        "neighborhood": "Bağlarbaşı",
+        "urgency_score": 6,
+        "explore_score": 48.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_d09cee05.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/haber/17425739/sanliurfa-ve-gaziantep-bu-kasabi-konusuyor-rezil"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_d09cee05.jpg",
+      "caption": "Şanlıurfa’nın Haliliye ilçesi Bağlarbaşı Mahallesi’nde zabıta ve tarım ekipleri tarafından gerçekleştirilen denetimde, bir kasap dükkanında mevzuata aykırı biçimde satışa sunulan 25 kilogram bozuk kıyma ele geçirildi.\n\nHaliliye Belediye Başkanı Mehmet Canpolat’ın talimatıyla sahaya çıkan Zabıta Müdürlüğü ve İlçe Tarım ve Orman Müdürlüğü ekipleri, halk sağlığını hiçe sayan işletmeye toplam 275 bin TL idari yaptırım cezası uyguladı. Ele geçirilen uygunsuz ürünler imha edilmek üzere muhafaza altına alındı.\n\nSizce gıda denetimlerinde uygulanan bu cezalar yeterince caydırıcı mı?\n\n📰 Kaynak: Olay Medya\n\n#şanlıurfa #haliliye #bağlarbaşı #gıdadenetimi #zabıta #halksağlığı #denetim",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-24T05:32:02.847078+00:00"
     }
   },
   "seen_articles": {
@@ -7102,7 +7102,12 @@
     "4a73e4cda08a3462f59bf43d8b257ac2": "2026-12-23T17:31:45.381553+00:00",
     "91c323eb9ad90b9f3a2d5a4dc53ab60d": "2026-12-23T23:38:16.673800+00:00",
     "e7365452933e4a4cb4d94327c1aa25d3": "2026-12-23T23:38:16.673800+00:00",
-    "c64a1fca76501402abe173c7f1bf5747": "2026-12-23T23:38:16.673800+00:00"
+    "c64a1fca76501402abe173c7f1bf5747": "2026-12-23T23:38:16.673800+00:00",
+    "4d3d68436b7614372932cf90de7e0e1f": "2026-12-24T05:32:05.083836+00:00",
+    "3c02471a43a296879dd3b7a89c1b498f": "2026-12-24T05:32:05.083836+00:00",
+    "235e3340f9de72bc203ec35dccbc1422": "2026-12-24T05:32:05.083836+00:00",
+    "085d04d55195bdf0d93261cfb9cd1caf": "2026-12-24T05:32:05.083836+00:00",
+    "878984d88a18aaa9ed19270f1a0f492f": "2026-12-24T05:32:05.083836+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
