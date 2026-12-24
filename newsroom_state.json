@@ -1,323 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "66743ecd-4c03-445e-b886-760c8209a9da": {
-      "id": "66743ecd-4c03-445e-b886-760c8209a9da",
-      "cluster_id": "2e676c52-6ef9-48f9-8a95-0b6f0cd25c8a",
-      "category": "BELEDIYE",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "414765c6-b4fd-4e8c-a973-057030c2e971",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "ŞAHİNBEY'DE DENETİM",
-          "headline_white": "TARİHİ GEÇMİŞ ÜRÜN KULLANAN",
-          "headline_accent": "GÜZELLİK MERKEZİ KAPATILDI!",
-          "subheadline": "Şahinbey Belediyesi zabıta ekipleri, denetimler sırasında son kullanma tarihi geçmiş ürünler tespit ettiği güzellik merkezini 3 gün süreyle mühürledi.",
-          "background_image": "https://www.mersinhaber.com/cropp/1200x675/Depo/haber/872791/org/872791.webp",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "info",
-              "highlight_title": "Uygunsuz Ürün",
-              "body_text": "Merkezde son kullanma tarihi geçmiş bakım ürünleri tespit edildi."
-            },
-            {
-              "icon": "gavel",
-              "highlight_title": "3 Gün Kapatma",
-              "body_text": "Halk sağlığını riske atan işletmeye 3 gün kapatma cezası uygulandı."
-            },
-            {
-              "icon": "check",
-              "highlight_title": "7/24 Denetim",
-              "body_text": "Başkan Tahmazoğlu kurallara uymayanlara taviz verilmeyeceğini açıkladı."
-            }
-          ]
-        },
-        "background_image": "https://www.mersinhaber.com/cropp/1200x675/Depo/haber/872791/org/872791.webp",
-        "title": "Gaziantep Şahinbey'de Son Kullanma Tarihi Geçmiş Ürünler Kullanan Güzellik Merkezi 3 Gün Kapandı - Mersin Haber",
-        "category": "BELEDIYE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 60.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_2e676c52.jpg"
-        ],
-        "source_urls": [
-          "https://www.mersinhaber.com/haber-gaziantep-sahinbeyde-son-kullanma-tarihi-gecmis-urunler-kullanan-guzellik-merkezi-3-gun-kapandi/872791"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_2e676c52.jpg",
-      "caption": "Gaziantep Şahinbey’de halk sağlığını hiçe sayan işletmeye geçit verilmedi! 🚨\n\nŞahinbey Belediyesi zabıta ekiplerinin ilçe genelinde 7/24 sürdürdüğü denetimler sırasında bir güzellik merkezinde son kullanma tarihi geçmiş ürünler kullanıldığı tespit edildi.\n\nHalk sağlığını doğrudan tehdit eden söz konusu işletme, ekipler tarafından 3 gün süreyle kapatılarak mühürlendi. Şahinbey Belediye Başkanı Mehmet Tahmazoğlu, vatandaşların sağlığıyla oynayan işletmelere kesinlikle müsamaha gösterilmeyeceğini belirterek denetimlerin aralıksız süreceğini bildirdi.\n\nGüzellik merkezleri ve kuaförlerdeki denetimler hakkında siz ne düşünüyorsunuz? Hizmet alırken ürünlerin son kullanma tarihini kontrol ediyor musunuz?\n\n📰 Kaynak: Mersin Haber\n\n#Gaziantep #Şahinbey #ŞahinbeyBelediyesi #MehmetTahmazoğlu #ZabıtaDenetimi #HalkSağlığı #GüzellikMerkezi #GaziantepHaber #SonDakika",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "18115618988203743",
-      "published_at": "2026-12-10T14:19:38.738522+00:00",
-      "created_at": "2026-12-10T09:31:51.565476+00:00"
-    },
-    "6ca3e400-077c-4c05-b0fe-e3462a722e28": {
-      "id": "6ca3e400-077c-4c05-b0fe-e3462a722e28",
-      "cluster_id": "9bd5b62d-f9e7-40d1-abbd-ba3467f12623",
-      "category": "BELEDIYE",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "OCEAN_CIVIC",
-        "trace_id": "86478794-ad3a-4b9c-894b-894e0a8b976d",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "OCEAN_CIVIC",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / SON DAKİKA",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "ANAHTAR PARTİ GAZİANTEP'TE",
-          "headline_accent": "MEHMET EMİN İNCE DÖNEMİ",
-          "subheadline": "Kurucu Başkan Murat Üzümcü'nün istifası sonrası Ankara'da 20 adayın mülakata alındığı süreç tamamlandı; yeni İl Başkanı Mehmet Emin İnce oldu.",
-          "background_image": "state/media/backgrounds/bg_9bd5b62d-f9e7-40d1-abbd-ba3467f12623.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "user",
-              "highlight_title": "YENİ İL BAŞKANI",
-              "body_text": "Mehmet Emin İnce atandı"
-            },
-            {
-              "icon": "info",
-              "highlight_title": "20 ADAY YARIŞTI",
-              "body_text": "Genel merkezde mülakat yapıldı"
-            },
-            {
-              "icon": "check",
-              "highlight_title": "MEVCUT GÖREVİ",
-              "body_text": "Ayakkabıcılar Odası Başkanı"
-            }
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_9bd5b62d-f9e7-40d1-abbd-ba3467f12623.jpg",
-        "title": "Anahtar Parti Gaziantep’te Yeni Dönem! İl Başkanı Mehmet Emin İnce Oldu - Narkoz Haber",
-        "category": "BELEDIYE",
-        "district": "Gaziantep",
-        "neighborhood": null,
-        "urgency_score": 4,
-        "explore_score": 44.0,
-        "source_count": 2,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_9bd5b62d.jpg"
-        ],
-        "source_urls": [
-          "https://www.narkozhaber.com/anahtar-parti-gaziantepte-yeni-donem-il-baskani-mehmet-emin-ince-oldu/",
-          "https://www.olaymedya.com/siyaset/17425374/gaziantepte-surpriz-atama-anahtar-partinin-yeni-il-baskani-belli-oldu"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_9bd5b62d.jpg",
-      "caption": "🚨 Anahtar Parti Gaziantep Teşkilatı'nda yeni dönem resmen başladı!\n\nKurucu İl Başkanı Murat Üzümcü'nün istifasının ardından genel merkez tarafından yürütülen istişare ve mülakat süreci tamamlandı. Ankara genel merkezine davet edilen yaklaşık 20 aday arasından yapılan değerlendirme sonucunda, Anahtar Parti Gaziantep İl Başkanlığı görevine Mehmet Emin İnce atandı.\n\nKentte esnaf ve sivil toplum çevrelerinde aktif rol üstlenen Mehmet Emin İnce; halen Gaziantep Ayakkabıcılar Odası Başkanlığı, Anadolu Aslanları İş Adamları Derneği (ASKON) Gaziantep Şubesi Teşkilat Başkanlığı ve Gaziantep Lisesi Mezunları Vakfı Kurucu Başkanlığı görevlerini sürdürüyor.\n\n👇 Sizce Mehmet Emin İnce'nin il başkanlığı Gaziantep yerel siyasetine nasıl bir hareketlilik getirir? Yorumlarda buluşalım!\n\n📰 Kaynak: Narkoz Haber, Olay Medya\n\n#Gaziantep #AnahtarParti #MehmetEminİnce #GaziantepSiyaset #GaziantepHaber #SonDakika #Şahinbey #Şehitkamil",
-      "approval_status": "REJECTED",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-10T14:18:35.542618+00:00"
-    },
-    "468bec9e-f45f-4b6a-9647-10f9992cad33": {
-      "id": "468bec9e-f45f-4b6a-9647-10f9992cad33",
-      "cluster_id": "3fa98b16-3e3a-424d-af68-a7d21a16c192",
-      "category": "SPOR",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "1bc3c28a-6cef-4752-bb9a-70c2d06d6cfc",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞEHİTKAMİL",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "FENERBAHÇE MAÇI ÖNCESİ",
-          "headline_white": "GAZİANTEP FK'DAN",
-          "headline_accent": "DİKKAT ÇEKEN FORMA KARARI!",
-          "subheadline": "Süper Lig'in 5. haftasında Fenerbahçe'yi ağırlayacak olan Gaziantep FK, göğüs sponsoru bulunamadığı için sahaya 'Spor Şehri Gaziantep' yazısıyla çıkacak.",
-          "background_image": "https://image.gazetevatan.com/i/gazetevatan/75/1200x0/6aa560fa86060e9ec636f95d.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "trophy",
-              "highlight_title": "Özel Forma Göğsü",
-              "body_text": "Göğüs sponsoru olmayan kulüp, 'Spor Şehri Gaziantep' yazısıyla mücadele edecek."
-            },
-            {
-              "icon": "calendar",
-              "highlight_title": "14 Eylül Pazartesi 20.00",
-              "body_text": "Dev maç Şehitkamil'deki Gaziantep Büyükşehir Stadyumu'nda oynanacak."
-            },
-            {
-              "icon": "gavel",
-              "highlight_title": "Hakem Mehmet Türkmen",
-              "body_text": "Mücadelede yardımcılıkları Süleyman Özay ve Suat Güz üstlenecek."
-            }
-          ]
-        },
-        "background_image": "https://image.gazetevatan.com/i/gazetevatan/75/1200x0/6aa560fa86060e9ec636f95d.jpg",
-        "title": "Gaziantep FK, Fenerbahçe maçı öncesi kararı verdi - Gazete Vatan",
-        "category": "SPOR",
-        "district": "Şehitkamil",
-        "neighborhood": null,
-        "urgency_score": 7,
-        "explore_score": 47.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_3fa98b16.jpg"
-        ],
-        "source_urls": [
-          "https://www.gazetevatan.com/sehirler/gaziantep/gaziantep-fk-fenerbahce-maci-oncesi-karari-verdi-2406687"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_3fa98b16.jpg",
-      "caption": "🔴⚫ Gaziantep FK'dan Fenerbahçe maçı öncesi anlamlı forma kararı!\n\nTrendyol Süper Lig’in 5. haftasında Gaziantep FK, 14 Eylül Pazartesi günü saat 20.00’de Şehitkamil’deki Gaziantep Büyükşehir Stadyumu’nda Fenerbahçe'yi konuk edecek. Hakem Mehmet Türkmen'in yöneteceği dev randevu öncesinde kırmızı-siyahlı yönetim flaş bir adım attı.\n\nForma göğüs sponsoru bulunamayan Gaziantep FK, sahaya göğsünde 'Spor Şehri Gaziantep' yazısıyla çıkacak.\n\nSizce Gaziantep FK bu zorlu maçtan puan ya da puanlarla ayrılabilecek mi? Skor tahmininiz nedir? Yorumlarda buluşalım! 👇\n\n📰 Kaynak: Gazete Vatan\n\n#GaziantepFK #Gaziantep #Fenerbahçe #SüperLig #Şehitkamil #SporŞehriGaziantep #GaziantepHaber #GaziantepBüyükşehirStadyumu",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-10T14:19:01.420302+00:00"
-    },
-    "df7957e8-b4cd-4a8f-8bcf-65b227c90c83": {
-      "id": "df7957e8-b4cd-4a8f-8bcf-65b227c90c83",
-      "cluster_id": "41eb0ca2-ab5f-40ba-a507-5c20e50e4879",
-      "category": "ECZANE",
-      "template_type": "PHARMACY_DUTY",
-      "template_payload": {
-        "card_payload": {
-          "template_type": "PHARMACY_DUTY",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "city_badge": "GAZİANTEP",
-          "district_title": "ŞAHİNBEY",
-          "slogan": "Sağlığınız Her Zaman Önceliğimiz",
-          "duty_start_label": "10 ARALIK 2026 PERŞEMBE AKŞAMINDAN",
-          "duty_end_label": "11 ARALIK 2026 CUMA SABAHINA KADAR",
-          "background_image": null,
-          "pharmacies": [
-            {
-              "name": "AYINTAP ECZANESI",
-              "address": "Eyüpoğlu Mh. Dr. Rauf Yılmazer Cad. NO:3/A (Sevgi Hastanesi Karşısı)",
-              "phone": "0 (342) 220-11-29"
-            },
-            {
-              "name": "YENİ HOŞGÖR ECZANESİ",
-              "address": "Cumhuriyet Mah. (Ayla Alevli Sağlık Ocağı Yanı-Hoşgör İmam Hatip Arkası)",
-              "phone": "0 (342) 339-55-58"
-            },
-            {
-              "name": "RÜZGAR ECZANESİ",
-              "address": "Kıbrıs Mahallesi Özdemirbey Caddesi No:26 BA (Düztepe yaşam hastanesi çaprazı)",
-              "phone": "0 (533) 600-99-30"
-            },
-            {
-              "name": "TİMAÇ ECZANESİ",
-              "address": "23 Nisan Mah. Üniversite Bul. No:253 (Özel Kemal Bayındır Hastanesi Yanı)",
-              "phone": "0 (850) 502-39-09"
-            },
-            {
-              "name": "KARADUMAN ECZANESİ",
-              "address": "İbn-i Sina Mahallesi 400 Nolu Cadde No:84EK (Gaziantep şehir hastanesi acil kapısı karşısı)",
-              "phone": "0 (342) 999-17-07"
-            },
-            {
-              "name": "CADDE ECZANESİ",
-              "address": "Beştepe Mahallesi 192108 nolu sokak No 2/AC (Gaziantep Onkoloji Hastanesi 500 metre ilerisi)",
-              "phone": "0 (551) 370-27-96"
-            },
-            {
-              "name": "SÖNMEZ ECZANESİ",
-              "address": "Yeditepe mahallesi 85108 nolu sokak sevgi apartmanı altı no:15/B (Fatih Karakuş Engelsizler parkı yanı) / ŞAHİNBEY",
-              "phone": "0 (342) 360-00-66"
-            },
-            {
-              "name": "ÖNCEL ECZANESİ",
-              "address": "Bülbülzade Mahallesi 136043 Nolu Cadde No:31A/D (Kuba Camii Arkası Şok Market Yanı)",
-              "phone": "0 (342) 503-73-77"
-            }
-          ]
-        },
-        "title": "10 ARALIK 2026 PERŞEMBE AKŞAMINDAN — Şahinbey Nöbetçi Eczaneler",
-        "category": "ECZANE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 60.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_pharmacy_20261210_1731.jpg"
-        ],
-        "source_urls": [
-          "https://www.gaziantepeo.org.tr/nobetci-eczaneler"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_pharmacy_20261210_1731.jpg",
-      "caption": "💊 10 ARALIK 2026 PERŞEMBE AKŞAMINDAN — Gaziantep Şahinbey Nöbetçi Eczaneleri\n\nŞahinbey ilçemizde bugün nöbetçi olan 8 eczanenin güncel adres ve telefon bilgileri görselde yer almaktadır. 🏥\n\nAcil şifalar dileriz. İhtiyacı olabilecek sevdiklerinizle paylaşmayı ve kaydetmeyi unutmayın! 👇\n\n📰 Kaynak: Gaziantep Eczacı Odası\n\n#şahinbey #gaziantep #nöbetçieczane #şahinbeynöbetçieczane #sahinbeysondakika",
-      "approval_status": "AUTO_APPROVED",
-      "instagram_media_id": "18649438351034899",
-      "published_at": "2026-12-10T14:31:44.213179+00:00",
-      "created_at": "2026-12-10T14:31:35.270383+00:00"
-    },
-    "fd7779a4-2473-4350-b67b-bb6d116046b2": {
-      "id": "fd7779a4-2473-4350-b67b-bb6d116046b2",
-      "cluster_id": "71f74b90-3f79-41f6-b33e-3242c6895669",
-      "category": "EKONOMI",
-      "template_type": "QUOTE_VOICE",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "e59a06ab-c60a-4676-9da3-ad08dbf9adb8",
-        "card_payload": {
-          "template_type": "QUOTE_VOICE",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "badge_label": "İŞ DÜNYASINDA TEPKİ",
-          "quote_text": "\"İşletmelerimiz kime, ne kadar ödeme yapacağını bilmiyor. Hukuki yaptırım tehditleri yerine tek ve merkezi bir sistem kurulmalı!\"",
-          "speaker_name": "Tuncay Yıldırım",
-          "speaker_role": "Gaziantep Ticaret Odası Başkanı",
-          "background_image": "https://cdn.olaymedya.com/news/149966.jpg",
-          "portrait_image": null,
-          "call_to_action": "Mahallenizdeki sorunları DM üzerinden bize iletebilirsiniz."
-        },
-        "background_image": "https://cdn.olaymedya.com/news/149966.jpg",
-        "title": "Gaziantep İş Dünyasından Müzik Lisansı İsyanı!",
-        "category": "EKONOMI",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 60.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_71f74b90.jpg"
-        ],
-        "source_urls": [
-          "https://www.olaymedya.com/gundem/17425377/gaziantep-is-dunyasindan-muzik-lisansi-isyani"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_71f74b90.jpg",
-      "caption": "Gaziantep Ticaret Odası (GTO) Başkanı Tuncay Yıldırım, şehirde umuma açık alanlarda müzik yayını yapan kafe, restoran ve işletmelere yönelik müzik lisansı sözleşmesi ve ücret talepli ziyaretlerin iş dünyasında ciddi bir huzursuzluk yarattığını duyurdu. Eser sahiplerinin haklarına saygı duyduklarını vurgulayan Yıldırım, farklı meslek birlikleri adına gelen avukat ve saha temsilcilerinin ardı ardına işletmeleri hukuki yaptırım tehditleriyle karşı karşıya bıraktığını belirtti.\n\nYıldırım, işletmelerin hangi müzik kullanımı için kime, ne kadar ve hangi kriterlere göre ödeme yapacaklarını bilmediklerini, bu belirsizliğin artan maliyetler ortamında nakit akışı baskısını daha da büyüttüğünü ifade etti. Münferit denetimler yerine şeffaf ve standart bir sistem kurulmasını isteyen GTO, lisans ücretlerinin işletmelerin faaliyet türü ve ölçeği dikkate alınarak belirlenmesini önerdi.\n\nBaşta Kültür ve Turizm Bakanlığı olmak üzere yetkili kurumlara çağrıda bulunan Yıldırım, Türkiye genelinde tüm lisanslama süreçlerinin tek bir merkezi platform üzerinden yürütülmesi gerektiğini kaydetti.\n\nSizce işletmeler için müzik lisanslama süreci tek bir merkezden ve standart tarifeyle mi yönetilmeli? Yorumlarda düşüncelerinizi paylaşın.\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #gto #tuncayyildirim #gaziantepticaretodası #muziklisansi #gaziantepesnaf #sahinbey #ekonomi",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-10T15:13:31.795896+00:00"
-    },
     "fdd644cf-3d76-4d87-b72a-502c1f9d7764": {
       "id": "fdd644cf-3d76-4d87-b72a-502c1f9d7764",
       "cluster_id": "666ead67-a90e-44e3-beab-5832f9121f77",
@@ -6676,9 +6359,78 @@
       "instagram_media_id": "17988855755898700",
       "published_at": "2026-12-24T14:32:07.621037+00:00",
       "created_at": "2026-12-24T14:32:07.621115+00:00"
+    },
+    "59ede553-1978-4478-96c8-95b0ae84f204": {
+      "id": "59ede553-1978-4478-96c8-95b0ae84f204",
+      "cluster_id": "f8a4fb36-28ed-4d02-8440-0e74bba98316",
+      "category": "SPOR",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "e924b53a-362f-48d2-8a97-57d5ca6333ad",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / SON DAKİKA",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "GAZİANTEP FK",
+          "headline_white": "KIRMIZI-SİYAHLILARDA YENİ DÖNEM",
+          "headline_accent": "MÜSLÜM ÖZMEN BAŞKAN OLDU",
+          "subheadline": "Gaziantep Futbol Kulübü'nde yapılan kritik toplantının ardından başkanlık koltuğuna Müslüm Özmen getirildi. Kulüpte resmiyet için olağanüstü kongre kararı alınıyor.",
+          "background_image": "state/media/backgrounds/bg_f8a4fb36-28ed-4d02-8440-0e74bba98316.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "user",
+              "highlight_title": "Yeni Başkan",
+              "body_text": "Müslüm Özmen kırmızı-siyahlıların yeni başkanı seçildi."
+            },
+            {
+              "icon": "calendar",
+              "highlight_title": "Kongre Kararı",
+              "body_text": "Sürecin resmiyet kazanması için olağanüstü genel kurul yapılacak."
+            },
+            {
+              "icon": "info",
+              "highlight_title": "Yeni Liste",
+              "body_text": "Yönetim kurulu ve yol haritası birkaç gün içinde duyurulacak."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_f8a4fb36-28ed-4d02-8440-0e74bba98316.jpg",
+        "title": "Gaziantep FK’da Yeni Başkan Müslüm Özmen Oldu! - Narkoz Haber",
+        "category": "SPOR",
+        "district": "Gaziantep",
+        "neighborhood": null,
+        "urgency_score": 7,
+        "explore_score": 59.0,
+        "source_count": 2,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_f8a4fb36.jpg"
+        ],
+        "source_urls": [
+          "https://www.narkozhaber.com/gaziantep-fkda-yeni-baskan-muslum-ozmen-oldu/",
+          "https://www.olaymedya.com/spor/17425753/flas-flas-gaziantep-fknin-yeni-baskani-belli-oldu"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_f8a4fb36.jpg",
+      "caption": "Gaziantep Futbol Kulübü'nde gerçekleştirilen yönetim zirvesinin ardından kulüp başkanlığına Müslüm Özmen getirildi. Alınan kararla birlikte kulüp tesislerine geçen Özmen, kırmızı-siyahlı ekibin yeni dönem çalışmalarına başladı.\n\nGörevin resmiyet kazanması amacıyla kulüp bünyesinde kısa süre içinde olağanüstü genel kurul kararı alınması bekleniyor. Yeni başkan Müslüm Özmen'in önümüzdeki birkaç gün içerisinde yeni yönetim kurulu listesini kamuoyuna ilan edeceği ve kulübün yeni yol haritasını açıklayacağı bildirildi.\n\nSizce Gaziantep FK, Müslüm Özmen başkanlığında nasıl bir çıkış yakalar?\n\n📰 Kaynak: Narkoz Haber, Olay Medya\n\n#gaziantepfk #müslümözmen #gaziantep #gaziantepspor #süperlig #futbol #şahinbey #gaziantephaber",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-24T15:32:07.108930+00:00"
     }
   },
   "seen_articles": {
+    "f4fd892cfe6d1ff8d063e89428eaa004": "2026-12-24T15:32:09.564347+00:00",
+    "a39095a6ba6f3e6039133ba4aba6792e": "2026-12-24T15:32:09.564347+00:00",
+    "d3f779c1aa31b85422cf0ac8ee787932": "2026-12-24T15:32:09.564347+00:00",
+    "284da35bff1a6761c16d08a03962ad9a": "2026-12-24T15:32:09.564347+00:00",
+    "e4e39f844af2e7d4ccf660920262cf80": "2026-12-24T15:32:09.564347+00:00",
+    "cf3cf27d3b9df56196c05ad54b0f8a6a": "2026-12-24T15:32:09.564347+00:00",
     "08425a540f0ba561ec0acd292e3928da": "2026-12-24T12:32:03.813034+00:00",
     "afc7db9e683e139e72fdc6219e3343dd": "2026-12-24T12:32:03.813034+00:00",
     "fec8fbe099c5c1ea0fe099fb88878b36": "2026-12-24T12:32:03.813034+00:00",
@@ -7272,13 +7024,7 @@
     "1c9f8278470843e235310af14881e90e": "2026-12-01T23:59:03.858340+00:00",
     "c020946ccf016081ac83576b59264f5b": "2026-12-01T23:59:03.858340+00:00",
     "bf62ad11d87154d533d3e944e6c74963": "2026-12-01T23:59:03.858340+00:00",
-    "b3cb2955d72739a27ffb5b9ec8dbe0f5": "2026-12-01T23:59:03.858340+00:00",
-    "e6a3f7b79a30d8ffab252d93823f71c6": "2026-12-01T23:59:03.858340+00:00",
-    "1f83d53dd2b93c80bac297a83bef9a94": "2026-12-01T23:59:03.858340+00:00",
-    "76c90932e4dbbf373d603b03a6292a3e": "2026-12-01T23:59:03.858340+00:00",
-    "04a81c0049c23fa9d0d8c23f6ba1d0cd": "2026-12-01T23:59:03.858340+00:00",
-    "6030c4c2cdb506ccac94b413c7fa0da5": "2026-12-01T23:59:03.858340+00:00",
-    "d7b3e9a8fd10e4932d1e3407ac73ffcd": "2026-12-01T23:59:03.858340+00:00"
+    "b3cb2955d72739a27ffb5b9ec8dbe0f5": "2026-12-01T23:59:03.858340+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
