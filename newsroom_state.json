@@ -6425,9 +6425,78 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-24T17:32:17.239557+00:00"
+    },
+    "9e3e47c1-f278-47bd-972f-f6a634ccad64": {
+      "id": "9e3e47c1-f278-47bd-972f-f6a634ccad64",
+      "cluster_id": "97e4af74-cd52-4bb7-83bb-2a0d5249bd82",
+      "category": "ASAYIS",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "3a3681d1-32a4-4fc7-85c0-1223b062b480",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "GAZİANTEP'TE OPERASYON",
+          "headline_white": "GÖÇMEN KAÇAKÇISI 7 ORGANİZATÖR",
+          "headline_accent": "VE 18 DÜZENSİZ GÖÇMEN YAKALANDI",
+          "subheadline": "Jandarma ekiplerinin 3 ayrı adrese düzenlediği eş zamanlı baskında yakalanan şüphelilerden 2'si tutuklanırken, 18 düzensiz göçmen sınır dışı edilmek üzere merkeze sevk edildi.",
+          "background_image": "https://cdn.olaymedya.com/news/150397.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "3 ADRESE BASKIN",
+              "body_text": "Jandarma koordinesinde belirlenen hedeflere eş zamanlı operasyon gerçekleştirildi."
+            },
+            {
+              "icon": "gavel",
+              "highlight_title": "2 KİŞİ TUTUKLANDI",
+              "body_text": "Adliyeye sevk edilen 7 organizatörden 2'si cezaevine gönderildi, 5'i adli kontrol aldı."
+            },
+            {
+              "icon": "road",
+              "highlight_title": "SINIR DIŞI KARARI",
+              "body_text": "Kurtarılan 18 yabancı uyruklu şahıs Geri Gönderme Merkezi'ne teslim edildi."
+            }
+          ]
+        },
+        "background_image": "https://cdn.olaymedya.com/news/150397.jpg",
+        "title": "Gaziantep’te 7 organizatör ile 18 düzensiz göçmen yakalandı",
+        "category": "ASAYIS",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 60.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_97e4af74.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/asayis/17425765/gaziantepte-7-organizator-ile-18-duzensiz-gocmen-yakalandi"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_97e4af74.jpg",
+      "caption": "Gaziantep İl Jandarma Komutanlığı ve Gaziantep Cumhuriyet Başsavcılığı koordinesinde yürütülen titiz takip sonucunda, göçmen kaçakçılığı ve insan ticareti yapan şebekeye yönelik operasyon düzenlendi.\n\nDüzensiz göçmenleri yasa dışı yollarla ülkeye sokup belirli mekanlarda alıkoyan ve yurt dışındaki ailelerinden zorla para talep ettiği belirlenen organizatörlerin adreslerine baskın yapıldı. Eş zamanlı olarak 3 adrese giren güvenlik güçleri, 7 organizatör ile 18 düzensiz göçmeni yakaladı.\n\nAdliyeye sevk edilen şüphelilerden 2'si çıkarıldıkları nöbetçi mahkemece tutuklanarak cezaevine teslim edilirken, 5 organizatör adli kontrol şartıyla serbest bırakıldı. 18 düzensiz göçmen ise sınır dışı işlemleri başlatılmak üzere İl Göç İdaresi Geri Gönderme Merkezi'ne gönderildi.\n\nSizce kent genelinde bu tür organizasyonlara karşı alınan güvenlik önlemleri yeterli mi?\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #sahinbey #gaziantephaber #asayis #jandarma #operasyon #adliye #sondakika",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-24T23:20:49.622400+00:00"
     }
   },
   "seen_articles": {
+    "e4850a182aee87ad7045b9a7a205cf14": "2026-12-24T23:20:51.349010+00:00",
+    "6170db87dd22add6c0f4a18eab79f0de": "2026-12-24T23:20:51.349010+00:00",
+    "1f021a453fb55d3b07032993bfd88035": "2026-12-24T23:20:51.349010+00:00",
+    "fc242942b5f43111bde6f9dccdcab18f": "2026-12-24T23:20:51.349010+00:00",
+    "de317f2cc3007d24e420fd73c8cba440": "2026-12-24T23:20:51.349010+00:00",
+    "e782416741b943f22578ae9bef48d7c7": "2026-12-24T23:20:51.349010+00:00",
+    "92e427230d4d37980d66d0247763556c": "2026-12-24T23:20:51.349010+00:00",
     "8dbc7ec28323b755518bdc0f094ad505": "2026-12-24T17:32:18.927294+00:00",
     "d7ed9b1c825ea9a7fe30ec3f2d34770f": "2026-12-24T17:32:18.927294+00:00",
     "6ba7233a3697aff16b2727ea167b2100": "2026-12-24T17:32:18.927294+00:00",
@@ -7020,14 +7089,7 @@
     "801d4e5e616664dfb43d1c5c0a493532": "2026-12-02T00:04:02.074243+00:00",
     "b36749154edd619d04423642d2b62c32": "2026-12-02T00:04:02.074243+00:00",
     "6c65a17c9c924040accdb863690cdfb0": "2026-12-02T00:04:02.074243+00:00",
-    "b45e79e9f00dcf04467f4cc99fdb56e0": "2026-12-02T00:04:02.074243+00:00",
-    "0798189794f2074491b32816b36135ca": "2026-12-02T00:04:02.074243+00:00",
-    "6f22a6f0599ec05e9f9e1751373a28eb": "2026-12-02T00:01:38.421186+00:00",
-    "10ed9ab32f4a205ee654e076e5d29b40": "2026-12-02T00:01:38.421186+00:00",
-    "6552a217a313f89114438bc81eef9e8c": "2026-12-02T00:01:38.421186+00:00",
-    "0f2b1b04d9521b75c43bc00f1cfc27b1": "2026-12-02T00:01:38.421186+00:00",
-    "68fb3945dec250238103f0c5e70e8fe5": "2026-12-02T00:01:38.421186+00:00",
-    "393c1eebdb35f61dd3dbfd85559cc260": "2026-12-02T00:01:38.421186+00:00"
+    "b45e79e9f00dcf04467f4cc99fdb56e0": "2026-12-02T00:04:02.074243+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
