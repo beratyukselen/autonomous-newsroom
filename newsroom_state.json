@@ -1,68 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "fdd644cf-3d76-4d87-b72a-502c1f9d7764": {
-      "id": "fdd644cf-3d76-4d87-b72a-502c1f9d7764",
-      "cluster_id": "666ead67-a90e-44e3-beab-5832f9121f77",
-      "category": "HAVA",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "016aee67-c7d8-4706-a307-20996c15bbfc",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / SON DAKİKA",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "METEOROLOJİ UYARDI",
-          "headline_white": "GAZİANTEP'E BEYAZ BEREKET:",
-          "headline_accent": "BU GECE BAŞLIYOR!",
-          "subheadline": "Meteoroloji verilerine göre bu gece başlayacak kar yağışı cuma günü de devam edecek. Sıcaklıklar -2 dereceye kadar düşüyor.",
-          "background_image": "state/media/backgrounds/bg_666ead67-a90e-44e3-beab-5832f9121f77.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "clock",
-              "highlight_title": "Bu Gece Başlıyor",
-              "body_text": "Perşembe gecesi başlayıp cuma günü aralıklarla sürecek."
-            },
-            {
-              "icon": "droplet",
-              "highlight_title": "-2 Dereceye İnecek",
-              "body_text": "Cuma 1-3 derece, hafta sonu ise kar yerini yağmura bırakacak."
-            },
-            {
-              "icon": "road",
-              "highlight_title": "Buzlanma Uyarısı",
-              "body_text": "Gece saatlerinde don, pus, sis ve ulaşımda aksama riski var."
-            }
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_666ead67-a90e-44e3-beab-5832f9121f77.jpg",
-        "title": "Gaziantep'e Lapa Lapa Kar Geliyor: Bu Gece Başlıyor",
-        "category": "HAVA",
-        "district": "Gaziantep",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 52.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_666ead67.jpg"
-        ],
-        "source_urls": [
-          "https://www.olaymedya.com/yasam/17425366/gaziantepe-lapa-lapa-kar-geliyor-bu-gece-basliyor"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_666ead67.jpg",
-      "caption": "Meteoroloji Genel Müdürlüğü'nün son hava tahmin raporuna göre Gaziantep, perşembe gecesinden itibaren soğuk ve kar yağışlı havanın etkisi altına giriyor. Kent genelinde perşembe günü çok bulutlu bir hava hakim olurken, gece saatlerinden itibaren kar yağışı başlayacak. Sıcaklıkların gece en düşük -2, gündüz ise en yüksek 6 dereceye kadar çıkması, nem oranının ise yüzde 61 ile 94 arasında seyretmesi bekleniyor.\n\nCuma günü kar yağışı etkisini sürdürürken termometreler 1 ila 3 derece aralığına kadar gerileyecek ve nem oranı yüzde 96'ya ulaşacak. Hafta sonu ise hava hafif ılıyarak kar yağışı yerini yağmura bırakacak; sıcaklık cumartesi günü 1-5 derece, pazar 3-10 derece, pazartesi günü ise 4-8 derece dolaylarında ölçülecek.\n\nYetkililer; özellikle gece ve sabahın erken saatlerinde meydana gelebilecek buzlanma, don, pus ve sis olaylarına karşı sürücülerin ve vatandaşların trafikte dikkatli ve tedbirli olmaları çağrısında bulundu.\n\nSizce bu kar yağışı şehirde günlük hayatı ve trafiği nasıl etkiler?\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #gaziantephaber #sahinbey #sehitkamil #sondakika #karyagisi #meteoroloji #havadurumu",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "18116103023226523",
-      "published_at": "2026-12-10T15:57:28.411476+00:00",
-      "created_at": "2026-12-10T15:31:40.744124+00:00"
-    },
     "ba251e0f-1b03-42ac-a748-74bc298e92e5": {
       "id": "ba251e0f-1b03-42ac-a748-74bc298e92e5",
       "cluster_id": "606dfd34-8655-4d27-851b-cce73a23055b",
@@ -6422,9 +6360,80 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-24T15:32:07.108930+00:00"
+    },
+    "c8e40e46-4ceb-4719-be36-7b4ac966b9be": {
+      "id": "c8e40e46-4ceb-4719-be36-7b4ac966b9be",
+      "cluster_id": "dc1b8da0-3b96-4ad8-9dc5-24cc97cf042e",
+      "category": "SPOR",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "7a69bc18-925f-4755-8ffb-305248fd7811",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞEHİTKAMİL",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "KIRMIZI-SİYAH CAMİADA FLAŞ KARAR",
+          "headline_white": "GAZİANTEP FK SANDIĞA GİDİYOR",
+          "headline_accent": "OLAĞANÜSTÜ KONGRE TARİHİ NETLEŞTİ",
+          "subheadline": "Başkan Memik Yılmaz'ın istifası sonrası toplanan Gaziantep FK Yönetim Kurulu, kulübü olağanüstü seçimli genel kurula götürme kararı aldı.",
+          "background_image": "state/media/backgrounds/bg_dc1b8da0-3b96-4ad8-9dc5-24cc97cf042e.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "calendar",
+              "highlight_title": "İLK TOPLANTI",
+              "body_text": "7 Ocak 2027 Perşembe günü saat 14.00'te çoğunluk aranarak yapılacak."
+            },
+            {
+              "icon": "calendar",
+              "highlight_title": "İKİNCİ TARİH",
+              "body_text": "Çoğunluk sağlanamazsa 14 Ocak 2027 Perşembe günü saat 14.00'te toplanılacak."
+            },
+            {
+              "icon": "pin",
+              "highlight_title": "ADRES STADYUM",
+              "body_text": "Genel kurul oturumları Şehitkamil'deki Gaziantep Stadyumu'nda gerçekleştirilecek."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_dc1b8da0-3b96-4ad8-9dc5-24cc97cf042e.jpg",
+        "title": "Gaziantep FK’dan olağanüstü seçimli genel kurul kararı",
+        "category": "SPOR",
+        "district": "Şehitkamil",
+        "neighborhood": null,
+        "urgency_score": 7,
+        "explore_score": 71.0,
+        "source_count": 4,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_dc1b8da0.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/spor/17425763/gaziantep-fkdan-olaganustu-secimli-genel-kurul-karari",
+          "https://www.sondakika.com/spor/haber-gaziantep-fk-olaganustu-secimli-genel-kurulu-7-20559064/",
+          "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSTEyOURZVm9UU3E4SllCTDVFd09FNEVOSG1RcUhmQ0pmdTJ1LTd0VmpVSXctUEZDT2t3QlBTQUllbkFRNTJnSDFWTUhjN2d0OWlkMVFIQ1hwZmpTdlhBZnRYVS16eGdQMkhhWERuQUVYaS1pM1lVdmtIckVueFMwOGU5b1dxMllpNTBPLUZ4MXE4MkkxXy1r0gGaAUFVX3lxTE9vR0UtMU12YVZqYVdZeW5zZXI3bUZqQ29mM3E2NnNsNEMxcGhKUWg3RmhDbkp5OUpvUXRmdEw2eGZFdGJBa0xzclgwNDBrZFZwRjZjYzh0SlRoQlRqLWlHMU94MldKY09tM05vN2RHbHpOS0xqcU9uV2NxRTBYSkYxZFpWRHJkbklVZVZHTzlHSTRYUVdRVC1lTmc?oc=5",
+          "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tYnV5NGZNY0hvMDNKMngtdmJXazhvSWJTd1JCRVhuZHdBMlVCejJzazRKaENhOTFZR0EtUzdjUFhXSmI0LXV3R24ydXExY0NXdXNGdllwYmtVUmNmcG9ZY1c1LTVxa2g5VjUtTG9DQW9SX0RHYnFz?oc=5"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_dc1b8da0.jpg",
+      "caption": "Gaziantep Futbol Kulübü'nde başkan Memik Yılmaz'ın istifasının ardından beklenen olağanüstü seçim kararı resmiyet kazandı. Yönetim kurulunun oy çokluğuyla aldığı karar doğrultusunda kulüp olağanüstü seçimli genel kurula gidiyor.\n\nKulüpten yapılan bilgilendirmeye göre genel kurulun birinci oturumu 7 Ocak 2027 Perşembe günü saat 14.00'te Şehitkamil sınırlarında bulunan Gaziantep Stadyumu'nda yapılacak. İlk oturumda salt çoğunluğun sağlanamaması halinde ikinci ve nihai oturum 14 Ocak 2027 Perşembe günü saat 14.00'te yine Gaziantep Stadyumu'nda çoğunluk şartı aranmaksızın gerçekleştirilecek.\n\nKırmızı-siyahlı temsilcimizin yeni başkanı ve yönetimi bu kongrede belirlenecek. Sizce Gaziantep FK'nın yeni başkanı kim olmalı?\n\n📰 Kaynak: Olay Medya, SonDakika.com, Sabah\n\n#gaziantepfk #gaziantep #sehitkamil #kongre #futbol #superlig #sondakika",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-24T17:32:17.239557+00:00"
     }
   },
   "seen_articles": {
+    "8dbc7ec28323b755518bdc0f094ad505": "2026-12-24T17:32:18.927294+00:00",
+    "d7ed9b1c825ea9a7fe30ec3f2d34770f": "2026-12-24T17:32:18.927294+00:00",
+    "6ba7233a3697aff16b2727ea167b2100": "2026-12-24T17:32:18.927294+00:00",
+    "191863c2f620f0b2a2605f4ed13ac8bc": "2026-12-24T17:32:18.927294+00:00",
+    "c651f455f36cc564f5f234ca39924ab5": "2026-12-24T17:32:18.927294+00:00",
+    "c58653d833a552c2c659e130e92bf669": "2026-12-24T17:32:18.927294+00:00",
     "f4fd892cfe6d1ff8d063e89428eaa004": "2026-12-24T15:32:09.564347+00:00",
     "a39095a6ba6f3e6039133ba4aba6792e": "2026-12-24T15:32:09.564347+00:00",
     "d3f779c1aa31b85422cf0ac8ee787932": "2026-12-24T15:32:09.564347+00:00",
@@ -7018,13 +7027,7 @@
     "6552a217a313f89114438bc81eef9e8c": "2026-12-02T00:01:38.421186+00:00",
     "0f2b1b04d9521b75c43bc00f1cfc27b1": "2026-12-02T00:01:38.421186+00:00",
     "68fb3945dec250238103f0c5e70e8fe5": "2026-12-02T00:01:38.421186+00:00",
-    "393c1eebdb35f61dd3dbfd85559cc260": "2026-12-02T00:01:38.421186+00:00",
-    "46d21dbc0500e1fd763d90703b27a52f": "2026-12-02T00:01:38.421186+00:00",
-    "bdf511d0d341f9b5c83ccf0770371e45": "2026-12-01T23:59:03.858340+00:00",
-    "1c9f8278470843e235310af14881e90e": "2026-12-01T23:59:03.858340+00:00",
-    "c020946ccf016081ac83576b59264f5b": "2026-12-01T23:59:03.858340+00:00",
-    "bf62ad11d87154d533d3e944e6c74963": "2026-12-01T23:59:03.858340+00:00",
-    "b3cb2955d72739a27ffb5b9ec8dbe0f5": "2026-12-01T23:59:03.858340+00:00"
+    "393c1eebdb35f61dd3dbfd85559cc260": "2026-12-02T00:01:38.421186+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
