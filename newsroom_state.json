@@ -6484,6 +6484,29 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-23T23:38:14.780382+00:00"
+    },
+    "4e93e7f9-13fa-4a70-8650-7029c68bded4": {
+      "id": "4e93e7f9-13fa-4a70-8650-7029c68bded4",
+      "cluster_id": "e85f8fb5-c99f-488f-b4c3-56a04142191c",
+      "category": "HAVA",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "title": "24 ARALIK 2026 PERŞEMBE — GÜNAYDIN ŞAHİNBEY",
+        "is_story_only": true,
+        "utility_kind": "MORNING_BRIEF",
+        "rendered_paths": [
+          "state/media/sahinbey_morning_20261224.jpg"
+        ],
+        "story_image_path": "state/media/sahinbey_morning_20261224.jpg",
+        "story_media_id": "18367842541218950",
+        "category": "HAVA"
+      },
+      "rendered_image_path": "state/media/sahinbey_morning_20261224.jpg",
+      "caption": "GÜNAYDIN ŞAHİNBEY — 24 ARALIK 2026 PERŞEMBE",
+      "approval_status": "AUTO_APPROVED",
+      "instagram_media_id": "18367842541218950",
+      "published_at": "2026-12-24T05:01:53.286943+00:00",
+      "created_at": "2026-12-24T05:01:53.287018+00:00"
     }
   },
   "seen_articles": {
@@ -7116,7 +7139,8 @@
     "quiz_reel:20261222": "aa9518fb-2217-4aa5-a009-49f57c4ee269",
     "pharmacy:20261222": "9dbb0032-1596-4540-8ade-2544e34c9dd1",
     "morning_brief:20261223": "3b7c07f7-fcfd-4833-a90d-aa86f5fede1e",
-    "pharmacy:20261223": "31ea5290-7137-4b93-a1e1-d5f7c80655a6"
+    "pharmacy:20261223": "31ea5290-7137-4b93-a1e1-d5f7c80655a6",
+    "morning_brief:20261224": "4e93e7f9-13fa-4a70-8650-7029c68bded4"
   },
   "pending_edits": {},
   "quiz_history": {
