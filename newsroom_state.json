@@ -63,68 +63,6 @@
       "published_at": "2026-12-10T14:19:38.738522+00:00",
       "created_at": "2026-12-10T09:31:51.565476+00:00"
     },
-    "905843b2-85a2-4dcc-be2b-cfb96d76ebc8": {
-      "id": "905843b2-85a2-4dcc-be2b-cfb96d76ebc8",
-      "cluster_id": "2bd36740-0798-4479-a590-8c002945c1c3",
-      "category": "ASAYIS",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "95a0a6c6-7a26-4238-9416-6f2a2de48c41",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "BANA ABİ DİYECEKSİNİZ",
-          "headline_accent": "CİNAYETİNDE HAKİM KARŞISI",
-          "subheadline": "Gaziantep'in Şahinbey ilçesinde 'bana abi diyeceksiniz' tartışmasında İzzettin Balaban'ı öldürüp Kerem A.'yı yaralayan tutuklu sanık mahkemede hesap verdi.",
-          "background_image": "https://cdn.olaymedya.com/news/149962.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "pin",
-              "highlight_title": "OLAY YERİ",
-              "body_text": "Gaziantep Şahinbey ilçesinde meydana geldi."
-            },
-            {
-              "icon": "gavel",
-              "highlight_title": "MAHKEME",
-              "body_text": "Tutuklu sanık hakim karşısına çıkarıldı."
-            },
-            {
-              "icon": "info",
-              "highlight_title": "KURBANLAR",
-              "body_text": "İzzettin Balaban hayatını kaybetti, Kerem A. yaralandı."
-            }
-          ]
-        },
-        "background_image": "https://cdn.olaymedya.com/news/149962.jpg",
-        "title": "Gaziantep'te \"Bana abi diyeceksiniz\" cinayeti!",
-        "category": "ASAYIS",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 9,
-        "explore_score": 65.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_2bd36740.jpg"
-        ],
-        "source_urls": [
-          "https://www.olaymedya.com/asayis/17425373/gaziantepte-bana-abi-diyeceksiniz-cinayeti"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_2bd36740.jpg",
-      "caption": "Gaziantep'in Şahinbey ilçesinde 'Bana abi diyeceksiniz' tartışmasıyla başlayan ve İzzettin Balaban'ın hayatını kaybetmesi, Kerem A.'nın ise yaralanmasıyla sonuçlanan olayla ilgili tutuklu sanık hakim karşısına çıktı. Yargı süreci devam ederken mahkeme salonunda yaşananlar dikkat çekti.\n\nSizce bu tür trajik tartışmaların önüne geçmek için hangi adımlar atılmalı? Yorumlarda buluşalım.\n\n#Gaziantep #Şahinbey #SonDakika #Asayiş #Haber\n\n📰 Kaynak: Olay Medya\n\n#Gaziantep #Şahinbey #Asayiş #SonDakika #Haber #GaziantepHaber #Mahkeme #Gündem",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-10T12:31:06.690776+00:00"
-    },
     "6ca3e400-077c-4c05-b0fe-e3462a722e28": {
       "id": "6ca3e400-077c-4c05-b0fe-e3462a722e28",
       "cluster_id": "9bd5b62d-f9e7-40d1-abbd-ba3467f12623",
@@ -6572,9 +6510,151 @@
       "instagram_media_id": "18036590267687006",
       "published_at": "2026-12-24T10:01:16.157751+00:00",
       "created_at": "2026-12-24T09:31:41.615050+00:00"
+    },
+    "a52c800a-635d-480c-8c1e-25d56ccc23ac": {
+      "id": "a52c800a-635d-480c-8c1e-25d56ccc23ac",
+      "cluster_id": "e7f11b52-9c22-418b-a566-682213b42aca",
+      "category": "ASAYIS",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "437f48bf-e214-4e3e-a6ea-41a6126b67ff",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "NİZİP / EYÜP SULTAN MAHALLESİ",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "NİZİP'TE GECE YARISI",
+          "headline_white": "PARKTAKİ GERGİNLİKTE",
+          "headline_accent": "1 KİŞİ YAŞAMINI YİTİRDİ",
+          "subheadline": "Eyüp Sultan Mahallesi'ndeki bir parkta gece saatlerinde çıkan kavgada göğsünden yaralanan 36 yaşındaki Yahya El Halef kaldırıldığı hastanede kurtarılamadı.",
+          "background_image": "state/media/backgrounds/bg_e7f11b52-9c22-418b-a566-682213b42aca.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "Olay Yeri",
+              "body_text": "Nizip Eyüp Sultan Mahallesi'ndeki parkta gece 02.00 sularında çıktı."
+            },
+            {
+              "icon": "hospital",
+              "highlight_title": "Müdahale Yetersiz",
+              "body_text": "Ağır yaralanan El Halef, Nizip Devlet Hastanesi'nde yaşamını yitirdi."
+            },
+            {
+              "icon": "gavel",
+              "highlight_title": "Firari Aranıyor",
+              "body_text": "Olay yerinden uzaklaşan zanlının yakalanması için soruşturma sürüyor."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_e7f11b52-9c22-418b-a566-682213b42aca.jpg",
+        "title": "Gaziantep’te Kanlı Kavga Ölümle Bitti! 35 Yaşındaki Adam Hayatını Kaybetti",
+        "category": "ASAYIS",
+        "district": "Nizip",
+        "neighborhood": "Eyüp Sultan Mahallesi",
+        "urgency_score": 9,
+        "explore_score": 63.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_e7f11b52.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/asayis/17425748/gaziantepte-kanli-kavga-olumle-bitti-35-yasindaki-adam-hayatini-kaybetti"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_e7f11b52.jpg",
+      "caption": "Gaziantep'in Nizip ilçesi Eyüp Sultan Mahallesi'nde yer alan bir parkta gece saat 02.00 sıralarında çıkan tartışma ağır bir kavgaya dönüştü. 36 yaşındaki Yahya El Halef ile yanındakiler arasında henüz belirlenemeyen sebeple başlayan gerginlik sırasında, El Halef göğsünden aldığı kesici alet darbesiyle ağır yaralandı.\n\nÇevredekilerin 112 Acil Çağrı Merkezi'ne yaptığı ihbarla bölgeye sağlık ve polis ekipleri sevk edildi. İlk müdahalesi olay yerinde yapılan El Halef, ambulansla kaldırıldığı Nizip Devlet Hastanesi'nde doktorların tüm çabalarına rağmen kurtarılamayarak yaşamını yitirdi. Yaşamını yitiren şahsın naaşı Gaziantep Adli Tıp Kurumu'ndaki otopsi işlemlerinin ardından defnedilmek üzere ailesine teslim edildi.\n\nOlay anının çevredeki bir güvenlik kamerasına yansıdığı öğrenilirken, polis ekipleri hadisenin ardından kaçan şüpheli şahsı yakalamak için geniş çaplı arama çalışması başlattı.\n\nSizce park ve sosyal alanlarda gece saatlerindeki güvenlik denetimleri yeterli mi?\n\n📰 Kaynak: Olay Medya\n\n#Gaziantep #Nizip #GaziantepHaber #NizipHaber #Asayiş #GaziantepSonDakika #SondakikaHaber #Şahinbey",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-24T12:32:02.020794+00:00"
+    },
+    "b88e5f6d-69e1-4a61-a52b-db9e3e7c0973": {
+      "id": "b88e5f6d-69e1-4a61-a52b-db9e3e7c0973",
+      "cluster_id": "7358e138-f268-4313-9511-f44dc45775ad",
+      "category": "SPOR",
+      "template_type": "VIRAL_CAROUSEL",
+      "template_payload": {
+        "media_kind": "REEL",
+        "quiz_topic": "spor",
+        "voice_engine": "gemini-aoede",
+        "video_path": "state/media/sahinbey_quiz_spor_20261224_1532.mp4",
+        "cover_image_path": "state/media/sahinbey_quiz_spor_20261224_1532_cover.jpg",
+        "duration_seconds": 86.55283333333334,
+        "question_count": 10,
+        "quiz_questions": [
+          {
+            "question": "Gaziantep FK'nın resmi kulüp renkleri hangileridir?",
+            "answer": "Kırmızı-Siyah"
+          },
+          {
+            "question": "Gaziantep FK iç saha maçlarını hangi stadyumda oynamaktadır?",
+            "answer": "Kalyon Stadyumu"
+          },
+          {
+            "question": "Gaziantep FK kulübü resmi olarak hangi yılda kurulmuştur?",
+            "answer": "1988"
+          },
+          {
+            "question": "Gaziantepspor'un uzun yıllar maçlarını oynadığı eski stadyum hangisidir?",
+            "answer": "Kamil Ocak Stadyumu"
+          },
+          {
+            "question": "Basketbol Süper Ligi'nde şehri temsil eden erkek basketbol takımı hangisidir?",
+            "answer": "Gaziantep Basketbol"
+          },
+          {
+            "question": "Gaziantepspor'a en uzun süre başkanlık yapan efsanevi isim kimdir?",
+            "answer": "Celal Doğan"
+          },
+          {
+            "question": "Gaziantepspor 2003'te UEFA Kupası'nda hangi İtalyan devini 1-0 yendi?",
+            "answer": "Roma"
+          },
+          {
+            "question": "Gaziantep FK Süper Lig'e ilk kez hangi yılda yükselmiştir?",
+            "answer": "2019"
+          },
+          {
+            "question": "Gaziantep Basketbol maçlarını hangi kapalı spor salonunda oynar?",
+            "answer": "Karataş Spor Salonu"
+          },
+          {
+            "question": "Gaziantepspor'un 2003'te Roma'ya attığı tarihi golün sahibi kimdir?",
+            "answer": "Samuel Johnson"
+          }
+        ],
+        "title": "🎬 GAZİANTEP SPOR — Gaziantep FK'yı ne kadar tanıyorsun?",
+        "category": "SPOR",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 60.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_quiz_spor_20261224_1532_cover.jpg"
+        ],
+        "source_urls": []
+      },
+      "rendered_image_path": "state/media/sahinbey_quiz_spor_20261224_1532_cover.jpg",
+      "caption": "Gaziantep FK soru-cevap:\n10 soruda kırmızı-siyahlılar.\n\nSen kaçını bildin? Skorunu yoruma yaz, arkadaşını etiketle! 👇\n📲 Daha fazlası için @sahinbeysondakika hesabını takip et!\n\n#gaziantepfk #gaziantep #şahinbey #süperlig #şahinbeysondakika #gaziantephaber #bilgiyarışması #sorucevap #keşfet",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-24T12:34:47.908693+00:00"
     }
   },
   "seen_articles": {
+    "08425a540f0ba561ec0acd292e3928da": "2026-12-24T12:32:03.813034+00:00",
+    "afc7db9e683e139e72fdc6219e3343dd": "2026-12-24T12:32:03.813034+00:00",
+    "fec8fbe099c5c1ea0fe099fb88878b36": "2026-12-24T12:32:03.813034+00:00",
+    "79f78cc9f0c631811892b29ba09a2419": "2026-12-24T12:32:03.813034+00:00",
+    "3a5536fb8abafec5fec1dc070e0c261b": "2026-12-24T12:32:03.813034+00:00",
     "fc33a865bccd9d184d7b194629ecd771": "2026-12-24T09:31:43.891294+00:00",
     "74e67b3dd28f5e41f185e298af09bc29": "2026-12-24T09:31:43.891294+00:00",
     "5f16688537ba167af7247c8b1a63dfbb": "2026-12-24T09:31:43.891294+00:00",
@@ -7169,12 +7249,7 @@
     "76c90932e4dbbf373d603b03a6292a3e": "2026-12-01T23:59:03.858340+00:00",
     "04a81c0049c23fa9d0d8c23f6ba1d0cd": "2026-12-01T23:59:03.858340+00:00",
     "6030c4c2cdb506ccac94b413c7fa0da5": "2026-12-01T23:59:03.858340+00:00",
-    "d7b3e9a8fd10e4932d1e3407ac73ffcd": "2026-12-01T23:59:03.858340+00:00",
-    "ab033f23a372800c5e4557ed13d9cf51": "2026-12-01T23:59:03.858340+00:00",
-    "de317f2cc3007d24e420fd73c8cba440": "2026-12-01T23:46:11.994479+00:00",
-    "9bd5fe9d852bb4996ac6bbe2751d8875": "2026-12-01T23:46:11.994479+00:00",
-    "8d9624bd42aff2967285e3f94190e02a": "2026-12-01T23:39:02.333298+00:00",
-    "620c967b6111b9e3df872b4e5a7f07ae": "2026-12-01T23:39:02.333298+00:00"
+    "d7b3e9a8fd10e4932d1e3407ac73ffcd": "2026-12-01T23:59:03.858340+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
@@ -7212,11 +7287,13 @@
     "pharmacy:20261222": "9dbb0032-1596-4540-8ade-2544e34c9dd1",
     "morning_brief:20261223": "3b7c07f7-fcfd-4833-a90d-aa86f5fede1e",
     "pharmacy:20261223": "31ea5290-7137-4b93-a1e1-d5f7c80655a6",
-    "morning_brief:20261224": "4e93e7f9-13fa-4a70-8650-7029c68bded4"
+    "morning_brief:20261224": "4e93e7f9-13fa-4a70-8650-7029c68bded4",
+    "quiz_reel:20261224": "b88e5f6d-69e1-4a61-a52b-db9e3e7c0973"
   },
   "pending_edits": {},
   "quiz_history": {
     "topics": [
+      "spor",
       "gaziantep",
       "tarih",
       "yemek",
@@ -7224,6 +7301,16 @@
       "sahinbey"
     ],
     "answers": [
+      "Kırmızı-Siyah",
+      "Kalyon Stadyumu",
+      "1988",
+      "Kamil Ocak Stadyumu",
+      "Gaziantep Basketbol",
+      "Celal Doğan",
+      "Roma",
+      "2019",
+      "Karataş Spor Salonu",
+      "Samuel Johnson",
       "27",
       "Burç Ormanı",
       "Tahmis Kahvesi",
