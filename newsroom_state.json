@@ -6451,9 +6451,78 @@
       "instagram_media_id": "17925719190466394",
       "published_at": "2026-12-25T19:14:21.264154+00:00",
       "created_at": "2026-12-25T17:31:31.682862+00:00"
+    },
+    "e6ca3f27-853b-4658-908e-48cae565ac57": {
+      "id": "e6ca3f27-853b-4658-908e-48cae565ac57",
+      "cluster_id": "44f300d4-460c-45a9-bbcf-6428ee06cf89",
+      "category": "ASAYIS",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "a0d265d6-6032-45db-9765-1c5510af040f",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "NİZİP / EYÜP SULTAN",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "NİZİP ASAYİŞ",
+          "headline_white": "MAHALLE BAKKALINDA",
+          "headline_accent": "KORKUTAN SALDIRI",
+          "subheadline": "Nizip Eyüp Sultan Mahallesi'nde esnaflık yapan Servet K., iş yerinde uğradığı kesici aletli saldırı sonucu ağır yaralandı. Kaçan şüpheli yakalandı.",
+          "background_image": "state/media/backgrounds/bg_44f300d4-460c-45a9-bbcf-6428ee06cf89.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "Müslüm Erdoğan Sk.",
+              "body_text": "Nizip Eyüp Sultan Mahallesi'ndeki bakkal dükkanında yaşandı."
+            },
+            {
+              "icon": "hospital",
+              "highlight_title": "Hastaneye Kaldırıldı",
+              "body_text": "Ağır yaralanan Servet K., Nizip Devlet Hastanesi'nde tedaviye alındı."
+            },
+            {
+              "icon": "check",
+              "highlight_title": "Şüpheli Yakalandı",
+              "body_text": "Olay yerinden kaçan saldırgan emniyet ekiplerince gözaltına alındı."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_44f300d4-460c-45a9-bbcf-6428ee06cf89.jpg",
+        "title": "Gaziantep’te mahalle bakkalına bıçaklı saldırı! Bakkal Ağır Yaralı",
+        "category": "ASAYIS",
+        "district": "Nizip",
+        "neighborhood": "Eyüp Sultan",
+        "urgency_score": 8,
+        "explore_score": 70.0,
+        "source_count": 2,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_44f300d4.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/asayis/17425791/gaziantepte-mahalle-bakkalina-bicakli-saldiri-bakkal-agir-yarali",
+          "https://yerel-haberler.haberturk.com/gaziantep-haberleri/gaziantepte-mahalle-bakkali-bicakli-saldirida-agir-yaralandi-119562643"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_44f300d4.jpg",
+      "caption": "Nizip ilçesi Eyüp Sultan Mahallesi Müslüm Erdoğan Sokak'ta hizmet veren mahalle bakkalı Servet K., iş yerine gelen bir kişinin kesici aletli saldırısına maruz kaldı.\n\nSaldırıda ağır yaralanan esnaf Servet K., çevredekilerin ihbarı üzerine adrese sevk edilen sağlık ekipleri tarafından yapılan ilk müdahale sonrası derhal Nizip Devlet Hastanesi'ne sevk edilerek tedaviye alındı.\n\nOlay yerinden kaçmaya çalışan şüpheli ise emniyet güçlerinin takibiyle kısa sürede kıskıvrak yakalanarak gözaltına alındı. Olayla ilgili adli soruşturma sürdürülüyor.\n\nEsnafımıza acil şifalar diliyoruz. Mahalle güvenliğiyle ilgili siz ne düşünüyorsunuz?\n\n📰 Kaynak: Olay Medya, Habertürk\n\n#Gaziantep #Nizip #GaziantepHaber #NizipHaberleri #EyüpSultanMahallesi #SonDakikaGaziantep #ŞahinbeySonDakika",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-25T23:16:34.013277+00:00"
     }
   },
   "seen_articles": {
+    "01c40fc7314fe60e59e50445f3c46611": "2026-12-25T23:16:36.555641+00:00",
+    "bbe258bba0485f47ea3574c067cfafb0": "2026-12-25T23:16:36.555641+00:00",
+    "7d1f2bb2dc4c325238cdb5f2aeb9ae5f": "2026-12-25T23:16:36.555641+00:00",
+    "d0f103621855d15456a581baa46878bc": "2026-12-25T23:16:36.555641+00:00",
+    "d130cedc8201b1372cd233f00daf124a": "2026-12-25T23:16:36.555641+00:00",
+    "d4ae921757ead62174fbc3f52e6acd66": "2026-12-25T23:16:36.555641+00:00",
     "3735e2cf029998deee8a3c197501a142": "2026-12-25T17:31:34.013415+00:00",
     "8b3ab1c1d8da6dc503f5f029aa2d6043": "2026-12-25T17:31:34.013415+00:00",
     "60c5b3a0caba0d76b3978b0e1b54e154": "2026-12-25T17:31:34.013415+00:00",
@@ -7047,13 +7116,7 @@
     "beacae3c14320487d42b2b3cac07403a": "2026-12-03T15:33:49.131418+00:00",
     "0c9874a5f5eb485d8c184cd412623720": "2026-12-03T15:33:49.131418+00:00",
     "a6f28c9e32a0d0faeb4775c94bd03a2a": "2026-12-03T15:33:49.131418+00:00",
-    "e9963b0112ea47ca7fe50e121456cdad": "2026-12-03T15:33:49.131418+00:00",
-    "c8293411526199a464e98f8394d98fa9": "2026-12-03T15:33:49.131418+00:00",
-    "d09e6fd6aa05cdbb566c6d440c8004db": "2026-12-03T15:33:49.131418+00:00",
-    "8aac10ff3e5a5ca4a366a8f87a46e3b5": "2026-12-03T15:33:49.131418+00:00",
-    "c6d0c0a1f16f9310487ce8ef64b7276d": "2026-12-03T13:37:20.807659+00:00",
-    "7cd996b6510e402d93f0b69529eb16be": "2026-12-03T12:31:27.562333+00:00",
-    "d13af9a2f9bac9f09136187d75ec626d": "2026-12-03T12:31:27.562333+00:00"
+    "e9963b0112ea47ca7fe50e121456cdad": "2026-12-03T15:33:49.131418+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
