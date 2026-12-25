@@ -1,130 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "afb1e0de-52cc-4624-94c9-6628810132af": {
-      "id": "afb1e0de-52cc-4624-94c9-6628810132af",
-      "cluster_id": "a1952b26-9d9a-4059-8007-6d4122d5a907",
-      "category": "ASAYIS",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "c5db0fa1-183a-4913-a8af-ac1b012f9b9b",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "GAZİANTEP'TE SAHTE İÇKİ DARBESİ:",
-          "headline_accent": "1 ŞÜPHELİ TUTUKLANDI!",
-          "subheadline": "Cumhuriyet Başsavcılığı koordinesinde düzenlenen operasyonda 423 litre alkol ve ruhsatsız tabanca ele geçirildi; yakalanan zanlı cezaevine gönderildi.",
-          "background_image": "https://www.canligaste.com/haber-gorsel/2026/12/gaziantep-te-sahte-icki-operasyonunda-1-supheli-tutuklandi-969742.webp",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "droplet",
-              "highlight_title": "ELE GEÇİRİLEN",
-              "body_text": "280 litre etil alkol ve 143 litre sahte içki"
-            },
-            {
-              "icon": "info",
-              "highlight_title": "SİLAH VE DÜZENEK",
-              "body_text": "1 adet ruhsatsız tabanca ve üretim malzemeleri"
-            },
-            {
-              "icon": "gavel",
-              "highlight_title": "ADLİ KARAR",
-              "body_text": "Nöbetçi hakimlikçe tutuklanarak cezaevine yollandı"
-            }
-          ]
-        },
-        "background_image": "https://www.canligaste.com/haber-gorsel/2026/12/gaziantep-te-sahte-icki-operasyonunda-1-supheli-tutuklandi-969742.webp",
-        "title": "Gaziantep'te sahte içki operasyonunda 1 şüpheli tutuklandı - Habertürk",
-        "category": "ASAYIS",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 60.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_a1952b26.jpg"
-        ],
-        "source_urls": [
-          "https://www.canligaste.com/gaziantep-te-sahte-icki-operasyonunda-1-tutuklama/969742/"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_a1952b26.jpg",
-      "caption": "Gaziantep İl Emniyet Müdürlüğü ekipleri, Cumhuriyet Başsavcılığı koordinesinde sahte içki imalatı ve satışına yönelik kritik bir operasyona imza attı. Belirlenen adrese düzenlenen eş zamanlı baskında piyasaya sürülmeye hazır yüzlerce litre kaçak ürün ele geçirildi.\n\nAramalarda 280 litre etil alkol, 143 litre sahte alkol, alkol yapımında kullanılan çeşitli üretim malzemeleri ve 1 adet ruhsatsız tabanca muhafaza altına alındı. Emniyetteki sorgusunun ardından adliyeye sevk edilen 1 şüpheli, çıkarıldığı nöbetçi sulh ceza hakimliğince tutuklanarak cezaevine gönderildi.\n\nİnsan sağlığını hiçe sayarak merdiven altı üretim yapanlara karşı yürütülen bu denetim ve operasyonlar hakkında siz ne düşünüyorsunuz?\n\n📰 Kaynak: Canlı Gaste\n\n#gaziantep #sahinbey #asayis #sondakika #sahteicki #polis #emniyet #operasyon",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "17960103264313635",
-      "published_at": "2026-12-11T15:33:06.635882+00:00",
-      "created_at": "2026-12-11T15:31:54.434239+00:00"
-    },
-    "033180ac-03fe-43ca-b9d7-197f4778fbe6": {
-      "id": "033180ac-03fe-43ca-b9d7-197f4778fbe6",
-      "cluster_id": "d4d486c0-1673-474a-95ba-865a30b99898",
-      "category": "BELEDIYE",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "OCEAN_CIVIC",
-        "trace_id": "92f2382c-7692-4125-8c2c-5c096ac0422b",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "OCEAN_CIVIC",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "ŞAHİNBEY'DE TEYAKKUZ",
-          "headline_white": "KAR YAĞIŞINA KARŞI",
-          "headline_accent": "24 SAAT KESİNTİSİZ MESAİ",
-          "subheadline": "Şahinbey Belediyesi, yoğun kar yağışı sonrası yolların açık kalması ve ulaşımın aksamaması için ilçe genelinde 24 saat esasıyla kar küreme ve tuzlama çalışması başlattı.",
-          "background_image": "https://foto.sondakika.com/crop/550x345/webp/haber/2026/12/11/sahinbey-belediyesi-karla-mucadele-calismalar-20516154_sd.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "clock",
-              "highlight_title": "24 Saat Esası",
-              "body_text": "Ekipler sahada teyakkuz halinde kar küreme ve tuzlama yapıyor."
-            },
-            {
-              "icon": "hospital",
-              "highlight_title": "Öncelikli Güzergahlar",
-              "body_text": "Hastane, okul, kamu kurumları ve toplu taşıma hatları açık tutuluyor."
-            },
-            {
-              "icon": "road",
-              "highlight_title": "Ulaşım Güvenliği",
-              "body_text": "Araç ve yaya trafiğinin olumsuz etkilenmemesi için tedbirler devrede."
-            }
-          ]
-        },
-        "background_image": "https://foto.sondakika.com/crop/550x345/webp/haber/2026/12/11/sahinbey-belediyesi-karla-mucadele-calismalar-20516154_sd.jpg",
-        "title": "Şahinbey Belediyesi karla mücadele çalışmalarını 24 saat esasına göre sürdürüyor",
-        "category": "BELEDIYE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 60.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_d4d486c0.jpg"
-        ],
-        "source_urls": [
-          "https://www.sondakika.com/yerel/haber-sahinbey-belediyesi-karla-mucadele-calismalarini-20516154/"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_d4d486c0.jpg",
-      "caption": "Gaziantep'te etkisini artıran yoğun kar yağışının ardından Şahinbey Belediyesi ekipleri ilçe genelinde 24 saat esasına dayalı karla mücadele çalışması başlattı. Vatandaşların günlük hayatının olumsuz etkilenmemesi ve ulaşım güvenliğinin sağlanması amacıyla kar küreme ve tuzlama çalışmaları aralıksız sürdürülüyor.\n\nYürütülen çalışmalarda acil ulaşımın aksamaması için hastaneler, eğitim kurumları, kamu binaları ve toplu taşıma hatlarına öncelik tanınıyor. Ana arterler başta olmak üzere kritik noktalarda don ve buzlanma riskine karşı tedbirler artırıldı.\n\nÇalışmaları değerlendiren Şahinbey Belediye Başkanı Mehmet Tahmazoğlu, kar küreme ve tuzlama araçlarıyla ekiplerin sahada teyakkuz halinde olduğunu belirterek hem yaya hem de araç trafiğinin aksamaması adına mücadelenin kesintisiz süreceğini kaydetti.\n\nBulunduğunuz mahallede yolların durumu nasıl, belediye ekiplerinin çalışmalarını gözlemlediniz mi?\n\n📰 Kaynak: SonDakika.com\n\n#sahinbey #gaziantep #karlamucadele #mehmettahmazoglu #gaziantephaber #sondakika #belediye #kar",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-11T17:31:28.543756+00:00"
-    },
     "f977dd28-d64f-4663-9288-3897a0b53608": {
       "id": "f977dd28-d64f-4663-9288-3897a0b53608",
       "cluster_id": "b3a562e0-f626-470f-ae17-b1ad39078f24",
@@ -6509,9 +6385,76 @@
       "instagram_media_id": "18026280785950530",
       "published_at": "2026-12-25T15:36:32.190861+00:00",
       "created_at": "2026-12-25T15:33:04.368945+00:00"
+    },
+    "81a5018a-b67e-4760-a718-da6d564aa87a": {
+      "id": "81a5018a-b67e-4760-a718-da6d564aa87a",
+      "cluster_id": "3d855597-ae37-4650-a67d-eddd374c2a49",
+      "category": "ASAYIS",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "b35679a9-26af-48f5-9977-63fef3bef249",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / SON DAKİKA",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "GAZİANTEP'TE OPERASYON",
+          "headline_white": "SAHTE PARA MATBAASINA",
+          "headline_accent": "BÜYÜK BASKIN!",
+          "subheadline": "Gaziantep'te KOM ekiplerinin operasyonunda 28 binden fazla sahte 200 TL ve 8 bini aşkın sahte 100 dolar ele geçirildi; 5 şüpheli yakalandı.",
+          "background_image": "https://foto.sondakika.com/crop/1210x0/haber/2026/12/25/gaziantep-te-kom-ekiplerinin-sahte-para-20562012_sd.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "user",
+              "highlight_title": "5 Şüpheli",
+              "body_text": "KOM ekiplerinin baskınında 5 kişi gözaltına alındı."
+            },
+            {
+              "icon": "check",
+              "highlight_title": "Binlerce Banknot",
+              "body_text": "28 bin 10 adet 200 TL ve 8 bin 636 adet 100 dolar bulundu."
+            },
+            {
+              "icon": "gavel",
+              "highlight_title": "Baskı Malzemesi",
+              "body_text": "10 baskı makinesi, 54 kalıp ve 5.500 kağıda el konuldu."
+            }
+          ]
+        },
+        "background_image": "https://foto.sondakika.com/crop/1210x0/haber/2026/12/25/gaziantep-te-kom-ekiplerinin-sahte-para-20562012_sd.jpg",
+        "title": "Gaziantep’te Sahte Para Operasyonu! Binlerce TL ve Dolar Ele Geçirildi - Narkoz Haber",
+        "category": "ASAYIS",
+        "district": "Gaziantep",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 64.0,
+        "source_count": 2,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_3d855597.jpg"
+        ],
+        "source_urls": [
+          "https://www.narkozhaber.com/gaziantepte-sahte-para-operasyonu-binlerce-tl-ve-dolar-ele-gecirildi/",
+          "https://www.sondakika.com/guncel/haber-gaziantep-te-parada-sahtecilik-operasyonunda-5-20562013/"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_3d855597.jpg",
+      "caption": "Gaziantep İl Emniyet Müdürlüğü Kaçakçılık ve Organize Suçlarla Mücadele (KOM) Şube Müdürlüğü ekipleri, Cumhuriyet Başsavcılığı koordinesinde kent merkezinde parada sahtecilik yapan şahıslara yönelik operasyon gerçekleştirdi. Önceden tespit edilen adreslere düzenlenen eş zamanlı baskınlarda 5 şüpheli gözaltına alındı.\n\nAdreslerde yapılan detaylı aramalarda 200 liralık 28 bin 10 adet sahte banknot ile 100 dolarlık 8 bin 636 adet sahte banknot ele geçirildi. Aramalarda ayrıca para üretiminde kullanılan 5 bin 500 adet özel kağıt, 10 adet baskı makinesi ve 54 adet kalıp muhafaza altına alındı.\n\nEmniyete götürülen 5 şüphelinin adli tahkikat ve sorgu işlemleri devam ediyor.\n\nSiz günlük nakit alışverişlerinizde paraların sahte olup olmadığını kontrol ediyor musunuz?\n\n📰 Kaynak: Narkoz Haber, SonDakika.com\n\n#gaziantep #sahinbey #sehitkamil #gaziantepemniyet #asayis #sondakika #gaziantephaber #haberler",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-25T17:31:31.682862+00:00"
     }
   },
   "seen_articles": {
+    "3735e2cf029998deee8a3c197501a142": "2026-12-25T17:31:34.013415+00:00",
+    "8b3ab1c1d8da6dc503f5f029aa2d6043": "2026-12-25T17:31:34.013415+00:00",
+    "60c5b3a0caba0d76b3978b0e1b54e154": "2026-12-25T17:31:34.013415+00:00",
+    "6b8c39a1d2a46033bf74e188b9c0570a": "2026-12-25T17:31:34.013415+00:00",
     "c5f3a9cc951c3e56b1485a4b46d459a8": "2026-12-25T15:33:06.537074+00:00",
     "d51bea88034a0a0535e4b94683846884": "2026-12-25T15:33:06.537074+00:00",
     "801d4e5e616664dfb43d1c5c0a493532": "2026-12-25T15:33:06.537074+00:00",
@@ -7107,11 +7050,7 @@
     "8aac10ff3e5a5ca4a366a8f87a46e3b5": "2026-12-03T15:33:49.131418+00:00",
     "c6d0c0a1f16f9310487ce8ef64b7276d": "2026-12-03T13:37:20.807659+00:00",
     "7cd996b6510e402d93f0b69529eb16be": "2026-12-03T12:31:27.562333+00:00",
-    "d13af9a2f9bac9f09136187d75ec626d": "2026-12-03T12:31:27.562333+00:00",
-    "aeacc85c45ad854b8e6572f33fa0fa10": "2026-12-03T12:31:27.562333+00:00",
-    "4303877a9e82f7ec9c41c3c8a4b817d5": "2026-12-03T09:34:17.712968+00:00",
-    "ffcc302fa241cf7790d4c5ef7854ffcf": "2026-12-03T09:34:17.712968+00:00",
-    "20386ba8d67fd6e852ab3111f17301a3": "2026-12-03T09:34:17.712968+00:00"
+    "d13af9a2f9bac9f09136187d75ec626d": "2026-12-03T12:31:27.562333+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
