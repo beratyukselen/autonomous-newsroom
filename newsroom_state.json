@@ -1,152 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "c2e27499-d683-45f5-9064-2c010d6b73d8": {
-      "id": "c2e27499-d683-45f5-9064-2c010d6b73d8",
-      "cluster_id": "c2be451e-84d4-4299-915f-eea2050a157e",
-      "category": "HAVA",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "1e0cfe64-bb1c-4d0a-9809-ad7dd8ba02f5",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / SON DAKİKA",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "VALİLİK / SON DAKİKA",
-          "headline_white": "GAZİANTEP'TE OKULLAR",
-          "headline_accent": "TATİL EDİLDİ Mİ?",
-          "subheadline": "11 Aralık Cuma günü beklenen kar yağışı sonrası gözler valiliğe çevrildi: Gaziantep'te tatil kararı bulunmuyor, eğitim normal seyrinde sürüyor.",
-          "background_image": "state/media/backgrounds/bg_c2be451e-84d4-4299-915f-eea2050a157e.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "info",
-              "highlight_title": "RESMİ KARAR YOK",
-              "body_text": "Gaziantep Valiliği tarafından eğitime ara verildiğine dair açıklama yapılmadı."
-            },
-            {
-              "icon": "bell",
-              "highlight_title": "EĞİTİM SÜRÜYOR",
-              "body_text": "Aksi yönde yeni bir resmi duyuru gelene kadar dersler planlandığı gibi devam edecek."
-            },
-            {
-              "icon": "calendar",
-              "highlight_title": "DİĞER İLLER",
-              "body_text": "Ankara, Eskişehir, Kütahya ve Van dahil 6 ilde kar tatili kararı alındı."
-            }
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_c2be451e-84d4-4299-915f-eea2050a157e.jpg",
-        "title": "GAZİANTEP'TE OKULLAR TATİL Mİ? Gaziantep Valiliği Son Dakika Açıklaması Var Mı? 11 Aralık Gaziantep Okul Kar Tatili Durumu - CNN Türk",
-        "category": "HAVA",
-        "district": "Gaziantep",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 52.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_c2be451e.jpg"
-        ],
-        "source_urls": [
-          "https://www.cnnturk.com/turkiye/galeri/gaziantepte-okullar-tatil-mi-gaziantep-valiligi-son-dakika-aciklamasi-var-mi-11-aralik-gaziantep-okul-kar-tatili-durumu-3505353"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_c2be451e.jpg",
-      "caption": "Gaziantep'te 11 Aralık Cuma günü beklenen kar yağışı, soğuk hava ve buzlanma riski nedeniyle binlerce öğrenci ve veli kar tatili açıklamalarına kilitlendi. Ankara, Eskişehir, Kütahya, Kastamonu, Sinop ve Van'da olumsuz hava koşulları nedeniyle eğitime ara verilirken, Gaziantep için de beklenti arttı.\n\nGaziantep Valiliği tarafından 11 Aralık Cuma günü okulların tatil edildiğine dair şu ana kadar herhangi bir resmi karar veya duyuru yayımlanmadı. Kent genelindeki ilk, orta ve lise kademelerindeki tüm eğitim kurumlarında eğitim ve öğretim normal seyrinde devam ediyor. Yeni ve resmi bir duyuru gelmediği sürece okullarda ders başı yapılacak.\n\nSizce kış şartlarında Gaziantep'te okullar tedbir amaçlı tatil edilmeli mi, mahallenizde hava durumu şu an nasıl?\n\n📰 Kaynak: CNN Türk\n\n#Gaziantep #GaziantepHaber #KarTatili #GaziantepValiliği #GaziantepOkul #Şahinbey #Şehitkamil #SondakikaGaziantep",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-11T12:31:46.459785+00:00"
-    },
-    "b9c53f9b-2395-4036-896e-991a681abe49": {
-      "id": "b9c53f9b-2395-4036-896e-991a681abe49",
-      "cluster_id": "d09296ed-9cbc-43b8-85b0-bf4e90e5e4b9",
-      "category": "ECZANE",
-      "template_type": "PHARMACY_DUTY",
-      "template_payload": {
-        "card_payload": {
-          "template_type": "PHARMACY_DUTY",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "city_badge": "GAZİANTEP",
-          "district_title": "ŞAHİNBEY",
-          "slogan": "Sağlığınız Her Zaman Önceliğimiz",
-          "duty_start_label": "11 ARALIK 2026 CUMA AKŞAMINDAN",
-          "duty_end_label": "12 ARALIK 2026 CUMARTESİ SABAHINA KADAR",
-          "background_image": null,
-          "pharmacies": [
-            {
-              "name": "KUMRUOGLU ECZANESI",
-              "address": "Eski Garajlar (Eski Garajlar Büyük Velic Oteli 500 Metre Yukarısı Sağlık Ocağı Karşısı)",
-              "phone": "0 (342) 321-69-29"
-            },
-            {
-              "name": "KÖSE ECZANESİ",
-              "address": "75.yıl mahallesi Yeşilvadi bulvarı No:318 (Yılmazlar plaza karşısı)",
-              "phone": "0 (534) 611-12-72"
-            },
-            {
-              "name": "KAVACIK ECZANESİ",
-              "address": "Şirinevler Mahallesi 69064 Nolu Cadde No:14/A (Abdulkadir Yüksel Hastane Acil Karşısı)",
-              "phone": "0 (342) 343-31-27"
-            },
-            {
-              "name": "SUNA ECZANESI",
-              "address": "Binevler 23 Nisan Mah. (Özel Kemal Bayındır Hastanesi Yanı)",
-              "phone": "0 (342) 361-02-61"
-            },
-            {
-              "name": "TEKBAŞ ECZANESİ",
-              "address": "Akkent Mahallesi 134016 Nolu Cadde No:1BB (ŞAHİNBEY MİLLET CAMİİ GİRİŞ TARAFI/ ERCAN OYUNCAK, TAMBU BAKLAVA ARKA SOKAĞI)",
-              "phone": "0 (545) 728-38-27"
-            },
-            {
-              "name": "ARMİN ECZANESİ",
-              "address": "Güneykent mahallesi 102208 nolu sokak no:1 101/102 Özel Defa Life Hastanesi Acil Çıkışı Karşısı ,",
-              "phone": "0 (532) 209-81-88"
-            },
-            {
-              "name": "TÜMAY ECZANESİ",
-              "address": "GAZİANTEP ÜNİVERSİTE HASTANESİ POLİKLİNİKLER KARŞISI 15 Temmuz Mahallesi 148255 Nolu Cadde No:6/H / ŞAHİNBEY",
-              "phone": "0 (544) 919-57-17"
-            },
-            {
-              "name": "ÖYKÜ ECZANESİ",
-              "address": "Karataş 2. Bölge (Sağlıkçılar Sağlık Ocağı Civarı-Cergibozan Market Yanı)",
-              "phone": "0 (342) 371-00-85"
-            }
-          ]
-        },
-        "title": "11 ARALIK 2026 CUMA AKŞAMINDAN — Şahinbey Nöbetçi Eczaneler",
-        "category": "ECZANE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 60.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_pharmacy_20261211_1731.jpg"
-        ],
-        "source_urls": [
-          "https://www.gaziantepeo.org.tr/nobetci-eczaneler"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_pharmacy_20261211_1731.jpg",
-      "caption": "💊 11 ARALIK 2026 CUMA AKŞAMINDAN — Gaziantep Şahinbey Nöbetçi Eczaneleri\n\nŞahinbey ilçemizde bugün nöbetçi olan 8 eczanenin güncel adres ve telefon bilgileri görselde yer almaktadır. 🏥\n\nAcil şifalar dileriz. İhtiyacı olabilecek sevdiklerinizle paylaşmayı ve kaydetmeyi unutmayın! 👇\n\n📰 Kaynak: Gaziantep Eczacı Odası\n\n#şahinbey #gaziantep #nöbetçieczane #şahinbeynöbetçieczane #sahinbeysondakika",
-      "approval_status": "AUTO_APPROVED",
-      "instagram_media_id": "18116906708166848",
-      "published_at": "2026-12-11T14:31:35.305445+00:00",
-      "created_at": "2026-12-11T14:31:24.740315+00:00"
-    },
     "afb1e0de-52cc-4624-94c9-6628810132af": {
       "id": "afb1e0de-52cc-4624-94c9-6628810132af",
       "cluster_id": "a1952b26-9d9a-4059-8007-6d4122d5a907",
@@ -6606,9 +6460,69 @@
       "instagram_media_id": "17984579648918080",
       "published_at": "2026-12-25T14:31:41.281819+00:00",
       "created_at": "2026-12-25T14:31:41.281902+00:00"
+    },
+    "e349c165-0849-44b8-b370-3eb6061057f5": {
+      "id": "e349c165-0849-44b8-b370-3eb6061057f5",
+      "cluster_id": "91c17233-65a8-4d26-82c2-b2e95d515926",
+      "category": "BELEDIYE",
+      "template_type": "VIRAL_CAROUSEL",
+      "template_payload": {
+        "theme": "EMERALD_GOOD",
+        "trace_id": "a55d5f85-ad9a-401f-bd87-f72714006c54",
+        "card_payload": {
+          "template_type": "VIRAL_CAROUSEL",
+          "theme": "EMERALD_GOOD",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "ŞAHİNBEY / KALEBOYNU",
+          "logo_path": "assets/logo.jpg",
+          "cover_image": "state/media/backgrounds/bg_91c17233-65a8-4d26-82c2-b2e95d515926.jpg",
+          "hook_headline": "DEPREMDE YIKILMIŞTI YENİDEN İBADETE AÇILDI",
+          "hook_subheadline": "ŞAHİNBEY'DE AÇILIŞ",
+          "detail_lead": "Kaleboynu Mahallesi'nde 6 Şubat felaketinde yıkılan caminin yerine Şahinbey Belediyesi tarafından inşa edilen modern cami, dualarla hizmete sunuldu.",
+          "detail_paragraphs": [
+            "Kaleboynu Mahallesi'nde 6 Şubat depremlerinde tamamen yıkılan mahalle camisi, Şahinbey Belediyesi ekiplerinin yürüttüğü titiz inşa çalışmasıyla baştan sona yenilendi.",
+            "Cuma namazı öncesinde düzenlenen açılış programına Şahinbey Belediye Başkanı Mehmet Tahmazoğlu, milletvekilleri ve çok sayıda mahalle sakini katıldı.",
+            "Törende konuşan Tahmazoğlu, mahalleye taziye evi ve park kazandırdıklarını hatırlatarak, başarılı öğrencilerin sömestr tatilinde umreyle ödüllendirileceğini açıkladı."
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_91c17233-65a8-4d26-82c2-b2e95d515926.jpg",
+        "title": "Şahinbey’de depremde yıkılan cami yeniden ibadete açıldı - İhlas Haber Ajansı",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": "Kaleboynu",
+        "urgency_score": 6,
+        "explore_score": 56.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_91c17233_01.jpg",
+          "state/media/sahinbey_91c17233_02.jpg"
+        ],
+        "source_urls": [
+          "https://www.iha.com.tr/gaziantep-haberleri/sahinbeyde-depremde-yikilan-cami-yeniden-ibadete-acildi-1000020525"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_91c17233_01.jpg",
+      "caption": "Şahinbey ilçesine bağlı Kaleboynu Mahallesi'nde 6 Şubat depremlerinde yıkılan mahalle camisinin yerine Şahinbey Belediyesi tarafından inşa edilen yeni cami, cuma namazı öncesinde dualarla ibadete açıldı. Törene Şahinbey Belediye Başkanı Mehmet Tahmazoğlu, milletvekilleri ve mahalle sakinleri katılarak kurdele kesimini birlikte gerçekleştirdi.\n\nTörende konuşan Başkan Mehmet Tahmazoğlu, Kaleboynu Mahallesi'ne daha önce taziye evi, sosyal tesis, park ve yeni yollar kazandırdıklarını hatırlattı. İlçe genelinde bugüne kadar 40'ın üzerinde cami yapımına vesile olduklarını ve Türkiye'nin en büyük ikinci camisi olan Şahinbey Millet Camii'ni kente kazandırdıklarını belirten Tahmazoğlu, gençlik projelerine de dikkat çekti. 253 bin genci Çanakkale ziyaretine götürdüklerini belirten Tahmazoğlu, geleneksel kitap okuma yarışmasında dereceye giren her okulun ilk üç öğrencisinin sömestr tatilinde umreye gönderileceği müjdesini paylaştı.\n\nMahallenize yapılan bu yeni eser ve gençlere yönelik teşvikler hakkında siz ne düşünüyorsunuz?\n\n📰 Kaynak: İHA\n\n#sahinbey #gaziantep #kaleboynu #mehmettahmazoglu #sahinbeybelediyesi #camiacilisi #gaziantephaber",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-25T15:33:04.368945+00:00"
     }
   },
   "seen_articles": {
+    "c5f3a9cc951c3e56b1485a4b46d459a8": "2026-12-25T15:33:06.537074+00:00",
+    "d51bea88034a0a0535e4b94683846884": "2026-12-25T15:33:06.537074+00:00",
+    "801d4e5e616664dfb43d1c5c0a493532": "2026-12-25T15:33:06.537074+00:00",
+    "b36749154edd619d04423642d2b62c32": "2026-12-25T15:33:06.537074+00:00",
+    "3e7f05ff748058369e3309e41bb3e460": "2026-12-25T15:33:06.537074+00:00",
+    "b5ff2edbe8b2dbe208f6e3255dc3bf60": "2026-12-25T15:33:06.537074+00:00",
+    "c8a1a05478095f7b16722399ec29b8c8": "2026-12-25T15:33:06.537074+00:00",
+    "11bcdcde9fe1c02c800d890f6682d7c7": "2026-12-25T15:33:06.537074+00:00",
+    "84dbe671a0d30391ebbf6c4cdfdf2cab": "2026-12-25T15:33:06.537074+00:00",
+    "6f49f5bbb722866b38617c8c33a6a1a3": "2026-12-25T15:33:06.537074+00:00",
+    "5dea834ec9ac3f9e9446b5af64e455fa": "2026-12-25T15:33:06.537074+00:00",
     "c7629c3d734a2ab86259e41d22ccfab8": "2026-12-25T12:31:33.137889+00:00",
     "8ef8e965f748cf9b4fd5819f02764318": "2026-12-25T12:31:33.137889+00:00",
     "a48fba457d6880e3d3611e1c8da6fc81": "2026-12-25T12:31:33.137889+00:00",
@@ -7197,18 +7111,7 @@
     "aeacc85c45ad854b8e6572f33fa0fa10": "2026-12-03T12:31:27.562333+00:00",
     "4303877a9e82f7ec9c41c3c8a4b817d5": "2026-12-03T09:34:17.712968+00:00",
     "ffcc302fa241cf7790d4c5ef7854ffcf": "2026-12-03T09:34:17.712968+00:00",
-    "20386ba8d67fd6e852ab3111f17301a3": "2026-12-03T09:34:17.712968+00:00",
-    "8cbefc60611391b2bb0ae983c51ccd76": "2026-12-03T09:34:17.712968+00:00",
-    "53dfa2389c09e979324247aebc941ef3": "2026-12-03T09:34:17.712968+00:00",
-    "3dc4bb6f231769541fac689e9fca13a2": "2026-12-03T09:34:17.712968+00:00",
-    "f62897afcc341b7e8be369f6048c1089": "2026-12-03T09:34:17.712968+00:00",
-    "8129a307864734cbf2c864c0cd87069e": "2026-12-03T09:34:17.712968+00:00",
-    "0197ddf582bb3d4a38196342abc9b275": "2026-12-03T09:34:17.712968+00:00",
-    "c17dd7a1a7e1dc32f026cc185a8b548a": "2026-12-03T09:34:17.712968+00:00",
-    "73dc4b7e30584f72ce1d5b3501741e16": "2026-12-03T05:31:22.357617+00:00",
-    "fe1723bda012917490b03e3bf4c941e6": "2026-12-03T05:31:22.357617+00:00",
-    "ddda5ba254fc214b58a375d16a96f42f": "2026-12-02T23:23:33.910342+00:00",
-    "6dd52d6d2d582d73f2b60ff09ae835b3": "2026-12-02T19:05:45.012520+00:00"
+    "20386ba8d67fd6e852ab3111f17301a3": "2026-12-03T09:34:17.712968+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
