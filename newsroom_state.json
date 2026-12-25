@@ -6510,9 +6510,76 @@
       "instagram_media_id": "18049810871643243",
       "published_at": "2026-12-25T05:01:49.132147+00:00",
       "created_at": "2026-12-25T05:01:49.132229+00:00"
+    },
+    "44457938-37c9-46bf-9ad1-8fea81a7ef8a": {
+      "id": "44457938-37c9-46bf-9ad1-8fea81a7ef8a",
+      "cluster_id": "84d5b516-14a1-492d-820d-3e3dc7c89b9d",
+      "category": "BELEDIYE",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "OCEAN_CIVIC",
+        "trace_id": "bbe6b1cb-50cd-479c-8686-44f366c72d3c",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "OCEAN_CIVIC",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞEHİTKAMİL",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "RESMİ GAZETE KARARI",
+          "headline_white": "ŞEHİTKAMİL'E YENİ KAYMAKAM",
+          "headline_accent": "AHMET ODABAŞ ATANDI",
+          "subheadline": "Resmi Gazete'de yayımlanan kararnameyle Balıkesir Edremit Kaymakamı Ahmet Odabaş, Şehitkamil İlçe Kaymakamlığı görevine getirildi.",
+          "background_image": "state/media/backgrounds/bg_84d5b516-14a1-492d-820d-3e3dc7c89b9d.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "user",
+              "highlight_title": "Şehitkamil Kaymakamı",
+              "body_text": "Ahmet Odabaş (Edremit'ten atandı)"
+            },
+            {
+              "icon": "gavel",
+              "highlight_title": "Resmi Gazete",
+              "body_text": "Mülki idare kararnamesi yayımlandı"
+            },
+            {
+              "icon": "pin",
+              "highlight_title": "Vali Yardımcıları",
+              "body_text": "Bülent Uygur Çankırı'ya, Selat Sezik Bismil'e atandı"
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_84d5b516-14a1-492d-820d-3e3dc7c89b9d.jpg",
+        "title": "Gaziantep’te görev değişikliği! Şehitkamil’in yeni kaymakamı belli oldu",
+        "category": "BELEDIYE",
+        "district": "Şehitkamil",
+        "neighborhood": null,
+        "urgency_score": 5,
+        "explore_score": 37.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_84d5b516.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/gundem/17425768/gaziantepte-gorev-degisikligi-sehitkamilin-yeni-kaymakami-belli-oldu"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_84d5b516.jpg",
+      "caption": "Resmi Gazete'de yayımlanan mülki idare amirleri atama kararnamesiyle Gaziantep bürokrasisinde önemli görev değişiklikleri gerçekleşti. Alınan karara göre Balıkesir'in Edremit Kaymakamı Ahmet Odabaş, Gaziantep Şehitkamil Kaymakamlığı görevine atandı.\n\nAynı kararname doğrultusunda Gaziantep Vali Yardımcısı Bülent Uygur Çankırı Vali Yardımcılığına atanırken, Gaziantep Vali Yardımcısı Selat Sezik ise Diyarbakır'ın Bismil Kaymakamlığı görevine getirildi.\n\nŞehitkamil'in yeni kaymakamı Ahmet Odabaş'a yeni görevinde başarılar dileriz. İlçemizdeki bu yeni dönem hakkındaki görüşleriniz neler?\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #sehitkamil #ahmetodabas #kaymakamlik #resmigazete #atamakararlari #sahinbey #gaziantephaber",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-25T05:31:39.723139+00:00"
     }
   },
   "seen_articles": {
+    "6f22a6f0599ec05e9f9e1751373a28eb": "2026-12-25T05:31:42.463222+00:00",
+    "cd2686b78f6b6ff61122917f07815d8c": "2026-12-25T05:31:42.463222+00:00",
+    "bfb4803c7237d743298d6d6ef94f873b": "2026-12-25T05:31:42.463222+00:00",
+    "0f2b1b04d9521b75c43bc00f1cfc27b1": "2026-12-25T05:31:42.463222+00:00",
+    "928f587f871d7d275e555eec4fb1aefe": "2026-12-25T05:31:42.463222+00:00",
     "e4850a182aee87ad7045b9a7a205cf14": "2026-12-24T23:20:51.349010+00:00",
     "6170db87dd22add6c0f4a18eab79f0de": "2026-12-24T23:20:51.349010+00:00",
     "1f021a453fb55d3b07032993bfd88035": "2026-12-24T23:20:51.349010+00:00",
@@ -7107,12 +7174,7 @@
     "0d0e2cc97bd67d16e7e6de2ff42e244a": "2026-12-02T05:31:18.088401+00:00",
     "c4126f15d040b478e463de9b48b36df5": "2026-12-02T01:29:26.153511+00:00",
     "8ef8e965f748cf9b4fd5819f02764318": "2026-12-02T00:04:02.074243+00:00",
-    "c7629c3d734a2ab86259e41d22ccfab8": "2026-12-02T00:04:02.074243+00:00",
-    "d51bea88034a0a0535e4b94683846884": "2026-12-02T00:04:02.074243+00:00",
-    "801d4e5e616664dfb43d1c5c0a493532": "2026-12-02T00:04:02.074243+00:00",
-    "b36749154edd619d04423642d2b62c32": "2026-12-02T00:04:02.074243+00:00",
-    "6c65a17c9c924040accdb863690cdfb0": "2026-12-02T00:04:02.074243+00:00",
-    "b45e79e9f00dcf04467f4cc99fdb56e0": "2026-12-02T00:04:02.074243+00:00"
+    "c7629c3d734a2ab86259e41d22ccfab8": "2026-12-02T00:04:02.074243+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
