@@ -1,68 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "7fedaac7-eef8-4b98-bed3-e287267a12d4": {
-      "id": "7fedaac7-eef8-4b98-bed3-e287267a12d4",
-      "cluster_id": "7277c3b5-a21a-4f82-b0f0-805c1c9d3b4e",
-      "category": "ASAYIS",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "69a089ca-ee5c-4284-b0cf-0bec8c27c713",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ARABAN",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "ARABAN ZİRAAT ODASI'NA",
-          "headline_accent": "ŞAFAK OPERASYONU",
-          "subheadline": "Çiftçi Kayıt Sistemi (ÇKS) üzerinden usulsüzlük ve yolsuzluk iddiasıyla Oda Başkanı Hasan Altun, oğlu, çalışanlar ve muhtarlar gözaltına alındı.",
-          "background_image": "state/media/backgrounds/bg_7277c3b5-a21a-4f82-b0f0-805c1c9d3b4e.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "gavel",
-              "highlight_title": "Başkan ve Muhtarlar",
-              "body_text": "Ziraat Odası Başkanı Hasan Altun, oğlu, personel ve muhtarlar gözaltında."
-            },
-            {
-              "icon": "info",
-              "highlight_title": "ÇKS Yolsuzluğu",
-              "body_text": "Tarımsal destekleme sistemi ÇKS üzerinden usulsüz işlem yapıldığı iddia ediliyor."
-            },
-            {
-              "icon": "clock",
-              "highlight_title": "Sorgu Sürüyor",
-              "body_text": "Sağlık kontrolünden geçirilen şüphelilerin ifade işlemleri devam ediyor."
-            }
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_7277c3b5-a21a-4f82-b0f0-805c1c9d3b4e.jpg",
-        "title": "SON DAKİKA | Gaziantep'te Başkan ve Muhtarlar Gözaltına Alındı",
-        "category": "ASAYIS",
-        "district": "Araban",
-        "neighborhood": null,
-        "urgency_score": 9,
-        "explore_score": 57.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_7277c3b5.jpg"
-        ],
-        "source_urls": [
-          "https://www.olaymedya.com/gaziantephaberler-gaziantep/17425397/son-dakika-gaziantepte-baskan-ve-muhtarlar-gozaltina-alindi"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_7277c3b5.jpg",
-      "caption": "Gaziantep'in Araban ilçesinde sabah saatlerinde güvenlik güçleri tarafından geniş çaplı yolsuzluk ve usulsüzlük operasyonu düzenlendi. Operasyon kapsamında Araban Ziraat Odası Başkanı Hasan Altun, oğlu, bazı oda çalışanları ve ilçedeki muhtarlar gözaltına alındı.\n\nYürütülen soruşturmanın, üreticilerin tarımsal desteklemelerden faydalanmak için kayıt yaptırdığı Çiftçi Kayıt Sistemi (ÇKS) üzerinden yapılan usulsüz işlemler ve yolsuzluk iddialarıyla ilgili olduğu öğrenildi.\n\nSağlık kontrolünden geçirilen şüphelilerin emniyetteki ifade ve sorgu işlemleri devam ediyor. Siz bu operasyon ve tarımsal destekleme denetimleri hakkında ne düşünüyorsunuz?\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #araban #sondakika #ziraatodası #hasanaltun #çks #gaziantephaber #asayis",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "17899608729428614",
-      "published_at": "2026-12-11T10:07:02.594984+00:00",
-      "created_at": "2026-12-11T09:31:48.637449+00:00"
-    },
     "c2e27499-d683-45f5-9064-2c010d6b73d8": {
       "id": "c2e27499-d683-45f5-9064-2c010d6b73d8",
       "cluster_id": "c2be451e-84d4-4299-915f-eea2050a157e",
@@ -6576,9 +6514,80 @@
       "instagram_media_id": "18113614529192336",
       "published_at": "2026-12-25T10:06:37.249829+00:00",
       "created_at": "2026-12-25T09:31:49.513816+00:00"
+    },
+    "94d0da05-ea7f-4aa8-852d-505cdc84d3db": {
+      "id": "94d0da05-ea7f-4aa8-852d-505cdc84d3db",
+      "cluster_id": "7ffa0703-f505-4d87-a712-594297335320",
+      "category": "TRAFIK",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "bcdce5ea-404d-461c-815b-56641a3b39df",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "NURDAĞI / SAKÇAGÖZÜ MAHALLESİ",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "NURDAĞI SAKÇAGÖZÜ'NDE KAZA",
+          "headline_accent": "DÜĞÜN KONVOYUNDA ÇARPIŞMA",
+          "subheadline": "Sakçagözü kavşağında konvoya eşlik eden otomobilin hafif ticari araçla çarpışarak ters dönmesi sonucu ikisi çocuk 4 kişi yaralandı.",
+          "background_image": "https://foto.sondakika.com/crop/1210x0/haber/2026/12/25/gaziantep-nurdagi-nda-dugun-konvoyundaki-kaza-2-20560703_sd.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "Kaza Yeri",
+              "body_text": "Nurdağı Sakçagözü Mahallesi kavşağı"
+            },
+            {
+              "icon": "road",
+              "highlight_title": "Araç Ters Döndü",
+              "body_text": "Otomobil ile hafif ticari araç kavşakta çarpıştı"
+            },
+            {
+              "icon": "hospital",
+              "highlight_title": "Hastaneye Sevk",
+              "body_text": "İkisi çocuk 4 kişi Nurdağı Devlet Hastanesi'nde"
+            }
+          ]
+        },
+        "background_image": "https://foto.sondakika.com/crop/1210x0/haber/2026/12/25/gaziantep-nurdagi-nda-dugun-konvoyundaki-kaza-2-20560703_sd.jpg",
+        "title": "Gaziantep'te Düğün Konvoyu Kabusa Döndü",
+        "category": "TRAFIK",
+        "district": "Nurdağı",
+        "neighborhood": "Sakçagözü Mahallesi",
+        "urgency_score": 8,
+        "explore_score": 70.0,
+        "source_count": 2,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_7ffa0703.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/gundem/17425780/gaziantepte-dugun-konvoyu-kabusa-dondu",
+          "https://www.sondakika.com/guncel/haber-gaziantep-in-nurdagi-ilcesinde-dugun-konvoyunda-20560704/"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_7ffa0703.jpg",
+      "caption": "Nurdağı ilçesi Sakçagözü Mahallesi kavşağında Nurdağı'ndan Gaziantep yönüne ilerleyen düğün konvoyunda kaza meydana geldi. Gelin ve damadın yer aldığı konvoya eşlik eden D.D. (51) yönetimindeki 27 D 7235 plakalı otomobil, kavşakta Z.G. (28) idaresindeki 27 BBC 415 plakalı hafif ticari araçla çarpıştı.\n\nÇarpışmanın şiddetiyle konvoydaki otomobil savrularak ters döndü. Kazada otomobil sürücüsü D.D. (51) ile aynı araçta bulunan yolcular D.D. (43), A.D. (9) ve M.D. (7) yaralandı.\n\nOlay yerine sevk edilen 112 Acil Sağlık ekiplerinin ilk müdahalesinin ardından ikisi çocuk 4 yaralı, Nurdağı Devlet Hastanesi'ne sevk edilerek tedaviye alındı. Ekipler kazayla ilgili inceleme başlattı.\n\nKonvoy geçişlerinde sürücülerin daha dikkatli olması için kavşaklarda sizce ne gibi önlemler artırılmalı?\n\n📰 Kaynak: Olay Medya, SonDakika.com\n\n#Gaziantep #Nurdağı #Sakçagözü #GaziantepTrafik #GaziantepHaber #NurdağıHaber #Sondakika",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-25T12:31:31.373194+00:00"
     }
   },
   "seen_articles": {
+    "c7629c3d734a2ab86259e41d22ccfab8": "2026-12-25T12:31:33.137889+00:00",
+    "8ef8e965f748cf9b4fd5819f02764318": "2026-12-25T12:31:33.137889+00:00",
+    "a48fba457d6880e3d3611e1c8da6fc81": "2026-12-25T12:31:33.137889+00:00",
+    "7a6b73dfeda240a46e4bce03735a8981": "2026-12-25T12:31:33.137889+00:00",
+    "94aadd07bc0085e10c86248241972d2d": "2026-12-25T12:31:33.137889+00:00",
+    "fdf1ab582f57b29eef093b63fb865d6b": "2026-12-25T12:31:33.137889+00:00",
+    "50ec55b78492d2b166dca1ece481b88a": "2026-12-25T12:31:33.137889+00:00",
+    "28d3703aeda258d29ef9f9754b1732af": "2026-12-25T12:31:33.137889+00:00",
     "8e88d3499f74558b5ef58c76c000b03c": "2026-12-25T09:31:51.742146+00:00",
     "24a19afb087058988e987f736328b8ad": "2026-12-25T09:31:51.742146+00:00",
     "e3c376333e4c10872ea15c365a0ccfb8": "2026-12-25T09:31:51.742146+00:00",
@@ -7170,15 +7179,7 @@
     "73dc4b7e30584f72ce1d5b3501741e16": "2026-12-03T05:31:22.357617+00:00",
     "fe1723bda012917490b03e3bf4c941e6": "2026-12-03T05:31:22.357617+00:00",
     "ddda5ba254fc214b58a375d16a96f42f": "2026-12-02T23:23:33.910342+00:00",
-    "6dd52d6d2d582d73f2b60ff09ae835b3": "2026-12-02T19:05:45.012520+00:00",
-    "e03149a367a02f02298b8cdb85fe7c0b": "2026-12-02T19:05:45.012520+00:00",
-    "85d05fd015ef4ee056968b255be50cf9": "2026-12-02T18:13:46.672690+00:00",
-    "d1ef116937cc60b47b10740bb23b290b": "2026-12-02T18:13:46.672690+00:00",
-    "053a8b381cfacdc414ae8a8b57912c4b": "2026-12-02T18:13:46.672690+00:00",
-    "38d0f2f082ab97ee0571d2ab506b8a7b": "2026-12-02T16:48:23.137997+00:00",
-    "9788fba3db6fe4dcaae80ad8843ba61f": "2026-12-02T16:48:23.137997+00:00",
-    "b8ba37a669356e3d0daf9dfe5471089b": "2026-12-02T12:33:03.641775+00:00",
-    "753c76c275eea1855fcfb0275a5198b4": "2026-12-02T09:35:19.038267+00:00"
+    "6dd52d6d2d582d73f2b60ff09ae835b3": "2026-12-02T19:05:45.012520+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
