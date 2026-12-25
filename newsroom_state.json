@@ -1,68 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "ba251e0f-1b03-42ac-a748-74bc298e92e5": {
-      "id": "ba251e0f-1b03-42ac-a748-74bc298e92e5",
-      "cluster_id": "606dfd34-8655-4d27-851b-cce73a23055b",
-      "category": "SU_KESINTISI",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "AMBER_UTILITY",
-        "trace_id": "65f5c39c-954a-436c-9c87-da5f1c6c02c0",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "AMBER_UTILITY",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "ŞAHİNBEY / OSMANLI",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "GASKİ DUYURDU",
-          "headline_white": "Şebeke Arızası Nedeniyle",
-          "headline_accent": "Sular Kesildi!",
-          "subheadline": "GASKİ arıza takip sisteminde Şahinbey Osmanlı Mahallesi ile Araban Yukarıyufkalı Mahallesi'nde su kesintisi bildirildi; suyun verileceği kesin saat henüz açıklanmadı.",
-          "background_image": "state/media/backgrounds/bg_606dfd34-8655-4d27-851b-cce73a23055b.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "pin",
-              "highlight_title": "Etkilenen Bölgeler",
-              "body_text": "Şahinbey Osmanlı ve Araban Yukarıyufkalı Mahalleleri"
-            },
-            {
-              "icon": "droplet",
-              "highlight_title": "Arıza Durumu",
-              "body_text": "Planlı değil, şebeke arızası kaynaklı kesinti yaşanıyor"
-            },
-            {
-              "icon": "clock",
-              "highlight_title": "Dönüş Saati",
-              "body_text": "Ekipler sahada ancak tahmini bitiş saati henüz belirsiz"
-            }
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_606dfd34-8655-4d27-851b-cce73a23055b.jpg",
-        "title": "Gaziantep’te su kesintisi: Şahinbey Osmanlı’da dönüş saati henüz açıklanmadı - dokuzeylul.com",
-        "category": "SU_KESINTISI",
-        "district": "Şahinbey",
-        "neighborhood": "Osmanlı",
-        "urgency_score": 8,
-        "explore_score": 66.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_606dfd34.jpg"
-        ],
-        "source_urls": [
-          "https://dokuzeylul.com/gaziantepte-su-kesintisi-sahinbey-osmanlida-donus-saati-henuz-aciklanmadi"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_606dfd34.jpg",
-      "caption": "Gaziantep Su ve Kanalizasyon İdaresi’nin (GASKİ) arıza takip ekranında yer alan güncel verilere göre, Şahinbey ve Araban ilçelerinde şebeke arızası kaynaklı su kesintileri yaşanıyor. Yapılan duyuruya göre kesintiler planlı bir bakım çalışması olmayıp ani gelişen altyapı arızalarından kaynaklanıyor.\n\nSistem kayıtlarında Şahinbey ilçesi Osmanlı Mahallesi için arıza ihbarının 10 Aralık Perşembe günü saat 17.58’de, Araban ilçesi Yukarıyufkalı Mahallesi için ise 9 Aralık Çarşamba günü saat 15.40’ta oluşturulduğu görüldü. Her iki mahallede de GASKİ saha ekiplerinin onarım müdahalesi devam ederken, şebekeye suyun yeniden verileceği tahmini saat henüz netlik kazanmadı.\n\nYetkililer kesintilerin ilçe genelini kapsamadığını hatırlatarak, vatandaşların kendi sokak ve hanelerindeki son durumu ALO 185 arıza hattı üzerinden sorgulayabileceğini bildirdi.\n\nOsmanlı Mahallesi veya çevresinde oturuyorsanız evinizde sular akıyor mu, son durum nedir?\n\n📰 Kaynak: dokuzeylul.com\n\n#gaziantep #şahinbey #osmanlımahallesi #gaski #sukesintisi #araban #gaziantephaber #sondakika",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "18135724516887154",
-      "published_at": "2026-12-11T06:05:28.074350+00:00",
-      "created_at": "2026-12-11T05:31:31.058334+00:00"
-    },
     "7fedaac7-eef8-4b98-bed3-e287267a12d4": {
       "id": "7fedaac7-eef8-4b98-bed3-e287267a12d4",
       "cluster_id": "7277c3b5-a21a-4f82-b0f0-805c1c9d3b4e",
@@ -6572,9 +6510,78 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-25T05:31:39.723139+00:00"
+    },
+    "10a5d7c5-7ae3-46ec-b4c9-bd1b86e2160f": {
+      "id": "10a5d7c5-7ae3-46ec-b4c9-bd1b86e2160f",
+      "cluster_id": "c7b8aa99-5e40-4ae2-b412-7140dda5acd1",
+      "category": "EKONOMI",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "9787941c-45ad-4d3c-b68e-93ca740071e8",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "GAZİANTEP'TE SIKI DENETİM",
+          "headline_white": "ASGARİ ÜCRET ZAMMININ ARDINDAN",
+          "headline_accent": "FAHİŞ FİYATA SIKI TAKİP!",
+          "subheadline": "Gaziantep'te zincir marketler ve iş yerlerinde etiket-kasa uyumu, faturalar ve fırsatçı fiyat artışlarına karşı ortak denetim başlatıldı.",
+          "background_image": "https://cdn.olaymedya.com/news/150406.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "check",
+              "highlight_title": "Ortak Ekipler Sahada",
+              "body_text": "Ticaret Müdürlüğü, Zabıta ve İlçe Tarım ekipleri zincir marketleri mercek altına aldı."
+            },
+            {
+              "icon": "info",
+              "highlight_title": "Kasa-Etiket İncelemesi",
+              "body_text": "Alış-satış faturaları, hal künyeleri ve reyon-kasa fiyat uyuşmazlıkları tek tek kontrol edildi."
+            },
+            {
+              "icon": "gavel",
+              "highlight_title": "İdari Yaptırım",
+              "body_text": "Haksız artış ve mevzuata aykırı fiyat politikası uygulayan işletmelere yasal işlem yapıldı."
+            }
+          ]
+        },
+        "background_image": "https://cdn.olaymedya.com/news/150406.jpg",
+        "title": "Asgari Ücret Sonrası Gaziantep'te Denetim Hareketliliği!",
+        "category": "EKONOMI",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 72.0,
+        "source_count": 2,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_c7b8aa99.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/gaziantephaberler-gaziantep/17425774/asgari-ucret-sonrasi-gaziantepte-denetim-hareketliligi",
+          "https://www.olaymedya.com/gundem/17425777/gaziantepte-anpa-gross-zincir-markete-yonelik-fahis-fiyat-ve-etiket-denetimi"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_c7b8aa99.jpg",
+      "caption": "Yeni asgari ücretin ilan edilmesinin ardından Gaziantep'te tüketici haklarını korumak ve haksız fiyat artışlarının önüne geçmek amacıyla geniş çaplı saha denetimleri başlatıldı. Gaziantep Ticaret İl Müdürlüğü koordinesinde yürütülen çalışmalara Gaziantep Büyükşehir Belediyesi Zabıtası, Şahinbey Belediyesi Zabıta ekipleri ile Şahinbey İlçe Tarım ve Orman Müdürlüğü personeli katıldı.\n\nDenetimler kapsamında Anpa Gross başta olmak üzere kent genelindeki zincir marketler ve perakende satış noktaları kapsamlı bir kontrolden geçirildi. Ekipler reyonlardaki etiket fiyatları ile kasa çıkış fiyatlarının uyuşup uyuşmadığını, ürünlerin son tüketim tarihlerini, hijyen standartlarını, alış-satış faturalarını ve hal kayıt künyelerini titizlikle denetledi. Yapılan kontrollerde mevzuata aykırı davrandığı ve fahiş artış yaptığı tespit edilen işletmeler hakkında idari yaptırım tutanakları düzenlendi.\n\nŞahinbey Belediye Başkanı Mehmet Tahmazoğlu, konuya ilişkin yaptığı açıklamada vatandaşların ekonomik haklarını ve alın terini korumakta kararlı olduklarını belirterek haksız kazanca ve fırsatçılığa asla müsaade edilmeyeceğini ifade etti.\n\nSon günlerde alışveriş yaptığınız marketlerde etiket ile kasa arasında fark ya da olağan dışı fiyat artışlarıyla karşılaştınız mı?\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #sahinbey #denetim #zabita #market #fiyatetiketi #asgariucret #tuketicihaklari",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-25T09:31:49.513816+00:00"
     }
   },
   "seen_articles": {
+    "8e88d3499f74558b5ef58c76c000b03c": "2026-12-25T09:31:51.742146+00:00",
+    "24a19afb087058988e987f736328b8ad": "2026-12-25T09:31:51.742146+00:00",
+    "e3c376333e4c10872ea15c365a0ccfb8": "2026-12-25T09:31:51.742146+00:00",
+    "a26a3fb179a12ee441e53043cce617d6": "2026-12-25T09:31:51.742146+00:00",
+    "03a642f3b917243604bb3ba7774eddda": "2026-12-25T09:31:51.742146+00:00",
+    "9069f0572f7e1b77ec8fda647466f880": "2026-12-25T09:31:51.742146+00:00",
     "6f22a6f0599ec05e9f9e1751373a28eb": "2026-12-25T05:31:42.463222+00:00",
     "cd2686b78f6b6ff61122917f07815d8c": "2026-12-25T05:31:42.463222+00:00",
     "bfb4803c7237d743298d6d6ef94f873b": "2026-12-25T05:31:42.463222+00:00",
@@ -7168,13 +7175,7 @@
     "38d0f2f082ab97ee0571d2ab506b8a7b": "2026-12-02T16:48:23.137997+00:00",
     "9788fba3db6fe4dcaae80ad8843ba61f": "2026-12-02T16:48:23.137997+00:00",
     "b8ba37a669356e3d0daf9dfe5471089b": "2026-12-02T12:33:03.641775+00:00",
-    "753c76c275eea1855fcfb0275a5198b4": "2026-12-02T09:35:19.038267+00:00",
-    "a07a19bd7f023a7ac17931df5bd33f95": "2026-12-02T09:35:19.038267+00:00",
-    "f1c6d6165b38f4ceba4dcee85a868f18": "2026-12-02T05:31:18.088401+00:00",
-    "0d0e2cc97bd67d16e7e6de2ff42e244a": "2026-12-02T05:31:18.088401+00:00",
-    "c4126f15d040b478e463de9b48b36df5": "2026-12-02T01:29:26.153511+00:00",
-    "8ef8e965f748cf9b4fd5819f02764318": "2026-12-02T00:04:02.074243+00:00",
-    "c7629c3d734a2ab86259e41d22ccfab8": "2026-12-02T00:04:02.074243+00:00"
+    "753c76c275eea1855fcfb0275a5198b4": "2026-12-02T09:35:19.038267+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
