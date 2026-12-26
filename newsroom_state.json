@@ -1,68 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "82354016-b27a-41e8-bcfa-f5f5654cb012": {
-      "id": "82354016-b27a-41e8-bcfa-f5f5654cb012",
-      "cluster_id": "90cd8d05-1d6f-4cb1-b233-181bc11627e8",
-      "category": "ASAYIS",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "4d269857-8b86-410c-9789-d2197f47842c",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / SON DAKİKA",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "DEV OPERASYON",
-          "headline_white": "3.2 MİLYAR TL'LİK",
-          "headline_accent": "SİBER VURGUN ÇÖKERTİLDİ!",
-          "subheadline": "Gaziantep merkezli siber dolandırıcılık operasyonunda 40 şüpheli yakalandı; hesaplarında 3 milyar 291 milyon TL para hareketi saptanan çetenin 14 üyesi tutuklandı.",
-          "background_image": "https://cdn.olaymedya.com/news/150024.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "bolt",
-              "highlight_title": "3.29 Milyar TL",
-              "body_text": "Banka hesaplarında tam 3 milyar 291 milyon 655 bin TL'lik dev para trafiği tespit edildi."
-            },
-            {
-              "icon": "user",
-              "highlight_title": "40 Şüpheli",
-              "body_text": "Sahte yatırım, eşya satışı ve icra vaadiyle vatandaşları tuzaklarına düşürdüler."
-            },
-            {
-              "icon": "gavel",
-              "highlight_title": "14 Tutuklama",
-              "body_text": "Adliyeye sevk edilen zanlılardan 14'ü cezaevine gönderildi, 26'sına adli kontrol verildi."
-            }
-          ]
-        },
-        "background_image": "https://cdn.olaymedya.com/news/150024.jpg",
-        "title": "Gaziantep’te 3 milyar 291 milyon 655 bin TL'lik Operasyon: 14 şahıs tutuklandı",
-        "category": "ASAYIS",
-        "district": "Gaziantep",
-        "neighborhood": null,
-        "urgency_score": 9,
-        "explore_score": 57.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_90cd8d05.jpg"
-        ],
-        "source_urls": [
-          "https://www.olaymedya.com/asayis/17425424/gaziantepte-3-milyar-291-milyon-655-bin-tllik-operasyon-14-sahis-tutuklandi"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_90cd8d05.jpg",
-      "caption": "Gaziantep'te siber dolandırıcılara yönelik dev darbe! Gaziantep İl Jandarma Komutanlığı ve Gaziantep Cumhuriyet Başsavcılığı koordinesinde yürütülen geniş çaplı operasyonda, organize şekilde vatandaşları dolandıran çete çökertildi.\n\nŞüphelilerin internet üzerinden yüksek kazanç vaadiyle sahte yatırım danışmanlığı, sahte ev eşyası satışı ve icra dosyalarını kapatma vaatleriyle çok sayıda kişiyi mağdur ettiği tespit edildi. Yapılan mali incelemelerde şebekenin banka hesaplarında tam 3 milyar 291 milyon 655 bin TL tutarında olağanüstü bir para hareketi ortaya çıkarıldı.\n\nEş zamanlı baskınlarda yakalanan 40 şüphelinin adreslerindeki dijital materyallere ve cep telefonlarına el konuldu. İşlemlerinin ardından adliyeye sevk edilen 40 şüpheliden 14'ü tutuklanarak cezaevine teslim edilirken, 26 kişi hakkında adli kontrol kararı verildi.\n\nİnternetteki yüksek kazanç veya cazip satış vaatlerine karşı yeterince dikkatli miyiz, siz bu dev vurgun hakkında ne düşünüyorsunuz?\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #sondakika #dolandırıcılık #operasyon #jandarma #asayis #siberdolandırıcılık #gaziantephaber",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "18206137966377463",
-      "published_at": "2026-12-12T09:46:01.012822+00:00",
-      "created_at": "2026-12-12T09:31:33.416646+00:00"
-    },
     "7395aecd-1711-4bfb-b4ac-56479bc4a81c": {
       "id": "7395aecd-1711-4bfb-b4ac-56479bc4a81c",
       "cluster_id": "e063b82e-7e78-416f-8a51-f4101507aa8c",
@@ -6602,9 +6540,76 @@
       "instagram_media_id": "18134240020695686",
       "published_at": "2026-12-26T09:43:52.648083+00:00",
       "created_at": "2026-12-26T09:31:42.276477+00:00"
+    },
+    "22dd6d6a-b493-416b-81a2-c54bfdf4067a": {
+      "id": "22dd6d6a-b493-416b-81a2-c54bfdf4067a",
+      "cluster_id": "914a4536-1e8e-4036-8761-dba9372a65eb",
+      "category": "EKONOMI",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "EMERALD_GOOD",
+        "trace_id": "d3702e52-8aca-4d63-a6fe-af9bc6d1d68e",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "EMERALD_GOOD",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "ŞAHİNBEY'DE UCUZ GIDA",
+          "headline_white": "ARACILARIN KÂRINA İNAT",
+          "headline_accent": "MANDALİNA 10 TL'DEN SATIŞTA",
+          "subheadline": "Şahinbey Belediyesi, fahiş fiyat artışlarına karşı tarladan 4 TL'ye aldığı mandalinayı 10 TL'ye, zeytinyağını ise 4 bin 250 TL'ye doğrudan halka sunmaya başladı.",
+          "background_image": "state/media/backgrounds/bg_914a4536-1e8e-4036-8761-dba9372a65eb.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "check",
+              "highlight_title": "Mandalina 10 TL",
+              "body_text": "Tarlada 4 TL olan ürün, nakliye maliyeti eklenerek 10 TL'den satışa sunuldu."
+            },
+            {
+              "icon": "droplet",
+              "highlight_title": "Zeytinyağında Fark",
+              "body_text": "Piyasada 6 bin TL olan ürün, üreticiden alınıp 4 bin 250 TL'den veriliyor."
+            },
+            {
+              "icon": "info",
+              "highlight_title": "Sıkı Denetim",
+              "body_text": "Başkan Tahmazoğlu fahiş fiyat uygulayan aracılara karşı denetimlerin süreceğini bildirdi."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_914a4536-1e8e-4036-8761-dba9372a65eb.jpg",
+        "title": "Şahinbey Belediyesi, Gaziantep'te Mandalinayı 10 TL'den Satışa Sunarak Fiyat Farkını Azaltmayı Amaçlıyor - Mersin Haber",
+        "category": "EKONOMI",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 72.0,
+        "source_count": 2,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_914a4536.jpg"
+        ],
+        "source_urls": [
+          "https://www.mersinhaber.com/haber-sahinbey-belediyesi-gaziantepte-mandalinayi-10-tlden-satisa-sunarak-fiyat-farkini-azaltmayi-amacliyor/881115",
+          "https://amidahaber.com/bolge/gaziantepte-mandalina-10-tlden-satisa-sunuldu-242062h"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_914a4536.jpg",
+      "caption": "Şahinbey Belediyesi, üretici ile tüketici arasındaki yüksek kâr marjlarını ortadan kaldırmak amacıyla doğrudan satış uygulamasını devreye aldı. Çalışma kapsamında tarladan kilogramı 4 TL’ye temin edilen taze mandalinalar, yalnızca nakliye ve lojistik maliyetleri eklenerek belediyenin satış noktalarında kilogramı 10 TL’den vatandaşlara sunuluyor.\n\nPiyasadaki fiyat dengesizliklerine dikkat çeken Şahinbey Belediye Başkanı Mehmet Tahmazoğlu, serbest piyasada aracıların üreticiden 3 bin 200 TL’ye temin ettikleri zeytinyağını 5 bin 500 ile 6 bin TL arasında sattığını belirtti. Tahmazoğlu, belediye bünyesinde ise üreticiden 4 bin 60 TL’ye alınan zeytinyağının 4 bin 250 TL’den halka arz edildiğini ifade ederek, asgari ücret artışını bahane edip zam yapan aracılara yönelik denetimlerin aralıksız sürdürüleceğini açıkladı.\n\nSiz belediyenin doğrudan satış modelini ve uygulanan fiyatları nasıl değerlendiriyorsunuz?\n\n📰 Kaynak: Mersin Haber, Amida Haber\n\n#Gaziantep #Şahinbey #MehmetTahmazoğlu #GaziantepHaber #ŞahinbeyBelediyesi #Ekonomi #GaziantepGündem #SondakikaGaziantep",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-26T12:32:10.372360+00:00"
     }
   },
   "seen_articles": {
+    "606bbb55c40be69324d02da8d8153c56": "2026-12-26T12:32:12.896140+00:00",
+    "00c88c135628f01104441f1d911029ba": "2026-12-26T12:32:12.896140+00:00",
+    "aace5c2e336814351772da58be296403": "2026-12-26T12:32:12.896140+00:00",
+    "dcee28586c40cd946066f94aeceb4dea": "2026-12-26T12:32:12.896140+00:00",
     "8e76114b0eaebe491dc5a49879354380": "2026-12-26T09:31:44.820935+00:00",
     "9e75c951d1249c48a7e8bdebdc0efec1": "2026-12-26T09:31:44.820935+00:00",
     "e09bf6f78a6d949cd3ec8d9cfcd6dd63": "2026-12-26T09:31:44.820935+00:00",
@@ -7200,11 +7205,7 @@
     "7091407d2d858eedb8399a234bde04f6": "2026-12-04T09:32:51.316459+00:00",
     "d5f47a56c8143598b48163723cb18f79": "2026-12-04T09:32:51.316459+00:00",
     "68227e36e941b113154d5f87b17cb97b": "2026-12-04T09:32:51.316459+00:00",
-    "5154dd52c97d99687279a702e0154dd2": "2026-12-04T09:32:51.316459+00:00",
-    "1fc4e7f334766954d5a343510a63b1d1": "2026-12-04T09:32:51.316459+00:00",
-    "8f94ce6ccc2f6a0a2f03fe58ee9eb61f": "2026-12-03T17:33:54.957533+00:00",
-    "72ca512add5d1b39098b465ae74cefcf": "2026-12-03T15:33:49.131418+00:00",
-    "ef7a931da43d3d9202886d4005f12321": "2026-12-03T15:33:49.131418+00:00"
+    "5154dd52c97d99687279a702e0154dd2": "2026-12-04T09:32:51.316459+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
