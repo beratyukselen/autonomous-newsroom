@@ -6537,9 +6537,75 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-26T05:31:27.570588+00:00"
+    },
+    "080bb2e9-47cf-4127-89bd-5a2f5e84e77d": {
+      "id": "080bb2e9-47cf-4127-89bd-5a2f5e84e77d",
+      "cluster_id": "4701f238-517f-485f-b486-6d9b7081cf0d",
+      "category": "ASAYIS",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "baac1465-3a78-46a9-987a-9bc0b6424ca7",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "ŞAHİNBEY / BÜLBÜLZADE",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "ŞAHİNBEY / BÜLBÜLZADE",
+          "headline_white": "BÜLBÜLZADE'DE KAVGA:",
+          "headline_accent": "23 YAŞINDAKİ GENÇ AĞIR YARALANDI",
+          "subheadline": "Şahinbey'de kız arkadaşıyla yaşadığı tartışma kavgaya dönüşen 23 yaşındaki F.B., kesici aletle sırtından yaralanarak hastaneye kaldırıldı; şüpheli gözaltında.",
+          "background_image": "state/media/backgrounds/bg_4701f238-517f-485f-b486-6d9b7081cf0d.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "Olay Yeri",
+              "body_text": "Şahinbey Bülbülzade Mahallesi"
+            },
+            {
+              "icon": "hospital",
+              "highlight_title": "Hastanede",
+              "body_text": "GAÜN Tıp Fakültesi'nde tedavi sürüyor"
+            },
+            {
+              "icon": "gavel",
+              "highlight_title": "Gözaltı",
+              "body_text": "Emniyet ekipleri zanlıyı yakaladı"
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_4701f238-517f-485f-b486-6d9b7081cf0d.jpg",
+        "title": "Gaziantep’te Kız Arkadaşı Dehşeti! 23 Yaşındaki Genç Ağır Yaralı",
+        "category": "ASAYIS",
+        "district": "Şahinbey",
+        "neighborhood": "Bülbülzade",
+        "urgency_score": 9,
+        "explore_score": 71.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_4701f238.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/asayis/17425798/gaziantepte-kiz-arkadasi-dehseti-23-yasindaki-genc-agir-yarali"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_4701f238.jpg",
+      "caption": "Şahinbey ilçesine bağlı Bülbülzade Mahallesi'nde akşam saatlerinde yaşanan olayda 23 yaşındaki F.B., kız arkadaşıyla yaşadığı tartışmanın kavgaya dönüşmesi üzerine sırtından kesici alet darbesi alarak ağır yaralandı.\n\nİhbar üzerine olay mahalline 112 Acil Sağlık ve polis birimleri intikal etti. İlk müdahalesi olay yerinde gerçekleştirilen F.B., hayati tehlike kaydıyla Gaziantep Üniversitesi Tıp Fakültesi Şahinbey Araştırma ve Uygulama Hastanesi'ne sevk edilerek acil tedavi altına alındı.\n\nGaziantep Emniyet Müdürlüğü Asayiş Şube ekipleri, olayın ardından adresten ayrılmaya çalışan şüpheli kadını kısa sürede yakalayarak emniyete götürdü. Şüphelinin adli işlemleri ve olayla ilgili başlatılan geniş çaplı tahkikat sürüyor.\n\nSizce genç yaştaki ikili ilişkilerde son dönemde artan bu tür adli olayların temel sebebi nedir?\n\n📰 Kaynak: Olay Medya\n\n#Gaziantep #Şahinbey #Bülbülzade #GaziantepAsayiş #GaziantepHaber #SondakikaGaziantep #ŞahinbeyHaberleri",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-26T09:31:42.276477+00:00"
     }
   },
   "seen_articles": {
+    "8e76114b0eaebe491dc5a49879354380": "2026-12-26T09:31:44.820935+00:00",
+    "9e75c951d1249c48a7e8bdebdc0efec1": "2026-12-26T09:31:44.820935+00:00",
+    "e09bf6f78a6d949cd3ec8d9cfcd6dd63": "2026-12-26T09:31:44.820935+00:00",
+    "c5b0f76fccfd1bcab7b7af7d693dc800": "2026-12-26T09:31:44.820935+00:00",
     "0c2773e6e17de0bd89536a9963d32054": "2026-12-26T05:31:29.619793+00:00",
     "01c40fc7314fe60e59e50445f3c46611": "2026-12-25T23:16:36.555641+00:00",
     "bbe258bba0485f47ea3574c067cfafb0": "2026-12-25T23:16:36.555641+00:00",
@@ -7135,11 +7201,7 @@
     "1fc4e7f334766954d5a343510a63b1d1": "2026-12-04T09:32:51.316459+00:00",
     "8f94ce6ccc2f6a0a2f03fe58ee9eb61f": "2026-12-03T17:33:54.957533+00:00",
     "72ca512add5d1b39098b465ae74cefcf": "2026-12-03T15:33:49.131418+00:00",
-    "ef7a931da43d3d9202886d4005f12321": "2026-12-03T15:33:49.131418+00:00",
-    "8e7923d9fc2328f52d2100c883d36a07": "2026-12-03T15:33:49.131418+00:00",
-    "beacae3c14320487d42b2b3cac07403a": "2026-12-03T15:33:49.131418+00:00",
-    "0c9874a5f5eb485d8c184cd412623720": "2026-12-03T15:33:49.131418+00:00",
-    "a6f28c9e32a0d0faeb4775c94bd03a2a": "2026-12-03T15:33:49.131418+00:00"
+    "ef7a931da43d3d9202886d4005f12321": "2026-12-03T15:33:49.131418+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
