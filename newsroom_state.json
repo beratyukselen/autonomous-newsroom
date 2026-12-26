@@ -6551,9 +6551,74 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-26T17:31:47.455621+00:00"
+    },
+    "c6bcb4e1-f85b-4c9e-ba21-55ee611c1d59": {
+      "id": "c6bcb4e1-f85b-4c9e-ba21-55ee611c1d59",
+      "cluster_id": "f1a85e3d-f71e-4a0b-8777-dd609f778ce1",
+      "category": "BELEDIYE",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "b5402a77-6f7e-4f2c-b079-9a396033bb45",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / NİZİP",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "DEPREM RİSK RAPORU",
+          "headline_white": "İLÇE İLÇE DEPREM",
+          "headline_accent": "RİSK DURUMU BELİRLENDİ",
+          "subheadline": "Gaziantep'in ilçe bazlı deprem hassasiyeti çıkarıldı: Aktif faylar, zemin özellikleri ve yapı stoku her ilçede farklı risk boyutları ortaya koyuyor.",
+          "background_image": "state/media/backgrounds/bg_f1a85e3d-f71e-4a0b-8777-dd609f778ce1.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "İslahiye & Nurdağı",
+              "body_text": "Aktif fay hatlarına yakınlığı ve zemin yapısıyla en hassas ilçeler arasında yer alıyor."
+            },
+            {
+              "icon": "road",
+              "highlight_title": "Nizip, Araban, Karkamış",
+              "body_text": "Zemin koşulları, bölgesel tektonik yapı ve bina güvenliği dikkatle takip ediliyor."
+            },
+            {
+              "icon": "bell",
+              "highlight_title": "Şahinbey & Şehitkamil",
+              "body_text": "Yüksek nüfus yoğunluğu ve mevcut yapı stoku nedeniyle denetim hayati önem taşıyor."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_f1a85e3d-f71e-4a0b-8777-dd609f778ce1.jpg",
+        "title": "Gaziantep'te Deprem ve Korkutan Gerçek! Fay Haritası Yenilendi!",
+        "category": "BELEDIYE",
+        "district": "Nizip",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 52.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_f1a85e3d.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/gundem/17425818/gaziantepte-deprem-ve-korkutan-gercek-fay-haritasi-yenilendi"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_f1a85e3d.jpg",
+      "caption": "Gaziantep genelinde çevredeki aktif fay hatları ve 6 Şubat sarsıntılarının ardından ilçe bazlı deprem risk değerlendirmesi hazırlandı. Yapılan incelemelere göre her ilçenin karşı karşıya olduğu risk farklı etkenlere dayanıyor; sadece fay hattına mesafe değil, zemin yapısı, bina yaşı ve mühendislik standartları olası hasarın boyutunu doğrudan belirliyor.\n\n6 Şubat'ta büyük yıkım yaşayan İslahiye ve Nurdağı aktif fay hatlarına yakınlığı nedeniyle en hassas bölgeler arasında kalmaya devam ediyor. Araban tektonik yapısıyla, Karkamış sınır hattındaki jeolojik durumuyla, Nizip ise zemin özellikleri ve yapı güvenliği gereksinimleriyle öne çıkıyor. Kent merkezini oluşturan Şahinbey ve Şehitkamil ilçelerinde ise yüksek nüfus yoğunluğu ile mevcut yapı stokunun durumu kritik önem taşıyor.\n\nUzmanlar, olası sarsıntılarda can ve mal kaybını en aza indirmek için zemin etüdü ve bina dayanıklılık testlerinin aksatılmaması gerektiğine dikkat çekiyor.\n\nSiz oturduğunuz binanın zemin ve deprem dayanıklılık testini yaptırdınız mı?\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #deprem #sahinbey #sehitkamil #nizip #islahiye #nurdagi #gaziantephaber",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-26T22:35:24.906506+00:00"
     }
   },
   "seen_articles": {
+    "d5f47a56c8143598b48163723cb18f79": "2026-12-26T22:35:27.094504+00:00",
+    "716f2abdc86f1485028beea8a2de992f": "2026-12-26T22:35:27.094504+00:00",
+    "2977aff505b9f4e77d6d22ed79294078": "2026-12-26T22:35:27.094504+00:00",
     "23f88f7a754e5027bab502d27b8d9296": "2026-12-26T17:32:04.206775+00:00",
     "294fcc522fbc26cad03980ab9142c95d": "2026-12-26T17:32:04.206775+00:00",
     "e45cb96552c7c5fbe478c5886f2f1875": "2026-12-26T17:32:04.206775+00:00",
@@ -7150,10 +7215,7 @@
     "b9bc03d94e8e0a54c66399fc15ba0283": "2026-12-05T11:50:49.065309+00:00",
     "861fe720c56d5bf2323220c07ff6a992": "2026-12-05T09:31:30.646503+00:00",
     "15177d7c734a722abfc574a468448a5c": "2026-12-05T05:31:55.213430+00:00",
-    "e5aff747926d6c0c0568de5a99dc9949": "2026-12-05T05:31:55.213430+00:00",
-    "08605f9021f31c051d928303d700982f": "2026-12-04T17:32:19.000728+00:00",
-    "da18ee1f1a1eaf764feef73b88035a7d": "2026-12-04T17:32:19.000728+00:00",
-    "e00877489044986041ccb39f6e367fac": "2026-12-04T17:32:19.000728+00:00"
+    "e5aff747926d6c0c0568de5a99dc9949": "2026-12-05T05:31:55.213430+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
