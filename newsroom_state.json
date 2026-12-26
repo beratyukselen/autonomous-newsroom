@@ -1,152 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "7395aecd-1711-4bfb-b4ac-56479bc4a81c": {
-      "id": "7395aecd-1711-4bfb-b4ac-56479bc4a81c",
-      "cluster_id": "e063b82e-7e78-416f-8a51-f4101507aa8c",
-      "category": "VATANDAS_IHBAR",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "522a4042-3c31-436c-92bf-20d41622ea2d",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "KARKAMIŞ / ÇARŞI",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "KARKAMIŞ'TA SOKAK KÖPEKLERİ",
-          "headline_accent": "4 YAVRU KEDİYİ PARÇALADI",
-          "subheadline": "Çarşı Mahallesi'nde kedi kulübesine gece saldıran 3 başıboş köpek, 4 yavru kediyi telef etti. Dehşet anları güvenlik kamerasına yansıdı.",
-          "background_image": "state/media/backgrounds/bg_e063b82e-7e78-416f-8a51-f4101507aa8c.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "pin",
-              "highlight_title": "Olay Yeri",
-              "body_text": "Karkamış Çarşı Mahallesi"
-            },
-            {
-              "icon": "bell",
-              "highlight_title": "Kamerada",
-              "body_text": "3 köpek kulübeye saldırdı"
-            },
-            {
-              "icon": "info",
-              "highlight_title": "İnceleme",
-              "body_text": "Yetkililer tahkikat başlattı"
-            }
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_e063b82e-7e78-416f-8a51-f4101507aa8c.jpg",
-        "title": "Gaziantep’te kedi katliamı: Başıboş köpekler 4 yavru kediyi parçaladı",
-        "category": "VATANDAS_IHBAR",
-        "district": "Karkamış",
-        "neighborhood": "Çarşı",
-        "urgency_score": 8,
-        "explore_score": 58.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_e063b82e.jpg"
-        ],
-        "source_urls": [
-          "https://www.olaymedya.com/gaziantephaberler-gaziantep/17425433/gaziantepte-kedi-katliami-basibos-kopekler-4-yavru-kediyi"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_e063b82e.jpg",
-      "caption": "Gaziantep’in Karkamış ilçesi Çarşı Mahallesi’nde yürekleri sızlatan bir olay yaşandı. Mahalle sakinlerinden Celal Döner tarafından sokaktaki kedilerin kış şartlarından korunması amacıyla kurulan kulübeye, gece saatlerinde 3 başıboş sokak köpeği saldırdı.\n\nKulübede bulunan 4 yavru kedi köpekler tarafından parçalanarak telef edildi. Olay anı çevredeki bir güvenlik kamerasına yansırken, yavru kedileri besleyen Celal Döner mahallede son bir aydır başıboş köpek popülasyonunun hızla arttığını, köpeklerin halen sokaklarda dolaştığını ve çevreye tehlike saçtığını belirterek duruma tepki gösterdi.\n\nYaşanan acı olayın ardından yetkili birimler tarafından bölgede resmi inceleme başlatıldı.\n\nSokak hayvanlarının güvenliği ve başıboş köpek sorunu hakkında siz ne düşünüyorsunuz?\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #karkamış #sondakika #gaziantephaber #karkamışhaber #sokakhayvanları #asayiş #sahinbeysondakika",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "18124308800054710",
-      "published_at": "2026-12-12T12:33:12.902454+00:00",
-      "created_at": "2026-12-12T12:31:51.300065+00:00"
-    },
-    "62e6a28c-820e-4132-a9b9-c5f100bb4538": {
-      "id": "62e6a28c-820e-4132-a9b9-c5f100bb4538",
-      "cluster_id": "2c8abed7-971a-45ad-92b1-60055ee9cd32",
-      "category": "ECZANE",
-      "template_type": "PHARMACY_DUTY",
-      "template_payload": {
-        "card_payload": {
-          "template_type": "PHARMACY_DUTY",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "city_badge": "GAZİANTEP",
-          "district_title": "ŞAHİNBEY",
-          "slogan": "Sağlığınız Her Zaman Önceliğimiz",
-          "duty_start_label": "12 ARALIK 2026 CUMARTESİ AKŞAMINDAN",
-          "duty_end_label": "13 ARALIK 2026 PAZAR SABAHINA KADAR",
-          "background_image": null,
-          "pharmacies": [
-            {
-              "name": "KALKANCI ECZANESI",
-              "address": "İnönü Cad. N:70/A (Eski Garajlar’ da-Murat Otel’i Karşısı)",
-              "phone": "0 (342) 252-42-46"
-            },
-            {
-              "name": "E.SEVGİ ECZANESI",
-              "address": "75.Yıl Mah.140 Nolu Cad. 52 Nolu Sk. (Yeşilevler Cami Karşısı)",
-              "phone": "0342 3398161  - 0533 630 86 20"
-            },
-            {
-              "name": "HASAN GÜZEL ECZANESİ",
-              "address": "Nuripazarbaşı mahallesi Şehit Yener Aslan caddesi No:20A Şahinbey (Yaşam hastanesi civarı- Düztepe çamlık parkı sonu)",
-              "phone": "0 (342) 225-02-27"
-            },
-            {
-              "name": "ALTUNDAŞ ECZANESİ",
-              "address": "Binevler mahallesi üniversite bulvarı 162/B Şahinbey (Akademi Hastanesi Yanı)",
-              "phone": "0 (342) 336-10-15"
-            },
-            {
-              "name": "ROZERİN ECZANESİ",
-              "address": "İbni Sina mah. 400 nolu sokak no:81/CJ Şahinbey /gaziantep (Gaziantep şehir hastanesi acil kapısı karşısı)",
-              "phone": "0 (342) 502-85-85"
-            },
-            {
-              "name": "ASİL ECZANESİ",
-              "address": "BEŞTEPE MAHALLESİ ONKOLOJİ BULVARI NO:13/H (ONKOLOJİ HASTANESİ YANI)",
-              "phone": "0 (342) 472-06-16"
-            },
-            {
-              "name": "YEDİTEPE ECZANESİ",
-              "address": "Yeditepe mahallesi 85083 nolu sokak No: 23/A Şahinbey ilçe sağlık müdürlüğü yanı",
-              "phone": "0 (534) 686-00-27"
-            },
-            {
-              "name": "AKPINAR ECZANESİ",
-              "address": "Şahintepe Mah.133369 Nolu Cadde No:11/AA (GÜLŞEN BATAR ANADOLU LİSESİ 200metre İLERİSİ - ATA KONAKLARI KARŞISI)",
-              "phone": "0 (535) 207-27-04"
-            }
-          ]
-        },
-        "title": "12 ARALIK 2026 CUMARTESİ AKŞAMINDAN — Şahinbey Nöbetçi Eczaneler",
-        "category": "ECZANE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 60.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_pharmacy_20261212_1731.jpg"
-        ],
-        "source_urls": [
-          "https://www.gaziantepeo.org.tr/nobetci-eczaneler"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_pharmacy_20261212_1731.jpg",
-      "caption": "💊 12 ARALIK 2026 CUMARTESİ AKŞAMINDAN — Gaziantep Şahinbey Nöbetçi Eczaneleri\n\nŞahinbey ilçemizde bugün nöbetçi olan 8 eczanenin güncel adres ve telefon bilgileri görselde yer almaktadır. 🏥\n\nAcil şifalar dileriz. İhtiyacı olabilecek sevdiklerinizle paylaşmayı ve kaydetmeyi unutmayın! 👇\n\n📰 Kaynak: Gaziantep Eczacı Odası\n\n#şahinbey #gaziantep #nöbetçieczane #şahinbeynöbetçieczane #sahinbeysondakika",
-      "approval_status": "AUTO_APPROVED",
-      "instagram_media_id": "17882751126562268",
-      "published_at": "2026-12-12T14:31:31.389239+00:00",
-      "created_at": "2026-12-12T14:31:21.632372+00:00"
-    },
     "e74c7510-c4e6-44a5-8fd6-e0557158a130": {
       "id": "e74c7510-c4e6-44a5-8fd6-e0557158a130",
       "cluster_id": "4ec93ef6-04f0-4fa4-b1dd-1243682619c4",
@@ -6632,9 +6486,76 @@
       "instagram_media_id": "18118364438235987",
       "published_at": "2026-12-26T14:31:44.106012+00:00",
       "created_at": "2026-12-26T14:31:44.106121+00:00"
+    },
+    "4de54e85-89b5-4cbd-b4a7-f9c79b007927": {
+      "id": "4de54e85-89b5-4cbd-b4a7-f9c79b007927",
+      "cluster_id": "da30665b-d73b-4f4a-8352-9a87a077910f",
+      "category": "HAVA",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "OCEAN_CIVIC",
+        "trace_id": "873a6d59-f69e-4118-bb9f-e8c73d7b8717",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "OCEAN_CIVIC",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / SON DAKİKA",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "METEOROLOJİ UYARISI",
+          "headline_white": "GAZİANTEP'E KAR",
+          "headline_accent": "10 OCAK'TA GELİYOR",
+          "subheadline": "Kente giriş yapan ilk soğuk hava dalgası kuru soğuk getirirken, beklenen asıl kar yağışının 10 Ocak'tan itibaren etkili olacağı bildirildi.",
+          "background_image": "state/media/backgrounds/bg_da30665b-d73b-4f4a-8352-9a87a077910f.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "calendar",
+              "highlight_title": "İlk Dalga",
+              "body_text": "26 Aralık itibarıyla dondurucu kuru soğuklar başladı, merkezde yağış yok."
+            },
+            {
+              "icon": "clock",
+              "highlight_title": "16 Günlük Süreç",
+              "body_text": "Sibirya alçak basıncının güneye inmesiyle kış şartları giderek sertleşecek."
+            },
+            {
+              "icon": "info",
+              "highlight_title": "Beklenen Kar",
+              "body_text": "Meteorolojik verilere göre Gaziantep'te asıl kar yağışı 10 Ocak'ta başlayacak."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_da30665b-d73b-4f4a-8352-9a87a077910f.jpg",
+        "title": "Gaziantep’e Kar Ne Zaman Yağacak? Tarih Verildi",
+        "category": "HAVA",
+        "district": "Gaziantep",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 52.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_da30665b.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/yasam/17425804/gaziantepe-kar-ne-zaman-yagacak-tarih-verildi"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_da30665b.jpg",
+      "caption": "Gaziantep'te haftalardır süren ılık ve durgun hava yerini dondurucu kış şartlarına bırakıyor. Meteorolojik verilere göre, 26 Aralık itibarıyla kente giriş yapan ilk soğuk hava dalgası hem gündüz hem gece sıcaklıklarında sert bir düşüş yarattı. İlk aşamada kent merkezinde kar yağışı görülmezken, dondurucu kuru soğuk etkisini artırdı.\n\nSibirya yüksek basıncının zayıflamasıyla birlikte güneye inen soğuk hava koridorunun yaklaşık 16 günlük bir geçiş sürecinin ardından bölgede tam anlamıyla hakim olacağı bildirildi. Son meteorolojik değerlendirmelere göre, Gaziantep genelinde özlemle beklenen asıl kar yağışının 10 Ocak tarihinden itibaren başlaması öngörülüyor.\n\nSizce bu kış Gaziantep'te kar yağışı günlük hayatı ve ulaşımı nasıl etkiler?\n\n📰 Kaynak: Olay Medya\n\n#Gaziantep #GaziantepHava #GaziantepHaber #Meteoroloji #KarYağışı #Şahinbey #Şehitkamil #GaziantepSondakika",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-26T15:31:31.115291+00:00"
     }
   },
   "seen_articles": {
+    "347d08da72830c9bab0986aacc286c49": "2026-12-26T15:31:32.958667+00:00",
+    "f50e2e787d9eac4a0aee6f7d199e4cfa": "2026-12-26T15:31:32.958667+00:00",
+    "65867ba558ff8fec72a2fcdb71394c41": "2026-12-26T15:31:32.958667+00:00",
+    "bf224449bd5fa8c7c84d7c5e1b5c8aa8": "2026-12-26T15:31:32.958667+00:00",
+    "32052446c1e166086d1c3791e4cf7658": "2026-12-26T15:31:32.958667+00:00",
     "606bbb55c40be69324d02da8d8153c56": "2026-12-26T12:32:12.896140+00:00",
     "00c88c135628f01104441f1d911029ba": "2026-12-26T12:32:12.896140+00:00",
     "aace5c2e336814351772da58be296403": "2026-12-26T12:32:12.896140+00:00",
@@ -7229,12 +7150,7 @@
     "e00877489044986041ccb39f6e367fac": "2026-12-04T17:32:19.000728+00:00",
     "a39b6a4b578b2c73b303e048d0f08115": "2026-12-04T15:31:27.448630+00:00",
     "9c7a99c5bb8f0edae59123e1c36366dc": "2026-12-04T12:31:29.445305+00:00",
-    "e0e5fc45e593d37414a4fb69307fbe1d": "2026-12-04T12:31:29.445305+00:00",
-    "86a04a12a695e0826ff72ec3091e9713": "2026-12-04T09:32:51.316459+00:00",
-    "7091407d2d858eedb8399a234bde04f6": "2026-12-04T09:32:51.316459+00:00",
-    "d5f47a56c8143598b48163723cb18f79": "2026-12-04T09:32:51.316459+00:00",
-    "68227e36e941b113154d5f87b17cb97b": "2026-12-04T09:32:51.316459+00:00",
-    "5154dd52c97d99687279a702e0154dd2": "2026-12-04T09:32:51.316459+00:00"
+    "e0e5fc45e593d37414a4fb69307fbe1d": "2026-12-04T12:31:29.445305+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
