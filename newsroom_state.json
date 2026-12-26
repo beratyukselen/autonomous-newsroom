@@ -1,68 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "f977dd28-d64f-4663-9288-3897a0b53608": {
-      "id": "f977dd28-d64f-4663-9288-3897a0b53608",
-      "cluster_id": "b3a562e0-f626-470f-ae17-b1ad39078f24",
-      "category": "ASAYIS",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "a5591f12-056b-4ef1-8e56-218f36b2aa42",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "EKİP OTOSUNA ÇARPAN",
-          "headline_accent": "7 ZANLI TUTUKLANDI!",
-          "subheadline": "Trafo hırsızlığına karışan 7 şüpheli polisle yaşanan kovalamacada ekip otosuna çarptı; yaralanan 2 polis tedaviye alınırken çete üyeleri cezaevine gönderildi.",
-          "background_image": "https://cdn.olaymedya.com/news/150015.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "bolt",
-              "highlight_title": "10 AYRI SUÇ",
-              "body_text": "Elektrik trafolarından hırsızlık yapan çetenin 10 olaya karıştığı tespit edildi."
-            },
-            {
-              "icon": "hospital",
-              "highlight_title": "2 POLİS YARALI",
-              "body_text": "Kovalamacada ekip otosuna çarpan araçtaki polislerin durumu iyi."
-            },
-            {
-              "icon": "gavel",
-              "highlight_title": "TAMAMI CEZAEVİNDE",
-              "body_text": "Gözaltına alınan 7 şüphelinin tamamı mahkemece tutuklandı."
-            }
-          ]
-        },
-        "background_image": "https://cdn.olaymedya.com/news/150015.jpg",
-        "title": "Gaziantep'te Polisleri Yaralamışlardı! Dev Çete Yakalandı",
-        "category": "ASAYIS",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 9,
-        "explore_score": 65.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_b3a562e0.jpg"
-        ],
-        "source_urls": [
-          "https://www.olaymedya.com/asayis/17425418/gaziantepte-polisleri-yaralamislardi-dev-cete-yakalandi"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_b3a562e0.jpg",
-      "caption": "Gaziantep'te elektrik trafolarını hedef alan ve 10 farklı hırsızlık olayına karıştığı belirlenen hırsızlık şebekesine yönelik operasyonda sıcak anlar yaşandı. Asayiş Şube Müdürlüğü ekiplerinin takibe aldığı şüpheliler kaçmaya çalıştı.\n\nYaşanan kovalamaca sırasında zanlıların içinde bulunduğu araç, polis ekip otosuna çarparak durabildi. Çarpışmanın etkisiyle ekip otosundaki 2 polis memuru yaralandı. Hastaneye kaldırılan kahraman polislerimizin sağlık durumlarının iyi olduğu bildirildi.\n\nAraçta bulunan 7 zanlı, çaldıkları trafo malzemeleriyle birlikte suçüstü yakalandı. Emniyetteki sorgularının ardından geniş güvenlik önlemleri altında adliyeye sevk edilen 7 şüphelinin tamamı nöbetçi mahkemece tutuklanarak cezaevine gönderildi.\n\nSizce suçlulara verilen cezalar caydırıcı mı? Yorumlarda buluşalım.\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #sahinbey #asayis #sondakika #polis #operasyon #tutuklama #gaziantephaber",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-12T05:31:23.552050+00:00"
-    },
     "82354016-b27a-41e8-bcfa-f5f5654cb012": {
       "id": "82354016-b27a-41e8-bcfa-f5f5654cb012",
       "cluster_id": "90cd8d05-1d6f-4cb1-b233-181bc11627e8",
@@ -6537,9 +6475,72 @@
       "instagram_media_id": "17931956286442413",
       "published_at": "2026-12-26T05:01:44.013935+00:00",
       "created_at": "2026-12-26T05:01:44.014027+00:00"
+    },
+    "050c02ea-5a14-423f-86b9-7068d6f628ac": {
+      "id": "050c02ea-5a14-423f-86b9-7068d6f628ac",
+      "cluster_id": "9809b728-5528-4535-a1ef-164d80d35a82",
+      "category": "SPOR",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "65e822ff-d1f7-413d-8100-a4d8bb676e31",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "GAZİANTEP FK'DE",
+          "headline_accent": "SUMUDİCA İDDİASI",
+          "subheadline": "Marius Sumudica'nın göreve dönmek için mesaj ilettiği iddialarının ardından yönetim net tavrını belirledi: Kırmızı-siyahlılar yola Volkan Demirel ile devam ediyor.",
+          "background_image": "state/media/backgrounds/bg_9809b728-5528-4535-a1ef-164d80d35a82.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "user",
+              "highlight_title": "SUMUDİCA ÇAĞRISI",
+              "body_text": "Rumen teknik adamın kulübe dönmek istediğini ilettiği öne sürüldü."
+            },
+            {
+              "icon": "trophy",
+              "highlight_title": "YÖNETİMİN TAVRI",
+              "body_text": "Müslüm Özmen başkanlığındaki yönetim hoca değişikliğine sıcak bakmıyor."
+            },
+            {
+              "icon": "check",
+              "highlight_title": "DEMİREL İLE DEVAM",
+              "body_text": "Kırmızı-siyahlı kulüp mevcut teknik direktörle yola devam kararı aldı."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_9809b728-5528-4535-a1ef-164d80d35a82.jpg",
+        "title": "SON DAKİKA... Gaziantep FK'de Sumudica Sürprizi! Volkan Demirel Gidiyor mu?",
+        "category": "SPOR",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 7,
+        "explore_score": 55.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_9809b728.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/spor/17425789/son-dakika-gaziantep-fkde-sumudica-surprizi-volkan-demirel-gidiyor-mu"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_9809b728.jpg",
+      "caption": "Gaziantep FK'da Müslüm Özmen başkanlığındaki yeni dönemin başlamasıyla birlikte teknik direktörlük konusunda sıcak saatler yaşandı. Kırmızı-siyahlı ekibin eski teknik adamı Marius Sumudica'nın, geçmişteki yöneticilik döneminden tanıdığı Müslüm Özmen'e doğrudan ulaşarak 'Beni alın, sizi kurtarırım' mesajıyla yeniden göreve gelmek istediği öne sürüldü.\n\nKısa sürede spor camiasında geniş yankı uyandıran bu girişimin ardından kulüp kanadında beklenen değerlendirme yapıldı. Gaziantep FK yönetiminin mevcut şartlarda bir antrenör değişikliğini gündemine almadığı ve takımı emanet ettiği Volkan Demirel ile yola kararlılıkla devam etme kararı aldığı öğrenildi.\n\nSizce Gaziantep FK'nın Volkan Demirel ile yola devam etmesi doğru bir karar mı?\n\n📰 Kaynak: Olay Medya\n\n#gaziantepfk #gaziantep #volkandemirel #sumudica #şahinbey #süperlig #gaziantepspor #sondakika",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-26T05:31:27.570588+00:00"
     }
   },
   "seen_articles": {
+    "0c2773e6e17de0bd89536a9963d32054": "2026-12-26T05:31:29.619793+00:00",
     "01c40fc7314fe60e59e50445f3c46611": "2026-12-25T23:16:36.555641+00:00",
     "bbe258bba0485f47ea3574c067cfafb0": "2026-12-25T23:16:36.555641+00:00",
     "7d1f2bb2dc4c325238cdb5f2aeb9ae5f": "2026-12-25T23:16:36.555641+00:00",
@@ -7138,8 +7139,7 @@
     "8e7923d9fc2328f52d2100c883d36a07": "2026-12-03T15:33:49.131418+00:00",
     "beacae3c14320487d42b2b3cac07403a": "2026-12-03T15:33:49.131418+00:00",
     "0c9874a5f5eb485d8c184cd412623720": "2026-12-03T15:33:49.131418+00:00",
-    "a6f28c9e32a0d0faeb4775c94bd03a2a": "2026-12-03T15:33:49.131418+00:00",
-    "e9963b0112ea47ca7fe50e121456cdad": "2026-12-03T15:33:49.131418+00:00"
+    "a6f28c9e32a0d0faeb4775c94bd03a2a": "2026-12-03T15:33:49.131418+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
