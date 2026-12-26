@@ -1,68 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "e74c7510-c4e6-44a5-8fd6-e0557158a130": {
-      "id": "e74c7510-c4e6-44a5-8fd6-e0557158a130",
-      "cluster_id": "4ec93ef6-04f0-4fa4-b1dd-1243682619c4",
-      "category": "EKONOMI",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "a3e4e9d4-88ae-4093-b45b-f6aeeda3e72a",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "EKONOMİ / FIRINCILAR",
-          "headline_white": "EKMEKTE YENİ TARİFE",
-          "headline_accent": "ZAM SİNYALİ GELDİ",
-          "subheadline": "Fırıncılar Federasyonu Başkanı Halil İbrahim Balcı, maliyetlerin yüzde 35 zam gerektirdiğini ancak vatandaşı ezmeyecek yeni fiyatın 2027 başında belirleneceğini açıkladı.",
-          "background_image": "state/media/backgrounds/bg_4ec93ef6-04f0-4fa4-b1dd-1243682619c4.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "info",
-              "highlight_title": "Maliyet Baskısı",
-              "body_text": "Esnafın 5 aydır un, maya ve akaryakıt artışları nedeniyle zararda olduğu belirtildi."
-            },
-            {
-              "icon": "calendar",
-              "highlight_title": "2027 Başı",
-              "body_text": "Yeni asgari ücret ve bakanlık temaslarının ardından yeni fiyat ilan edilecek."
-            },
-            {
-              "icon": "bell",
-              "highlight_title": "Market İadesine Tepki",
-              "body_text": "Zincir marketlerdeki yüksek ekmek israfı sürerse satış yasağı talep edilebilir."
-            }
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_4ec93ef6-04f0-4fa4-b1dd-1243682619c4.jpg",
-        "title": "Gaziantep'te ekmek zammı gündemde",
-        "category": "EKONOMI",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 60.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_4ec93ef6.jpg"
-        ],
-        "source_urls": [
-          "https://www.olaymedya.com/ekonomi/17425430/gaziantepte-ekmek-zammi-gundemde-3"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_4ec93ef6.jpg",
-      "caption": "Türkiye Fırıncılar Federasyonu Başkanı Halil İbrahim Balcı, fırıncı esnafının un, maya ve akaryakıt gibi ana girdi maliyetlerindeki yükseliş nedeniyle son 5 aydır ciddi şekilde zarar ettiğini açıkladı.\n\n2026 yılı sonu itibarıyla ekmek fiyatlarındaki artışın yüzde 16,5 seviyesinde kaldığını ve ekmeğin azami kilogram fiyatının 75 liradan 86,5 liraya çıktığını belirten Balcı, mevcut şartlarda maliyetlerin yüzde 35'lik bir fiyat artışını gerektirdiğini söyledi. Ancak vatandaşı mağdur etmemek adına artışın doğrudan yüzde 35 olmayacağını vurgulayan Balcı, Ticaret Bakanlığı ile Hazine ve Maliye Bakanlığı koordinasyonunda, yeni asgari ücretin netleşmesiyle birlikte 2027 yılı başında yeni bir tarifenin devreye gireceğini kaydetti.\n\nZincir marketlerdeki ekmek israfına da sert tepki gösteren Balcı, akşam 40 ekmek alınıp sabah 37'sinin iade edildiği usulsüz uygulamaların sürmesi halinde, zincir marketlerde normal ekmek üretimi ve satışının yasaklanmasını talep edebileceklerini ifade etti.\n\nSizce ekmek fiyatlarında hem fırıncıyı hem de vatandaşı koruyacak adil denge nasıl kurulmalı?\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #sahinbey #ekmekzammi #firincilarfederasyonu #ekonomi #sondakika #gaziantephaber",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "18001246899110888",
-      "published_at": "2026-12-12T15:52:00.839606+00:00",
-      "created_at": "2026-12-12T15:31:48.153655+00:00"
-    },
     "1fd4987d-b336-4389-baa6-e4e81b626efb": {
       "id": "1fd4987d-b336-4389-baa6-e4e81b626efb",
       "cluster_id": "4b0a84b1-1e5c-453a-8cf7-d046d9faf65a",
@@ -6551,9 +6489,74 @@
       "instagram_media_id": "18120868937333649",
       "published_at": "2026-12-26T15:47:07.421747+00:00",
       "created_at": "2026-12-26T15:31:31.115291+00:00"
+    },
+    "4c81e596-5b76-450b-ab5b-196a3d8158cf": {
+      "id": "4c81e596-5b76-450b-ab5b-196a3d8158cf",
+      "cluster_id": "6134075b-986d-4caa-a2c5-daf7238a3c4e",
+      "category": "ELEKTRIK",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "AMBER_UTILITY",
+        "trace_id": "13707c97-6efd-49c8-a574-2eb695c4f872",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "AMBER_UTILITY",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "PLANLI KESİNTİ",
+          "headline_white": "26 ARALIK'TA 5 İLÇEDE",
+          "headline_accent": "ELEKTRİK KESİNTİSİ",
+          "subheadline": "Toroslar EDAŞ, Şahinbey başta olmak üzere Gaziantep genelinde şebeke bakım ve yenileme çalışmalarına gidiyor.",
+          "background_image": "state/media/backgrounds/bg_6134075b-986d-4caa-a2c5-daf7238a3c4e.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "calendar",
+              "highlight_title": "Tarih",
+              "body_text": "26 Aralık Perşembe günü gün boyu farklı saatlerde."
+            },
+            {
+              "icon": "pin",
+              "highlight_title": "Etkilenen İlçeler",
+              "body_text": "Şahinbey, Şehitkamil, İslahiye, Oğuzeli ve Yavuzeli."
+            },
+            {
+              "icon": "bolt",
+              "highlight_title": "Şahinbey Detayı",
+              "body_text": "İlçe genelinde 11 ayrı iş emri kapsamında bakım yapılacak."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_6134075b-986d-4caa-a2c5-daf7238a3c4e.jpg",
+        "title": "Gaziantep’te 26 Aralık elektrik kesintisi: Beş ilçe programda - Boyoz Haber",
+        "category": "ELEKTRIK",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 60.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_6134075b.jpg"
+        ],
+        "source_urls": [
+          "https://dokuzeylul.com/gaziantepte-26-aralik-elektrik-kesintisi-bes-ilce-programda"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_6134075b.jpg",
+      "caption": "Toroslar EDAŞ, Gaziantep genelinde 26 Aralık Perşembe günü uygulanacak planlı elektrik kesintisi programını paylaştı. Yapılan resmi duyuruya göre Şahinbey, Şehitkamil, İslahiye, Oğuzeli ve Yavuzeli olmak üzere toplam 5 ilçe şebeke bakım ve iyileştirme kapsamına alındı.\n\nDağıtım şirketinin verilerine göre Şahinbey genelinde gün boyu sürecek 11 ayrı iş emri bulunuyor. İlçeler bazındaki planlamada İslahiye'nin Hasanlök ve Kayabaşı mahalleleri; Oğuzeli ilçesinde ise Güveçli, Kabacaağaç, Taşçanak ve Taşlı mahalleleri kesinti uygulanacak noktalar arasında yer alıyor. Kesintilerin başlangıç ve enerji verilme saatleri mahalle ve cadde bazında farklılık gösteriyor.\n\nYetkililer, cihazların zarar görmemesi adına tedbirli olunmasını ve sokak bazlı tam kesinti saatlerinin dağıtım şirketinin sorgulama ekranından kontrol edilmesini öneriyor. Bulunduğunuz mahallede sık sık kesinti yaşıyor musunuz?\n\n📰 Kaynak: Toroslar EDAŞ\n\n#gaziantep #sahinbey #sehitkamil #oguzeli #islahiye #yavuzeli #elektrikkesintisi #gaziantephaber",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-26T17:31:47.455621+00:00"
     }
   },
   "seen_articles": {
+    "23f88f7a754e5027bab502d27b8d9296": "2026-12-26T17:32:04.206775+00:00",
+    "294fcc522fbc26cad03980ab9142c95d": "2026-12-26T17:32:04.206775+00:00",
+    "e45cb96552c7c5fbe478c5886f2f1875": "2026-12-26T17:32:04.206775+00:00",
     "347d08da72830c9bab0986aacc286c49": "2026-12-26T15:31:32.958667+00:00",
     "f50e2e787d9eac4a0aee6f7d199e4cfa": "2026-12-26T15:31:32.958667+00:00",
     "65867ba558ff8fec72a2fcdb71394c41": "2026-12-26T15:31:32.958667+00:00",
@@ -7150,10 +7153,7 @@
     "e5aff747926d6c0c0568de5a99dc9949": "2026-12-05T05:31:55.213430+00:00",
     "08605f9021f31c051d928303d700982f": "2026-12-04T17:32:19.000728+00:00",
     "da18ee1f1a1eaf764feef73b88035a7d": "2026-12-04T17:32:19.000728+00:00",
-    "e00877489044986041ccb39f6e367fac": "2026-12-04T17:32:19.000728+00:00",
-    "a39b6a4b578b2c73b303e048d0f08115": "2026-12-04T15:31:27.448630+00:00",
-    "9c7a99c5bb8f0edae59123e1c36366dc": "2026-12-04T12:31:29.445305+00:00",
-    "e0e5fc45e593d37414a4fb69307fbe1d": "2026-12-04T12:31:29.445305+00:00"
+    "e00877489044986041ccb39f6e367fac": "2026-12-04T17:32:19.000728+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
