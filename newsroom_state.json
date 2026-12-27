@@ -1,118 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "1fd4987d-b336-4389-baa6-e4e81b626efb": {
-      "id": "1fd4987d-b336-4389-baa6-e4e81b626efb",
-      "cluster_id": "4b0a84b1-1e5c-453a-8cf7-d046d9faf65a",
-      "category": "EKONOMI",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "EMERALD_GOOD",
-        "trace_id": "7d5fca09-2d28-42a7-9f33-374fceb17fb5",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "EMERALD_GOOD",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "EKONOMİ / MÜJDE",
-          "headline_white": "DOĞAL GAZ FATURA DESTEĞİNE",
-          "headline_accent": "YÜZDE 160 ZAM YAPILDI",
-          "subheadline": "Aile ve Sosyal Hizmetler Bakanlığı duyurdu: Gaziantep'te ihtiyaç sahibi hanelere aylık 1.140 TL'ye kadar doğal gaz tüketim desteği sağlanacak.",
-          "background_image": "https://cdn.olaymedya.com/news/150039.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "flame",
-              "highlight_title": "490 - 1.140 TL",
-              "body_text": "Aylık destek tabanı 490 TL'ye, tavan tutar ise 1.140 TL'ye çıkarıldı."
-            },
-            {
-              "icon": "user",
-              "highlight_title": "600 BİN HANE",
-              "body_text": "Bütçe 3,9 milyar TL'ye yükseltilerek 600 bin haneye ulaşılacak."
-            },
-            {
-              "icon": "check",
-              "highlight_title": "BAŞVURU YOLU",
-              "body_text": "Başvurular e-Devlet kapısı ve ilçe SYDV'leri üzerinden alınıyor."
-            }
-          ]
-        },
-        "background_image": "https://cdn.olaymedya.com/news/150039.jpg",
-        "title": "Gaziantep'e Doğalgaz Faturası Müjdesi: 1140 liraya kadar",
-        "category": "EKONOMI",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 60.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_4b0a84b1.jpg"
-        ],
-        "source_urls": [
-          "https://www.olaymedya.com/ekonomi/17425439/gaziantepe-dogalgaz-faturasi-mujdesi-1140-liraya-kadar"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_4b0a84b1.jpg",
-      "caption": "Gaziantep genelindeki dar gelirli aileleri yakından ilgilendiren destek tutarlarında büyük artışa gidildi. Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, ihtiyaç sahibi hanelere yönelik Düzenli Doğal Gaz Tüketim Desteği ödemelerinin yüzde 160 oranında artırıldığını duyurdu.\n\nYapılan yeni düzenlemeyle birlikte aylık doğalgaz faturası yardım tutarı en düşük 490 TL, en yüksek ise 1.140 TL olarak güncellendi. Bakanlık, 2026 yılında 1,2 milyar lira olan bütçeyi 2027 yılında 3,9 milyar liraya yükselterek Türkiye genelinde 600 bin hak sahibi haneye kış aylarında nefes aldırmayı amaçlıyor.\n\nDestekten yararlanmak isteyen Gaziantepli ve Şahinbeyli vatandaşlar, başvurularını e-Devlet kapısı üzerinden veya ikamet ettikleri ilçenin Sosyal Yardımlaşma ve Dayanışma Vakıfları (SYDV) aracılığıyla şahsen tamamlayabilecek.\n\nSizce kış aylarında verilen bu yeni fatura desteği haneler için yeterli olacak mı?\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #sahinbey #dogalgazdestegi #ailevesosyalhizmetler #sondakika #gaziantephaber #edevlet #sosyalyardim",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "18073132274787647",
-      "published_at": "2026-12-13T09:33:16.453796+00:00",
-      "created_at": "2026-12-12T17:32:13.717696+00:00"
-    },
-    "0cf50a9c-4f19-4474-ac5b-ae62778d6965": {
-      "id": "0cf50a9c-4f19-4474-ac5b-ae62778d6965",
-      "cluster_id": "62f08241-1f25-4007-a32c-b49f148199be",
-      "category": "VATANDAS_IHBAR",
-      "template_type": "VIRAL_CAROUSEL",
-      "template_payload": {
-        "theme": "EMERALD_GOOD",
-        "trace_id": "c35414ca-5632-4da8-938a-4afc1e5b647e",
-        "card_payload": {
-          "template_type": "VIRAL_CAROUSEL",
-          "theme": "EMERALD_GOOD",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / SON DAKİKA",
-          "logo_path": "assets/logo.jpg",
-          "cover_image": "state/media/backgrounds/bg_62f08241-1f25-4007-a32c-b49f148199be.jpg",
-          "hook_headline": "DAMAT ŞAKA YAPTI, GELİN TARAFI ALTIN TAKTI!",
-          "hook_subheadline": "KINA GECESİNDE SÜRPRİZ",
-          "detail_lead": "Kına gecesinde latife amacıyla altın yüzük isteyen 22 yaşındaki damat Mehmet Hüviyetli'ye gelin ailesi gerçek altın kına yüzüğü takarak sürpriz yaptı.",
-          "detail_paragraphs": [
-            "Kilis'te yaşayan 22 yaşındaki Mehmet Hüviyetli, Gaziantep'te gerçekleşen kına gecesinde adet gereği eşinin ailesinden şaka yollu altın kına yüzüğü talep etti.",
-            "Damadın şakasına kayıtsız kalmayan gelin tarafı, kına merasimi sırasında damada gerçekten altın kına yüzüğü hediye ederek salondakilere büyük bir sürpriz yaşattı.",
-            "O anlara ait görüntülerin sosyal medyada yüz binlerce izlenmeye ulaşması üzerine açıklama yapan Hüviyetli, evlilik sürecinde yüksek beklentilerin tarafları yıprattığını belirterek anlayış ve saygının her şeyden önemli olduğunu vurguladı."
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_62f08241-1f25-4007-a32c-b49f148199be.jpg",
-        "title": "Gaziantep'te Damada Altın Kına Yüzüğü Sürprizi: Şaka Gerçek Oldu",
-        "category": "VATANDAS_IHBAR",
-        "district": "Gaziantep",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 64.0,
-        "source_count": 2,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_62f08241_01.jpg",
-          "state/media/sahinbey_62f08241_02.jpg"
-        ],
-        "source_urls": [
-          "https://www.olaymedya.com/gundem/17425454/gaziantepte-damada-altin-kina-yuzugu-surprizi-saka-gercek-oldu",
-          "https://yerel-haberler.haberturk.com/kilis-haberleri/gaziantepte-damada-altin-kina-yuzugu-surprizi-119550640"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_62f08241_01.jpg",
-      "caption": "Kilis'te ikamet eden 22 yaşındaki damat Mehmet Hüviyetli, Gaziantep'te düzenlenen kına gecesinde geleneklere neşeli bir dokunuş yaparak eşinin ailesinden latife amacıyla altın kına yüzüğü istedi. Damadın bu şakasını ciddiye alan gelin tarafı, kına yakıldığı esnada kendisine gerçek altın kına yüzüğü hediye ederek unutulmaz bir sürprize imza attı.\n\nSalonda tebessümle karşılanan o anların sosyal medyada paylaşılmasıyla birlikte görüntüler yüz binlerce kullanıcı tarafından izlenerek viral oldu. Yaşanan jestin kendisine verilen değeri gösterdiğini belirterek gelin ailesine teşekkür eden damat Mehmet Hüviyetli, evlilik arifesindeki genç çiftlere de tavsiyelerde bulundu.\n\nSosyal medyanın dayattığı lüks taleplerin ve aşırı beklentilerin ilişkileri yıprattığına dikkat çeken Hüviyetli; evlilik yolunda en kıymetli unsurun gösteriş değil, tarafların birbirini maddi ve manevi olarak yormadan karşılıklı saygı ve anlayış göstermesi olduğunu ifade etti.\n\nSizce evlilik sürecinde adetler mi ön planda olmalı, yoksa tarafların birbirini yormaması mı? Yorumlarda buluşalım.\n\n📰 Kaynak: Olay Medya, Habertürk\n\n#gaziantep #kilis #kınagecesi #düğün #damat #viralvideo #sondakika #sahinbey",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-13T12:31:33.394838+00:00"
-    },
     "34a13e03-a4fd-4e86-996f-60dab68075d6": {
       "id": "34a13e03-a4fd-4e86-996f-60dab68075d6",
       "cluster_id": "0f75d945-fa1d-41f5-aecd-d7cea65513bb",
@@ -6626,9 +6514,150 @@
       "instagram_media_id": "18364090951172549",
       "published_at": "2026-12-27T09:39:05.906564+00:00",
       "created_at": "2026-12-27T09:31:36.460291+00:00"
+    },
+    "67ee33af-890b-416e-8676-f17cf0d6b7d3": {
+      "id": "67ee33af-890b-416e-8676-f17cf0d6b7d3",
+      "cluster_id": "74cb90ba-fe9c-49ab-bf92-8a4f5d5c1fc1",
+      "category": "ASAYIS",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "638da2d6-8427-48f6-8d8e-927f11cf34c4",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "ŞAHİNBEY / GÜNEYKENT",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "ŞAHİNBEY'DE GERGİNLİK",
+          "headline_white": "TAKSİCİLER İLE TAG SÜRÜCÜSÜ",
+          "headline_accent": "SOKAK ORTASINDA KARŞI KARŞIYA GELDİ",
+          "subheadline": "Güneykent Mahallesi'nde yolcu taşıdığı iddia edilen özel bir aracın önü kesildi; sürücünün bekçi olduğu iddiası tansiyonu yükseltti.",
+          "background_image": "state/media/backgrounds/bg_74cb90ba-fe9c-49ab-bf92-8a4f5d5c1fc1.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "Olay Yeri",
+              "body_text": "Şahinbey Güneykent Mahallesi sokaklarında yaşandı."
+            },
+            {
+              "icon": "road",
+              "highlight_title": "TAG İddiası",
+              "body_text": "Taksiciler yolcu taşıdığı öne sürülen aracı durdurdu."
+            },
+            {
+              "icon": "gavel",
+              "highlight_title": "Emniyete Götürüldü",
+              "body_text": "Bekçi olduğunu belirten sürücünün ifadesi alınıyor."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_74cb90ba-fe9c-49ab-bf92-8a4f5d5c1fc1.jpg",
+        "title": "Gaziantep’te Bu Uygulanayı İstemiyoruz! Taksiceler 'TAG'cılara Savaş Açtı",
+        "category": "ASAYIS",
+        "district": "Şahinbey",
+        "neighborhood": "Güneykent",
+        "urgency_score": 9,
+        "explore_score": 83.0,
+        "source_count": 2,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_74cb90ba.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/gundem/17425832/gaziantepte-bu-uygulanayi-istemiyoruz-taksiceler-tagcilara-savas-acti",
+          "https://www.gazianteppostasi.com/gundem/gaziantep-te-tag-gerginligi"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_74cb90ba.jpg",
+      "caption": "Şahinbey ilçesine bağlı Güneykent Mahallesi'nde taksiciler, Martı TAG uygulaması üzerinden yolcu taşıdığı öne sürülen özel bir aracın önünü kesti. Durdurulan araç sürücüsü ile taksi esnafı arasında sokak ortasında hararetli bir sözlü tartışma yaşandı.\n\nOlay sırasında araç sürücüsünün çarşı ve mahalle bekçisi olduğunu ve emniyet mensubu kimliği taşıdığını beyan ettiği ileri sürüldü. Çevredeki vatandaşların araya girdiği gerginliğin ardından, TAG sürücüsü olduğu iddia edilen şahıs ifadesi alınmak üzere emniyet müdürlüğüne götürüldü.\n\nŞehirde taksiciler ile uygulama sürücüleri arasındaki tartışmalar sürerken, sizce bu soruna nasıl bir çözüm bulunmalı?\n\n📰 Kaynak: Olay Medya, Gaziantep Postası\n\n#gaziantep #sahinbey #guneykent #gaziantephaber #taksi #sondakikagaziantep #asayis",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-27T12:31:57.595315+00:00"
+    },
+    "d7ca4b31-45b5-4d02-813b-324f72d50007": {
+      "id": "d7ca4b31-45b5-4d02-813b-324f72d50007",
+      "cluster_id": "427c020d-c6ae-4059-8394-d96e9977f6d5",
+      "category": "BELEDIYE",
+      "template_type": "VIRAL_CAROUSEL",
+      "template_payload": {
+        "media_kind": "REEL",
+        "quiz_topic": "sahinbey",
+        "voice_engine": "gemini-aoede",
+        "video_path": "state/media/sahinbey_quiz_sahinbey_20261227_1532.mp4",
+        "cover_image_path": "state/media/sahinbey_quiz_sahinbey_20261227_1532_cover.jpg",
+        "duration_seconds": 86.38458333333334,
+        "question_count": 10,
+        "quiz_questions": [
+          {
+            "question": "Gaziantep Lisesi MEB kayıtlarına göre Şahinbey'in hangi mahallesindedir?",
+            "answer": "Bahçelievler"
+          },
+          {
+            "question": "Şahinbey'de bulunan 24 saat açık dev kütüphanenin resmi adı nedir?",
+            "answer": "Şahinbey Millet Kütüphanesi"
+          },
+          {
+            "question": "Gaziantep savunmasında şehit düşen Şahin Bey'in asıl adı nedir?",
+            "answer": "Mehmet Sait"
+          },
+          {
+            "question": "Gaziantep'te yer altına yapılan tarihi su yapılarına verilen ad nedir?",
+            "answer": "Kastel"
+          },
+          {
+            "question": "Geleneksel Antep evlerinin avlusuna yerel dilde ne ad verilir?",
+            "answer": "Hayat"
+          },
+          {
+            "question": "Gaziantep savunmasının sembol kahramanlarından Karayılan'ın asıl adı nedir?",
+            "answer": "Mulla Mehmet"
+          },
+          {
+            "question": "Gaziantep Kalesi'nin etrafındaki tarihi çarşı bölgesine ne denir?",
+            "answer": "Kalealtı"
+          },
+          {
+            "question": "Gaziantep'in geleneksel el sanatlarından sedef kakma çarşısı hangisidir?",
+            "answer": "Sedefçiler Çarşısı"
+          },
+          {
+            "question": "Gaziantep mutfağında köftelik ince bulgura ne ad verilir?",
+            "answer": "Simit"
+          },
+          {
+            "question": "Gaziantep'e TBMM tarafından İstiklal Madalyası hangi yılda verilmiştir?",
+            "answer": "2008"
+          }
+        ],
+        "title": "🎬 ŞAHİNBEY SORU-CEVAP — Şahinbey'i ne kadar tanıyorsun?",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 60.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_quiz_sahinbey_20261227_1532_cover.jpg"
+        ],
+        "source_urls": []
+      },
+      "rendered_image_path": "state/media/sahinbey_quiz_sahinbey_20261227_1532_cover.jpg",
+      "caption": "Şahinbey soru-cevap:\n10 soruda Şahinbey.\n\nSen kaçını bildin? Skorunu yoruma yaz, arkadaşını etiketle! 👇\n📲 Daha fazlası için @sahinbeysondakika hesabını takip et!\n\n#şahinbey #gaziantep #şahinbeysorucevap #karataş #şahinbeysondakika #gaziantephaber #bilgiyarışması #sorucevap #keşfet",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-27T12:34:25.747483+00:00"
     }
   },
   "seen_articles": {
+    "0956cf5aa5fe2adeef486751376f4472": "2026-12-27T12:32:00.204623+00:00",
+    "f068791b199b533fd98243a91f655e44": "2026-12-27T12:32:00.204623+00:00",
+    "562e3088e9ed98aea50f4b45c712cb9d": "2026-12-27T12:32:00.204623+00:00",
     "66ad49db58207de58170d3263ba3b852": "2026-12-27T09:31:38.742412+00:00",
     "209e91f01d122741be1b0ec5a4f73298": "2026-12-27T09:31:38.742412+00:00",
     "d50d1d6b9ac5ba4465c9bdaa21e3463f": "2026-12-27T09:31:38.742412+00:00",
@@ -7225,10 +7254,7 @@
     "0b3bef4f9b348e47689c88917694593c": "2026-12-05T20:14:40.171414+00:00",
     "4f044dc061be8142516b823e66f8c6bb": "2026-12-05T20:14:40.171414+00:00",
     "37abb565fd908afe9f955d946819a460": "2026-12-05T17:31:17.457879+00:00",
-    "3012880446d582ef3e980b9a3065194f": "2026-12-05T17:31:17.457879+00:00",
-    "30d047f9987f63ed6b66c80b4ffe2603": "2026-12-05T17:31:17.457879+00:00",
-    "e072d9b0709bd54357c017c17294d3a9": "2026-12-05T15:31:24.777403+00:00",
-    "fa896fa654b0b033b41dd2677f808a9b": "2026-12-05T15:31:24.777403+00:00"
+    "3012880446d582ef3e980b9a3065194f": "2026-12-05T17:31:17.457879+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
@@ -7273,11 +7299,13 @@
     "pharmacy:20261225": "67f315f0-652d-4c7c-9a2c-ba8207d84575",
     "morning_brief:20261226": "e0665a5c-0996-4047-8af2-a33c520ceffb",
     "pharmacy:20261226": "aea1d80a-fb00-48a6-8d28-7a727f589eb2",
-    "morning_brief:20261227": "fbc778f2-d2fe-4bbf-90f1-425fbbfe30f7"
+    "morning_brief:20261227": "fbc778f2-d2fe-4bbf-90f1-425fbbfe30f7",
+    "quiz_reel:20261227": "d7ca4b31-45b5-4d02-813b-324f72d50007"
   },
   "pending_edits": {},
   "quiz_history": {
     "topics": [
+      "sahinbey",
       "spor",
       "gaziantep",
       "tarih",
@@ -7286,6 +7314,16 @@
       "sahinbey"
     ],
     "answers": [
+      "Bahçelievler",
+      "Şahinbey Millet Kütüphanesi",
+      "Mehmet Sait",
+      "Kastel",
+      "Hayat",
+      "Mulla Mehmet",
+      "Kalealtı",
+      "Sedefçiler Çarşısı",
+      "Simit",
+      "2008",
       "Kırmızı-Siyah",
       "Kalyon Stadyumu",
       "1988",
