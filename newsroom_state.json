@@ -1,69 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "c3afa664-96dc-407d-942e-a3ac05d5dff3": {
-      "id": "c3afa664-96dc-407d-942e-a3ac05d5dff3",
-      "cluster_id": "6b7866ca-c9e0-4bb5-802a-7fab2b33f4bd",
-      "category": "TRAFIK",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "f736fe4a-9381-468f-8459-91e865899de5",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "ŞEHİTKAMİL / SANAYİ MAHALLESİ",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "MEZARLIK KAVŞAĞI'NDA",
-          "headline_accent": "FECİ KAZA: 5 YARALI",
-          "subheadline": "Şehit Ömer Halisdemir Bulvarı'nda meydana gelen kazada 5 kişi yaralandı; 1 kişinin durumunun ağır olduğu bildirildi.",
-          "background_image": "state/media/backgrounds/bg_6b7866ca-c9e0-4bb5-802a-7fab2b33f4bd.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "pin",
-              "highlight_title": "Kaza Yeri",
-              "body_text": "Sanayi Mahallesi, Mezarlık Kavşağı"
-            },
-            {
-              "icon": "hospital",
-              "highlight_title": "Sağlık Durumu",
-              "body_text": "5 yaralıdan 1'inin hayati tehlikesi sürüyor"
-            },
-            {
-              "icon": "info",
-              "highlight_title": "Ekipler Sevk Edildi",
-              "body_text": "Polis, UMKE ve sağlık ekipleri müdahale etti"
-            }
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_6b7866ca-c9e0-4bb5-802a-7fab2b33f4bd.jpg",
-        "title": "Gaziantep'te trafik kazası Biri ağır 5 yaralı - Gaziantep Haber",
-        "category": "TRAFIK",
-        "district": "Şehitkamil",
-        "neighborhood": "Sanayi Mahallesi",
-        "urgency_score": 8,
-        "explore_score": 70.0,
-        "source_count": 2,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_6b7866ca.jpg"
-        ],
-        "source_urls": [
-          "https://www.memohaber.com/haber/gaziantepte-trafik-kazasi-biri-agir-5-yarali-84350",
-          "https://www.olaymedya.com/asayis/17425452/gaziantepte-mezarlik-kavsaginda-feci-kaza-5-yarali-birinin-durumu-agir"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_6b7866ca.jpg",
-      "caption": "Gaziantep'in Şehitkamil ilçesine bağlı Sanayi Mahallesi'nde kaza paniği yaşandı. Şehit Ömer Halisdemir Bulvarı üzerindeki Mezarlık Kavşağı'nda meydana gelen trafik kazasında ilk belirlemelere göre 5 kişi yaralandı.\n\nÇevredeki vatandaşların 112 Acil Çağrı Merkezi'ne yaptığı ihbar üzerine bölgeye çok sayıda polis, UMKE ve 112 Acil Sağlık ekibi sevk edildi. Kavşakta güvenlik önlemleri alınarak trafik akışı kontrollü sağlanırken, sağlık görevlileri yaralılara olay yerinde acil müdahalede bulundu. Ambulanslarla çevredeki hastanelere sevk edilen 5 yaralıdan 1'inin durumunun ağır olduğu ve hayati tehlikesinin devam ettiği bildirildi.\n\nPolis ekiplerinin kaza yerindeki incelemelerinin ardından olayla ilgili resmi soruşturma başlatıldı.\n\nSizce Mezarlık Kavşağı'ndaki trafik düzeni ve hız denetimleri yeterli mi?\n\n📰 Kaynak: Gaziantep Haber, Olay Medya\n\n#Gaziantep #GaziantepHaber #Şehitkamil #TrafikKazası #SonDakika #Asayiş #SanayiMahallesi",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "17959806807321223",
-      "published_at": "2026-12-13T17:21:24.236412+00:00",
-      "created_at": "2026-12-13T15:31:33.567746+00:00"
-    },
     "56ce8037-0193-457d-b453-11f4dbd89b43": {
       "id": "56ce8037-0193-457d-b453-11f4dbd89b43",
       "cluster_id": "7044087c-52a6-4440-a553-da97746a9643",
@@ -6656,9 +6593,74 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-27T15:31:55.437555+00:00"
+    },
+    "1643cdce-3659-4865-ae03-0185f1a3aa9d": {
+      "id": "1643cdce-3659-4865-ae03-0185f1a3aa9d",
+      "cluster_id": "8e404c8b-dd3f-4879-856c-8b0eb7566889",
+      "category": "ASAYIS",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "68c7a46e-ed9f-43ca-9d9e-95cdef685d9e",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "ŞAHİNBEY / YEŞİLVADİ",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "ŞAHİNBEY'DE YANGIN",
+          "headline_white": "KÖFTECİ ARACI KÜLE DÖNDÜ",
+          "headline_accent": "KUNDAKLAMA İDDİASI!",
+          "subheadline": "Yeşilvadi Yolu üzerinde seyyar köftecilik yapan esnafın ekmek teknesi alevlere teslim olarak tamamen yandı. Olayda kundaklama şüphesi üzerinde duruluyor.",
+          "background_image": "state/media/backgrounds/bg_8e404c8b-dd3f-4879-856c-8b0eb7566889.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "Yeşilvadi Yolu",
+              "body_text": "Köfte satışı yapılan seyyar araç alevlere teslim oldu."
+            },
+            {
+              "icon": "flame",
+              "highlight_title": "Kullanılamaz Halde",
+              "body_text": "Esnafın geçim kaynağı olan araç tamamen küle döndü."
+            },
+            {
+              "icon": "gavel",
+              "highlight_title": "Kasıt Şüphesi",
+              "body_text": "Yangının çıkış sebebiyle ilgili resmi inceleme başlatıldı."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_8e404c8b-dd3f-4879-856c-8b0eb7566889.jpg",
+        "title": "Gaziantep’te Köftecinin Ekmek Teknesi Küle Döndü! Kundaklama İddiası",
+        "category": "ASAYIS",
+        "district": "Şahinbey",
+        "neighborhood": "Yeşilvadi",
+        "urgency_score": 8,
+        "explore_score": 66.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_8e404c8b.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/asayis/17425842/gaziantepte-koftecinin-ekmek-teknesi-kule-dondu-kundaklama-iddiasi"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_8e404c8b.jpg",
+      "caption": "Gaziantep Şahinbey ilçesi Yeşilvadi Yolu üzerinde seyyar köftecilik yaparak geçimini sağlayan bir esnafın aracı henüz belirlenemeyen bir nedenle alev aldı.\n\nKısa sürede büyüyen yangın nedeniyle köfteci aracı tamamen yanarak kullanılamaz hale geldi. Ekmeğini bu araçtan kazanan esnaf büyük mağduriyet yaşarken, çevredeki vatandaşlar aracın kasıtlı olarak ateşe verilmiş olabileceğini öne sürdü.\n\nOlayla ilgili kundaklama iddiaları araştırılırken, ekipler yangının kesin çıkış nedenini netleştirmek için geniş çaplı inceleme başlattı.\n\nSizce bu tür olayların önlenmesi için denetimler nasıl artırılmalı?\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #şahinbey #yeşilvadi #gaziantephaber #sondakika #asayiş #yangın",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-27T17:32:02.067435+00:00"
     }
   },
   "seen_articles": {
+    "9d5c6ef7eaa5c390b6c5fa1aaa09156d": "2026-12-27T17:32:04.515338+00:00",
+    "51609118079c9bfc7c46ea53d3ac157f": "2026-12-27T17:32:04.515338+00:00",
+    "7b395ac62392f6a9c21014b6f99bad54": "2026-12-27T17:32:04.515338+00:00",
     "bbbdd8e754a65c4dcafc24123beec4c3": "2026-12-27T15:31:57.651756+00:00",
     "560c51c03d4af2bc46c35cd83fcccdb6": "2026-12-27T15:31:57.651756+00:00",
     "0956cf5aa5fe2adeef486751376f4472": "2026-12-27T12:32:00.204623+00:00",
@@ -7255,10 +7257,7 @@
     "ab88b2e87ec4fa61fcad122583257d0d": "2026-12-06T09:29:26.572695+00:00",
     "3ba623c7aca6e63df02ad0665f41a9b1": "2026-12-06T09:29:26.572695+00:00",
     "13450ccf5997b5b2e1740b47f57afd52": "2026-12-06T05:31:49.053000+00:00",
-    "7248818c32bb5b056e2ad31069709947": "2026-12-05T20:14:40.171414+00:00",
-    "c0fef001c284d9894ec4855bc8c5e1a1": "2026-12-05T20:14:40.171414+00:00",
-    "0b3bef4f9b348e47689c88917694593c": "2026-12-05T20:14:40.171414+00:00",
-    "4f044dc061be8142516b823e66f8c6bb": "2026-12-05T20:14:40.171414+00:00"
+    "7248818c32bb5b056e2ad31069709947": "2026-12-05T20:14:40.171414+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
