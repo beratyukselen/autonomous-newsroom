@@ -1,90 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "34a13e03-a4fd-4e86-996f-60dab68075d6": {
-      "id": "34a13e03-a4fd-4e86-996f-60dab68075d6",
-      "cluster_id": "0f75d945-fa1d-41f5-aecd-d7cea65513bb",
-      "category": "ECZANE",
-      "template_type": "PHARMACY_DUTY",
-      "template_payload": {
-        "card_payload": {
-          "template_type": "PHARMACY_DUTY",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "city_badge": "GAZİANTEP",
-          "district_title": "ŞAHİNBEY",
-          "slogan": "Sağlığınız Her Zaman Önceliğimiz",
-          "duty_start_label": "13 ARALIK 2026 PAZAR AKŞAMINDAN",
-          "duty_end_label": "14 ARALIK 2026 PAZARTESİ SABAHINA KADAR",
-          "background_image": null,
-          "pharmacies": [
-            {
-              "name": "BOZDOĞANLAR ŞIHCAN HALK ECZANESİ",
-              "address": "Kılıçoğlu Mah.No:40 (Yavuzlar Sağlık Ocağı.Karşısı, Yavuzlar Uzay Çatışı Pazar Karşısı)",
-              "phone": "0 (505) 224-03-56"
-            },
-            {
-              "name": "BÜLBÜLZADE ECZANESİ",
-              "address": "BÜLBÜLZADE ECZANESİ 75.YIL MAH.YEŞİL VADİ BUL.NO314/F (YILMAZLAR DÜGÜN SALONU KARŞIŞI)",
-              "phone": "0 (534) 601-11-79"
-            },
-            {
-              "name": "KAYA ECZANESİ",
-              "address": "Şirinevler Mahallesi (Şirinevler 1+1 Toki Çaprazı-Abdülkadir Yüksel Devlet Hastanesi Civarı)",
-              "phone": "0 (536) 798-24-27"
-            },
-            {
-              "name": "NERMİN ECZANESİ",
-              "address": "23 Nisan Mahallesi 82025 Nolu Sokak No:1AA (Kemal Bayındır Hastanesi yanı)",
-              "phone": "0 (506) 357-53-27"
-            },
-            {
-              "name": "YEŞİLDOĞA ECZANESİ",
-              "address": "Akkent mah. 134012. cadde Flora sitesi 29 C/F (Akkent Sembol Center Karşısı)",
-              "phone": "0 (850) 317-42-92"
-            },
-            {
-              "name": "İDİL ECZANESİ",
-              "address": "Güneykent Mahallesi 102208 Nolu Cadde No:7 A (DEFA LİFE HASTANESİ ACİL GİRİŞİ ÇAPRAZI)",
-              "phone": "0 (532) 589-06-04"
-            },
-            {
-              "name": "YENİ KOZANLI ECZANESİ",
-              "address": "Gaziantep Üniversitesi Hastanesi Poliklinik Karşısı",
-              "phone": "0 (532) 507-45-97"
-            },
-            {
-              "name": "FAHREDDİN ECZANESİ",
-              "address": "Ertuğrulgazi mah. 189012 nolu cad. Özgür Akdağ apt. No:9/B - Doğuşer seramik karşı sokağı Şahinbey/Gaziantep",
-              "phone": "0 (532) 745-04-97"
-            }
-          ]
-        },
-        "title": "13 ARALIK 2026 PAZAR AKŞAMINDAN — Şahinbey Nöbetçi Eczaneler",
-        "category": "ECZANE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 60.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_pharmacy_20261213_1731.jpg"
-        ],
-        "source_urls": [
-          "https://www.gaziantepeo.org.tr/nobetci-eczaneler"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_pharmacy_20261213_1731.jpg",
-      "caption": "💊 13 ARALIK 2026 PAZAR AKŞAMINDAN — Gaziantep Şahinbey Nöbetçi Eczaneleri\n\nŞahinbey ilçemizde bugün nöbetçi olan 8 eczanenin güncel adres ve telefon bilgileri görselde yer almaktadır. 🏥\n\nAcil şifalar dileriz. İhtiyacı olabilecek sevdiklerinizle paylaşmayı ve kaydetmeyi unutmayın! 👇\n\n📰 Kaynak: Gaziantep Eczacı Odası\n\n#şahinbey #gaziantep #nöbetçieczane #şahinbeynöbetçieczane #sahinbeysondakika",
-      "approval_status": "AUTO_APPROVED",
-      "instagram_media_id": "17982227358152611",
-      "published_at": "2026-12-13T14:31:33.694839+00:00",
-      "created_at": "2026-12-13T14:31:24.015000+00:00"
-    },
     "c3afa664-96dc-407d-942e-a3ac05d5dff3": {
       "id": "c3afa664-96dc-407d-942e-a3ac05d5dff3",
       "cluster_id": "6b7866ca-c9e0-4bb5-802a-7fab2b33f4bd",
@@ -6678,9 +6594,73 @@
       "instagram_media_id": "18035044775691657",
       "published_at": "2026-12-27T14:31:36.422801+00:00",
       "created_at": "2026-12-27T14:31:36.422894+00:00"
+    },
+    "c2ad79f0-e72a-446f-a581-900fc42b1621": {
+      "id": "c2ad79f0-e72a-446f-a581-900fc42b1621",
+      "cluster_id": "3c8fe310-00d8-4349-978d-df3332380355",
+      "category": "EKONOMI",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "7f0d0b03-8464-4ae4-be3c-925f2d6abe19",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "FATURALARDA YENİ DÖNEM",
+          "headline_white": "ELEKTRİKTE 820 LİRA LİMİTİ",
+          "headline_accent": "DESTEK KESİLİYOR",
+          "subheadline": "EPDK'nın 1 Ocak'ta yürürlüğe girecek yeni düzenlemesiyle yıllık 3 bin kWh sınırını aşan mesken abonelerinde devlet sübvansiyonu sona eriyor.",
+          "background_image": "https://cdn.olaymedya.com/news/150478.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "bolt",
+              "highlight_title": "Aylık 820 TL Sınırı",
+              "body_text": "Yıllık 3 bin kWh tüketimi geçen haneler maliyet tarifesine aktarılacak."
+            },
+            {
+              "icon": "user",
+              "highlight_title": "6.5 Milyon Hane",
+              "body_text": "Türkiye genelindeki mesken abonelerinin yüzde 14,7'si doğrudan etkilenecek."
+            },
+            {
+              "icon": "check",
+              "highlight_title": "Muaf Tutulanlar",
+              "body_text": "Cami, cemevi, dernekler ve köy içme suyu tesisleri sınır dışında kaldı."
+            }
+          ]
+        },
+        "background_image": "https://cdn.olaymedya.com/news/150478.jpg",
+        "title": "Gaziantep’te Elektrik Faturalarında 1 Ocak Şoku! 820 Lirayı Geçene Devlet Desteği Kesiliyor",
+        "category": "EKONOMI",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 9,
+        "explore_score": 65.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_3c8fe310.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/ekonomi/17425840/gaziantepte-elektrik-faturalarinda-1-ocak-soku-820-lirayi-gecene-devlet"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_3c8fe310.jpg",
+      "caption": "Enerji Piyasası Düzenleme Kurumu (EPDK), konut abonelerinin elektrik faturalarına uygulanan devlet sübvansiyonunda yeni bir dönemi başlatıyor. 1 Ocak itibarıyla yürürlüğe girecek düzenlemeye göre, yıllık elektrik tüketim üst sınırı 3 bin kilovatsaat olarak belirlendi. Bu miktar aylık ortalama 250 kWh sarfiyata, yani güncel bedellerle yaklaşık 820 liraya karşılık geliyor. Belirlenen bu sınırı aşan konutların faturasındaki devlet desteği kesilecek ve tüketim gerçek maliyet tarifesi üzerinden hesaplanacak.\n\nUygulama kapsamında abonelerin tek bir ayda 820 lirayı aşması doğrudan desteğin kesilmesi anlamına gelmeyecek; hanenin 12 aylık toplam tüketim miktarı esas alınacak. Türkiye genelindeki yaklaşık 44,2 milyon mesken abonesinden 6,5 milyonunun (yüzde 14,7) bu karardan etkilenmesi bekleniyor. Cami, cemevi ve benzeri ibadethaneler, dernekler, köy içme suyu tesisleri ile AFAD geçici barınma merkezleri ise 3 bin kilovatsaatlik sınırdan muaf tutuldu. Aboneler evlerindeki sarfiyatı takip edebilmek için Enerji ve Tabii Kaynaklar Bakanlığı'nın 'Verimli Ev' platformunu kullanabilecek.\n\nSizce kış aylarında aylık 820 liralık elektrik tüketim sınırı yeterli mi, evinizde bu limiti aşıyor musunuz?\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #sahinbey #elektrikfaturasi #epdk #ekonomi #gaziantephaber #enerji #sondakika",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-27T15:31:55.437555+00:00"
     }
   },
   "seen_articles": {
+    "bbbdd8e754a65c4dcafc24123beec4c3": "2026-12-27T15:31:57.651756+00:00",
+    "560c51c03d4af2bc46c35cd83fcccdb6": "2026-12-27T15:31:57.651756+00:00",
     "0956cf5aa5fe2adeef486751376f4472": "2026-12-27T12:32:00.204623+00:00",
     "f068791b199b533fd98243a91f655e44": "2026-12-27T12:32:00.204623+00:00",
     "562e3088e9ed98aea50f4b45c712cb9d": "2026-12-27T12:32:00.204623+00:00",
@@ -7278,9 +7258,7 @@
     "7248818c32bb5b056e2ad31069709947": "2026-12-05T20:14:40.171414+00:00",
     "c0fef001c284d9894ec4855bc8c5e1a1": "2026-12-05T20:14:40.171414+00:00",
     "0b3bef4f9b348e47689c88917694593c": "2026-12-05T20:14:40.171414+00:00",
-    "4f044dc061be8142516b823e66f8c6bb": "2026-12-05T20:14:40.171414+00:00",
-    "37abb565fd908afe9f955d946819a460": "2026-12-05T17:31:17.457879+00:00",
-    "3012880446d582ef3e980b9a3065194f": "2026-12-05T17:31:17.457879+00:00"
+    "4f044dc061be8142516b823e66f8c6bb": "2026-12-05T20:14:40.171414+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
