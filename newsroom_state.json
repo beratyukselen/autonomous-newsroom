@@ -1,68 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "56ce8037-0193-457d-b453-11f4dbd89b43": {
-      "id": "56ce8037-0193-457d-b453-11f4dbd89b43",
-      "cluster_id": "7044087c-52a6-4440-a553-da97746a9643",
-      "category": "SPOR",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "d7f435a6-8aa9-48f1-bc0d-c6a7ae133583",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / SON DAKİKA",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "MAÇ ÖNCESİ",
-          "headline_white": "GAZİANTEP FK",
-          "headline_accent": "BEŞİKTAŞ'A HAZIR!",
-          "subheadline": "Süper Lig'in 15. haftasında Beşiktaş'ı konuk edecek Gaziantep FK, Volkan Demirel yönetimindeki taktik provasını tamamlayarak kampa girdi.",
-          "background_image": "https://iasbh.tmgrup.com.tr/39c447/1200/675/0/0/1600/899?u=https://isbh.tmgrup.com.tr/sbh/2026/12/13/gaziantep-fk-besiktas-macina-hazir-1797179139166.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "trophy",
-              "highlight_title": "15. Hafta Randevusu",
-              "body_text": "Gaziantep FK, sahasında Beşiktaş'ı ağırlayacak."
-            },
-            {
-              "icon": "clock",
-              "highlight_title": "1 Saat 20 Dakika",
-              "body_text": "Volkan Demirel yönetiminde taktik prova yapıldı."
-            },
-            {
-              "icon": "check",
-              "highlight_title": "Kampa Girildi",
-              "body_text": "Hazırlıklar bitti, maç saati bekleniyor."
-            }
-          ]
-        },
-        "background_image": "https://iasbh.tmgrup.com.tr/39c447/1200/675/0/0/1600/899?u=https://isbh.tmgrup.com.tr/sbh/2026/12/13/gaziantep-fk-besiktas-macina-hazir-1797179139166.jpg",
-        "title": "Gaziantep FK, Beşiktaş maçına hazır! - Sabah",
-        "category": "SPOR",
-        "district": "Gaziantep",
-        "neighborhood": null,
-        "urgency_score": 6,
-        "explore_score": 42.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_7044087c.jpg"
-        ],
-        "source_urls": [
-          "https://www.sabah.com.tr/spor/futbol/2026/12/13/gaziantep-fk-besiktas-macina-hazir"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_7044087c.jpg",
-      "caption": "Trendyol Süper Lig'in 15. haftasında sahasında Beşiktaş'ı konuk edecek olan Gaziantep FK, kritik karşılaşmanın hazırlıklarını tamamladı.\n\nKulüpten yapılan açıklamaya göre, teknik direktör Volkan Demirel yönetiminde gerçekleştirilen son antrenman 1 saat 20 dakika sürdü. Isınma ve aktivasyon hareketleriyle başlayan idman, 5'e 2 pas çalışmalarının ardından maçın son taktik organizasyonlarıyla noktalandı.\n\nHazırlıklarını eksiksiz tamamlayan kırmızı-siyahlı ekip, tesislerinde kampa girerek maç saatini beklemeye geçti.\n\nSizce Gaziantep FK, Beşiktaş karşısında sahadan nasıl bir sonuçla ayrılır? Skor tahminlerinizi yorumlarda paylaşın!\n\n📰 Kaynak: Sabah\n\n#gaziantepfk #gaziantep #beşiktaş #süperlig #volkandemirel #gaziantepspor #futbol #maçgünü",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "17918420217517659",
-      "published_at": "2026-12-13T17:33:54.635219+00:00",
-      "created_at": "2026-12-13T17:31:38.721406+00:00"
-    },
     "6456a939-d0c6-4b8e-b252-8a6fddcd38ca": {
       "id": "6456a939-d0c6-4b8e-b252-8a6fddcd38ca",
       "cluster_id": "f40875f7-ea61-49eb-9853-5bb8d79be21c",
@@ -6501,9 +6439,9 @@
       },
       "rendered_image_path": "state/media/sahinbey_quiz_sahinbey_20261227_1532_cover.jpg",
       "caption": "Şahinbey soru-cevap:\n10 soruda Şahinbey.\n\nSen kaçını bildin? Skorunu yoruma yaz, arkadaşını etiketle! 👇\n📲 Daha fazlası için @sahinbeysondakika hesabını takip et!\n\n#şahinbey #gaziantep #şahinbeysorucevap #karataş #şahinbeysondakika #gaziantephaber #bilgiyarışması #sorucevap #keşfet",
-      "approval_status": "SCHEDULED",
-      "instagram_media_id": null,
-      "published_at": null,
+      "approval_status": "APPROVED",
+      "instagram_media_id": "18139036825707528",
+      "published_at": "2026-12-27T22:46:17.326846+00:00",
       "created_at": "2026-12-27T12:34:25.747483+00:00"
     },
     "c20def92-3172-4156-9aa1-5eba4c94b6c4": {
@@ -6655,9 +6593,72 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-27T17:32:02.067435+00:00"
+    },
+    "3b828e1e-fc35-4b21-bed3-81b881920fea": {
+      "id": "3b828e1e-fc35-4b21-bed3-81b881920fea",
+      "cluster_id": "f6fa0d3f-b945-48a9-affe-caa5bc0fd772",
+      "category": "TRAFIK",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "58fced86-1d51-43ef-9b53-474d19e40949",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "ŞEHİTKAMİL / İNCİLİPINAR",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "SANKO PARK ÖNÜNDE",
+          "headline_accent": "ZİNCİRLEME KAZA",
+          "subheadline": "Gaziantep'te Sanko Park AVM karşısı başta olmak üzere kentin 4 farklı noktasında peş peşe trafik kazaları meydana geldi.",
+          "background_image": "https://cdn.olaymedya.com/news/150482.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "4 Farklı Nokta",
+              "body_text": "Sanko Park önü, Fıstıklık, Çevre Yolu ve Yavuzeli hattında çarpışmalar yaşandı."
+            },
+            {
+              "icon": "road",
+              "highlight_title": "Olay Yerinden Kaçtı",
+              "body_text": "Havalimanı Kavşağı'nda motosikletliye çarptığı öne sürülen araç uzaklaştı."
+            },
+            {
+              "icon": "info",
+              "highlight_title": "Resmi Açıklama",
+              "body_text": "Araçlarda ağır hasar oluşurken yaralı durumu hakkında açıklama bekleniyor."
+            }
+          ]
+        },
+        "background_image": "https://cdn.olaymedya.com/news/150482.jpg",
+        "title": "Sanko Park Önünde Zincirleme Kaza!",
+        "category": "TRAFIK",
+        "district": "Şehitkamil",
+        "neighborhood": "İncilipınar",
+        "urgency_score": 8,
+        "explore_score": 58.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_f6fa0d3f.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/gaziantephaberler-gaziantep/17425844/sanko-park-onunde-zincirleme-kaza"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_f6fa0d3f.jpg",
+      "caption": "Gaziantep'te gece saatlerinde kentin ana arterleri ve bağlantı yollarında peş peşe trafik kazaları yaşandı. Şehitkamil ilçesi İncilipınar Mahallesi Sanko Park AVM karşısında birden fazla aracın karıştığı zincirleme kaza trafiği kilitlerken, Fıstıklık Mahallesi'nde de çok sayıda araçta maddi hasar meydana geldi.\n\nBir diğer kaza ise Çevre Yolu Havalimanı Kavşağı'nda kaydedildi. İddiaya göre siyah renkli bir otomobil, motosiklet sürücüsünün kaza yapmasına yol açtıktan sonra durmayarak olay yerinden uzaklaştı. Gece saatlerindeki dördüncü kaza ise Gaziantep–Yavuzeli kara yolunda gerçekleşti; çarpışmanın etkisiyle araçlarda ağır maddi hasar oluştu.\n\nDört farklı noktada meydana gelen kazalarda yaralı bulunup bulunmadığına ilişkin yetkililerden henüz resmi bir bilgilendirme yapılmadı. Ekipler kazaların yaşandığı güzergahlarda inceleme başlattı.\n\nSizce kent merkezindeki bu güzergahlarda hız ve kavşak denetimleri artırılmalı mı?\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #sehitkamil #sankopark #fistiklik #gazianteptrafik #sondakikagaziantep #gaziantephaber",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-27T22:45:17.495050+00:00"
     }
   },
   "seen_articles": {
+    "8920201ae021803a919b423eaa8f5c51": "2026-12-27T22:45:19.839298+00:00",
     "9d5c6ef7eaa5c390b6c5fa1aaa09156d": "2026-12-27T17:32:04.515338+00:00",
     "51609118079c9bfc7c46ea53d3ac157f": "2026-12-27T17:32:04.515338+00:00",
     "7b395ac62392f6a9c21014b6f99bad54": "2026-12-27T17:32:04.515338+00:00",
@@ -7256,8 +7257,7 @@
     "dfa9a7a11429d05f9ca7c7e47372e704": "2026-12-06T09:31:36.396530+00:00",
     "ab88b2e87ec4fa61fcad122583257d0d": "2026-12-06T09:29:26.572695+00:00",
     "3ba623c7aca6e63df02ad0665f41a9b1": "2026-12-06T09:29:26.572695+00:00",
-    "13450ccf5997b5b2e1740b47f57afd52": "2026-12-06T05:31:49.053000+00:00",
-    "7248818c32bb5b056e2ad31069709947": "2026-12-05T20:14:40.171414+00:00"
+    "13450ccf5997b5b2e1740b47f57afd52": "2026-12-06T05:31:49.053000+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
