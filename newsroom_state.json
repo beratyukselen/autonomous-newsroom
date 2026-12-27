@@ -63,68 +63,6 @@
       "published_at": "2026-12-13T09:33:16.453796+00:00",
       "created_at": "2026-12-12T17:32:13.717696+00:00"
     },
-    "ceb0ceb2-c148-4fac-a83d-e2dfba3d373b": {
-      "id": "ceb0ceb2-c148-4fac-a83d-e2dfba3d373b",
-      "cluster_id": "6b793f08-835f-4cc2-a9b7-1d19550fee48",
-      "category": "ELEKTRIK",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "AMBER_UTILITY",
-        "trace_id": "988a7f3c-906b-4e28-9251-3fcd1677da2b",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "AMBER_UTILITY",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "GAZİANTEP'TE KESİNTİ",
-          "headline_white": "5 İLÇEDE 8 SAAT",
-          "headline_accent": "ELEKTRİK KESİNTİSİ!",
-          "subheadline": "Şahinbey dahil 5 ilçede uygulanan 8 saatlik planlı kesinti, kombileri devre dışı bıraktı; dondurucu kış gününde vatandaşlar tepki gösterdi.",
-          "background_image": "https://cdn.olaymedya.com/news/150044.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "pin",
-              "highlight_title": "5 İlçe Etkilendi",
-              "body_text": "Şahinbey, Şehitkamil, Nizip, Nurdağı ve Oğuzeli"
-            },
-            {
-              "icon": "clock",
-              "highlight_title": "8 Saat Sürdü",
-              "body_text": "09.00 - 17.30 arası bakım çalışmaları yapıldı"
-            },
-            {
-              "icon": "bolt",
-              "highlight_title": "Kombiler Çalışmadı",
-              "body_text": "Isınma sorunu yaşayan halk denetim çağrısı yaptı"
-            }
-          ]
-        },
-        "background_image": "https://cdn.olaymedya.com/news/150044.jpg",
-        "title": "Gaziantep’te 8 Saatlik Elektrik Kesintisi - Akdeniz Gazetesi",
-        "category": "ELEKTRIK",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 9,
-        "explore_score": 65.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_6b793f08.jpg"
-        ],
-        "source_urls": [
-          "https://www.olaymedya.com/gundem/17425444/gaziantepte-8-saattir-elektrik-kesintisi-donuyoruz"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_6b793f08.jpg",
-      "caption": "Gaziantep genelinde kış ortasında uygulanan uzun süreli planlı elektrik kesintileri vatandaşları canından bezdirdi. 12 Aralık Cumartesi günü Şahinbey, Şehitkamil, Nizip, Nurdağı ve Oğuzeli ilçelerinde şebeke iyileştirme ve bakım çalışmaları gerekçesiyle geniş kapsamlı elektrik kesintisi uygulandı.\n\nSabah 09.00-09.30 saatlerinde başlayıp bazı bölgelerde akşam 17.00-17.30'a kadar yaklaşık 8 saat boyunca devam eden kesintiler nedeniyle elektrikle çalışan doğalgaz kombileri devre dışı kaldı. Soğuk kış gününde evlerini ısıtamayan ve gün boyu mağduriyet yaşayan ilçe sakinleri, duruma sert tepki gösterdi.\n\nAltyapı eksikliklerinin dondurucu soğuklarda mağduriyete yol açtığını belirten vatandaşlar, dağıtım şirketinin denetlenmesi ve kalıcı çözümler üretilmesi amacıyla Gaziantep milletvekillerini ve yetkili kurumları acil göreve çağırdı.\n\nSizin mahallenizde kesinti yaşandı mı, kış aylarındaki bu uzun süreli bakım çalışmaları hakkında ne düşünüyorsunuz?\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #sahinbey #sehitkamil #nizip #nurdagi #oguzeli #elektrikkesintisi #sondakikagaziantep",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-13T05:31:40.318804+00:00"
-    },
     "9a1f0fb0-3695-4308-8161-f0715ce4ef83": {
       "id": "9a1f0fb0-3695-4308-8161-f0715ce4ef83",
       "cluster_id": "75fcaf51-a7d4-4201-bd88-646ced1b9272",
@@ -6636,9 +6574,64 @@
       "instagram_media_id": "18104256365453343",
       "published_at": "2026-12-27T05:01:53.985401+00:00",
       "created_at": "2026-12-27T05:01:53.985488+00:00"
+    },
+    "c6025404-5308-455d-a50f-774bb3d69cf8": {
+      "id": "c6025404-5308-455d-a50f-774bb3d69cf8",
+      "cluster_id": "6751d448-4b92-440d-af54-d27814bb6841",
+      "category": "EKONOMI",
+      "template_type": "QUOTE_VOICE",
+      "template_payload": {
+        "theme": "EMERALD_GOOD",
+        "trace_id": "46dd66d2-1295-486c-be64-ad92a268995d",
+        "card_payload": {
+          "template_type": "QUOTE_VOICE",
+          "theme": "EMERALD_GOOD",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / OĞUZELİ",
+          "logo_path": "assets/logo.jpg",
+          "badge_label": "OĞUZELİ LEZZET GELENEĞİ",
+          "quote_text": "Babadan kalan mesleği 44 yıldır sürdürüyoruz. Lezzeti ve sindirimi kolay yapısıyla sabah ciğeri yedikçe alışkanlık yapıyor.",
+          "speaker_name": "Fatih Gülmaya",
+          "speaker_role": "44 Yıllık Ciğer Ustası",
+          "background_image": "state/media/backgrounds/bg_6751d448-4b92-440d-af54-d27814bb6841.jpg",
+          "portrait_image": null,
+          "call_to_action": "Mahallenizdeki sorunları DM üzerinden bize iletebilirsiniz."
+        },
+        "background_image": "state/media/backgrounds/bg_6751d448-4b92-440d-af54-d27814bb6841.jpg",
+        "title": "Gaziantep'te 44 yıllık sabah mesaisi: “Yedikçe alışkanlık yapıyor”",
+        "category": "EKONOMI",
+        "district": "Oğuzeli",
+        "neighborhood": null,
+        "urgency_score": 5,
+        "explore_score": 37.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_6751d448.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/yemek-tarifleri/17425811/gaziantepte-44-yillik-sabah-mesaisi-yedikce-aliskanlik-yapiyor"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_6751d448.jpg",
+      "caption": "Gaziantep’in Oğuzeli ilçesinde 44 yıldır hizmet veren ocak başı işletmesinde, kentin asırlık sabah ciğeri geleneği aralıksız yaşatılıyor. Güneş henüz doğmadan mangal kömürünün yakıldığı mekanda, sabahın ilk ışıklarıyla birlikte kahvaltı niyetine ciğer tüketmek isteyen ilçe sakinleri ve çevre ilçelerden gelen vatandaşlar sıraya giriyor.\n\nBabadan devraldığı mesleği aynı ocak başında 44 yıldır sürdüren 51 yaşındaki işletmeci Fatih Gülmaya, ciğer kebabının lezzetli ve sindiriminin kolay olması sebebiyle bölge halkı tarafından özellikle kahvaltıda tercih edildiğini ve tadanlarda bir alışkanlık oluşturduğunu vurguladı. Erken saatte başlayan ocak başı hareketliliği gün boyu devam ediyor.\n\nSiz sabah kahvaltısında ciğer kebabı tercih eder misiniz?\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #oguzeli #sahinbey #gaziantepmutfagi #cigerkebabi #sabahcigeri #gaziantephaber #gastronomi",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-27T05:32:07.449898+00:00"
     }
   },
   "seen_articles": {
+    "a5d0473fc38489accab09308613825c2": "2026-12-27T05:32:10.150641+00:00",
+    "17dbf8fd941916ad393851031d88a20f": "2026-12-27T05:32:10.150641+00:00",
+    "38e4aa0669b3779d33906df6f0ddedcb": "2026-12-27T05:32:10.150641+00:00",
+    "3e9b45d3ceb2363a7d60de4e3d1e6b52": "2026-12-27T05:32:10.150641+00:00",
+    "10ed9ab32f4a205ee654e076e5d29b40": "2026-12-27T05:32:10.150641+00:00",
+    "6552a217a313f89114438bc81eef9e8c": "2026-12-27T05:32:10.150641+00:00",
+    "f62897afcc341b7e8be369f6048c1089": "2026-12-27T05:32:10.150641+00:00",
+    "e62a7c48e9800c2c36f8a189c2da160f": "2026-12-27T05:32:10.150641+00:00",
+    "5e60cddec5fdfa2d99b2da24ff4d66be": "2026-12-27T05:32:10.150641+00:00",
     "d5f47a56c8143598b48163723cb18f79": "2026-12-26T22:35:27.094504+00:00",
     "716f2abdc86f1485028beea8a2de992f": "2026-12-26T22:35:27.094504+00:00",
     "2977aff505b9f4e77d6d22ed79294078": "2026-12-26T22:35:27.094504+00:00",
@@ -7229,16 +7222,7 @@
     "58c240ba9a51c083ae8e2b7f73bad7bb": "2026-12-05T15:31:24.777403+00:00",
     "212955bff303f351f255f1627d5ae32a": "2026-12-05T15:31:24.777403+00:00",
     "08a84c82da4d37a088c328febb67ccfe": "2026-12-05T12:31:27.706771+00:00",
-    "7664188c5bbd1e6e731812f4b5838a2e": "2026-12-05T11:50:49.065309+00:00",
-    "dbb44e3d6cc6ddc99088b9b5a30b2118": "2026-12-05T11:50:49.065309+00:00",
-    "45097203cd61c1589abd5df7553f5a6e": "2026-12-05T11:50:49.065309+00:00",
-    "abe813d8304670046040be1d0526a1bd": "2026-12-05T11:50:49.065309+00:00",
-    "f14cd4129fd826e9e1aec78db0b0ddaf": "2026-12-05T11:50:49.065309+00:00",
-    "f4ce02f22031e98f94c9e256bac7e215": "2026-12-05T11:50:49.065309+00:00",
-    "b9bc03d94e8e0a54c66399fc15ba0283": "2026-12-05T11:50:49.065309+00:00",
-    "861fe720c56d5bf2323220c07ff6a992": "2026-12-05T09:31:30.646503+00:00",
-    "15177d7c734a722abfc574a468448a5c": "2026-12-05T05:31:55.213430+00:00",
-    "e5aff747926d6c0c0568de5a99dc9949": "2026-12-05T05:31:55.213430+00:00"
+    "7664188c5bbd1e6e731812f4b5838a2e": "2026-12-05T11:50:49.065309+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
