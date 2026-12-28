@@ -1,68 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "172e115e-6ee3-4f5e-9141-007256a83fa9": {
-      "id": "172e115e-6ee3-4f5e-9141-007256a83fa9",
-      "cluster_id": "39570746-1c58-441f-99a3-4c662b68d125",
-      "category": "ASAYIS",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "e9866ca2-94bf-4507-ac97-c07745be8472",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "GAZİANTEP'TE CİNAYET DAVASI",
-          "headline_white": "ARKADAŞINI ÖLDÜRÜP HESABINI BOŞALTTI",
-          "headline_accent": "MÜEBBET HAPİS İSTENDİ!",
-          "subheadline": "Gaziantep'te Ergün Gündüz'ü silahla öldürüp banka hesabından 275 bin TL aktaran tutuklu sanık Hakan A. hakkında savcılık mütalaasını açıkladı; müebbet hapis cezası talep edildi.",
-          "background_image": "https://cdn.olaymedya.com/news/150078.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "gavel",
-              "highlight_title": "Müebbet Talebi",
-              "body_text": "Savcı, sanık hakkında kasten öldürme ve iki ayrı hırsızlık suçundan ceza istedi."
-            },
-            {
-              "icon": "clock",
-              "highlight_title": "Dakika Dakika EFT",
-              "body_text": "Olay günü saat 16.10 ve 16.40'ta maktulün hesabından toplam 275 bin TL çekildi."
-            },
-            {
-              "icon": "user",
-              "highlight_title": "Beraat Savunması",
-              "body_text": "Sanık cinayeti tasarlamadığını belirterek beraatini talep etti, tutukluluğu sürdü."
-            }
-          ]
-        },
-        "background_image": "https://cdn.olaymedya.com/news/150078.jpg",
-        "title": "Öldürdüğü arkadaşının banka hesabından borçlarını ödeyen sanığa müebbet istendi",
-        "category": "ASAYIS",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 60.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_39570746.jpg"
-        ],
-        "source_urls": [
-          "https://www.olaymedya.com/asayis/17425474/oldurdugu-arkadasinin-banka-hesabindan-borclarini-odeyen-saniga-muebbet-istendi"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_39570746.jpg",
-      "caption": "Gaziantep'te 21 Ocak 2026 tarihinde 57 yaşındaki arkadaşı Ergün Gündüz'ü para meselesi yüzünden çıkan tartışmada silahla vurarak öldüren ve ardından maktulün banka hesabından kendi borçlarını ödediği belirlenen tutuklu sanık Hakan A.'nın yargılandığı davada mütalaa açıklandı. Gaziantep 3'üncü Ağır Ceza Mahkemesi'nde görülen 4'üncü duruşmada cumhuriyet savcısı, sanığın 'kasten öldürme' suçundan müebbet hapis ile cezalandırılmasını istedi.\n\nMahkeme dosyasına giren banka kayıtları cinayet günü yaşanan skandal para transferlerini gözler önüne serdi. İncelemelere göre, olay günü saat 16.10'da maktulün hesabından sanığa 200 bin TL EFT yapıldığı, saat 16.40'ta ise 75 bin TL daha aktarılarak Ergün Gündüz'ün hesabının 71 bin 641 TL eksi bakiyeye düşürüldüğü belirlendi. Ayrıca saat 16.28 ve 16.30'da maktul adına kredi ve esnek hesap limit artırımı başvurularında bulunulduğu saptandı. Savcılık, sanık hakkında cinayetin yanı sıra bilişim sistemleri kullanılarak ve kişinin ölmesinden yararlanılarak işlenen hırsızlık suçlarından da ceza verilmesini talep etti.\n\nDuruşmada savunma yapan tutuklu sanık Hakan A., cinayeti tasarlamadığını öne sürerek 'Niyetim olsaydı maktulün sürekli gittiği kafenin önünde yapmazdım' diyerek beraatini istedi. Mahkeme heyeti, sanık müdafilerine esasa ilişkin savunma hazırlığı için süre vererek Hakan A.'nın tutukluluk halinin devamına ve duruşmanın ertelenmesine hükmetti.\n\nSizce bu davada verilecek karar ne olmalı?\n\n📰 Kaynak: Olay Medya\n\n#Gaziantep #Şahinbey #GaziantepHaber #Asayiş #CinayetDavası #Adliye #SonDakika",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "18150787744598853",
-      "published_at": "2026-12-14T15:32:39.758770+00:00",
-      "created_at": "2026-12-14T15:31:38.794344+00:00"
-    },
     "f52fdaa8-2b7e-4d9c-8a0d-cbdcddc9132d": {
       "id": "f52fdaa8-2b7e-4d9c-8a0d-cbdcddc9132d",
       "cluster_id": "417bbb99-7c0e-477a-8b68-ee549e49a67b",
@@ -6682,9 +6620,61 @@
       "instagram_media_id": "18112433245980286",
       "published_at": "2026-12-28T17:29:40.444267+00:00",
       "created_at": "2026-12-28T15:31:47.906772+00:00"
+    },
+    "3699a7a1-c330-4c70-a8a3-0ce1af783d5f": {
+      "id": "3699a7a1-c330-4c70-a8a3-0ce1af783d5f",
+      "cluster_id": "4bba0e42-9c5a-4279-9021-bf9dc9b71e61",
+      "category": "BELEDIYE",
+      "template_type": "VIRAL_CAROUSEL",
+      "template_payload": {
+        "theme": "OCEAN_CIVIC",
+        "trace_id": "517f1cf2-5d84-47fa-841e-1a212f043e88",
+        "card_payload": {
+          "template_type": "VIRAL_CAROUSEL",
+          "theme": "OCEAN_CIVIC",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / SON DAKİKA",
+          "logo_path": "assets/logo.jpg",
+          "cover_image": "state/media/backgrounds/bg_4bba0e42-9c5a-4279-9021-bf9dc9b71e61.jpg",
+          "hook_headline": "GAZİANTEP'TE KOCA BİR YIL 2026'YA DAMGA VURANLAR",
+          "hook_subheadline": "2026 YILININ ÖZETİ",
+          "detail_lead": "Kar fırtınasından dev yatırımlara, baklava polemiğinden köprülü kavşaklara Gaziantep'in 2026 yılı hafızalara kazındı.",
+          "detail_paragraphs": [
+            "2026 yılı Gaziantep'te hem sevindiren projeler hem de kent hafızasında derin iz bırakan kritik gelişmelerle geçti. Ocak ayında havalimanı uçuşlarını saat 19.00'a kadar durduran yoğun kar fırtınası ve Nurdağı merkezli 4,1 büyüklüğündeki sarsıntıyla başlayan yıl, 6 Şubat depremlerinin Yeşilkent Mezarlığı'ndaki 3. yıl dönümü anmasıyla sürdü.",
+            "Kent gündeminde ekonomi ve yargı başlıkları öne çıktı; 20 Mart'ta 8 ilde 2,3 milyar liralık para hareketinin saptandığı sahte yatırım operasyonunda 14 şüpheli tutuklandı. Nisan ayında Şehitkamil Belediye Başkanı Umut Yılmaz ile GTO Başkanı Tuncay Yıldırım arasında yaşanan uygun fiyatlı baklava tartışması aylarca konuşuldu.",
+            "Yıl içinde 300 yataklı Cengiz Gökçek Çocuk Hastanesi yeni binası ve 14 Kasım'da Abdülhamit Han Köprülü Kavşağı ulaşıma kazandırılırken, 27 Eylül'de Nurdağı yolunda 7 kişinin yaşamını yitirdiği kaza şehri yasa boğdu."
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_4bba0e42-9c5a-4279-9021-bf9dc9b71e61.jpg",
+        "title": "Gaziantep 2026'da Neler Yaşadı? İşte Şehre Damga Vuran Olaylar",
+        "category": "BELEDIYE",
+        "district": "Gaziantep",
+        "neighborhood": null,
+        "urgency_score": 7,
+        "explore_score": 47.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_4bba0e42_01.jpg",
+          "state/media/sahinbey_4bba0e42_02.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/gundem/17425867/gaziantep-2026da-neler-yasadi-iste-sehre-damga-vuran-olaylar"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_4bba0e42_01.jpg",
+      "caption": "2026 yılı geride kalırken Gaziantep'te hem kente değer katan büyük yatırımlar hem de kent hafızasında derin iz bırakan kritik gelişmeler peş peşe yaşandı. Ocak ayında havalimanı uçuşlarını saat 19.00'a kadar durduran yoğun kar ve Nurdağı merkezli 4,1 büyüklüğündeki sarsıntıyla başlayan yıl, 6 Şubat depremlerinin Yeşilkent Mezarlığı'ndaki 3. yıl dönümü anmasıyla hüzünlü anlara sahne oldu.\n\nKent gündeminde ekonomi ve adli gelişmeler de geniş yer tuttu. TİM verilerine göre Ocak ayı ihracatı 781 milyon 986 bin dolarda kalırken, 20 Mart'ta sahte yatırım sitelerine yönelik 8 ilde yürütülen ve 2,3 milyar liralık hesap hareketinin saptandığı soruşturmada 14 zanlı tutuklandı. Şehitkamil Belediye Başkanı Umut Yılmaz ile GTO Başkanı Tuncay Yıldırım arasında yaşanan uygun fiyatlı belediye baklavası satışı tartışması ise kentin en çok konuşulan yerel gündemlerinden biri oldu.\n\nYıl boyunca 23 Temmuz'da 300 yataklı Cengiz Gökçek Çocuk Hastanesi yeni binası ve 14 Kasım'da Abdülhamit Han Köprülü Kavşağı hizmete alınırken, 27 Eylül'de Nurdağı yolunda 7 vatandaşımızın yaşamını yitirdiği trafik kazası kenti yasa boğdu. GastroAntep Festivali ve Gaziantep FK yönetimindeki değişimlerle tamamlanan 2026 yılı sizce Gaziantep için nasıl geçti?\n\n📰 Kaynak: Olay Medya\n\n#Gaziantep #GaziantepHaber #Gaziantep2026 #Şahinbey #Şehitkamil #GaziantepGündem #GaziantepFK #GastroAntep",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-28T17:32:33.132968+00:00"
     }
   },
   "seen_articles": {
+    "c147da081dec55df90efbc256eaed94f": "2026-12-28T17:32:35.786494+00:00",
+    "23afd5060168b7213024de9e374b7827": "2026-12-28T17:32:35.786494+00:00",
+    "74984179d47c112338a5c9acc7f80a41": "2026-12-28T17:32:35.786494+00:00",
     "bc512c50b9336c403a1fa380b05b3170": "2026-12-28T15:31:50.067652+00:00",
     "0403b313b873a015f83aaffa718d3134": "2026-12-28T15:31:50.067652+00:00",
     "748755f54635a6865276d4fe50b1585c": "2026-12-28T15:31:50.067652+00:00",
@@ -7281,10 +7271,7 @@
     "5e085e0ba0f83c9ca67cd9c637e69a09": "2026-12-06T21:30:44.382641+00:00",
     "22fc82c42fa9b717e71ebc871de72763": "2026-12-06T21:30:44.382641+00:00",
     "0a7ff9fdd2510af6485e759c860e99ba": "2026-12-06T21:30:44.382641+00:00",
-    "6514813ec1508a7e1ba636d250a685bf": "2026-12-06T21:30:44.382641+00:00",
-    "9edf2fae505de6b9dae03cf415d2211d": "2026-12-06T21:30:44.382641+00:00",
-    "6e14a340fc136a2b45590ed1a59ba10f": "2026-12-06T21:30:44.382641+00:00",
-    "98ca67bc1d3c3d06d79442cff40034da": "2026-12-06T18:08:04.611494+00:00"
+    "6514813ec1508a7e1ba636d250a685bf": "2026-12-06T21:30:44.382641+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
