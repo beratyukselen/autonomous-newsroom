@@ -1,152 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "6d23789c-a702-4bc4-b694-a600757cbf79": {
-      "id": "6d23789c-a702-4bc4-b694-a600757cbf79",
-      "cluster_id": "4ddc6c6b-e148-43ed-87df-e6225bf2f35c",
-      "category": "BELEDIYE",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "OCEAN_CIVIC",
-        "trace_id": "690c7737-9567-4eea-bc99-ecea20595471",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "OCEAN_CIVIC",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "ŞAHİNBEY'E DEV YATIRIM",
-          "headline_white": "GENÇLERE 6 BİN 200 M²",
-          "headline_accent": "DEV KÜTÜPHANE GELİYOR",
-          "subheadline": "Şahinbey Belediyesi'nden gençlerin eğitimine dev destek: 1.000 kişilik kapasitesi, 6 ayrı salonu ve kitap kafesiyle modern gençlik kütüphanesi yükseliyor.",
-          "background_image": "state/media/backgrounds/bg_4ddc6c6b-e148-43ed-87df-e6225bf2f35c.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "pin",
-              "highlight_title": "6.200 M² ALAN",
-              "body_text": "Geniş ve modern kompleks"
-            },
-            {
-              "icon": "user",
-              "highlight_title": "1.000 KİŞİLİK",
-              "body_text": "Aynı anda çalışma imkanı"
-            },
-            {
-              "icon": "star",
-              "highlight_title": "6 SALON VE KAFE",
-              "body_text": "Bireysel ve grup alanları"
-            }
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_4ddc6c6b-e148-43ed-87df-e6225bf2f35c.jpg",
-        "title": "Belediyemizden Gençlere 6 Bin 200 Metrekarelik Dev Kütüphane",
-        "category": "BELEDIYE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 7,
-        "explore_score": 55.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_4ddc6c6b.jpg"
-        ],
-        "source_urls": [
-          "https://www.iha.com.tr/gaziantep-haberleri/sahinbey-belediyesinden-genclere-6-bin-200-metrekarelik-dev-kutuphane-531195793"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_4ddc6c6b.jpg",
-      "caption": "Şahinbey Belediyesi, gençlerin eğitim ve araştırma olanaklarını güçlendirmek amacıyla dev bir yatırımı hayata geçiriyor.\n\nToplam 6 bin 200 metrekarelik geniş bir alana kurulacak olan 'Şahinbey Gençlik Kütüphanesi', aynı anda 1.000 kişiye hizmet verebilecek devasa bir kapasiteye sahip olacak. Tesis bünyesinde bireysel ve grup çalışmalarına özel olarak tasarlanmış 6 ayrı çalışma salonu ile öğrencilerin mola verebileceği modern bir kitap kafe bulunacak.\n\nProjeye ilişkin açıklamada bulunan Şahinbey Belediye Başkanı Mehmet Tahmazoğlu, ilçedeki eğitim altyapısını daha da yukarı taşıyacak bu merkezin gençlere konforlu bir ders çalışma ortamı sunacağını ifade etti.\n\nSizce ilçemizde gençlerin en çok ihtiyaç duyduğu benzeri sosyal ve eğitim alanları hangileri?\n\n📰 Kaynak: İHA\n\n#sahinbey #gaziantep #mehmettahmazoglu #kutuphane #egitim #genclik #sahinbeybelediyesi #sondakika",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "18164338888512049",
-      "published_at": "2026-12-14T12:38:40.720495+00:00",
-      "created_at": "2026-12-14T12:31:31.861963+00:00"
-    },
-    "84b3c5ea-4245-464f-a36d-8455d66b3a7b": {
-      "id": "84b3c5ea-4245-464f-a36d-8455d66b3a7b",
-      "cluster_id": "9503a6b7-bfe0-49f8-8399-0531d7153c46",
-      "category": "ECZANE",
-      "template_type": "PHARMACY_DUTY",
-      "template_payload": {
-        "card_payload": {
-          "template_type": "PHARMACY_DUTY",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "city_badge": "GAZİANTEP",
-          "district_title": "ŞAHİNBEY",
-          "slogan": "Sağlığınız Her Zaman Önceliğimiz",
-          "duty_start_label": "14 ARALIK 2026 PAZARTESİ AKŞAMINDAN",
-          "duty_end_label": "15 ARALIK 2026 SALI SABAHINA KADAR",
-          "background_image": null,
-          "pharmacies": [
-            {
-              "name": "EKREM ECZANESİ",
-              "address": "Ünaldı Mah. Hasip Dürri Cad. No:2/A (Bacımoğlu-Uzunçarşı-Kebap Civarı Halı Perde Hanı Karşısı)",
-              "phone": "0 (342) 225-82-82"
-            },
-            {
-              "name": "YÖRE ECZANESİ",
-              "address": "Gümüştekin Mahallesi Kuyucak Caddesi No:79/A (CUMHURİYET ASM KARŞISI HOŞGÖR İ.Ö.O YANI 19 MAYIS LİSESİ CİVARI))",
-              "phone": "0 (342) 251-68-00"
-            },
-            {
-              "name": "LIMON ECZANESI",
-              "address": "KIBRIS MAH. ÖZDEMİRBEY CAD. AKASYA KONUTLARI B BLOK NO:26/BC (DÜZTEPE YAŞAM HASTANESİ ÇAPRAZI)",
-              "phone": "0 (507) 663-66-33"
-            },
-            {
-              "name": "BİNEVLER ÇİĞDEM ECZANESİ",
-              "address": "23 NISAN MAH. ÜNIVERSITE BLV. 223/C (ŞAHİNBEY POLİS MERKEZİ YANI)",
-              "phone": "0 (342) 336-08-17"
-            },
-            {
-              "name": "OKAN ECZANESİ",
-              "address": "İbn-i Sina Mahallesi 400 Nolu Cadde No:81/CC (Şehir Hastanesi Acil Karşısı, İbn-i Sina Tramvay Durağı Önü)",
-              "phone": "0 (530) 761-80-27"
-            },
-            {
-              "name": "SAGLIK ECZANESİ",
-              "address": "Beştepe Mahallesi Gaziantep Onkoloji Hastanesi Yanı",
-              "phone": "0 (342) 472-00-64"
-            },
-            {
-              "name": "ZUHAL CENGİZ ECZANESİ",
-              "address": "GAZİANTEP ÜNİVERSİTE HASTANESİ POLİKLİNİKLER KARŞISI 15 Temmuz Mahallesi 148255 Nolu Cadde No:6/F",
-              "phone": "0 (536) 770-87-00"
-            },
-            {
-              "name": "YAVUZ ECZANESİ",
-              "address": "KARATAŞ MH 103418 NOLU CD (Barbaros Ersaatçi Cami Arkası-Bağlarbaşı ASM Karşısı-Karataş 1 Tramvay Durağı Yakını)",
-              "phone": "0 (549) 377-20-30"
-            }
-          ]
-        },
-        "title": "14 ARALIK 2026 PAZARTESİ AKŞAMINDAN — Şahinbey Nöbetçi Eczaneler",
-        "category": "ECZANE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 60.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_pharmacy_20261214_1731.jpg"
-        ],
-        "source_urls": [
-          "https://www.gaziantepeo.org.tr/nobetci-eczaneler"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_pharmacy_20261214_1731.jpg",
-      "caption": "💊 14 ARALIK 2026 PAZARTESİ AKŞAMINDAN — Gaziantep Şahinbey Nöbetçi Eczaneleri\n\nŞahinbey ilçemizde bugün nöbetçi olan 8 eczanenin güncel adres ve telefon bilgileri görselde yer almaktadır. 🏥\n\nAcil şifalar dileriz. İhtiyacı olabilecek sevdiklerinizle paylaşmayı ve kaydetmeyi unutmayın! 👇\n\n📰 Kaynak: Gaziantep Eczacı Odası\n\n#şahinbey #gaziantep #nöbetçieczane #şahinbeynöbetçieczane #sahinbeysondakika",
-      "approval_status": "AUTO_APPROVED",
-      "instagram_media_id": "17966852412035358",
-      "published_at": "2026-12-14T14:31:31.095079+00:00",
-      "created_at": "2026-12-14T14:31:23.191523+00:00"
-    },
     "172e115e-6ee3-4f5e-9141-007256a83fa9": {
       "id": "172e115e-6ee3-4f5e-9141-007256a83fa9",
       "cluster_id": "39570746-1c58-441f-99a3-4c662b68d125",
@@ -6772,9 +6626,69 @@
       "instagram_media_id": "18458731213135036",
       "published_at": "2026-12-28T14:31:39.362670+00:00",
       "created_at": "2026-12-28T14:31:39.362754+00:00"
+    },
+    "288043d1-2731-4d31-bc1f-30c7e4c959a0": {
+      "id": "288043d1-2731-4d31-bc1f-30c7e4c959a0",
+      "cluster_id": "bcba33b3-1ac3-446e-9b2a-bfd0a1a3f21b",
+      "category": "BELEDIYE",
+      "template_type": "VIRAL_CAROUSEL",
+      "template_payload": {
+        "theme": "EMERALD_GOOD",
+        "trace_id": "5e3b4036-7855-45a8-809e-1b984d2e062d",
+        "card_payload": {
+          "template_type": "VIRAL_CAROUSEL",
+          "theme": "EMERALD_GOOD",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "cover_image": "https://foto.sondakika.com/crop/550x345/webp/haber/2026/12/28/sahinbey-belediyesi-hayvan-yetistiricilerine-20569376_sd.jpg",
+          "hook_headline": "HAYVAN YETİŞTİRİCİLERİNE 7 BİN TON YEM DESTEĞİ",
+          "hook_subheadline": "ÜRETİCİYE DEV DESTEK",
+          "detail_lead": "Şahinbey Belediyesi ile Valilik arasında imzalanan yeni protokolle yetiştiricilere 7 bin ton yem sağlanacak; toplam destek 64 bin tonu aştı.",
+          "detail_paragraphs": [
+            "Şahinbey Belediyesi, kırsalda üretimi canlandırmak ve yetiştiricilerin girdi maliyetlerini hafifletmek amacıyla 7 bin tonluk yeni yem desteği protokolünü hayata geçirdi. Protokol imza töreni, Gaziantep Valisi Tuncay Akkoyun ve Şahinbey Belediye Başkanı Mehmet Tahmazoğlu'nun katılımıyla yapıldı.",
+            "Törende konuşan Başkan Mehmet Tahmazoğlu, 8 yıldır çiftçi ve yetiştiricilere yüzde 50 hibeli tohum, fide, gübre ve yem sağlandığını belirterek bu protokolle birlikte ilçede ulaşılan toplam yem desteğinin 64 bin 425 tona çıktığını vurguladı. Destekler sayesinde ekili alan 80 bin dekardan 320 bin dekara ulaşırken, hayvan varlığı da yüzde 50 arttı.",
+            "İl Tarım ve Orman Müdürü İbrahim Sağlam ise daha önce 2 bin ton gübre ile bin 800 ton buğday ve arpa tohumunun dağıtıldığını hatırlatarak, 161 ton nohut tohumunun ocak ayının ilk haftasında çiftçilere dağıtılacağını duyurdu."
+          ]
+        },
+        "background_image": "https://foto.sondakika.com/crop/550x345/webp/haber/2026/12/28/sahinbey-belediyesi-hayvan-yetistiricilerine-20569376_sd.jpg",
+        "title": "Hayvan yetiştiricilerine 7 bin tonluk yem desteği Şahinbey Belediyesi'nden gelecek",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 7,
+        "explore_score": 79.0,
+        "source_count": 5,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_bcba33b3_01.jpg",
+          "state/media/sahinbey_bcba33b3_02.jpg"
+        ],
+        "source_urls": [
+          "https://www.sondakika.com/guncel/haber-hayvan-yetistiricilerine-7-bin-tonluk-yem-destegi-20569377/",
+          "https://www.haberler.com/guncel/sahinbey-belediyesi-hayvan-yetistiricilerine-7-bin-20569376-haberi/",
+          "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQzFDb0JadEozdTFBOVJCREFBX1FfOEVORnV0TGEzQjhKM2ItcDFIamVpdzhTQUpkSXk5cjVuenlpM3BSdFJRVS1kQjk1VUNhLUx1allNei0xMXdVNEVLNHl3U3gtQm9iakUxaTV6bFo5M0ZETldpSzlMNE9FLWJOTWpYUjV3anljNDR2QXVfMWVKQ0FrSHBtVnhoN2xSbUowMkgyX3ExY08xWWs?oc=5",
+          "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdXVyUlZaU01vT0xOTDJ3TktLMl9PX1FidVBOeDRuMVFRakZ1bkJsMlVhWmY3QUVZMFZGZnU1THc1VFBSSG9uQXlOajBISll2VFYzZU1QdGI1Y3FraElhenhnaDZfT2QyMHhyaHdxRnBSV1dyWktBSjlld0JQNGZkc3E5bWVwcUdsdW1vWXQwd0QtOWpfaG9lOXh3TWxIVWhpaWl6ODlVMGZjei1UX0dXNnR3?oc=5",
+          "https://www.olaymedya.com/gaziantephaberler-gaziantep/17425860/sahinbeyden-hayvan-yetistiricilerine-7-bin-ton-yem-destegi"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_bcba33b3_01.jpg",
+      "caption": "Şahinbey Belediyesi, ilçedeki hayvan yetiştiricilerine nefes aldıracak 7 bin tonluk yeni yem desteği protokolünü Gaziantep Valiliği koordinasyonunda imzaladı. Gaziantep Valisi Tuncay Akkoyun ve Şahinbey Belediye Başkanı Mehmet Tahmazoğlu'nun katıldığı törende, tarım ve hayvancılıkta girdi maliyetlerini düşürecek adımlar açıklandı.\n\nBaşkan Mehmet Tahmazoğlu, 8 yıldır aralıksız sürdürülen yüzde 50 hibeli destekler sayesinde Şahinbey'de ekili tarım arazisinin 80 bin dekardan 320 bin dekara ulaştığını, son protokolle birlikte yetiştiriciye sağlanan toplam yem miktarının 64 bin 425 tona yükseldiğini ifade etti. Bu adımlarla hem kayıtlı çiftçi hem de hayvan sayısında yüzde 50'nin üzerinde artış sağlandığı aktarıldı.\n\nİl Tarım ve Orman Müdürü İbrahim Sağlam da üreticilere daha önce teslim edilen 2 bin ton gübre ve bin 800 ton buğday ile arpa tohumuna ek olarak, 161 ton nohut tohumunun ocak ayının ilk haftasında dağıtılacağını bildirdi.\n\nİlçede sağlanan bu tarımsal ve hayvansal hibeler hakkında siz ne düşünüyorsunuz?\n\n📰 Kaynak: SonDakika.com, Haberler.com, Milliyet\n\n#Gaziantep #Şahinbey #ŞahinbeyBelediyesi #MehmetTahmazoğlu #Tarım #Hayvancılık #GaziantepHaber #ÜreticiyeDestek",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-28T15:31:47.906772+00:00"
     }
   },
   "seen_articles": {
+    "bc512c50b9336c403a1fa380b05b3170": "2026-12-28T15:31:50.067652+00:00",
+    "0403b313b873a015f83aaffa718d3134": "2026-12-28T15:31:50.067652+00:00",
+    "748755f54635a6865276d4fe50b1585c": "2026-12-28T15:31:50.067652+00:00",
+    "f42774a7286d6b449062d751b1e66e5a": "2026-12-28T15:31:50.067652+00:00",
+    "90cd65a10f682720e26da6b28a063579": "2026-12-28T15:31:50.067652+00:00",
+    "1bc4c8692b8a94d070253eb0ffbbbbe2": "2026-12-28T15:31:50.067652+00:00",
+    "77c41a23c6d7e56cb6137bb42c9ab502": "2026-12-28T15:31:50.067652+00:00",
     "5aebb9147fd3c71677eb03b07142d5a6": "2026-12-28T12:31:33.747731+00:00",
     "1240e2487bc7df6d79b9aee2df3d2628": "2026-12-28T12:31:33.747731+00:00",
     "6d883fd96cd3f4af9e069e7797c072c2": "2026-12-28T09:31:28.352637+00:00",
@@ -7367,14 +7281,7 @@
     "6514813ec1508a7e1ba636d250a685bf": "2026-12-06T21:30:44.382641+00:00",
     "9edf2fae505de6b9dae03cf415d2211d": "2026-12-06T21:30:44.382641+00:00",
     "6e14a340fc136a2b45590ed1a59ba10f": "2026-12-06T21:30:44.382641+00:00",
-    "98ca67bc1d3c3d06d79442cff40034da": "2026-12-06T18:08:04.611494+00:00",
-    "364c06bca5ad395352a8c653a91d2701": "2026-12-06T17:31:23.812386+00:00",
-    "51eda9d18f71b7d91e5e1bf1e80edc0e": "2026-12-06T15:31:34.126643+00:00",
-    "2346d4171e6473573f05a9d9ff3356cd": "2026-12-06T15:31:34.126643+00:00",
-    "69f1e7d5b5f93915feaf1a9ff659ccee": "2026-12-06T15:31:34.126643+00:00",
-    "e219064f352b77a71cdec8cf2f3dbdff": "2026-12-06T15:31:34.126643+00:00",
-    "5293f265dedd9e39a7343c6c3916239a": "2026-12-06T13:45:19.678600+00:00",
-    "cca8f80875f41c875c4c9500c140cf19": "2026-12-06T13:45:19.678600+00:00"
+    "98ca67bc1d3c3d06d79442cff40034da": "2026-12-06T18:08:04.611494+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
