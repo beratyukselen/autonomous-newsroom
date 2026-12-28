@@ -1,68 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "9d8a678c-47de-47a4-b8da-c144d070f7d1": {
-      "id": "9d8a678c-47de-47a4-b8da-c144d070f7d1",
-      "cluster_id": "0e334dd0-fb7d-422f-9780-1d4900a8b4c7",
-      "category": "HAVA",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "AMBER_UTILITY",
-        "trace_id": "d0b275e8-5763-4617-a0a1-fba571225e60",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "AMBER_UTILITY",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / SON DAKİKA",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "METEOROLOJİ UYARDI",
-          "headline_white": "GAZİANTEP VE ÇEVRESİNDE",
-          "headline_accent": "YAĞIŞ ALARMI VERİLDİ",
-          "subheadline": "Meteoroloji Genel Müdürlüğü, Gaziantep, Kilis ve Adıyaman genelinde yağışlı havanın etkili olacağını duyurarak buzlanma ve don uyarısı yaptı.",
-          "background_image": "state/media/backgrounds/bg_0e334dd0-fb7d-422f-9780-1d4900a8b4c7.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "droplet",
-              "highlight_title": "Bölgesel Yağış",
-              "body_text": "Gaziantep, Kilis ve Adıyaman hattında gün boyu yağış bekleniyor."
-            },
-            {
-              "icon": "road",
-              "highlight_title": "Buzlanma ve Don",
-              "body_text": "Sabah ve gece saatlerinde iç kesimlerde don ve sis riski bulunuyor."
-            },
-            {
-              "icon": "info",
-              "highlight_title": "Hava Sıcaklığı",
-              "body_text": "Kuzey ve iç kesimlerde sıcaklıklar mevsim normallerinin altında."
-            }
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_0e334dd0-fb7d-422f-9780-1d4900a8b4c7.jpg",
-        "title": "Gaziantep ve yurtta yağışlı gün: İç kesimlerde kar, kıyılarda sağanak uyarısı",
-        "category": "HAVA",
-        "district": "Gaziantep",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 52.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_0e334dd0.jpg"
-        ],
-        "source_urls": [
-          "https://www.olaymedya.com/yasam/17425467/gaziantep-ve-yurtta-yagisli-gun-ic-kesimlerde-kar-kiyilarda-saganak-uyarisi"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_0e334dd0.jpg",
-      "caption": "Meteoroloji Genel Müdürlüğü, Gaziantep ve bölge illeri için yeni hava durumu raporunu yayımladı. Yapılan son değerlendirmelere göre Gaziantep, Kilis ve Adıyaman genelinde yağışlı hava dalgası etkisini gösteriyor. Yağışların Akdeniz kıyılarında gök gürültülü sağanak, iç ve yüksek rakımlı noktalarda ise karla karışık yağmur ve kar şeklinde olacağı tahmin ediliyor.\n\nHava sıcaklıklarının kuzey ve iç kesimlerde mevsim normallerinin altında, diğer bölgelerde ise normaller civarında seyredeceği kaydedildi. Meteoroloji yetkilileri, özellikle sabahın ilk saatleri ve gece boyunca iç kesimlerde oluşabilecek don, buzlanma, pus ve sis hadiselerine karşı sürücülerin takip mesafesini korumaları ve tedbirli olmaları çağrısında bulundu.\n\nSiz bugün bulunduğunuz mahallede yağış veya soğuk havayı hissettiniz mi? Yollardaki durumu nasıl değerlendiriyorsunuz?\n\n📰 Kaynak: Olay Medya\n\n#Gaziantep #GaziantepHaber #HavaDurumu #Meteoroloji #GaziantepSondakika #Şahinbey #Şehitkamil #Kilis",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "18028451255931035",
-      "published_at": "2026-12-14T09:32:31.781395+00:00",
-      "created_at": "2026-12-14T09:31:35.824014+00:00"
-    },
     "6d23789c-a702-4bc4-b694-a600757cbf79": {
       "id": "6d23789c-a702-4bc4-b694-a600757cbf79",
       "cluster_id": "4ddc6c6b-e148-43ed-87df-e6225bf2f35c",
@@ -6743,9 +6681,73 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-28T09:31:26.132677+00:00"
+    },
+    "4946e312-c27c-4f9c-b881-2fbc8b7c1616": {
+      "id": "4946e312-c27c-4f9c-b881-2fbc8b7c1616",
+      "cluster_id": "083fd4f3-fa5c-47b7-ae52-d11925d423b7",
+      "category": "ASAYIS",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "8c78af4c-a59f-4be3-9051-f750ac5bddc6",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "ŞAHİNBEY / HACIBABA MAHALLESİ",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "ŞAHİNBEY'DE EV YANGINI",
+          "headline_accent": "12 KİŞİ HASTANELİK OLDU",
+          "subheadline": "Hacıbaba Mahallesi 31007 Sokak'ta çıkan yangında dumandan etkilenen 7'si çocuk 12 kişi sağlık ekiplerince hastaneye kaldırıldı.",
+          "background_image": "state/media/backgrounds/bg_083fd4f3-fa5c-47b7-ae52-d11925d423b7.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "Hacıbaba Mahallesi",
+              "body_text": "31007 Sokak'taki bir evde henüz bilinmeyen nedenle alevler yükseldi."
+            },
+            {
+              "icon": "flame",
+              "highlight_title": "Kontrol Altına Alındı",
+              "body_text": "İtfaiyenin müdahalesiyle yangın çevre binalara sıçramadan söndürüldü."
+            },
+            {
+              "icon": "hospital",
+              "highlight_title": "12 Kişi Tedavide",
+              "body_text": "Yoğun dumandan etkilenen 7 çocuk ve 5 yetişkin hastaneye sevk edildi."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_083fd4f3-fa5c-47b7-ae52-d11925d423b7.jpg",
+        "title": "Gaziantep'te Ev Yangını Paniği: 7'si Çocuk 12 Kişi Hastanelik Oldu!",
+        "category": "ASAYIS",
+        "district": "Şahinbey",
+        "neighborhood": "Hacıbaba Mahallesi",
+        "urgency_score": 9,
+        "explore_score": 71.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_083fd4f3.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/asayis/17425855/gaziantepte-ev-yangini-panigi-7si-cocuk-12-kisi-hastanelik-oldu"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_083fd4f3.jpg",
+      "caption": "Şahinbey ilçesi Hacıbaba Mahallesi 31007 Sokak'ta bulunan bir evde henüz belirlenemeyen bir nedenle yangın çıktı. İhbar üzerine adrese çok sayıda itfaiye, UMKE ve 112 Acil Sağlık ekibi sevk edildi.\n\nİtfaiye ekiplerinin zamanında müdahalesiyle alevler kontrol altına alınarak çevredeki binalara sıçraması engellendi. Yangın sırasında oluşan yoğun dumandan etkilenen 7'si çocuk, 5'i yetişkin olmak üzere toplam 12 kişi, sağlık görevlilerinin ilk müdahalesinin ardından ambulanslarla hastanelere kaldırılarak tedavi altına alındı.\n\nEkiplerin soğutma çalışması tamamladığı ikamette yangının kesin çıkış nedeninin belirlenmesi için teknik inceleme devam ediyor. Mahallenize geçmiş olsun dileklerinizi iletmek ister misiniz?\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #sahinbey #hacibaba #sondakika #gaziantephaber #itfaiye #acilservis #haber",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-28T12:31:31.603531+00:00"
     }
   },
   "seen_articles": {
+    "5aebb9147fd3c71677eb03b07142d5a6": "2026-12-28T12:31:33.747731+00:00",
+    "1240e2487bc7df6d79b9aee2df3d2628": "2026-12-28T12:31:33.747731+00:00",
     "6d883fd96cd3f4af9e069e7797c072c2": "2026-12-28T09:31:28.352637+00:00",
     "da0ed86e7095718f17c1a4b3435d0cc4": "2026-12-28T09:31:28.352637+00:00",
     "4b70e3b1199b3bbe940f77043ed6706d": "2026-12-28T05:31:36.972453+00:00",
@@ -7343,9 +7345,7 @@
     "69f1e7d5b5f93915feaf1a9ff659ccee": "2026-12-06T15:31:34.126643+00:00",
     "e219064f352b77a71cdec8cf2f3dbdff": "2026-12-06T15:31:34.126643+00:00",
     "5293f265dedd9e39a7343c6c3916239a": "2026-12-06T13:45:19.678600+00:00",
-    "cca8f80875f41c875c4c9500c140cf19": "2026-12-06T13:45:19.678600+00:00",
-    "4da02044e41f5878edc15db2fb665304": "2026-12-06T13:40:31.275640+00:00",
-    "d8872243c81595a713dba2fb13a94464": "2026-12-06T13:40:31.275640+00:00"
+    "cca8f80875f41c875c4c9500c140cf19": "2026-12-06T13:45:19.678600+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
