@@ -1,52 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "6456a939-d0c6-4b8e-b252-8a6fddcd38ca": {
-      "id": "6456a939-d0c6-4b8e-b252-8a6fddcd38ca",
-      "cluster_id": "f40875f7-ea61-49eb-9853-5bb8d79be21c",
-      "category": "EKONOMI",
-      "template_type": "QUOTE_VOICE",
-      "template_payload": {
-        "theme": "EMERALD_GOOD",
-        "trace_id": "deda8544-8aa4-4be2-a88a-7e7383e663e3",
-        "card_payload": {
-          "template_type": "QUOTE_VOICE",
-          "theme": "EMERALD_GOOD",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "badge_label": "BAŞKAN TAHMAZOĞLU AÇIKLADI",
-          "quote_text": "“Gaziantep’in en uygun fiyatlı et satışını yapıyoruz. Piyasaya göre yüzde 30’a varan fiyat farkı oluşturduk.”",
-          "speaker_name": "Mehmet Tahmazoğlu",
-          "speaker_role": "Şahinbey Belediye Başkanı",
-          "background_image": "state/media/backgrounds/bg_f40875f7-ea61-49eb-9853-5bb8d79be21c.jpg",
-          "portrait_image": null,
-          "call_to_action": "Mahallenizdeki sorunları DM üzerinden bize iletebilirsiniz."
-        },
-        "background_image": "state/media/backgrounds/bg_f40875f7-ea61-49eb-9853-5bb8d79be21c.jpg",
-        "title": "Başkan Tahmazoğlu: “Gaziantep’in en uygun fiyatlı et satışını yapıyoruz” - Gaziantep Söz",
-        "category": "EKONOMI",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 7,
-        "explore_score": 55.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_f40875f7.jpg"
-        ],
-        "source_urls": [
-          "https://gaziantepsoz.com/baskan-tahmazoglu-gaziantepin-en-uygun-fiyatli-et-satisini-yapiyoruz.html"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_f40875f7.jpg",
-      "caption": "Şahinbey Belediye Başkanı Mehmet Tahmazoğlu, ilçe sakinlerinin temel gıda maddelerine aracısız ve bütçe dostu fiyatlarla ulaşabilmesi amacıyla iki yıl önce hayata geçirilen belediye et satış noktasına dair önemli açıklamalarda bulundu.\n\nTahmazoğlu, Gaziantep'in en uygun fiyatlı et satışını gerçekleştirdiklerini belirterek; tüm kesim ve satış süreçlerinin belediye ekiplerinin sıkı denetimi altında, hijyen standartlarına tam uygun ve vatandaşların gözü önünde yapıldığını ifade etti. Satış noktasındaki etlerin piyasa fiyatlarına kıyasla yüzde 10, yüzde 20 ve yer yer yüzde 30'a varan oranlarda daha ekonomik olduğunu vurgulayan Tahmazoğlu, bu adımın kent genelindeki piyasa fiyatlarını dengelemede kritik bir rol üstlendiğini söyledi.\n\nSiz Şahinbey Belediyesi'nin et satış noktasından alışveriş yaptınız mı? Fiyatları ve hizmeti nasıl buluyorsunuz?\n\n📰 Kaynak: Gaziantep Söz\n\n#sahinbey #gaziantep #mehmettahmazoglu #sahinbeybelediyesi #etsatisi #gaziantepet #gaziantephaber #ekonomi",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "17897168676685116",
-      "published_at": "2026-12-14T08:25:31.589110+00:00",
-      "created_at": "2026-12-14T05:31:44.447330+00:00"
-    },
     "9d8a678c-47de-47a4-b8da-c144d070f7d1": {
       "id": "9d8a678c-47de-47a4-b8da-c144d070f7d1",
       "cluster_id": "0e334dd0-fb7d-422f-9780-1d4900a8b4c7",
@@ -6727,9 +6681,73 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-28T05:31:34.706625+00:00"
+    },
+    "5e20ad28-2a8e-4442-9f55-33f00e2396da": {
+      "id": "5e20ad28-2a8e-4442-9f55-33f00e2396da",
+      "cluster_id": "83dd3591-b9d5-4e52-92fd-bf58992f2cf6",
+      "category": "BELEDIYE",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "AMBER_UTILITY",
+        "trace_id": "c7b8d64c-dc5a-486c-bd9c-f5c8393c9564",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "AMBER_UTILITY",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "ŞAHİNBEY'DE DENETİM",
+          "headline_white": "385 İŞ YERİ DENETLENDİ",
+          "headline_accent": "6 İŞLETME MÜHÜRLENDİ",
+          "subheadline": "Şahinbey Belediyesi Zabıta ekipleri 21-27 Aralık tarihleri arasında ilçe genelinde gerçekleştirdiği gıda ve ruhsat denetimlerinin bilançosunu açıkladı.",
+          "background_image": "https://cdn.olaymedya.com/news/150487.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "check",
+              "highlight_title": "385 İş Yeri İncelendi",
+              "body_text": "21-27 Aralık haftasında hijyen, etiket ve ruhsat kontrolleri yapıldı."
+            },
+            {
+              "icon": "bell",
+              "highlight_title": "147 İşletmeye Uyarı",
+              "body_text": "219 iş yeri temiz çıkarken, eksikliği olan 147 esnafa süre tanındı."
+            },
+            {
+              "icon": "gavel",
+              "highlight_title": "6 Dükkan Kapatıldı",
+              "body_text": "13 işletmeye yasal işlem uygulanırken 6 yer mühürlendi."
+            }
+          ]
+        },
+        "background_image": "https://cdn.olaymedya.com/news/150487.jpg",
+        "title": "Gaziantep'te Gıda Denetimleri Sıkılaştı: 385 İş Yeri Kontrol Edildi",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 60.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_83dd3591.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/gundem/17425849/gaziantepte-gida-denetimleri-sikilasti-385-is-yeri-kontrol-edildi"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_83dd3591.jpg",
+      "caption": "Şahinbey Belediyesi Zabıta Müdürlüğü ekipleri, ilçe genelinde faaliyet gösteren gıda ve ticari işletmelere yönelik 21-27 Aralık tarihleri arasındaki denetim raporunu paylaştı. Bir haftalık süreçte 385 iş yerinde hijyen kuralları, fiyat etiketi uygunluğu ve ruhsat şartları titizlikle kontrol edildi.\n\nSaha kontrollerinde 219 işletmenin mevzuata tam uyum sağladığı belirlenirken, küçük çaplı eksiklikleri bulunan 147 iş yerine uyarı tutanağı düzenlendi. Kuralları ihlal eden 13 işletme hakkında yasal işlem başlatılırken, standartlara uymayan 6 iş yeri ise zabıta ekipleri tarafından mühürlenerek ticari faaliyetten men edildi.\n\nŞahinbey Belediye Başkanı Mehmet Tahmazoğlu, vatandaşların güvenilir gıdaya ulaşması için saha denetimlerinin taviz verilmeden süreceğini açıkladı. Siz mahallenizdeki işletmelerin hijyen ve fiyat denetimlerini yeterli buluyor musunuz?\n\n📰 Kaynak: Olay Medya\n\n#sahinbey #gaziantep #zabita #denetim #sahinbeybelediyesi #mehmettahmazoglu #gaziantephaber #sondakika",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-28T09:31:26.132677+00:00"
     }
   },
   "seen_articles": {
+    "6d883fd96cd3f4af9e069e7797c072c2": "2026-12-28T09:31:28.352637+00:00",
+    "da0ed86e7095718f17c1a4b3435d0cc4": "2026-12-28T09:31:28.352637+00:00",
     "4b70e3b1199b3bbe940f77043ed6706d": "2026-12-28T05:31:36.972453+00:00",
     "e566eefe7d1339f72095c84e1567cc90": "2026-12-28T05:31:36.972453+00:00",
     "520f33028d62af79df1ca4b1834c7717": "2026-12-28T05:31:36.972453+00:00",
@@ -7327,9 +7345,7 @@
     "5293f265dedd9e39a7343c6c3916239a": "2026-12-06T13:45:19.678600+00:00",
     "cca8f80875f41c875c4c9500c140cf19": "2026-12-06T13:45:19.678600+00:00",
     "4da02044e41f5878edc15db2fb665304": "2026-12-06T13:40:31.275640+00:00",
-    "d8872243c81595a713dba2fb13a94464": "2026-12-06T13:40:31.275640+00:00",
-    "8a6ca091aa621689adc8964a8edf0eec": "2026-12-06T12:31:49.710028+00:00",
-    "6b6c0fa71ee0931dcf8c7128e3c23abe": "2026-12-06T12:31:49.710028+00:00"
+    "d8872243c81595a713dba2fb13a94464": "2026-12-06T13:40:31.275640+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
