@@ -6746,6 +6746,32 @@
       "instagram_media_id": "18126430870976762",
       "published_at": "2026-12-28T12:41:04.272775+00:00",
       "created_at": "2026-12-28T12:31:31.603531+00:00"
+    },
+    "ecfef046-8ad2-4777-9d77-df19eaa7bb72": {
+      "id": "ecfef046-8ad2-4777-9d77-df19eaa7bb72",
+      "cluster_id": "782f4391-2bd2-474c-b7d6-2487b81c1e15",
+      "category": "ECZANE",
+      "template_type": "PHARMACY_DUTY",
+      "template_payload": {
+        "title": "28 ARALIK 2026 PAZARTESİ AKŞAMINDAN — Şahinbey Nöbetçi Eczaneler",
+        "is_story_only": true,
+        "utility_kind": "PHARMACY_STORY",
+        "rendered_paths": [
+          "state/media/sahinbey_pharmacy_20261228_1731_story_1.jpg"
+        ],
+        "story_image_path": "state/media/sahinbey_pharmacy_20261228_1731_story_1.jpg",
+        "story_media_id": "18458731213135036",
+        "story_media_ids": [
+          "18458731213135036"
+        ],
+        "category": "ECZANE"
+      },
+      "rendered_image_path": "state/media/sahinbey_pharmacy_20261228_1731_story_1.jpg",
+      "caption": "💊 28 ARALIK 2026 PAZARTESİ AKŞAMINDAN — Gaziantep Şahinbey Nöbetçi Eczaneleri\n\nŞahinbey ilçemizde bugün nöbetçi olan 8 eczanenin güncel adres ve telefon bilgileri görselde yer almaktadır. 🏥\n\nAcil şifalar dileriz. İhtiyacı olabilecek sevdiklerinizle paylaşmayı ve kaydetmeyi unutmayın! 👇\n\n📰 Kaynak: Gaziantep Eczacı Odası\n\n#şahinbey #gaziantep #nöbetçieczane #şahinbeynöbetçieczane #sahinbeysondakika",
+      "approval_status": "AUTO_APPROVED",
+      "instagram_media_id": "18458731213135036",
+      "published_at": "2026-12-28T14:31:39.362670+00:00",
+      "created_at": "2026-12-28T14:31:39.362754+00:00"
     }
   },
   "seen_articles": {
@@ -7396,7 +7422,8 @@
     "morning_brief:20261227": "fbc778f2-d2fe-4bbf-90f1-425fbbfe30f7",
     "quiz_reel:20261227": "d7ca4b31-45b5-4d02-813b-324f72d50007",
     "pharmacy:20261227": "c20def92-3172-4156-9aa1-5eba4c94b6c4",
-    "morning_brief:20261228": "6c6a9c48-2bce-475a-bdf4-d50b2c2db98c"
+    "morning_brief:20261228": "6c6a9c48-2bce-475a-bdf4-d50b2c2db98c",
+    "pharmacy:20261228": "ecfef046-8ad2-4777-9d77-df19eaa7bb72"
   },
   "pending_edits": {},
   "quiz_history": {
