@@ -1,135 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "6d61c9b3-133a-4cb6-b0e1-59e0ec03ad55": {
-      "id": "6d61c9b3-133a-4cb6-b0e1-59e0ec03ad55",
-      "cluster_id": "714f7350-4b07-4697-bbc4-079ea96a2149",
-      "category": "SPOR",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "b57aa50f-bb0b-40bf-a54b-774b40d4cd3a",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / SON DAKİKA",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "GAZİANTEP FK",
-          "headline_white": "KENT DİNAMİKLERİNE ÇAĞRI:",
-          "headline_accent": "YÖNETİME İSTİFA SESLERİ YÜKSELDİ!",
-          "subheadline": "Saha içindeki kronik başarısızlık ve kriz sonrası yönetim ile teknik heyete kenara çekilme çağrısı yapıldı. Valilik, belediyeler ve iş dünyası acil ortak masaya davet edildi.",
-          "background_image": "https://cdn.olaymedya.com/author/150108_b.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "bell",
-              "highlight_title": "İstifa Çağrısı",
-              "body_text": "Yönetim ve teknik heyetin koltukta ısrar etmeyerek kenara çekilmesi talep edildi."
-            },
-            {
-              "icon": "quote",
-              "highlight_title": "Şehrin Onuru",
-              "body_text": "Kötü gidişatın tesadüf olmadığı ve konunun kentin onur meselesi haline geldiği vurgulandı."
-            },
-            {
-              "icon": "pin",
-              "highlight_title": "Ortak Masa",
-              "body_text": "Valilik, milletvekilleri, belediye başkanları ve iş dünyasına kulübe sahip çıkma çağrısı yapıldı."
-            }
-          ]
-        },
-        "background_image": "https://cdn.olaymedya.com/author/150108_b.jpg",
-        "title": "Gaziantep FK İçin Onur Meselesi! Bu Tablo Tesadüf Değil",
-        "category": "SPOR",
-        "district": "Gaziantep",
-        "neighborhood": null,
-        "urgency_score": 7,
-        "explore_score": 47.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_714f7350.jpg"
-        ],
-        "source_urls": [
-          "https://www.olaymedya.com/makale/17425504/gaziantep-fk-icin-onur-meselesi-bu-tablo-tesaduf-degil"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_714f7350.jpg",
-      "caption": "Gaziantep FK'nın ligde ve sahada üst üste aldığı başarısız sonuçlar ile bir türlü aşılamayan yenilgi psikolojisi kentte sabırları taşırdı. Kamuoyunda yükselen ortak seste, mevcut yönetim anlayışı ve teknik heyetle bu derin krizin aşılamayacağı vurgulanarak topyekün istifa ve değişim çağrısı yapıldı.\n\nKulüp yöneticilerine koltuklarını kulübün geleceğinin önüne koymayarak fedakarlık yapmaları ve görevi devretmeleri çağrısında bulunuldu. Ortaya çıkan bu tablonun kesinlikle bir tesadüf olmadığı, meselenin sadece sportif bir başarısızlık değil kentin prestiji ve ortak onuru olduğu kaydedildi.\n\nTakımın sahipsiz bırakılmaması için Gaziantep Valiliği, milletvekilleri, büyükşehir ve ilçe belediye başkanları ile Gaziantep iş dünyasına çağrıda bulunularak, acil şekilde tek bir masa etrafında toplanıp kulübün geleceğini kurtaracak somut bir yol haritasının çizilmesi istendi.\n\nSizce Gaziantep FK'nın bu krizden çıkması için yönetim ve teknik ekip değişmeli mi, şehrin dinamikleri nasıl bir adım atmalı?\n\n📰 Kaynak: Olay Medya\n\n#GaziantepFK #Gaziantep #GaziantepHaber #SüperLig #GaziantepSpor #Futbol #İstifa",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-15T15:32:10.735708+00:00"
-    },
-    "11d3aa0d-1aaa-4459-8d00-dfa0741201d6": {
-      "id": "11d3aa0d-1aaa-4459-8d00-dfa0741201d6",
-      "cluster_id": "714f7350-4b07-4697-bbc4-079ea96a2149",
-      "category": "SPOR",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "OCEAN_CIVIC",
-        "trace_id": "b57aa50f-bb0b-40bf-a54b-774b40d4cd3a",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "OCEAN_CIVIC",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / GAZİANTEP",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "KENTİN ONUR MESELESİ",
-          "headline_white": "GAZİANTEP FK'DA KRİZ DERİNLEŞTİ:",
-          "headline_accent": "TOPYEKÜN İSTİFA ÇAĞRISI!",
-          "subheadline": "Üst üste gelen mağlubiyetler ve sahada aşılmayan yenilgi psikolojisi Gaziantep'te sabırları taşırdı. Taraftar ve kamuoyu yönetim ile teknik heyeti görevi devretmeye çağırıyor.",
-          "background_image": "state/media/backgrounds/bg_6d61c9b3_v1.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "trophy",
-              "highlight_title": "Sahada Çöküş",
-              "body_text": "Ligde peş peşe alınan yenilgiler krizin tesadüf olmadığını ve derinleştiğini gösterdi."
-            },
-            {
-              "icon": "quote",
-              "highlight_title": "Açık Çağrı",
-              "body_text": "Yöneticilerin koltuklarını bırakıp kulübün geleceği için istifa etmeleri istendi."
-            },
-            {
-              "icon": "bell",
-              "highlight_title": "Valiliğe Görev",
-              "body_text": "Takımın sahipsiz kalmaması için Gaziantep Valiliği ve kentin dinamikleri göreve davet edildi."
-            }
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_6d61c9b3_v1.jpg",
-        "title": "Gaziantep FK İçin Onur Meselesi! Bu Tablo Tesadüf Değil",
-        "category": "SPOR",
-        "district": "Gaziantep",
-        "neighborhood": null,
-        "urgency_score": 7,
-        "explore_score": 47.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_6d61c9b3_v1.jpg"
-        ],
-        "source_urls": [
-          "https://www.olaymedya.com/makale/17425504/gaziantep-fk-icin-onur-meselesi-bu-tablo-tesaduf-degil"
-        ],
-        "regen_attempt": 1,
-        "parent_post_id": "6d61c9b3-133a-4cb6-b0e1-59e0ec03ad55",
-        "story_media_id": "18133930669892770",
-        "story_published_at": "2026-12-15T15:34:59.010947+00:00",
-        "story_image_path": "state/media/sahinbey_6d61c9b3_v1_story.jpg"
-      },
-      "rendered_image_path": "state/media/sahinbey_6d61c9b3_v1.jpg",
-      "caption": "Gaziantep FK'nın ligde ve sahada üst üste aldığı başarısız sonuçlar ile bir türlü aşılamayan yenilgi psikolojisi kentte sabırları taşırdı. Kamuoyunda yükselen ortak seste, mevcut yönetim anlayışı ve teknik heyetle bu derin krizin aşılamayacağı vurgulanarak topyekün istifa ve değişim çağrısı yapıldı.\n\nKulüp yöneticilerine koltuklarını kulübün geleceğinin önüne koymayarak fedakarlık yapmaları ve görevi devretmeleri çağrısında bulunuldu. Ortaya çıkan bu tablonun kesinlikle bir tesadüf olmadığı, meselenin sadece sportif bir başarısızlık değil kentin prestiji ve ortak onuru olduğu kaydedildi.\n\nTakımın sahipsiz bırakılmaması için Gaziantep Valiliği, milletvekilleri, büyükşehir ve ilçe belediye başkanları ile Gaziantep iş dünyasına çağrıda bulunularak, acil şekilde tek bir masa etrafında toplanıp kulübün geleceğini kurtaracak somut bir yol haritasının çizilmesi istendi.\n\nSizce Gaziantep FK'nın bu krizden çıkması için yönetim ve teknik ekip değişmeli mi, şehrin dinamikleri nasıl bir adım atmalı?\n\n📰 Kaynak: Olay Medya\n\n#GaziantepFK #Gaziantep #GaziantepHaber #SüperLig #GaziantepSpor #Futbol #İstifa",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "18346295524275041",
-      "published_at": "2026-12-15T15:34:45.757383+00:00",
-      "created_at": "2026-12-15T15:33:21.812566+00:00"
-    },
     "f920c593-d482-4570-9568-dc6624e3b866": {
       "id": "f920c593-d482-4570-9568-dc6624e3b866",
       "cluster_id": "8c34277e-c551-4d3a-bd6c-c125f5229f5a",
@@ -6688,9 +6559,81 @@
       "instagram_media_id": "18090844079319752",
       "published_at": "2026-12-29T15:33:41.550026+00:00",
       "created_at": "2026-12-29T15:32:01.083452+00:00"
+    },
+    "c614553f-d674-442a-b3af-c3f07fffe84a": {
+      "id": "c614553f-d674-442a-b3af-c3f07fffe84a",
+      "cluster_id": "239e87dc-eeda-4720-806a-f819c458506e",
+      "category": "ASAYIS",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "bee5d02e-27d7-4939-8d25-869ac738bae4",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "ŞAHİNBEY / MAVİKENT MAHALLESİ",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "ŞAHİNBEY'DE YANGIN",
+          "headline_white": "DEMİR BORU YÜKLÜ TIR",
+          "headline_accent": "ALEVLERE TESLİM OLDU",
+          "subheadline": "Mavikent Mahallesi'nde sabah saatlerinde seyir halindeki tırda çıkan yangın, itfaiye ekiplerinin müdahalesiyle söndürüldü.",
+          "background_image": "state/media/backgrounds/bg_239e87dc-eeda-4720-806a-f819c458506e.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "Mavikent",
+              "body_text": "Şahinbey Mavikent Mahallesi güzergahında meydana geldi."
+            },
+            {
+              "icon": "flame",
+              "highlight_title": "Alev Aldı",
+              "body_text": "Demir boru yüklü araç seyir halindeyken aniden yanmaya başladı."
+            },
+            {
+              "icon": "check",
+              "highlight_title": "Müdahale",
+              "body_text": "İtfaiye ekipleri alevleri kontrol altına alarak soğutma yaptı."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_239e87dc-eeda-4720-806a-f819c458506e.jpg",
+        "title": "Gaziantep'te demir boru yüklü tır alev alev yandı - Habertürk",
+        "category": "ASAYIS",
+        "district": "Şahinbey",
+        "neighborhood": "Mavikent Mahallesi",
+        "urgency_score": 8,
+        "explore_score": 66.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_239e87dc.jpg"
+        ],
+        "source_urls": [
+          "https://yerel-haberler.haberturk.com/gaziantep-haberleri/gaziantepte-demir-boru-yuklu-tir-alev-alev-yandi-119565742"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_239e87dc.jpg",
+      "caption": "Şahinbey ilçesi Mavikent Mahallesi'nde sabah saatlerinde seyir halinde olan demir boru yüklü bir tırda henüz belirlenemeyen bir nedenle yangın çıktı.\n\nAlevleri fark eden sürücü, aracı hızla yol kenarına çekerek durumu 112 Acil Çağrı Merkezi'ne bildirdi. İhbar üzerine olay yerine polis ve Gaziantep Büyükşehir Belediyesi İtfaiye Daire Başkanlığı ekipleri sevk edildi.\n\nPolis ekipleri çevrede yol ve güvenlik önlemleri alırken, itfaiye görevlileri kısa sürede büyüyen yangına müdahale ederek aracı kontrol altına aldı. Yangının kesin çıkış nedeninin belirlenmesi amacıyla başlatılan inceleme sürüyor.\n\nSizce ağır tonajlı araçlarda bu tür teknik yangınların önüne geçmek için denetimler nasıl olmalı?\n\n📰 Kaynak: Habertürk\n\n#gaziantep #sahinbey #mavikent #gaziantephaber #sondakikagaziantep #itfaiye #asayis",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-29T17:32:05.648828+00:00"
     }
   },
   "seen_articles": {
+    "726812c5f09b6138eb465ced04db6e02": "2026-12-29T17:32:07.697496+00:00",
+    "dae9a125a7e10dd79a506f7e44126f54": "2026-12-29T17:32:07.697496+00:00",
+    "a70d3f02dd683065d664417f9e466d1e": "2026-12-29T17:32:07.697496+00:00",
+    "1f4a7807fc1c72d7578792fe9ec12754": "2026-12-29T17:32:07.697496+00:00",
+    "1fc5e9383e3a3a7ff801118f1f89e4bd": "2026-12-29T17:32:07.697496+00:00",
+    "137442276fce317cdff7f01bbdf0d0fa": "2026-12-29T17:32:07.697496+00:00",
+    "78ccb07003b57692ac016a7e48ca88fd": "2026-12-29T17:32:07.697496+00:00",
+    "d8d798c58b645e864b7836c2e1a7498c": "2026-12-29T17:32:07.697496+00:00",
+    "7665f5c6b95a31a6fc243f2cb427d507": "2026-12-29T17:32:07.697496+00:00",
+    "7ef4031c6ffe7d3a8c2eec56a06808f5": "2026-12-29T17:32:07.697496+00:00",
     "2e6510a4aada6185b6e05a15c4eefb46": "2026-12-29T15:32:03.559539+00:00",
     "dfcdb8ee69c1ac1a5ff3f37fffc82517": "2026-12-29T15:32:03.559539+00:00",
     "6aec7c463872e153e9aa90b3f8cfd334": "2026-12-29T15:32:03.559539+00:00",
@@ -7280,17 +7223,7 @@
     "61ad340502a5c2ddb2e150bf3f6dc28e": "2026-12-07T14:12:41.056957+00:00",
     "fb491dd6626b80c38654efc3949964df": "2026-12-07T14:12:41.056957+00:00",
     "1983b2f9ea21683f6beae28497e06dfd": "2026-12-07T14:12:41.056957+00:00",
-    "3be8eb5be9c514d301ac28a9252089a1": "2026-12-07T12:47:27.762910+00:00",
-    "bcb7aaa37bf986269abc8f58adf091d2": "2026-12-07T12:37:28.045604+00:00",
-    "bd1d1beadd594af36c6271f3c074e6ce": "2026-12-07T12:37:28.045604+00:00",
-    "703f0b7762e994ddb9aa4a8c2deba1e6": "2026-12-07T12:37:28.045604+00:00",
-    "dfa16bbca179d4200d797b0a891aaa16": "2026-12-07T12:37:28.045604+00:00",
-    "0885618f0349bbcac9ba175059b65fe1": "2026-12-07T12:37:28.045604+00:00",
-    "5ac8962fc8753bc0e78c25702f8ccb1e": "2026-12-07T12:37:28.045604+00:00",
-    "731dcd3529cf92b722eaabbae9283910": "2026-12-07T12:37:28.045604+00:00",
-    "4ea7e6f4a716f6a9ebda46b1e32b2a5f": "2026-12-07T12:37:28.045604+00:00",
-    "5d8e916cc84617116c0fb7f04b1d0966": "2026-12-07T12:37:28.045604+00:00",
-    "9e6463bc3f5fb86c914f23609ea0800d": "2026-12-07T12:37:28.045604+00:00"
+    "3be8eb5be9c514d301ac28a9252089a1": "2026-12-07T12:47:27.762910+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
