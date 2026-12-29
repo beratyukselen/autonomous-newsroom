@@ -1,29 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "496b14fe-5ed8-4a6b-a685-3ae8e7121816": {
-      "id": "496b14fe-5ed8-4a6b-a685-3ae8e7121816",
-      "cluster_id": "18f4ee74-4043-49df-bb63-993893eca9bb",
-      "category": "HAVA",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "title": "15 ARALIK 2026 SALI — GÜNAYDIN ŞAHİNBEY",
-        "is_story_only": true,
-        "utility_kind": "MORNING_BRIEF",
-        "rendered_paths": [
-          "state/media/sahinbey_morning_20261215.jpg"
-        ],
-        "story_image_path": "state/media/sahinbey_morning_20261215.jpg",
-        "story_media_id": "18119608577139966",
-        "category": "HAVA"
-      },
-      "rendered_image_path": "state/media/sahinbey_morning_20261215.jpg",
-      "caption": "GÜNAYDIN ŞAHİNBEY — 15 ARALIK 2026 SALI",
-      "approval_status": "AUTO_APPROVED",
-      "instagram_media_id": "18119608577139966",
-      "published_at": "2026-12-15T05:01:40.986530+00:00",
-      "created_at": "2026-12-15T05:01:40.986608+00:00"
-    },
     "75826168-322d-4cd7-94b2-8956c3234395": {
       "id": "75826168-322d-4cd7-94b2-8956c3234395",
       "cluster_id": "1be459c4-0ae3-4fe4-9e86-bbfa79199e64",
@@ -6624,9 +6601,74 @@
       "instagram_media_id": "18123891395100483",
       "published_at": "2026-12-29T05:02:34.923029+00:00",
       "created_at": "2026-12-29T05:02:34.923111+00:00"
+    },
+    "b43ed536-baf2-45c9-ac5a-3f9a735aa42c": {
+      "id": "b43ed536-baf2-45c9-ac5a-3f9a735aa42c",
+      "cluster_id": "b0645a5f-86b8-4491-8a46-aabb075bc114",
+      "category": "SPOR",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "55c15c09-90f4-4047-bd0c-690fc1c61edd",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "TRANSFER GELİŞMESİ",
+          "headline_white": "GAZİANTEP FK'DAN",
+          "headline_accent": "ICARDİ BOMBASI",
+          "subheadline": "Kırmızı-siyahlı yönetimin, Galatasaray'dan ayrılan Arjantinli dünyaca ünlü santrfor Mauro Icardi ve menajeriyle temasa geçtiği öne sürüldü.",
+          "background_image": "state/media/backgrounds/bg_b0645a5f-86b8-4491-8a46-aabb075bc114.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "trophy",
+              "highlight_title": "TEMAS KURULDU",
+              "body_text": "Güvenç Kurtar, kulübün Icardi cephesiyle görüştüğünü açıkladı."
+            },
+            {
+              "icon": "check",
+              "highlight_title": "96 MAÇTA 65 GOL",
+              "body_text": "Arjantinli yıldız Süper Lig'de 65 gol ve 18 asistle oynamıştı."
+            },
+            {
+              "icon": "clock",
+              "highlight_title": "YANIT BEKLENİYOR",
+              "body_text": "Volkan Demirel'in ekibinin teklifine verilecek cevap belirsiz."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_b0645a5f-86b8-4491-8a46-aabb075bc114.jpg",
+        "title": "FLAŞ... FLAŞ... Gaziantep FK Mauro Icardi ile görüşüyor",
+        "category": "SPOR",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 7,
+        "explore_score": 55.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_b0645a5f.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/spor/17425872/flas-flas-gaziantep-fk-mauro-icardi-ile-gorusuyor"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_b0645a5f.jpg",
+      "caption": "Gaziantep FK hücum hattı için spor dünyasını sarsan sürpriz bir transfer iddiası gündeme geldi. Libero TV canlı yayınında değerlendirmelerde bulunan futbol yorumcusu Güvenç Kurtar, kırmızı-siyahlı yönetimin serbest statüde bulunan 33 yaşındaki Arjantinli yıldız golcü Mauro Icardi ve menajeriyle temas kurduğunu açıkladı.\n\nTeknik direktör Volkan Demirel idaresinde Trendyol Süper Lig'de alt sıralardan kurtulmayı amaçlayan Gaziantep FK'nın, hücum bölgesine nokta atışı ve ses getirecek bir takviye planladığı bildirildi. Galatasaray formasıyla ligde ter döktüğü 96 karşılaşmada 65 gol ve 18 asist üreten dünyaca ünlü golcünün kırmızı-siyahlı kulüpten gelen bu adıma ne yanıt vereceği henüz netlik kazanmadı.\n\nSizce Mauro Icardi transferi gerçekleşirse Gaziantep FK ligde nasıl bir performans sergiler?\n\n📰 Kaynak: Olay Medya\n\n#GaziantepFK #Gaziantep #MauroIcardi #Icardi #TransferHaberleri #SüperLig #VolkanDemirel #Futbol",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-29T05:31:42.749727+00:00"
     }
   },
   "seen_articles": {
+    "6f8e22b1cffe67f8980b580ffa6cad4e": "2026-12-29T05:31:45.139270+00:00",
+    "669e0ff166b8a4191bf7a9cae17c8e5b": "2026-12-29T05:31:45.139270+00:00",
+    "aabb136c4a06d57454b9fb5cf1b18183": "2026-12-29T05:31:45.139270+00:00",
     "1b790b4c84b87657e5ba8209585bec86": "2026-12-29T02:09:29.478796+00:00",
     "34a3f9ccb3ce357e06c0b4829bc39432": "2026-12-29T02:09:29.478796+00:00",
     "433ea4bb42af3e716f1261b8376d1462": "2026-12-29T02:09:29.478796+00:00",
@@ -7223,10 +7265,7 @@
     "2941f70ca799e8cba40ab9992727bfaa": "2026-12-07T08:37:33.114391+00:00",
     "204170cae747344ca5c717b145bdf7e1": "2026-12-07T08:37:33.114391+00:00",
     "f0977bf4d4ca18fa927b1e6c0c1da957": "2026-12-07T08:37:33.114391+00:00",
-    "e74f6fc78f8f8cbf724d03c91466aaee": "2026-12-07T08:37:33.114391+00:00",
-    "838cf67ae9ab86db4e135dc842ec9163": "2026-12-07T08:37:33.114391+00:00",
-    "2e3935df391e55bd0f16dc2b9a332c08": "2026-12-07T08:37:33.114391+00:00",
-    "30f2ea796a271f0c5726ad7b6a9a9ea8": "2026-12-07T05:32:08.617568+00:00"
+    "e74f6fc78f8f8cbf724d03c91466aaee": "2026-12-07T08:37:33.114391+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
