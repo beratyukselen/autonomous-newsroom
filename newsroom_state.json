@@ -1,198 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "75826168-322d-4cd7-94b2-8956c3234395": {
-      "id": "75826168-322d-4cd7-94b2-8956c3234395",
-      "cluster_id": "1be459c4-0ae3-4fe4-9e86-bbfa79199e64",
-      "category": "EKONOMI",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "EMERALD_GOOD",
-        "trace_id": "0b7505a1-c68f-4e32-bfcd-cf1b474ea076",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "EMERALD_GOOD",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "GAZİANTEP EMLAK RAPORU",
-          "headline_white": "EN UYGUN KİRALIK EVLER",
-          "headline_accent": "BU 5 MAHALLEDE TOPLANDI",
-          "subheadline": "Gaziantep'te artan kira maliyetlerine karşı bütçe dostu konut arayanlar Şahinbey ve Şehitkamil'deki alternatif semtlere yöneliyor; işte öne çıkan o mahalleler.",
-          "background_image": "state/media/backgrounds/bg_1be459c4-0ae3-4fe4-9e86-bbfa79199e64.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "pin",
-              "highlight_title": "Şahinbey'in 3 Semti",
-              "body_text": "Düztepe, Vatan ve Güzelvadi mahalleleri hem ulaşım kolaylığı hem de müstakil ve esnek bütçeli kiralık alternatifleriyle öne çıkıyor."
-            },
-            {
-              "icon": "pin",
-              "highlight_title": "Şehitkamil Tercihleri",
-              "body_text": "Karşıyaka ana arter bağlantısıyla, Gazikent ise sosyal donatıları ve toplu taşıma ağıyla bütçe dostu kiralıklarda ilk sırada."
-            },
-            {
-              "icon": "info",
-              "highlight_title": "Piyasa Ortalamaları",
-              "body_text": "Kent genelinde ortalama konut satış bedelleri Şehitkamil'de 4,77 milyon TL, Şahinbey'de ise 3,95 milyon TL seviyesinde."
-            }
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_1be459c4-0ae3-4fe4-9e86-bbfa79199e64.jpg",
-        "title": "Gaziantep'te En Ucuz Kiralık Evler Hangi Mahallelerde?",
-        "category": "EKONOMI",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 60.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_1be459c4.jpg"
-        ],
-        "source_urls": [
-          "https://www.olaymedya.com/ekonomi/17425479/gaziantepte-en-ucuz-kiralik-evler-hangi-mahallelerde"
-        ],
-        "story_media_id": "17868470346693299",
-        "story_published_at": "2026-12-15T10:12:26.255197+00:00",
-        "story_image_path": "state/media/sahinbey_1be459c4_story.jpg"
-      },
-      "rendered_image_path": "state/media/sahinbey_1be459c4.jpg",
-      "caption": "Gaziantep genelinde yükselen kira ve konut maliyetleri, ev arayan vatandaşları bütçe dostu semtlere yönlendiriyor. Kent genelinde ortalama konut satış fiyatları Şehitkamil'de 4,77 milyon TL, Şahinbey'de ise 3,95 milyon TL seviyesinde seyrederken; kiralık daire arayışında Şahinbey ve Şehitkamil'in 5 mahallesi sunduğu avantajlarla öne çıkıyor.\n\nŞahinbey ilçesinde çarşı ve pazara yürüme mesafesindeki eski yapı stoku sayesinde dengeli kira fiyatları sunan Düztepe, geniş ailelere hitap eden müstakil konutlarıyla Vatan ve farklı metrekare seçenekleri sağlayan Güzelvadi Mahallesi yoğun talep görüyor. Şehitkamil tarafında ise ana arterlere doğrudan bağlantısıyla Karşıyaka ile okul, sağlık ocağı ve toplu taşıma olanaklarıyla geniş bir alana yayılan Gazikent Mahallesi en güçlü bütçe dostu alternatifleri oluşturuyor.\n\nSizce Gaziantep'te şu an en yaşanabilir ve bütçeye en uygun mahalle hangisi? Kiralarda siz nasıl bir tabloyla karşılaşıyorsunuz?\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #şahinbey #şehitkamil #gaziantepkiralık #düztepe #gazikent #gaziantephaber #gaziantepemlak",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "17999989865840722",
-      "published_at": "2026-12-15T10:12:13.957571+00:00",
-      "created_at": "2026-12-15T05:31:43.119966+00:00"
-    },
-    "0e59438b-4b3c-44ad-8a7d-e008049c13b8": {
-      "id": "0e59438b-4b3c-44ad-8a7d-e008049c13b8",
-      "cluster_id": "d55f2206-2af7-44a7-98e2-0edb097b9205",
-      "category": "ASAYIS",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "726de30f-eaec-470a-a20e-7f401009fbfa",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / SON DAKİKA",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "GAZİANTEP'TE DEV OPERASYON",
-          "headline_accent": "1.314 ARANAN ŞAHIS YAKALANDI!",
-          "subheadline": "Jandarma ve JASAT ekiplerinin kasım ayı boyunca sürdürdüğü nefes kesen operasyonlarda yakalanan şahıslardan 125'i tutuklanarak cezaevine gönderildi.",
-          "background_image": "state/media/backgrounds/bg_d55f2206-2af7-44a7-98e2-0edb097b9205.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "user",
-              "highlight_title": "1.314 Gözaltı",
-              "body_text": "JASAT koordinesinde kasım ayı boyunca il genelinde yakalandı."
-            },
-            {
-              "icon": "gavel",
-              "highlight_title": "125 Tutuklama",
-              "body_text": "Haklarında kesinleşmiş hapis cezası bulunan şahıslar cezaevine gönderildi."
-            },
-            {
-              "icon": "check",
-              "highlight_title": "1.189 Kişi Sevk",
-              "body_text": "İfade işlemleri için aranan şüpheliler adli mercilere çıkarıldı."
-            }
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_d55f2206-2af7-44a7-98e2-0edb097b9205.jpg",
-        "title": "Gaziantep'te dev operasyon: 1.314 aranan şahıs yakalandı",
-        "category": "ASAYIS",
-        "district": "Gaziantep",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 52.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_d55f2206.jpg"
-        ],
-        "source_urls": [
-          "https://www.olaymedya.com/asayis/17425488/gaziantepte-dev-operasyon-1-314-aranan-sahis-yakalandi"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_d55f2206.jpg",
-      "caption": "Gaziantep İl Jandarma Komutanlığı ve JASAT ekipleri, Cumhuriyet Başsavcılığı koordinesinde kasım ayı boyunca il genelinde aranan şahıslara yönelik dev operasyonlara imza attı.\n\nAsayiş ve çeşitli suçlardan aranan kişilere yönelik yürütülen kapsamlı çalışmalar neticesinde tam 1.314 şahıs yakalanarak gözaltına alındı.\n\nİşlemlerinin ardından adli makamlara sevk edilen şüphelilerden, haklarında kesinleşmiş ceza ve yakalama kararı bulunan 125'i tutuklanarak cezaevine teslim edilirken; ifade işlemleri için aranan 1.189 kişi ise savcılık ve mahkemelere sevk edildi.\n\nSizce denetimlerin bu şekilde aralıksız artarak devam etmesi sokak güvenliğine nasıl yansıyor?\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #sondakika #asayiş #jandarma #jasat #operasyon #gaziantephaber #şahinbey",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "18138542767672630",
-      "published_at": "2026-12-15T10:01:47.326741+00:00",
-      "created_at": "2026-12-15T09:31:40.329285+00:00"
-    },
-    "19ab6253-5298-4d10-bd67-bde7c854fe22": {
-      "id": "19ab6253-5298-4d10-bd67-bde7c854fe22",
-      "cluster_id": "e9878a3c-dfb0-44f8-8dbc-babe3e1f09e4",
-      "category": "BELEDIYE",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "599c8466-d283-4cd3-bb22-1c5adb073ea4",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "ŞAHİNBEY'DE DENETİM",
-          "headline_white": "TARİHİ GEÇMİŞ ÜRÜN SATAN",
-          "headline_accent": "O MARKET MÜHÜRLENDİ!",
-          "subheadline": "Şahinbey Belediyesi zabıta ekipleri, denetimlerde aynı kural ihlalini ikinci kez tekrarladığı tespit edilen yerel marketi 7 gün süreyle kapattı.",
-          "background_image": "https://cdn.olaymedya.com/news/150105.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "info",
-              "highlight_title": "İkinci İhlal",
-              "body_text": "Daha önce uyarılan markette yine tarihi geçmiş ürün satıldığı belirlendi."
-            },
-            {
-              "icon": "gavel",
-              "highlight_title": "7 Gün Kapatma",
-              "body_text": "Zabıta ekipleri kural tanımayan işletmenin kapısına mühür vurdu."
-            },
-            {
-              "icon": "user",
-              "highlight_title": "Taviz Yok",
-              "body_text": "Başkan Tahmazoğlu halk sağlığını tehdit edenlere taviz verilmeyeceğini açıkladı."
-            }
-          ]
-        },
-        "background_image": "https://cdn.olaymedya.com/news/150105.jpg",
-        "title": "Şahinbey Zabıtası Aynı İhlali Tekrarlayan Marketi Kapattı",
-        "category": "BELEDIYE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 60.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_e9878a3c.jpg"
-        ],
-        "source_urls": [
-          "https://www.olaymedya.com/gaziantephaberler-gaziantep/17425501/sahinbey-zabitasi-ayni-ihlali-tekrarlayan-marketi-kapatti"
-        ],
-        "story_media_id": "18035639198752145",
-        "story_published_at": "2026-12-15T12:34:12.531125+00:00",
-        "story_image_path": "state/media/sahinbey_e9878a3c_story.jpg"
-      },
-      "rendered_image_path": "state/media/sahinbey_e9878a3c.jpg",
-      "caption": "Şahinbey Belediyesi Zabıta Müdürlüğü ekipleri, ilçe genelinde yürüttüğü gıda denetimlerinde halk sağlığını hiçe sayan bir işletmeye geçit vermedi. Raflarında son kullanma tarihi geçmiş ürünler bulundurup sattığı tespit edilen yerel bir market denetlendi.\n\nEkiplerin yaptığı sicil sorgusunda, söz konusu işletmenin daha önce de aynı kural ihlali nedeniyle resmi işlem gördüğü belirlendi. Hatasında ısrar eden ve uyarılara rağmen tarihi geçmiş gıdaları satmaya devam eden market, zabıta tarafından mühürlenerek 7 gün süreyle kapatıldı.\n\nKonuya ilişkin açıklama yapan Şahinbey Belediye Başkanı Mehmet Tahmazoğlu, vatandaşın sağlığını tehdit eden hiçbir işletmeye taviz verilmeyeceğini ve denetimlerin ilçe genelinde aralıksız sürdürüleceğini vurguladı.\n\nSiz alışveriş yaparken ürünlerin son kullanma tarihini kontrol ediyor musunuz?\n\n📰 Kaynak: Olay Medya\n\n#sahinbey #gaziantep #mehmettahmazoglu #sahinbeybelediyesi #zabita #denetim #halksagligi #gaziantephaber",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "17969000763251498",
-      "published_at": "2026-12-15T12:33:56.609118+00:00",
-      "created_at": "2026-12-15T12:31:23.168010+00:00"
-    },
     "bd9e2742-3b5a-4e5f-97a2-f5c02fa033a0": {
       "id": "bd9e2742-3b5a-4e5f-97a2-f5c02fa033a0",
       "cluster_id": "f8aae0cf-8331-4d44-89f6-f9779fa19f14",
@@ -6729,9 +6537,149 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-29T09:32:07.718672+00:00"
+    },
+    "53b65f1d-7629-432e-9c91-b32c775a2978": {
+      "id": "53b65f1d-7629-432e-9c91-b32c775a2978",
+      "cluster_id": "f8258aa1-4769-49eb-be02-3f620a456748",
+      "category": "EKONOMI",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "0eb33b7c-aec1-4481-b923-45301ee69287",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / OĞUZELİ",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "YENİ TARİFE DUYURULDU",
+          "headline_white": "GAZİANTEP HAVALİMANI OTOPARKINA",
+          "headline_accent": "%30 ZAM GELDİ",
+          "subheadline": "1 Ocak 2027 itibarıyla açık otoparkta otomobillerin günlük park bedeli 280 liradan 365 liraya yükseltildi.",
+          "background_image": "state/media/backgrounds/bg_f8258aa1-4769-49eb-be02-3f620a456748.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "calendar",
+              "highlight_title": "Geçerlilik",
+              "body_text": "Yeni otopark tarifesi 1 Ocak 2027 itibarıyla yürürlüğe girecek."
+            },
+            {
+              "icon": "road",
+              "highlight_title": "Otomobil 365 TL",
+              "body_text": "Açık alanda günlük otomobil ücreti 280 TL'den 365 TL'ye çıktı."
+            },
+            {
+              "icon": "info",
+              "highlight_title": "Kapalıya +%20",
+              "body_text": "Kapalı otopark tercihinde açık tarife üzerine %20 ilave alınacak."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_f8258aa1-4769-49eb-be02-3f620a456748.jpg",
+        "title": "Gaziantep Havalimanı Otopark Ücretlerine Zam! 2027 Tarifesi",
+        "category": "EKONOMI",
+        "district": "Oğuzeli",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 52.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_f8258aa1.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/ekonomi/17425880/gaziantep-havalimani-otopark-ucretlerine-zam-2027-tarifesi"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_f8258aa1.jpg",
+      "caption": "Devlet Hava Meydanları İşletmesi (DHMİ), Gaziantep Havalimanı'nda 1 Ocak 2027 tarihinden itibaren uygulanacak yeni otopark tarifesini resmen duyurdu. Yeni düzenlemeyle birlikte havalimanı otopark ücretlerine ortalama yüzde 30 oranında artış yapıldı.\n\nKDV dahil olarak belirlenen yeni tarifeye göre açık otoparkta otomobil, pikap ve minibüslerin günlük park ücreti 280 liradan 365 liraya çıkarıldı. Motosikletlerin günlük park bedeli 140 liradan 185 liraya yükseltilirken; midibüs, otobüs, kamyon ve kamyonetlerin günlük ücreti 385 liradan 505 liraya ulaştı. Kapalı otoparkı tercih eden sürücüler ise açık otopark fiyatlarının yüzde 20 zamlı halini ödeyecek. Aracını 24 saatten uzun süre bırakan yolcular için tam günlerin ardından kalan saatler, günlük tarifenin 24'te biri oranında eklenerek tahsil edilecek.\n\nGaziantep Havalimanı otoparkına yapılan yeni zamları ve belirlenen fiyatları nasıl buldunuz?\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #oguzeli #gaziantephavalimani #dhmi #otopark #ulasim #gaziantephaber",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-29T12:32:21.723450+00:00"
+    },
+    "f8588cd6-5547-4c49-a7db-c859df93e9c7": {
+      "id": "f8588cd6-5547-4c49-a7db-c859df93e9c7",
+      "cluster_id": "ac9c569a-f102-4349-ae6c-91530200e5ce",
+      "category": "BELEDIYE",
+      "template_type": "VIRAL_CAROUSEL",
+      "template_payload": {
+        "media_kind": "REEL",
+        "quiz_topic": "sive",
+        "voice_engine": "gemini-aoede",
+        "video_path": "state/media/sahinbey_quiz_sive_20261229_1532.mp4",
+        "cover_image_path": "state/media/sahinbey_quiz_sive_20261229_1532_cover.jpg",
+        "duration_seconds": 79.21393749999999,
+        "question_count": 10,
+        "quiz_questions": [
+          {
+            "question": "Antep ağzında bahçede veya kırlarda yapılan pikniğe ne denir?",
+            "answer": "Sahre"
+          },
+          {
+            "question": "Gaziantep şivesinde patlıcana halk arasında ne denir?",
+            "answer": "Balcan"
+          },
+          {
+            "question": "Antep ağzında üzüm şırasıyla yapılan pestile ne denir?",
+            "answer": "Bastık"
+          },
+          {
+            "question": "Antep'te bahane üretmeye veya kusur bulmaya ne ad verilir?",
+            "answer": "Mahana"
+          },
+          {
+            "question": "Antep şivesinde seyyar ahşap veya demir merdivene ne denir?",
+            "answer": "Süllüm"
+          },
+          {
+            "question": "Gaziantep'te geleneksel deri yemeni ustasına ne ad verilir?",
+            "answer": "Köşker"
+          },
+          {
+            "question": "Antep şivesinde gövdenin yan veya kaburga tarafına ne denir?",
+            "answer": "Böğür"
+          },
+          {
+            "question": "Antep'te bebeğin ilk dişi çıktığında kaynatılan buğdaya ne denir?",
+            "answer": "Hedik"
+          },
+          {
+            "question": "Antep'te toprak damı sıkıştıran yuvarlak silindir taşa ne denir?",
+            "answer": "Loğ"
+          },
+          {
+            "question": "Gaziantep şivesinde çamaşır veya hamur için kullanılan büyük leğen?",
+            "answer": "Teşt"
+          }
+        ],
+        "title": "🎬 GAZİANTEP ŞİVESİ — Antep şivesini ne kadar biliyorsun?",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 60.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_quiz_sive_20261229_1532_cover.jpg"
+        ],
+        "source_urls": []
+      },
+      "rendered_image_path": "state/media/sahinbey_quiz_sive_20261229_1532_cover.jpg",
+      "caption": "Gaziantep şivesi soru-cevap:\n10 soruda Antep ağzı.\n\nSen kaçını bildin? Skorunu yoruma yaz, arkadaşını etiketle! 👇\n📲 Daha fazlası için @sahinbeysondakika hesabını takip et!\n\n#gaziantepşivesi #antepağzı #gaziantep #şahinbey #şahinbeysondakika #gaziantephaber #bilgiyarışması #sorucevap #keşfet",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-29T12:35:11.550843+00:00"
     }
   },
   "seen_articles": {
+    "b5b212a59ae427183724122482f2fe2b": "2026-12-29T12:32:23.490355+00:00",
+    "a16c3f72f658b731581b4cbc90c94a33": "2026-12-29T12:32:23.490355+00:00",
+    "f3e3aa27013041289bb070c19064db6a": "2026-12-29T12:32:23.490355+00:00",
     "f265ef0c6185e2f2ad57841aea74e881": "2026-12-29T09:32:10.389096+00:00",
     "d9547b352dbd35c7463584f1b8b6cca7": "2026-12-29T09:32:10.389096+00:00",
     "75155d322c7b38d775299da1193faed7": "2026-12-29T09:32:10.389096+00:00",
@@ -7328,10 +7276,7 @@
     "e13e88b4c4740b7d0c90c09f5f7b5078": "2026-12-07T12:37:28.045604+00:00",
     "b79bfc1b32351e8668ad492f659e04e1": "2026-12-07T12:37:28.045604+00:00",
     "154c4d69cd8cf19b7693d42c7cd24774": "2026-12-07T12:37:28.045604+00:00",
-    "775d13d29304efebae91b6e77fef305d": "2026-12-07T09:32:09.071932+00:00",
-    "8163fdce6df97e8edc226aa8e057f98b": "2026-12-07T09:32:09.071932+00:00",
-    "aceda7fe60b7fbd33e0ddd4eb59c51f6": "2026-12-07T09:32:09.071932+00:00",
-    "69ba1a3dbf4391a1d5955c8566e0ae65": "2026-12-07T09:32:09.071932+00:00"
+    "775d13d29304efebae91b6e77fef305d": "2026-12-07T09:32:09.071932+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
@@ -7381,11 +7326,13 @@
     "pharmacy:20261227": "c20def92-3172-4156-9aa1-5eba4c94b6c4",
     "morning_brief:20261228": "6c6a9c48-2bce-475a-bdf4-d50b2c2db98c",
     "pharmacy:20261228": "ecfef046-8ad2-4777-9d77-df19eaa7bb72",
-    "morning_brief:20261229": "14fc2724-9954-4b8c-a87e-3d87357b8dae"
+    "morning_brief:20261229": "14fc2724-9954-4b8c-a87e-3d87357b8dae",
+    "quiz_reel:20261229": "f8588cd6-5547-4c49-a7db-c859df93e9c7"
   },
   "pending_edits": {},
   "quiz_history": {
     "topics": [
+      "sive",
       "sahinbey",
       "spor",
       "gaziantep",
@@ -7395,6 +7342,16 @@
       "sahinbey"
     ],
     "answers": [
+      "Sahre",
+      "Balcan",
+      "Bastık",
+      "Mahana",
+      "Süllüm",
+      "Köşker",
+      "Böğür",
+      "Hedik",
+      "Loğ",
+      "Teşt",
       "Bahçelievler",
       "Şahinbey Millet Kütüphanesi",
       "Mehmet Sait",
