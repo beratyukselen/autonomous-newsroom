@@ -6663,9 +6663,79 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-29T05:31:42.749727+00:00"
+    },
+    "90627757-9ef0-48a2-9c41-33abd0025fb3": {
+      "id": "90627757-9ef0-48a2-9c41-33abd0025fb3",
+      "cluster_id": "364dff41-99dd-4d0d-9834-2fb79917c808",
+      "category": "ELEKTRIK",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "AMBER_UTILITY",
+        "trace_id": "0b826d30-da98-4fea-bdc8-f773b93f556a",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "AMBER_UTILITY",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "PLANLI KESİNTİ",
+          "headline_white": "GAZİANTEP'TE ELEKTRİK",
+          "headline_accent": "KESİNTİSİ PROGRAMI",
+          "subheadline": "Toroslar EDAŞ şebeke yenileme çalışmaları kapsamında Şahinbey ve Şehitkamil dahil 6 ilçede saatlerce enerji verilemeyecek.",
+          "background_image": "state/media/backgrounds/bg_364dff41-99dd-4d0d-9834-2fb79917c808.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "bolt",
+              "highlight_title": "Şahinbey",
+              "body_text": "Almalı, Bozca, Geneyik, Burç Esentepe ve Karaçomak'ta 09.30–12.00 arası kesinti."
+            },
+            {
+              "icon": "clock",
+              "highlight_title": "Şehitkamil",
+              "body_text": "Batıkent'te 09.00–17.00, OSB çevresi ve Atabek'te 11.00–15.00 saatlerinde enerji yok."
+            },
+            {
+              "icon": "pin",
+              "highlight_title": "Diğer İlçeler",
+              "body_text": "Nizip, Nurdağı, Oğuzeli ve Yavuzeli'nde gün boyu planlı bakım çalışmaları sürüyor."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_364dff41-99dd-4d0d-9834-2fb79917c808.jpg",
+        "title": "Gaziantep’te 29 Aralık elektrik kesintisi: Şahinbey ve Şehitkamil’de saatler - dokuzeylul.com",
+        "category": "ELEKTRIK",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 72.0,
+        "source_count": 2,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_364dff41.jpg"
+        ],
+        "source_urls": [
+          "https://dokuzeylul.com/gaziantepte-29-aralik-elektrik-kesintisi-sahinbey-ve-sehitkamilde-saatler",
+          "https://www.gazianteppostasi.com/gundem/29-aralik-2026-gaziantep-te-elektrikler-kesilecek"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_364dff41.jpg",
+      "caption": "Gaziantep'te Toroslar EDAŞ tarafından yürütülen şebeke iyileştirme ve bakım onarım faaliyetleri nedeniyle 29 Aralık tarihinde kentin 6 ilçesinde planlı elektrik kesintileri uygulanıyor.\n\nKesintilerden Şahinbey ilçesinde Almalı, Bozca, Burç Esentepe, Geneyik ve Karaçomak mahalleleri 09.30–12.00 saatleri arasında etkilenirken; Şehitkamil ilçesi Batıkent Mahallesi'nde 09.00–17.00, Atabek ve Başpınar OSB çevresinde ise 11.00–15.00 saatleri arasında enerji kesintisi yapılıyor. Nizip'te Akçakent ve Kızılcakent 09.30–12.00; Nurdağı Şatırhüyük 10.00–17.30; Oğuzeli genelinde 09.00–17.30 arası muhtelif saatlerde ve Yavuzeli'nde 4 mahallede 09.00–17.00 saatlerinde elektrik verilemiyor.\n\nBulunduğunuz mahallede planlanan saatlerde elektrikler kesildi mi?\n\n📰 Kaynak: Toroslar EDAŞ, Gaziantep Postası\n\n#gaziantep #sahinbey #sehitkamil #elektrikkesintisi #toroslaredas #gaziantephaber #sondakikagaziantep #oguzeli",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-29T09:32:07.718672+00:00"
     }
   },
   "seen_articles": {
+    "f265ef0c6185e2f2ad57841aea74e881": "2026-12-29T09:32:10.389096+00:00",
+    "d9547b352dbd35c7463584f1b8b6cca7": "2026-12-29T09:32:10.389096+00:00",
+    "75155d322c7b38d775299da1193faed7": "2026-12-29T09:32:10.389096+00:00",
+    "83433ffea62b0ffb219b7b964b709b67": "2026-12-29T09:32:10.389096+00:00",
+    "e4fe76ea6ac3153b60c1b9cfd0d713b5": "2026-12-29T09:32:10.389096+00:00",
+    "1fe8de8f61ce56613ac49a8610c60089": "2026-12-29T09:32:10.389096+00:00",
+    "8a8e1413373b1ed051ca577f9ca023b7": "2026-12-29T09:32:10.389096+00:00",
     "6f8e22b1cffe67f8980b580ffa6cad4e": "2026-12-29T05:31:45.139270+00:00",
     "669e0ff166b8a4191bf7a9cae17c8e5b": "2026-12-29T05:31:45.139270+00:00",
     "aabb136c4a06d57454b9fb5cf1b18183": "2026-12-29T05:31:45.139270+00:00",
@@ -7258,14 +7328,7 @@
     "775d13d29304efebae91b6e77fef305d": "2026-12-07T09:32:09.071932+00:00",
     "8163fdce6df97e8edc226aa8e057f98b": "2026-12-07T09:32:09.071932+00:00",
     "aceda7fe60b7fbd33e0ddd4eb59c51f6": "2026-12-07T09:32:09.071932+00:00",
-    "69ba1a3dbf4391a1d5955c8566e0ae65": "2026-12-07T09:32:09.071932+00:00",
-    "19eda1bae1e15bc7d352b65105704ac7": "2026-12-07T09:32:09.071932+00:00",
-    "73d0ff3acc1c7067e6ea922d6c5a760e": "2026-12-07T08:37:33.114391+00:00",
-    "f742c8172c8321e1d8933375cca3e294": "2026-12-07T08:37:33.114391+00:00",
-    "2941f70ca799e8cba40ab9992727bfaa": "2026-12-07T08:37:33.114391+00:00",
-    "204170cae747344ca5c717b145bdf7e1": "2026-12-07T08:37:33.114391+00:00",
-    "f0977bf4d4ca18fa927b1e6c0c1da957": "2026-12-07T08:37:33.114391+00:00",
-    "e74f6fc78f8f8cbf724d03c91466aaee": "2026-12-07T08:37:33.114391+00:00"
+    "69ba1a3dbf4391a1d5955c8566e0ae65": "2026-12-07T09:32:09.071932+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
