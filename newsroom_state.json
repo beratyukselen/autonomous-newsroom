@@ -1,88 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "bd9e2742-3b5a-4e5f-97a2-f5c02fa033a0": {
-      "id": "bd9e2742-3b5a-4e5f-97a2-f5c02fa033a0",
-      "cluster_id": "f8aae0cf-8331-4d44-89f6-f9779fa19f14",
-      "category": "ECZANE",
-      "template_type": "PHARMACY_DUTY",
-      "template_payload": {
-        "card_payload": {
-          "template_type": "PHARMACY_DUTY",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "city_badge": "GAZİANTEP",
-          "district_title": "ŞAHİNBEY",
-          "slogan": "Sağlığınız Her Zaman Önceliğimiz",
-          "duty_start_label": "15 ARALIK 2026 SALI AKŞAMINDAN",
-          "duty_end_label": "16 ARALIK 2026 ÇARŞAMBA SABAHINA KADAR",
-          "background_image": null,
-          "pharmacies": [
-            {
-              "name": "FAZİLET ECZANESİ",
-              "address": "Eyüpoğlu mah.Dr.Rauf Yılmazer cad.No:14/C (ŞAHİNBEY AĞIZ VE DİŞ HASTANESİ KARŞISI)",
-              "phone": "0 (342) 232-16-30"
-            },
-            {
-              "name": "ALEV ECZANESİ",
-              "address": "Çağdaş Mh.5 Nolu Sk. N:62/B (60.Yıl Sağlık Ocağı Karşısı)",
-              "phone": "0 (342) 338-45-85"
-            },
-            {
-              "name": "MİR ECZANESİ",
-              "address": "Vatan mah 40 nolu sk no 4 (kazım karabekir okulu yani)",
-              "phone": "0 (342) 271-11-12"
-            },
-            {
-              "name": "BİNEVLER RANA ECZANESİ",
-              "address": "Üniversite Bul. N:142/C (Binevler’de Reno Servisi Yanı)",
-              "phone": "0 (342) 339-65-51"
-            },
-            {
-              "name": "ÖĞÜT ECZANESİ",
-              "address": "Akkent Mahallesi 400 Nolu Cadde No:69/A (Akkent Tranway Durağı Karşısı- Opet Petrol Çaprazı- GAP GROSS İLERİSİ)",
-              "phone": "0 (501) 145-27-95"
-            },
-            {
-              "name": "ZEYNEP TADİK ECZANESİ",
-              "address": "Guneykent mah.universite bulvari 383 /b (universitden burc kavsagina giderken solda)",
-              "phone": "0 (342) 999-58-82"
-            },
-            {
-              "name": "ŞAHİNTEPE ECZANESİ",
-              "address": "Şahintepe mah. 133374 no’lu sokak no:3A/H-3A/G (Karataş 2. Bölge, Ergün Elektrik arkası-Hasan Hoca Efendi cami karşısı)",
-              "phone": "0 (342) 999-12-51"
-            }
-          ]
-        },
-        "title": "15 ARALIK 2026 SALI AKŞAMINDAN — Şahinbey Nöbetçi Eczaneler",
-        "category": "ECZANE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 60.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_pharmacy_20261215_1731.jpg"
-        ],
-        "source_urls": [
-          "https://www.gaziantepeo.org.tr/nobetci-eczaneler"
-        ],
-        "story_media_id": "18084111107396081",
-        "story_published_at": "2026-12-15T14:31:46.006683+00:00",
-        "story_image_path": "state/media/sahinbey_pharmacy_20261215_1731_story.jpg"
-      },
-      "rendered_image_path": "state/media/sahinbey_pharmacy_20261215_1731.jpg",
-      "caption": "💊 15 ARALIK 2026 SALI AKŞAMINDAN — Gaziantep Şahinbey Nöbetçi Eczaneleri\n\nŞahinbey ilçemizde bugün nöbetçi olan 7 eczanenin güncel adres ve telefon bilgileri görselde yer almaktadır. 🏥\n\nAcil şifalar dileriz. İhtiyacı olabilecek sevdiklerinizle paylaşmayı ve kaydetmeyi unutmayın! 👇\n\n📰 Kaynak: Gaziantep Eczacı Odası\n\n#şahinbey #gaziantep #nöbetçieczane #şahinbeynöbetçieczane #sahinbeysondakika",
-      "approval_status": "AUTO_APPROVED",
-      "instagram_media_id": "17924069424542658",
-      "published_at": "2026-12-15T14:31:31.790453+00:00",
-      "created_at": "2026-12-15T14:31:23.966480+00:00"
-    },
     "6d61c9b3-133a-4cb6-b0e1-59e0ec03ad55": {
       "id": "6d61c9b3-133a-4cb6-b0e1-59e0ec03ad55",
       "cluster_id": "714f7350-4b07-4697-bbc4-079ea96a2149",
@@ -6703,9 +6621,78 @@
       "instagram_media_id": "18143606851731081",
       "published_at": "2026-12-29T14:31:42.577019+00:00",
       "created_at": "2026-12-29T14:31:42.577111+00:00"
+    },
+    "ad217ed1-0ea0-4a35-ad0d-0cd880050eb6": {
+      "id": "ad217ed1-0ea0-4a35-ad0d-0cd880050eb6",
+      "cluster_id": "30eb016d-9223-4246-ae4d-1774811c64af",
+      "category": "ASAYIS",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "f8e7c2be-9fdc-40fb-8a03-19b42fe3aa47",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "ŞAHİNBEY / YEŞİLKENT MAHALLESİ",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "ŞAHİNBEY'DE ACI HABER",
+          "headline_white": "ÖZEL ÜNİVERSİTE KAMPÜSÜNDE",
+          "headline_accent": "AKADEMİSYEN VEFAT ETTİ",
+          "subheadline": "Yeşilkent Mahallesi'ndeki üniversite bahçesinde hareketsiz bulunan Dr. Öğr. Üyesi Mehmet Murat Uluğ yaşamını yitirdi.",
+          "background_image": "https://foto.sondakika.com/crop/550x345/webp/haber/2026/12/29/gaziantep-te-universite-bahcesinde-olu-bulunan-20572608_1531_sd.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "Olay Yeri",
+              "body_text": "Yeşilkent Mahallesi havaalanı yolundaki üniversite yerleşkesi."
+            },
+            {
+              "icon": "user",
+              "highlight_title": "Acı Kayıp",
+              "body_text": "İç Mimarlık Bölümü Dr. Öğr. Üyesi Mehmet Murat Uluğ."
+            },
+            {
+              "icon": "info",
+              "highlight_title": "Soruşturma",
+              "body_text": "Yüksekten düşme ve kalp krizi ihtimalleri inceleniyor."
+            }
+          ]
+        },
+        "background_image": "https://foto.sondakika.com/crop/550x345/webp/haber/2026/12/29/gaziantep-te-universite-bahcesinde-olu-bulunan-20572608_1531_sd.jpg",
+        "title": "Gaziantep'te akademisyen üniversitenin bahçesinde ölü bulundu",
+        "category": "ASAYIS",
+        "district": "Şahinbey",
+        "neighborhood": "Yeşilkent Mahallesi",
+        "urgency_score": 8,
+        "explore_score": 90.0,
+        "source_count": 3,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_30eb016d.jpg"
+        ],
+        "source_urls": [
+          "https://www.sondakika.com/3-sayfa/haber-gaziantep-te-universite-bahcesinde-hareketsiz-20572609/",
+          "https://www.sondakika.com/3-sayfa/haber-gaziantep-te-universite-bahcesinde-hareketsiz-20572609/#cmt-box",
+          "https://www.nhaberizmir.com/gaziantepte-universite-bahcesinde-olu-bulundu"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_30eb016d.jpg",
+      "caption": "Gaziantep'in Şahinbey ilçesi Yeşilkent Mahallesi havaalanı yolu üzerinde faaliyet gösteren özel bir üniversitenin bahçesinde acı bir olay yaşandı. Güzel Sanatlar ve Mimarlık Fakültesi İç Mimarlık ve Çevre Tasarımı Bölümü Dr. Öğr. Üyesi Mehmet Murat Uluğ, kampüs yerleşkesinde çevredekiler tarafından hareketsiz halde bulundu.\n\nİhbar üzerine olay yerine intikal eden 112 Acil Sağlık ekiplerinin yaptığı kontroller sonucunda akademisyen Uluğ'un hayatını kaybettiği belirlendi. Polis ekiplerinin kampüs bahçesindeki detaylı incelemelerinin ardından akademisyenin naaşı, kesin ölüm nedeninin tespiti için Gaziantep Adli Tıp Kurumu morguna sevk edildi.\n\nEmniyet birimleri tarafından başlatılan geniş çaplı soruşturma kapsamında yüksekten düşme ve kalp krizi ihtimalleri üzerinde durulurken, kesin sonuç yapılacak otopsi incelemesiyle netleşecek. Merhuma Allah'tan rahmet, ailesine ve üniversite camiasına başsağlığı dileriz.\n\n📰 Kaynak: SonDakika.com, www.nhaberizmir.com\n\n#gaziantep #sahinbey #yesilkent #sondakika #gaziantephaber #akademisyen #asayis",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-29T15:32:01.083452+00:00"
     }
   },
   "seen_articles": {
+    "2e6510a4aada6185b6e05a15c4eefb46": "2026-12-29T15:32:03.559539+00:00",
+    "dfcdb8ee69c1ac1a5ff3f37fffc82517": "2026-12-29T15:32:03.559539+00:00",
+    "6aec7c463872e153e9aa90b3f8cfd334": "2026-12-29T15:32:03.559539+00:00",
+    "0583bd008d9e1f6df532706f54f9af1b": "2026-12-29T15:32:03.559539+00:00",
+    "40066a255da71634727a8a3723d5c1f2": "2026-12-29T15:32:03.559539+00:00",
     "b5b212a59ae427183724122482f2fe2b": "2026-12-29T12:32:23.490355+00:00",
     "a16c3f72f658b731581b4cbc90c94a33": "2026-12-29T12:32:23.490355+00:00",
     "f3e3aa27013041289bb070c19064db6a": "2026-12-29T12:32:23.490355+00:00",
@@ -7300,12 +7287,7 @@
     "731dcd3529cf92b722eaabbae9283910": "2026-12-07T12:37:28.045604+00:00",
     "4ea7e6f4a716f6a9ebda46b1e32b2a5f": "2026-12-07T12:37:28.045604+00:00",
     "5d8e916cc84617116c0fb7f04b1d0966": "2026-12-07T12:37:28.045604+00:00",
-    "9e6463bc3f5fb86c914f23609ea0800d": "2026-12-07T12:37:28.045604+00:00",
-    "f9ab5c8583273216cc8145eca2bef123": "2026-12-07T12:37:28.045604+00:00",
-    "e13e88b4c4740b7d0c90c09f5f7b5078": "2026-12-07T12:37:28.045604+00:00",
-    "b79bfc1b32351e8668ad492f659e04e1": "2026-12-07T12:37:28.045604+00:00",
-    "154c4d69cd8cf19b7693d42c7cd24774": "2026-12-07T12:37:28.045604+00:00",
-    "775d13d29304efebae91b6e77fef305d": "2026-12-07T09:32:09.071932+00:00"
+    "9e6463bc3f5fb86c914f23609ea0800d": "2026-12-07T12:37:28.045604+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
