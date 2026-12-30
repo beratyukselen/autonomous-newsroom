@@ -1,93 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "f920c593-d482-4570-9568-dc6624e3b866": {
-      "id": "f920c593-d482-4570-9568-dc6624e3b866",
-      "cluster_id": "8c34277e-c551-4d3a-bd6c-c125f5229f5a",
-      "category": "HAVA",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "title": "16 ARALIK 2026 ÇARŞAMBA — GÜNAYDIN ŞAHİNBEY",
-        "is_story_only": true,
-        "utility_kind": "MORNING_BRIEF",
-        "rendered_paths": [
-          "state/media/sahinbey_morning_20261216.jpg"
-        ],
-        "story_image_path": "state/media/sahinbey_morning_20261216.jpg",
-        "story_media_id": "18157036411555083",
-        "category": "HAVA"
-      },
-      "rendered_image_path": "state/media/sahinbey_morning_20261216.jpg",
-      "caption": "GÜNAYDIN ŞAHİNBEY — 16 ARALIK 2026 ÇARŞAMBA",
-      "approval_status": "AUTO_APPROVED",
-      "instagram_media_id": "18157036411555083",
-      "published_at": "2026-12-16T05:02:18.368964+00:00",
-      "created_at": "2026-12-16T05:02:18.369031+00:00"
-    },
-    "ec8fdad8-a0a2-42b7-b217-5480587a1283": {
-      "id": "ec8fdad8-a0a2-42b7-b217-5480587a1283",
-      "cluster_id": "6dbec307-14ef-4412-bc3e-842a1721e09d",
-      "category": "BELEDIYE",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "3080e299-8aa0-4fee-b7ff-38778603f30f",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "ŞAHİNBEY'DE DENETİM",
-          "headline_white": "AYNI İHLALİ YİNELEYEN MARKETE",
-          "headline_accent": "7 GÜN KAPATMA CEZASI!",
-          "subheadline": "Şahinbey'de son kullanma tarihi geçmiş ürün satan ve aynı kuralı ikinci kez çiğneyen marketin kepenkleri zabıta ekiplerince 1 hafta süreyle indirildi.",
-          "background_image": "https://foto.sondakika.com/crop/550x345/webp/haber/2026/12/15/gaziantep-sahinbey-de-son-kullanma-tarihi-gec-20528593_sd.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "gavel",
-              "highlight_title": "İkinci İhlal",
-              "body_text": "Tarihi geçmiş ürün satmayı sürdürdüğü tespit edildi."
-            },
-            {
-              "icon": "clock",
-              "highlight_title": "7 Gün Kapatıldı",
-              "body_text": "Zabıta ekipleri marketin faaliyetini 1 hafta durdurdu."
-            },
-            {
-              "icon": "check",
-              "highlight_title": "Taviz Yok",
-              "body_text": "Tahmazoğlu denetimlerin kararlılıkla süreceğini açıkladı."
-            }
-          ]
-        },
-        "background_image": "https://foto.sondakika.com/crop/550x345/webp/haber/2026/12/15/gaziantep-sahinbey-de-son-kullanma-tarihi-gec-20528593_sd.jpg",
-        "title": "Zabıta aynı markete ikinci kez girdi! Bu defa kepenkleri indirdi",
-        "category": "BELEDIYE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 84.0,
-        "source_count": 3,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_6dbec307.jpg"
-        ],
-        "source_urls": [
-          "https://www.sondakika.com/guncel/haber-sahinbey-de-son-kullanma-tarihi-gecmis-urun-satan-20528594/",
-          "https://www.sondakika.com/guncel/haber-sahinbey-de-son-kullanma-tarihi-gecmis-urun-satan-20528594/",
-          "https://www.sondakika.com/guncel/haber-sahinbey-de-son-kullanma-tarihi-gecmis-urun-satan-20528594/#cmt-box"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_6dbec307.jpg",
-      "caption": "Gaziantep'in Şahinbey ilçesinde halk sağlığının korunması amacıyla denetimlerini aralıksız sürdüren Şahinbey Belediyesi Zabıta Müdürlüğü ekipleri, son kullanma tarihi geçmiş ürün satışı yapan bir zincir/yerel markete baskın düzenledi.\n\nEkiplerin yaptığı resmi incelemede, söz konusu marketin aynı kural ihlalini daha önce de gerçekleştirdiği ve hakkında yasal işlem uygulandığı tespit edildi. İkaz ve cezalara rağmen bozuk ve tarihi geçmiş gıda satmaya devam ettiği belirlenen işletmeye, kuralı ikinci kez çiğnemesi nedeniyle 7 gün süreyle kapatma cezası verildi. Zabıta ekipleri işletmenin kepenklerini indirerek ticari faaliyetlerini 1 hafta boyunca mühürledi.\n\nKonuya ilişkin açıklama yapan Şahinbey Belediye Başkanı Mehmet Tahmazoğlu, ilçe genelinde vatandaşların sağlığını tehdit eden unsurlara karşı tavizsiz denetimlerin kararlılıkla sürdürüleceğini ifade etti.\n\nSiz alışveriş yaparken son kullanma tarihlerini kontrol ediyor musunuz? Kararı nasıl buldunuz?\n\n📰 Kaynak: SonDakika.com\n\n#sahinbey #gaziantep #mehmettahmazoglu #zabita #denetim #halksagligi #gaziantephaber #sondakika",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-16T05:31:18.739373+00:00"
-    },
     "6809e0ad-ae95-41cc-90a6-252a692529b7": {
       "id": "6809e0ad-ae95-41cc-90a6-252a692529b7",
       "cluster_id": "4dac832b-8438-4a22-aee6-83d6fbccbbf5",
@@ -6709,9 +6622,76 @@
       "instagram_media_id": "18139240576670552",
       "published_at": "2026-12-30T05:01:54.073979+00:00",
       "created_at": "2026-12-30T05:01:54.074066+00:00"
+    },
+    "b677a823-5e7f-4346-82a4-13ac7c779336": {
+      "id": "b677a823-5e7f-4346-82a4-13ac7c779336",
+      "cluster_id": "28afba0c-0389-4c27-ac63-606cd163f8b2",
+      "category": "EKONOMI",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "d179567e-ee02-4887-9043-fd968a16b719",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "EKONOMİ DUYURUSU",
+          "headline_white": "GAZİANTEP'TE EKMEĞE",
+          "headline_accent": "GRAMAJ AYARI GELDİ",
+          "subheadline": "Fiyatı 15 TL olarak kalan pide ekmeğinin gramajı 175'ten 150 grama düşürüldü; kilogram fiyatı 85,77 TL'den 100 TL'ye yükseldi.",
+          "background_image": "state/media/backgrounds/bg_28afba0c-0389-4c27-ac63-606cd163f8b2.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "info",
+              "highlight_title": "Gramaj İndi",
+              "body_text": "Pide 15 TL'de kaldı ancak gramajı 175'ten 150 grama çekildi."
+            },
+            {
+              "icon": "road",
+              "highlight_title": "Kg Fiyatı 100 TL",
+              "body_text": "Düşüşle birlikte ekmeğin kilogram maliyeti 85,77 TL'den 100 TL'ye çıktı."
+            },
+            {
+              "icon": "check",
+              "highlight_title": "Diğer Ürünler",
+              "body_text": "Lahmacun 12 TL, kepekli pide 20 TL, susamlı pide 27 TL oldu."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_28afba0c-0389-4c27-ac63-606cd163f8b2.jpg",
+        "title": "Gaziantep'te Ekmeğe Zam Geldi... ama GİZLİ...",
+        "category": "EKONOMI",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 9,
+        "explore_score": 65.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_28afba0c.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/gundem/17425896/gaziantepte-ekmege-zam-geldi-ama-gizli"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_28afba0c.jpg",
+      "caption": "Gaziantep Esnaf Odaları Birliği ile Gaziantep Pideciler, Simitçiler ve Yufkacılar Odası tarafından hazırlanan yeni tarifeyle kentteki fırın ve unlu mamullerde gramaj indirimi ile fiyat artışı yürürlüğe girdi.\n\nAlınan karara göre 15 TL'den satılan tırnaklı pide ekmeğinin ve 25 TL'den satılan etli ekmeğin gramajı 175 gramdan 150 grama düşürüldü. Yapılan bu küçülmeyle birlikte pide ekmeğinin kilogram fiyatı 85,77 TL'den 100 TL seviyesine yükseldi. Tarifede 150 gramlık açık lavaşın satış fiyatı 15 TL olarak korunurken; yarım lahmacun ve yarım börek 11 TL'den 12 TL'ye, kepekli ve mısır pide ekmeği 18 TL'den 20 TL'ye, susamlı pide ekmeği ile peynirli yağlı börek çeşitleri ise 25 TL'den 27 TL'ye çıkarıldı.\n\nFiyatı sabit tutup gramajı düşürme formülü hakkında siz ne düşünüyorsunuz? Görüşlerinizi yorumlarda paylaşabilirsiniz.\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #sahinbey #sehitkamil #gaziantephaber #ekmekfiyatı #gaziantepekonomi #fırıncılarodası",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-30T05:31:35.214954+00:00"
     }
   },
   "seen_articles": {
+    "c36c8fa212886041b3870293c17fa139": "2026-12-30T05:31:37.306297+00:00",
+    "3c5dc63e36966c1394e48b1f54e2ced0": "2026-12-30T05:31:37.306297+00:00",
+    "956be47f6c6caaa0b22205948be7b95e": "2026-12-30T05:31:37.306297+00:00",
+    "fa40a87d504e35e671f0e4dcdbe6ed05": "2026-12-30T05:31:37.306297+00:00",
+    "af28e5596bdd220b892970c974aafb49": "2026-12-30T05:31:37.306297+00:00",
     "906717dca57c6710766bdb794f227866": "2026-12-30T00:03:18.395029+00:00",
     "d8698f0a8dac9f0f5f647671fb014715": "2026-12-30T00:03:18.395029+00:00",
     "813923a50c0b24b852e2298b77fa1d11": "2026-12-30T00:03:18.395029+00:00",
@@ -7306,12 +7286,7 @@
     "12fcf5048c46271a362b6ab4267c4faf": "2026-12-07T15:33:09.874728+00:00",
     "f536ac76b38e05d91070961e4ebd3815": "2026-12-07T15:33:09.874728+00:00",
     "1658b977a584f281658903d5ae44c097": "2026-12-07T15:33:09.874728+00:00",
-    "f641c5628c6151d2a1efe13d7b5152af": "2026-12-07T15:33:09.874728+00:00",
-    "04f779cf2a09b91372b3e551b37832e6": "2026-12-07T15:33:09.874728+00:00",
-    "22edcfc10f162a886c018319dfdeb91f": "2026-12-07T15:33:09.874728+00:00",
-    "47fa07cb61f4cfe79a49534340a78845": "2026-12-07T15:33:09.874728+00:00",
-    "14fd4a8314330653e924b18085303201": "2026-12-07T15:33:09.874728+00:00",
-    "b893621673022b0f2a6fd8e00b2c8479": "2026-12-07T14:12:41.056957+00:00"
+    "f641c5628c6151d2a1efe13d7b5152af": "2026-12-07T15:33:09.874728+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
