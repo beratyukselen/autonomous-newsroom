@@ -1,221 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "f1e83229-ec07-4e6e-bb34-d9e433c398f7": {
-      "id": "f1e83229-ec07-4e6e-bb34-d9e433c398f7",
-      "cluster_id": "93acb578-0bb7-453b-a70f-5f6b33d9462e",
-      "category": "ASAYIS",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "4803557a-d1f7-4228-bcff-71a00f2ba4c5",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞEHİTKAMİL",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "GAZİANTEP'TE KANLI HESAPLAŞMA",
-          "headline_white": "KUZEN CİNAYETİNDE SANIK",
-          "headline_accent": "7. KEZ HAKİM KARŞISINDA!",
-          "subheadline": "Şehitkamil Ahmet Ziylan Bulvarı'nda alacak verecek kavgası sonucu kuzeni Mikail U.'yu kalbinden bıçaklayarak öldüren Bekir U., mahkemede 'Kaçmak istedim' diyerek beraatini talep etti.",
-          "background_image": "https://cdn.olaymedya.com/news/150124.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "pin",
-              "highlight_title": "Olay Yeri",
-              "body_text": "Şehitkamil ilçesi Ahmet Ziylan Bulvarı"
-            },
-            {
-              "icon": "user",
-              "highlight_title": "Sanık İfadesi",
-              "body_text": "Kastım yoktu, önümü kesti diyerek tahliye istedi"
-            },
-            {
-              "icon": "gavel",
-              "highlight_title": "Mahkeme Kararı",
-              "body_text": "Sanığın tutukluluğu devam etti, mütalaa bekleniyor"
-            }
-          ]
-        },
-        "background_image": "https://cdn.olaymedya.com/news/150124.jpg",
-        "title": "Gaziantep’te kuzen cinayetinde sanık hakim karşısında",
-        "category": "ASAYIS",
-        "district": "Şehitkamil",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 64.0,
-        "source_count": 2,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_93acb578.jpg"
-        ],
-        "source_urls": [
-          "https://www.olaymedya.com/asayis/17425518/gaziantepte-kuzen-cinayetinde-sanik-hakim-karsisinda",
-          "https://yerel-haberler.haberturk.com/gaziantep-haberleri/gaziantepte-kuzen-cinayetinde-sanik-hakim-karsisinda-119553538"
-        ],
-        "story_media_id": "17927174982466324",
-        "story_published_at": "2026-12-16T12:33:32.982062+00:00",
-        "story_image_path": "state/media/sahinbey_93acb578_story.jpg"
-      },
-      "rendered_image_path": "state/media/sahinbey_93acb578.jpg",
-      "caption": "Gaziantep'in Şehitkamil ilçesi Ahmet Ziylan Bulvarı'nda kuzenler arasında alacak verecek meselesi yüzünden çıkan ve ölümle sonuçlanan kanlı kavganın davasında yeni gelişme yaşandı. Ortak iş yaptıkları öğrenilen kuzenlerden 34 yaşındaki Mikail U.'yu kalbinden bıçaklayarak öldüren 32 yaşındaki tutuklu sanık Bekir U., Gaziantep 1. Ağır Ceza Mahkemesi'nde 7'nci kez hakim karşısına çıktı.\n\nDuruşmaya tutuklu sanık Bekir U., maktul Mikail U.'nun ailesi, taraf avukatları ve tanıklar katıldı. Duruşmada söz alan maktulün yakınları, sanığın en ağır şekilde cezalandırılmasını talep etti. Sanık Bekir U. ise savunmasında maktulün sürekli kendisine musallat olduğunu öne sürerek, olay günü kaçmak istediği sırada maktulün aracıyla önünü kestiğini, öldürme ya da yaralama kastının bulunmadığını ve pişman olduğunu belirterek tahliyesini ve beraatini istedi.\n\nDosyayı inceleyen mahkeme heyeti, sanık Bekir U.'nun tutukluluk halinin devamına karar vererek, dosyanın esas hakkındaki mütalaanın hazırlanması amacıyla Cumhuriyet savcılığına tevdi edilmesine hükmetti.\n\nSizce alacak verecek tartışmalarının bu denli can yakıcı noktalara ulaşmasının önüne nasıl geçilebilir?\n\n📰 Kaynak: Olay Medya, Habertürk\n\n#gaziantep #şehitkamil #asayiş #adliye #cinayet #gaziantephaber #sondakika #mahkeme",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "18426563977155541",
-      "published_at": "2026-12-16T12:33:17.871525+00:00",
-      "created_at": "2026-12-16T12:31:34.619468+00:00"
-    },
-    "9b161869-080b-4f18-aa19-77517a18e7b4": {
-      "id": "9b161869-080b-4f18-aa19-77517a18e7b4",
-      "cluster_id": "e755dd0c-d168-40f1-977b-b7db03b21e8c",
-      "category": "ECZANE",
-      "template_type": "PHARMACY_DUTY",
-      "template_payload": {
-        "card_payload": {
-          "template_type": "PHARMACY_DUTY",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "city_badge": "GAZİANTEP",
-          "district_title": "ŞAHİNBEY",
-          "slogan": "Sağlığınız Her Zaman Önceliğimiz",
-          "duty_start_label": "16 ARALIK 2026 ÇARŞAMBA AKŞAMINDAN",
-          "duty_end_label": "17 ARALIK 2026 PERŞEMBE SABAHINA KADAR",
-          "background_image": null,
-          "pharmacies": [
-            {
-              "name": "ANKARA ECZANESI",
-              "address": "EYÜPOGLU MAH. DEGIRMEN CAD. NO:10. (Ersin Aslan Hastanesi Acil Yanı)",
-              "phone": "0 (342) 232-20-80"
-            },
-            {
-              "name": "ALPER SAHİN ECZANESİ",
-              "address": "Gümüştekin Mah. 11 Nolu Sok No:36/A (19 Mayıs Lisesi Civarı Cumhuriyet Sağlık Ocağı Yanı)",
-              "phone": "0 (342) 336-51-63"
-            },
-            {
-              "name": "ÖZDEMİR ECZANESİ",
-              "address": "Üçoklar Mah. Hasip Durri Cad. No:255 (Ocaklar Karakolu Çaprazı-Yıldız Düğün Salonu Yanı)",
-              "phone": "0 (342) 225-92-92"
-            },
-            {
-              "name": "BURAK ECZANESİ",
-              "address": "Binevler Mahallesi Üniversite Bulvarı No:142B/A (Eski Renault-Dacia) Bayii yanı, Bulvar Kebap karşısı",
-              "phone": "0 (342) 231-73-78"
-            },
-            {
-              "name": "ÖZAY ECZANESİ",
-              "address": "İbni Sina Mh. 190011Nolu Cad No:3FF (Şehir Hastanesi Poliklinikleri Karşısı)",
-              "phone": "0 (342) 230-89-89"
-            },
-            {
-              "name": "AÇIKBAŞ ECZANESİ",
-              "address": "Güneykent Mahallesi 120208 Nolu Cadde No:3/110-111 ÖZEL DEFA LIFE HASTANESi ACİL ÇIKIŞI KARŞISI",
-              "phone": "0 (537) 065-56-59"
-            },
-            {
-              "name": "ORAL ECZANESI",
-              "address": "15 Temmuz Mahallesi Prof Dr. Necmettin Sökücü Caddesi No:6 A, (Gaziantep üniversitesi çocuk acili karşısı)",
-              "phone": "0 (530) 039-83-68"
-            },
-            {
-              "name": "YENI UMUT ECZANESI",
-              "address": "Karataş 1 Bölge (Winmar Karşısı-Barbaros Ersaatçi Camii Arkası)",
-              "phone": "0 (342) 371-60-90"
-            }
-          ]
-        },
-        "title": "16 ARALIK 2026 ÇARŞAMBA AKŞAMINDAN — Şahinbey Nöbetçi Eczaneler",
-        "category": "ECZANE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 60.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_pharmacy_20261216_1731.jpg"
-        ],
-        "source_urls": [
-          "https://www.gaziantepeo.org.tr/nobetci-eczaneler"
-        ],
-        "story_media_id": "18141369877662487",
-        "story_published_at": "2026-12-16T14:31:56.121523+00:00",
-        "story_image_path": "state/media/sahinbey_pharmacy_20261216_1731_story.jpg"
-      },
-      "rendered_image_path": "state/media/sahinbey_pharmacy_20261216_1731.jpg",
-      "caption": "💊 16 ARALIK 2026 ÇARŞAMBA AKŞAMINDAN — Gaziantep Şahinbey Nöbetçi Eczaneleri\n\nŞahinbey ilçemizde bugün nöbetçi olan 8 eczanenin güncel adres ve telefon bilgileri görselde yer almaktadır. 🏥\n\nAcil şifalar dileriz. İhtiyacı olabilecek sevdiklerinizle paylaşmayı ve kaydetmeyi unutmayın! 👇\n\n📰 Kaynak: Gaziantep Eczacı Odası\n\n#şahinbey #gaziantep #nöbetçieczane #şahinbeynöbetçieczane #sahinbeysondakika",
-      "approval_status": "AUTO_APPROVED",
-      "instagram_media_id": "18136065307802656",
-      "published_at": "2026-12-16T14:31:41.549832+00:00",
-      "created_at": "2026-12-16T14:31:30.929433+00:00"
-    },
-    "9b210149-997a-48cd-94c3-7fcc02ee43cf": {
-      "id": "9b210149-997a-48cd-94c3-7fcc02ee43cf",
-      "cluster_id": "5e2e4e69-4722-4fea-b104-2393ba48ef59",
-      "category": "ELEKTRIK",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "AMBER_UTILITY",
-        "trace_id": "d5077b46-8a16-4d86-9d64-d82fbdf93866",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "AMBER_UTILITY",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "PLANLI KESİNTİ",
-          "headline_white": "GAZİANTEP'TE ÇOK SAYIDA BÖLGEDE",
-          "headline_accent": "SAATLER SÜRECEK KESİNTİ!",
-          "subheadline": "16 Aralık Çarşamba günü şebeke bakım ve yenileme çalışmaları nedeniyle birçok cadde ve sokakta 8 saate varan elektrik kesintileri uygulanıyor.",
-          "background_image": "state/media/backgrounds/bg_5e2e4e69-4722-4fea-b104-2393ba48ef59.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "bolt",
-              "highlight_title": "Bakım Çalışması",
-              "body_text": "Şebeke yenileme ve onarım nedeniyle kentin birçok noktasında enerji kesiliyor."
-            },
-            {
-              "icon": "clock",
-              "highlight_title": "8 Saate Varan Süre",
-              "body_text": "Kesintiler 09:00'dan itibaren başlayıp 17:30'a kadar kademeli olarak sürecek."
-            },
-            {
-              "icon": "pin",
-              "highlight_title": "Etkilenen Bölgeler",
-              "body_text": "Şanlıdere, Fikri Paşa, Aslanbey caddeleri ve çevre mahallelerde elektrik kesik."
-            }
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_5e2e4e69-4722-4fea-b104-2393ba48ef59.jpg",
-        "title": "Gaziantep’te o bölgelerde alarm! İşte 16 Aralık 2026 tarihli elektrik kesintisinin detayları - Gaziantep Postası",
-        "category": "ELEKTRIK",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 60.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_5e2e4e69.jpg"
-        ],
-        "source_urls": [
-          "https://www.gazianteppostasi.com/gundem/gaziantep-te-o-bolgelerde-alarm-i-ste-16-aralik-2026-tarihli-elektrik-kesintisinin-detaylari"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_5e2e4e69.jpg",
-      "caption": "Gaziantep genelinde 16 Aralık 2026 Çarşamba günü şebeke iyileştirme ve planlı bakım-onarım çalışmaları nedeniyle kentin geniş bir bölümünde elektrik kesintileri uygulanıyor. Yetkililer, vatandaşların mağduriyet yaşamaması adına elektronik cihazlar ve günlük planlamalar konusunda tedbirli olunması çağrısında bulundu.\n\nKesinti programına göre; 09:00 - 17:00 saatleri arasında Şanlıdere, Fikri Paşa, Aslanbey, Şehit Mehmet Gezelge, Şehit İskan Çakan, Şehit Zeynel Direkçi ve Şehit Ömer Faruk Polat caddeleri ile bağlı sokaklar ve Acar Değirmen mevkisinde elektrik kesintisi yaşanıyor. 10:00 - 17:00 arasında Yenimahale, Arapuşağı, Bayraktepe, Aslan Yaylası, Toplamalar, Karşıyaka ve Katrancı; 09:30 - 17:30 arasında ise Karakuş, Melek, Gökhan, Habeş Efendi, Rüştiye, Özel İdare ve Şehitler sokaklarına enerji verilemiyor.\n\nProgram dahilinde ayrıca 09:00 - 16:30 aralığında Cedid, Savaş, Tekin Geçidi, Soylu, Sokullu, Prof. Dr. Cahit Tanyol, Karkamış, Yalangoz ve Nogaylar bölgeleri elektriksiz kalırken; Sinanpaşa, Adnan Menderes, Turgut Özal, Battalgazi, Hamidiye, Gencolar ve Kömürler mevkilerinde 1,5 saatlik periyotlarla kesintiler uygulanıyor. Çalışmaların tamamlanmasının ardından şebekeye yeniden enerji verilmesi hedefleniyor.\n\nSizin bulunduğunuz sokakta elektrikler kesildi mi, planlanan saatte geldi mi?\n\n📰 Kaynak: Gaziantep Postası\n\n#Gaziantep #Şahinbey #ElektrikKesintisi #GaziantepHaber #GaziantepSondakika #KesintiDuyurusu #GaziantepGündem",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-16T15:31:51.515839+00:00"
-    },
     "fee45e38-bf7e-41bd-a691-cf9ab814af1d": {
       "id": "fee45e38-bf7e-41bd-a691-cf9ab814af1d",
       "cluster_id": "ef4915f6-ffce-4821-ba84-bf4c7ca38846",
@@ -6752,9 +6537,63 @@
       "instagram_media_id": "18121788341276171",
       "published_at": "2026-12-30T14:31:39.352168+00:00",
       "created_at": "2026-12-30T14:31:39.352241+00:00"
+    },
+    "bf636cdc-2700-4eae-984b-b824dcb8b7e7": {
+      "id": "bf636cdc-2700-4eae-984b-b824dcb8b7e7",
+      "cluster_id": "ddc0072c-a20f-4f62-be51-1e5748de3707",
+      "category": "BELEDIYE",
+      "template_type": "VIRAL_CAROUSEL",
+      "template_payload": {
+        "theme": "EMERALD_GOOD",
+        "trace_id": "80aa3117-88f4-4ecb-926f-0654036c2517",
+        "card_payload": {
+          "template_type": "VIRAL_CAROUSEL",
+          "theme": "EMERALD_GOOD",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "cover_image": "https://www.sahinbey.bel.tr/upload/tr/resim/haberyonetimi/30122026170041_1095_582_id_11102.jpg",
+          "hook_headline": "TÜRKİYE'DE ZİRVE DEĞİŞMEDİ EN FAZLA NİKÂH ŞAHİNBEY'DE",
+          "hook_subheadline": "ŞAHİNBEY REKOR KIRDI",
+          "detail_lead": "Gaziantep Şahinbey Belediyesi, Türkiye genelinde tüm il ve ilçe belediyelerini geride bırakarak en fazla nikâh kıyan belediye oldu.",
+          "detail_paragraphs": [
+            "Gaziantep'in en büyük ilçesi olan Şahinbey, evlilik istatistiklerinde Türkiye genelinde zirveye yerleşti.",
+            "Şahinbey Belediyesi Evlendirme Memurluğu verilerine göre, ilçe genelinde kıyılan nikâh sayısı Türkiye'deki tüm il ve ilçe belediyelerini geride bıraktı."
+          ]
+        },
+        "background_image": "https://www.sahinbey.bel.tr/upload/tr/resim/haberyonetimi/30122026170041_1095_582_id_11102.jpg",
+        "title": "Türkiye'nin En Fazla Nikâh Kıyan Belediyesi Şahinbey Oldu",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 6,
+        "explore_score": 50.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_ddc0072c_01.jpg",
+          "state/media/sahinbey_ddc0072c_02.jpg"
+        ],
+        "source_urls": [
+          "https://www.sahinbey.bel.tr/haber/1/11102/turkiyenin-en-fazla-nikâh-kiyan-belediyesi-sahinbey-oldu.aspx"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_ddc0072c_01.jpg",
+      "caption": "Gaziantep Şahinbey Belediyesi, Türkiye genelinde en fazla nikâh kıyan belediye unvanını alarak büyük bir rekora imza attı.\n\nİlçe genelinde kurulan yeni yuvalarla birlikte Şahinbey, evlilik sayılarında Türkiye'nin 81 ilindeki tüm il ve ilçe belediyelerini geride bırakarak zirvedeki yerini tescilledi.\n\nSiz veya yakınlarınız nikâhınızı Şahinbey'de mi kıydınız? İlçe genelindeki bu yoğun evlilik temposunu nasıl değerlendiriyorsunuz?\n\n📰 Kaynak: Şahinbey Belediyesi\n\n#gaziantep #sahinbey #sahinbeybelediyesi #nikah #evlilik #gaziantephaber #sondakika",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-30T15:32:03.026250+00:00"
     }
   },
   "seen_articles": {
+    "a637f52d6d95718c57f7d0f4e4d75473": "2026-12-30T15:32:05.473684+00:00",
+    "1ae55a9c53d520ef4a40353394975773": "2026-12-30T15:32:05.473684+00:00",
+    "377a32c1f02836b15ad50bf1ad7cf443": "2026-12-30T15:32:05.473684+00:00",
+    "287463a0a6de3dc7717c97ff12ae9d95": "2026-12-30T15:32:05.473684+00:00",
+    "046cb3ee5c28d46189b14c8fb5de73ea": "2026-12-30T15:32:05.473684+00:00",
+    "48e632a2406853850d7ecf7dc3fdc085": "2026-12-30T15:32:05.473684+00:00",
     "51074e5161d9d019f50d5b72ae924a50": "2026-12-30T12:32:12.685153+00:00",
     "5961fa8e09ca3b919bc62638af4d29db": "2026-12-30T12:32:12.685153+00:00",
     "dabf0ea9a50c69c1901ff17ae3e040d3": "2026-12-30T12:32:12.685153+00:00",
@@ -7348,13 +7187,7 @@
     "9055a6a961060abccd77e62206b67068": "2026-12-08T09:31:23.065371+00:00",
     "8370fcccb823e3b5e853f2da8279ef34": "2026-12-08T09:31:23.065371+00:00",
     "863676748e634f7807b58323ebb57646": "2026-12-08T09:31:23.065371+00:00",
-    "64ff9ede078c08eb361bc70ded8191c0": "2026-12-08T09:31:23.065371+00:00",
-    "d691d788b2b59d707ea5c5bd3c5484b4": "2026-12-08T05:32:07.790403+00:00",
-    "e17f1f6676f6557b4b66c10474a24a14": "2026-12-08T05:32:07.790403+00:00",
-    "c323fd2c67afa5e22cf4fdbcf0f82822": "2026-12-08T05:32:07.790403+00:00",
-    "15ed0a927c6fd12b6f021209e9917898": "2026-12-08T05:32:07.790403+00:00",
-    "918f24f1f5a55aca38d7eb7167b28670": "2026-12-08T05:32:07.790403+00:00",
-    "547caec9df3f6024c0ae254b690d1047": "2026-12-08T05:32:07.790403+00:00"
+    "64ff9ede078c08eb361bc70ded8191c0": "2026-12-08T09:31:23.065371+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
