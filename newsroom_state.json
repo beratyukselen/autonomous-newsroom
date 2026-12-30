@@ -1,68 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "6809e0ad-ae95-41cc-90a6-252a692529b7": {
-      "id": "6809e0ad-ae95-41cc-90a6-252a692529b7",
-      "cluster_id": "4dac832b-8438-4a22-aee6-83d6fbccbbf5",
-      "category": "HAVA",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "aca044cb-da23-46c1-8915-49a3e8e84df8",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "GAZİANTEP'TE 16 ARALIK'TA",
-          "headline_accent": "OKULLAR TATİL EDİLDİ Mİ?",
-          "subheadline": "Valilik ve kaymakamlıklardan resmi açıklama geldi: Şahinbey ve Şehitkamil başta olmak üzere tüm ilçelerde eğitime kesintisiz devam ediliyor.",
-          "background_image": "https://kayserihabercom.teimg.com/kayserihaber-com/uploads/2026/12/2026/12/kayseride-bir-ilcede-daha-egitime-kar-engeli-ana-yol-ulasima-kapandi-1.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "bell",
-              "highlight_title": "Tatil Kararı Yok",
-              "body_text": "Valilik ve kaymakamlıklarca alınmış bir tatil kararı bulunmuyor."
-            },
-            {
-              "icon": "droplet",
-              "highlight_title": "Hava Koşulları",
-              "body_text": "Gündüz 9, gece 3 derece; yağış ulaşımı olumsuz etkilemiyor."
-            },
-            {
-              "icon": "info",
-              "highlight_title": "Resmi Duyurular",
-              "body_text": "Sosyal medyadaki asılsız iddialara karşı veliler uyarıldı."
-            }
-          ]
-        },
-        "background_image": "https://kayserihabercom.teimg.com/kayserihaber-com/uploads/2026/12/2026/12/kayseride-bir-ilcede-daha-egitime-kar-engeli-ana-yol-ulasima-kapandi-1.jpg",
-        "title": "Gaziantep okullar tatil mi, 16 Aralık'ta kar tatili var mı? Şahinbey ile Şehitkamil'de okul olacak mı? - kayserihaber.com",
-        "category": "HAVA",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 60.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_4dac832b.jpg"
-        ],
-        "source_urls": [
-          "https://www.kayserihaber.com/gaziantep-okullar-tatil-mi-16-aralikta-kar-tatili-var-mi-sahinbey-ile-sehitkamilde-okul-olacak-mi"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_4dac832b.jpg",
-      "caption": "Gaziantep il genelinde etkili olan soğuk ve yağışlı havanın ardından öğrenci ve velilerin merakla takip ettiği kar tatili iddialarına ilişkin resmi durum netleşti. Gaziantep Valiliği ve kaymakamlıklar tarafından 16 Aralık Çarşamba günü için alınmış herhangi bir kar tatili kararı bulunmuyor.\n\nYetkililerden edinilen bilgilere göre; öğrenci nüfusunun yoğun olduğu Şahinbey ve Şehitkamil ilçeleri başta olmak üzere Nizip, İslahiye, Nurdağı, Oğuzeli, Araban, Karkamış ve Yavuzeli ilçelerinde de eğitim-öğretim planlandığı şekilde kesintisiz devam ediyor. Kent merkezinde gündüz 9, gece ise 3 derece civarında seyreden hava sıcaklığı ve sağanak yağışın ulaşımı engelleyecek bir boyutta olmadığı kaydedildi.\n\nYetkililer, sosyal medyada dolaşan asılsız tatil paylaşımlarına ve dedikodulara itibar edilmemesi gerektiğini belirterek, yalnızca Gaziantep Valiliği ve resmi kurumların yapacağı açıklamaların dikkate alınması yönünde uyarıda bulundu.\n\nSizin bulunduğunuz mahallede hava şartları nasıl, kar yağışı başladı mı?\n\n📰 Kaynak: kayserihaber.com\n\n#gaziantep #sahinbey #sehitkamil #gaziantephaber #sondakikagaziantep #okullartatilmi #gaziantepvaliligi #havadurumu",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-16T09:31:30.262378+00:00"
-    },
     "f1e83229-ec07-4e6e-bb34-d9e433c398f7": {
       "id": "f1e83229-ec07-4e6e-bb34-d9e433c398f7",
       "cluster_id": "93acb578-0bb7-453b-a70f-5f6b33d9462e",
@@ -6684,9 +6622,64 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-30T05:31:35.214954+00:00"
+    },
+    "4765ffc9-fbe8-4bae-9100-34214bca65d6": {
+      "id": "4765ffc9-fbe8-4bae-9100-34214bca65d6",
+      "cluster_id": "f31ec145-8541-482a-a952-ef9c8431bd02",
+      "category": "EKONOMI",
+      "template_type": "VIRAL_CAROUSEL",
+      "template_payload": {
+        "theme": "EMERALD_GOOD",
+        "trace_id": "ea4a0d3f-193c-4339-b960-0dec371143b6",
+        "card_payload": {
+          "template_type": "VIRAL_CAROUSEL",
+          "theme": "EMERALD_GOOD",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "cover_image": "https://cdn.olaymedya.com/news/150549.jpg",
+          "hook_headline": "GAZİANTEP'TE KOKİNA TALEP PATLAMASI",
+          "hook_subheadline": "YILBAŞI TELAŞI",
+          "detail_lead": "Şans ve bereket getirdiğine inanılan kokina çiçekleri tezgahta yerini aldı; fiyatlar 500 TL ile 5 bin TL arasında değişiyor.",
+          "detail_paragraphs": [
+            "Gaziantep'te yeni yıl öncesi çiçekçi tezgahlarında geleneksel kokina çiçeği mesaisi başladı.",
+            "Kırmızı silcan meyvelerinin yeşil yapraklar arasına bağlanmasıyla hazırlanan bu özel aranjmanlar, boyutuna göre 500 TL ile 5 bin TL arasında alıcı buluyor.",
+            "Çiçekçi Ahmet Erdoğan canlı kokinalara büyük talep olduğunu ve adrese teslim çalıştıklarını belirtirken, vatandaşlar sevdiklerine uğur temennisiyle çiçek hediye ediyor."
+          ]
+        },
+        "background_image": "https://cdn.olaymedya.com/news/150549.jpg",
+        "title": "Gaziantep'te Kokina Çılgınlığı!",
+        "category": "EKONOMI",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 6,
+        "explore_score": 50.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_f31ec145_01.jpg",
+          "state/media/sahinbey_f31ec145_02.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/yasam/17425909/gaziantepte-kokina-cilginligi"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_f31ec145_01.jpg",
+      "caption": "Gaziantep'te yeni yıla sayılı günler kala çiçekçi tezgahlarında kırmızı ve yeşilin uyumu olan kokina çiçeği hareketliliği başladı. Yeni yılda şans, uğur ve bereket getirdiğine inanılan kokina demetleri, boyut ve özel süsleme detaylarına göre 500 TL ile 5 bin TL arasında değişen fiyatlarla satışa sunuluyor.\n\nKentte uzun yıllardır çiçekçilik yapan Ahmet Erdoğan, aralık ayının ilk günlerinden 1 Ocak tarihine kadar satışların aralıksız sürdüğünü ve özellikle canlı kokinalara hem telefon hem de sipariş uygulamaları üzerinden adrese teslimat şeklinde yoğun talep geldiğini ifade etti. Çiçek satın alan Coşkun Yıldız ise yeni yılın eve uğur ve huzur getirmesi temennisiyle eşine kokina hediye ettiğini belirtti.\n\nSiz yeni yılda şans getirdiğine inanılan bu tür geleneklere inanır mısınız?\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #sahinbey #kokina #gaziantephaber #cicekci #yeniyil #ekonomi",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-30T09:32:01.607576+00:00"
     }
   },
   "seen_articles": {
+    "9685d53bd9ee6c15c60359ddca6b7a2c": "2026-12-30T09:32:03.544404+00:00",
+    "23b0e0971ef76dfe1c1d2a2e6355860f": "2026-12-30T09:32:03.544404+00:00",
+    "d65a8ba22d9074aec30b2b0158dfd815": "2026-12-30T09:32:03.544404+00:00",
+    "fcab9e474dc7f1834a97d025c8fb80f0": "2026-12-30T09:32:03.544404+00:00",
+    "6433b337837068d4d6c2d0b10c46fb26": "2026-12-30T09:32:03.544404+00:00",
+    "cf2574e36bf1b08107559a71ae1f543f": "2026-12-30T09:32:03.544404+00:00",
     "c36c8fa212886041b3870293c17fa139": "2026-12-30T05:31:37.306297+00:00",
     "3c5dc63e36966c1394e48b1f54e2ced0": "2026-12-30T05:31:37.306297+00:00",
     "956be47f6c6caaa0b22205948be7b95e": "2026-12-30T05:31:37.306297+00:00",
@@ -7280,13 +7273,7 @@
     "19fcca2a5341e3c4bc32f13cdbfe4521": "2026-12-08T05:32:07.790403+00:00",
     "a9bbd844c6628d58b4017c296d579a64": "2026-12-08T05:32:07.790403+00:00",
     "e015c1e32ad4d0b26a2db35ec8f5e35f": "2026-12-08T05:32:07.790403+00:00",
-    "b727a87369adf1878b3954c107e9a0a3": "2026-12-08T05:32:07.790403+00:00",
-    "788ff40d4de3b1a6bb606cbc093e61f4": "2026-12-07T15:33:09.874728+00:00",
-    "9e4a295f0a84fae4ee5e387d15b4da48": "2026-12-07T15:33:09.874728+00:00",
-    "12fcf5048c46271a362b6ab4267c4faf": "2026-12-07T15:33:09.874728+00:00",
-    "f536ac76b38e05d91070961e4ebd3815": "2026-12-07T15:33:09.874728+00:00",
-    "1658b977a584f281658903d5ae44c097": "2026-12-07T15:33:09.874728+00:00",
-    "f641c5628c6151d2a1efe13d7b5152af": "2026-12-07T15:33:09.874728+00:00"
+    "b727a87369adf1878b3954c107e9a0a3": "2026-12-08T05:32:07.790403+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
