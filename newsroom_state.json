@@ -6677,9 +6677,62 @@
       "instagram_media_id": "17955866946062904",
       "published_at": "2026-12-30T12:29:53.677675+00:00",
       "created_at": "2026-12-30T09:32:01.607576+00:00"
+    },
+    "fe28f2c1-fefb-4d87-b411-c7b36ced6bd0": {
+      "id": "fe28f2c1-fefb-4d87-b411-c7b36ced6bd0",
+      "cluster_id": "c8d81cb4-7f5b-492d-bdd8-9027fa6c67b5",
+      "category": "BELEDIYE",
+      "template_type": "VIRAL_CAROUSEL",
+      "template_payload": {
+        "theme": "EMERALD_GOOD",
+        "trace_id": "d52c5eb2-c805-4b72-9217-0e0d908f2ddc",
+        "card_payload": {
+          "template_type": "VIRAL_CAROUSEL",
+          "theme": "EMERALD_GOOD",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "ŞAHİNBEY / İBNİ SİNA",
+          "logo_path": "assets/logo.jpg",
+          "cover_image": "state/media/backgrounds/bg_c8d81cb4-7f5b-492d-bdd8-9027fa6c67b5.jpg",
+          "hook_headline": "10 SAATLİK ZORLU OPERASYONLA 90 CM DAMAR YENİLENDİ",
+          "hook_subheadline": "ŞAHİNBEY'DE BAŞARI",
+          "detail_lead": "Şahinbey İbni Sina Mahallesi’ndeki Gaziantep Şehir Hastanesi’nde 43 yaşındaki hastaya 10 saat süren hibrit cerrahiyle 90 santimetrelik yapay damar nakledildi.",
+          "detail_paragraphs": [
+            "Hatay’da yaşayan 43 yaşındaki iki çocuk babası hasta, ileri düzey aort damarı rahatsızlığı sebebiyle Şahinbey ilçesi İbni Sina Mahallesi’ndeki Gaziantep Şehir Hastanesi’ne sevk edildi.",
+            "Kalp ve damar cerrahisi ekiplerince gerçekleştirilen ve yaklaşık 10 saat süren operasyonda ileri hibrit cerrahi tekniği uygulandı. Hastanın aort damarındaki sorunlu bölümler titizlikle çıkarılarak yerine 90 santimetre uzunluğunda yapay damar entegre edildi.",
+            "Kritik müdahale sonrası yoğun bakım ve servis takip süreci sorunsuz tamamlanan hasta, doktorların gözetiminde sağlığına kavuştu."
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_c8d81cb4-7f5b-492d-bdd8-9027fa6c67b5.jpg",
+        "title": "Gaziantep Şehir Hastanesi’nde Mucize Ameliyat: 10 Saat Sürdü",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": "İbni Sina",
+        "urgency_score": 7,
+        "explore_score": 61.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_c8d81cb4_01.jpg",
+          "state/media/sahinbey_c8d81cb4_02.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/saglik/17425914/gaziantep-sehir-hastanesinde-mucize-ameliyat-10-saat-surdu"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_c8d81cb4_01.jpg",
+      "caption": "Şahinbey İbni Sina Mahallesi’nde bulunan Gaziantep Şehir Hastanesi, bölge genelinde örnek gösterilen kritik bir operasyona imza attı. Hatay’dan sevk edilen 43 yaşındaki iki çocuk babası hasta, aort damarındaki ciddi rahatsızlık nedeniyle acil cerrahiye alındı.\n\nUzman hekim kadrosunun koordinasyonunda yürütülen ve yaklaşık 10 saat süren operasyonda hibrit cerrahi yöntemi kullanıldı. Hastanın hasar gören aort damar hattı baştan sona rekonstrükte edilerek yerine yaklaşık 90 santimetre uzunluğunda yapay damar başarıyla nakledildi.\n\nRiskli operasyonu atlatan hasta, ameliyat sonrası takip sürecinin ardından yeniden sağlığına kavuştu. Gaziantep'te gerçekleştirilen bu tür ileri düzey sağlık operasyonları hakkında siz ne düşünüyorsunuz?\n\n📰 Kaynak: Olay Medya\n\n#Gaziantep #Şahinbey #GaziantepŞehirHastanesi #İbniSinaMahallesi #SağlıkHaberleri #GaziantepHaber #CerrahiBaşarı",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-30T12:32:10.546445+00:00"
     }
   },
   "seen_articles": {
+    "51074e5161d9d019f50d5b72ae924a50": "2026-12-30T12:32:12.685153+00:00",
+    "5961fa8e09ca3b919bc62638af4d29db": "2026-12-30T12:32:12.685153+00:00",
+    "dabf0ea9a50c69c1901ff17ae3e040d3": "2026-12-30T12:32:12.685153+00:00",
+    "c76bb74d7e5d16089ed79c7af3c293c8": "2026-12-30T12:32:12.685153+00:00",
     "9685d53bd9ee6c15c60359ddca6b7a2c": "2026-12-30T09:32:03.544404+00:00",
     "23b0e0971ef76dfe1c1d2a2e6355860f": "2026-12-30T09:32:03.544404+00:00",
     "d65a8ba22d9074aec30b2b0158dfd815": "2026-12-30T09:32:03.544404+00:00",
@@ -7275,11 +7328,7 @@
     "c323fd2c67afa5e22cf4fdbcf0f82822": "2026-12-08T05:32:07.790403+00:00",
     "15ed0a927c6fd12b6f021209e9917898": "2026-12-08T05:32:07.790403+00:00",
     "918f24f1f5a55aca38d7eb7167b28670": "2026-12-08T05:32:07.790403+00:00",
-    "547caec9df3f6024c0ae254b690d1047": "2026-12-08T05:32:07.790403+00:00",
-    "19fcca2a5341e3c4bc32f13cdbfe4521": "2026-12-08T05:32:07.790403+00:00",
-    "a9bbd844c6628d58b4017c296d579a64": "2026-12-08T05:32:07.790403+00:00",
-    "e015c1e32ad4d0b26a2db35ec8f5e35f": "2026-12-08T05:32:07.790403+00:00",
-    "b727a87369adf1878b3954c107e9a0a3": "2026-12-08T05:32:07.790403+00:00"
+    "547caec9df3f6024c0ae254b690d1047": "2026-12-08T05:32:07.790403+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
