@@ -6588,9 +6588,72 @@
       "instagram_media_id": "17982352815156755",
       "published_at": "2026-12-30T16:04:30.291413+00:00",
       "created_at": "2026-12-30T15:32:03.026250+00:00"
+    },
+    "0800f68a-299e-4b17-b69a-870a8a0b396e": {
+      "id": "0800f68a-299e-4b17-b69a-870a8a0b396e",
+      "cluster_id": "ce30c725-d014-43be-ba0a-96866dcc814a",
+      "category": "BELEDIYE",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "OCEAN_CIVIC",
+        "trace_id": "298273ee-7cbd-41b1-a917-cd867cf41b45",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "OCEAN_CIVIC",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "ULAŞIM DUYURUSU",
+          "headline_white": "YENİ YILIN İLK GÜNÜ",
+          "headline_accent": "ULAŞIM ÜCRETSİZ Mİ?",
+          "subheadline": "1 Ocak 2027 Cuma günü için üç büyükşehirde raylı sistem kararı çıkarken, Gaziantep Büyükşehir Belediyesi cephesinden henüz resmî bir duyuru gelmedi.",
+          "background_image": "state/media/backgrounds/bg_ce30c725-d014-43be-ba0a-96866dcc814a.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "calendar",
+              "highlight_title": "1 Ocak 2027",
+              "body_text": "Yeni yılın ilk günü cuma gününe denk gelirken toplu taşıma tarifesi merak konusu oldu."
+            },
+            {
+              "icon": "info",
+              "highlight_title": "Resmî Karar",
+              "body_text": "Ankara, İstanbul ve İzmir'de belirli hatlar Resmî Gazete kararıyla ücretsiz yapıldı."
+            },
+            {
+              "icon": "bell",
+              "highlight_title": "Gaziantep Durumu",
+              "body_text": "Büyükşehir Belediyesi tarafından henüz ücretsiz ulaşıma dair bir açıklama yapılmadı."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_ce30c725-d014-43be-ba0a-96866dcc814a.jpg",
+        "title": "Gaziantep’te Yeni Yılda Toplu Ulaşım Ücretsiz mi?",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 6,
+        "explore_score": 50.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_ce30c725.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/gaziantephaberler-gaziantep/17425923/gaziantepte-yeni-yilda-toplu-ulasim-ucretsiz-mi"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_ce30c725.jpg",
+      "caption": "Gaziantep'te 1 Ocak 2027 Cuma günü toplu taşıma araçlarının ücretsiz hizmet verip vermeyeceği yeni yıla kısa süre kala kent sakinlerinin en çok araştırdığı konular arasında yer aldı.\n\nResmî Gazete'de yayımlanan karar uyarınca Ankara, İstanbul ve İzmir'deki belirli raylı sistem hatlarının yeni yılın ilk gününde ücretsiz olacağı açıklanmıştı. Bu gelişmenin ardından gözlerin çevrildiği Gaziantep'te, belediye otobüsleri, tramvay ve Gaziray seferleri için henüz resmî bir ücretsiz ulaşım kararı yayımlanmadı.\n\nYetkili birimlerden aksi bir duyuru gelmediği sürece kentteki toplu taşıma araçlarının mevcut ücret tarifesiyle seferlerine devam etmesi bekleniyor. Olası bir resmî açıklama yapıldığında detayları anbean aktarmaya devam edeceğiz.\n\nSizce Gaziantep'te de resmî tatillerde toplu taşıma tamamen ücretsiz olmalı mı?\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #sahinbey #sehitkamil #toplutasıma #gaziray #ulasım #gaziantephaber #belediye",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-30T17:31:35.203568+00:00"
     }
   },
   "seen_articles": {
+    "b57115c9253a643af6eca25a5f7df9a5": "2026-12-30T17:31:37.417605+00:00",
     "a637f52d6d95718c57f7d0f4e4d75473": "2026-12-30T15:32:05.473684+00:00",
     "1ae55a9c53d520ef4a40353394975773": "2026-12-30T15:32:05.473684+00:00",
     "377a32c1f02836b15ad50bf1ad7cf443": "2026-12-30T15:32:05.473684+00:00",
@@ -7189,8 +7252,7 @@
     "70142f9aa8d1b2df8cd2c726eb579187": "2026-12-08T09:31:23.065371+00:00",
     "9055a6a961060abccd77e62206b67068": "2026-12-08T09:31:23.065371+00:00",
     "8370fcccb823e3b5e853f2da8279ef34": "2026-12-08T09:31:23.065371+00:00",
-    "863676748e634f7807b58323ebb57646": "2026-12-08T09:31:23.065371+00:00",
-    "64ff9ede078c08eb361bc70ded8191c0": "2026-12-08T09:31:23.065371+00:00"
+    "863676748e634f7807b58323ebb57646": "2026-12-08T09:31:23.065371+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
