@@ -6624,9 +6624,76 @@
       "instagram_media_id": "18115757177571935",
       "published_at": "2026-12-29T17:41:01.394268+00:00",
       "created_at": "2026-12-29T17:32:05.648828+00:00"
+    },
+    "c0f7e7f7-f454-44b8-aedd-e00c10804ef6": {
+      "id": "c0f7e7f7-f454-44b8-aedd-e00c10804ef6",
+      "cluster_id": "9b5b3eab-cc57-4e3c-bd9a-489b4cb04c58",
+      "category": "TRAFIK",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "3537a2fe-d19e-474e-8866-94309f7b974a",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / NİZİP",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "GAZİANTEP - NİZİP OTOYOLUNDA",
+          "headline_accent": "ZİNCİRLEME TIR KAZASI",
+          "subheadline": "Bölgede etkisini artıran yoğun sis görüş mesafesini sıfıra indirdi, peş peşe ilerleyen çok sayıda tır birbirine çarptı.",
+          "background_image": "state/media/backgrounds/bg_9b5b3eab-cc57-4e3c-bd9a-489b4cb04c58.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "Kaza Yeri",
+              "body_text": "Gaziantep - Nizip otoyol hattı üzerinde meydana geldi."
+            },
+            {
+              "icon": "road",
+              "highlight_title": "Nedeni",
+              "body_text": "Aşırı yoğun sis sebebiyle görüş mesafesi belirgin ölçüde düştü."
+            },
+            {
+              "icon": "bell",
+              "highlight_title": "Uyarı",
+              "body_text": "Ekipler otoyolu kullanan sürücülerin takip mesafesini korumasını istedi."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_9b5b3eab-cc57-4e3c-bd9a-489b4cb04c58.jpg",
+        "title": "Gaziantep Nizip Otoyolunda Zincirleme Kaza! Çok Sayıda Tır Birbirine Girdi",
+        "category": "TRAFIK",
+        "district": "Nizip",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 52.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_9b5b3eab.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/asayis/17425901/gaziantep-nizip-otoyolunda-zincirleme-kaza-cok-sayida-tir-birbirine-girdi"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_9b5b3eab.jpg",
+      "caption": "Gaziantep-Nizip otoyolunda yoğun sis nedeniyle görüş mesafesinin düşmesi sonucu çok sayıda tırın karıştığı zincirleme trafik kazası meydana geldi.\n\nBölge genelinde etkili olan yoğun sis bulutu, karayolu ulaşımını olumsuz etkiledi. Seyir halindeki ağır vasıtaların görüş mesafesinin daralması nedeniyle birbirini zamanında fark edemediği ve kazanın bu nedenle gerçekleştiği bildirildi. Otoyol üzerinde trafik güvenliği risk altına girerken ekipler yolda güvenlik önlemleri aldı.\n\nYetkililer, bölgede sisin etkisini sürdürmesi sebebiyle otoyolu kullanacak tüm sürücülerin hızlarını düşürmeleri ve takip mesafesini artırmaları yönünde çağrıda bulundu.\n\nSiz bu güzergahta sis nedeniyle bir olumsuzlukla karşılaştınız mı?\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #nizip #gazianteptrafik #niziphaber #otoyol #sondakikagaziantep #trafikbilgi #gaziantephaber",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-30T00:03:15.976473+00:00"
     }
   },
   "seen_articles": {
+    "906717dca57c6710766bdb794f227866": "2026-12-30T00:03:18.395029+00:00",
+    "d8698f0a8dac9f0f5f647671fb014715": "2026-12-30T00:03:18.395029+00:00",
+    "813923a50c0b24b852e2298b77fa1d11": "2026-12-30T00:03:18.395029+00:00",
+    "47df083142d06ac71d9ee71ac7eb162e": "2026-12-30T00:03:18.395029+00:00",
+    "8cdc8dc38e3aca9415c72f54b5730edd": "2026-12-30T00:03:18.395029+00:00",
     "726812c5f09b6138eb465ced04db6e02": "2026-12-29T17:32:07.697496+00:00",
     "dae9a125a7e10dd79a506f7e44126f54": "2026-12-29T17:32:07.697496+00:00",
     "a70d3f02dd683065d664417f9e466d1e": "2026-12-29T17:32:07.697496+00:00",
@@ -7221,12 +7288,7 @@
     "22edcfc10f162a886c018319dfdeb91f": "2026-12-07T15:33:09.874728+00:00",
     "47fa07cb61f4cfe79a49534340a78845": "2026-12-07T15:33:09.874728+00:00",
     "14fd4a8314330653e924b18085303201": "2026-12-07T15:33:09.874728+00:00",
-    "b893621673022b0f2a6fd8e00b2c8479": "2026-12-07T14:12:41.056957+00:00",
-    "f51157cd0d22ac703eee433fa4e84c4a": "2026-12-07T14:12:41.056957+00:00",
-    "61ad340502a5c2ddb2e150bf3f6dc28e": "2026-12-07T14:12:41.056957+00:00",
-    "fb491dd6626b80c38654efc3949964df": "2026-12-07T14:12:41.056957+00:00",
-    "1983b2f9ea21683f6beae28497e06dfd": "2026-12-07T14:12:41.056957+00:00",
-    "3be8eb5be9c514d301ac28a9252089a1": "2026-12-07T12:47:27.762910+00:00"
+    "b893621673022b0f2a6fd8e00b2c8479": "2026-12-07T14:12:41.056957+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
