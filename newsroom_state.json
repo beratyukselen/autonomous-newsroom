@@ -1,167 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "0fa4858b-0115-4983-995f-5032c938ded6": {
-      "id": "0fa4858b-0115-4983-995f-5032c938ded6",
-      "cluster_id": "525aaec6-7f88-45f9-bd18-e3142e7936d5",
-      "category": "TRAFIK",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "2870bdf8-d3fe-441a-9806-cd1ebcb2886c",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "ŞAHİNBEY / CEBELER",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "ÇEVRE YOLUNDA GİZLİ BUZLANMA DEHŞETİ:",
-          "headline_accent": "14 ARAÇ BİRBİRİNE GİRDİ, 4 YARALI!",
-          "subheadline": "Gaziantep çevre yolu Cebeler mevkiinde buzlanma nedeniyle aralarında ambulansın da bulunduğu 14 aracın karıştığı zincirleme kaza meydana geldi.",
-          "background_image": "https://cdn.olaymedya.com/news/150150.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "pin",
-              "highlight_title": "OLAY YERİ",
-              "body_text": "Gaziantep çevre yolu Cebeler mevkii"
-            },
-            {
-              "icon": "road",
-              "highlight_title": "KAZA BİLANÇOSU",
-              "body_text": "1 ambulans dahil toplam 14 araç karıştı"
-            },
-            {
-              "icon": "hospital",
-              "highlight_title": "DURUM",
-              "body_text": "4 yaralı hastanelere kaldırıldı"
-            }
-          ]
-        },
-        "background_image": "https://cdn.olaymedya.com/news/150150.jpg",
-        "title": "Gaziantep’te 14 aracın karıştığı zincirleme trafik kazası: 4 yaralı",
-        "category": "TRAFIK",
-        "district": "Şahinbey",
-        "neighborhood": "Cebeler",
-        "urgency_score": 9,
-        "explore_score": 95.0,
-        "source_count": 3,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_525aaec6.jpg"
-        ],
-        "source_urls": [
-          "https://www.olaymedya.com/gaziantephaberler-gaziantep/17425543/gaziantepte-14-aracin-karistigi-zincirleme-trafik-kazasi-4",
-          "https://www.sabah.com.tr/video/yasam/gaziantepte-14-aracin-karistigi-zincirleme-trafik-kazasi-meydana-geldi-video",
-          "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSW0tc2JoX1dzcjMwVmJ4YzhlSmJaS1Bxa1JPT3NwMF9sOGdPbTZmVFdIWG93T0hCUGtmQkc4bTZIMXVtOTdWcVVvTnV2ODY3MUFYcDFrNGRDdjRTUk53SjF4bWM2OS1qOUtBTk4wOGk0VktwS1QtbnRvTWFaSEpJVTlZS3ZkNzhiWmtNbWpsYmo3bnhlNm13ZjNoMTR1ellINUVfczJXOWZ4ZzVCbFBj0gFXQVVfeXFMTWotV04yQlZnWk1xZERxMVdSSXVfZnJVRm5TVktEZGprZEVKbldvSGp6OXIxb3JrRnZrLUtSQTR4RG1ibG9kLVozQUFPeGZ6Skt3d3hOdmZz?oc=5"
-        ],
-        "story_media_id": "17942014398410550",
-        "story_published_at": "2026-12-17T09:33:35.879764+00:00",
-        "story_image_path": "state/media/sahinbey_525aaec6_story.jpg"
-      },
-      "rendered_image_path": "state/media/sahinbey_525aaec6.jpg",
-      "caption": "Gaziantep çevre yolunda sabah saatlerinde gizli buzlanma nedeniyle facianın eşiğinden dönüldü. Cebeler mevkiinde meydana gelen zincirleme trafik kazasında, aralarında görevdeki bir ambulansın da bulunduğu tam 14 araç birbirine girdi.\n\nFeci kazada ilk belirlemelere göre 4 kişi yaralandı. İhbar üzerine bölgeye çok sayıda polis ve 112 Acil Sağlık ekibi yönlendirildi. Yaralı vatandaşlar olay yerinde yapılan ilk müdahalelerinin ardından ambulanslarla kentteki çeşitli hastanelere kaldırılarak tedavi altına alındı.\n\nKaza nedeniyle çevre yolunda trafik akışı uzun süre durma noktasına gelirken araçlarda büyük çapta maddi hasar meydana geldi. Polis ekipleri yeni bir kaza yaşanmaması için güzergahta güvenlik önlemleri alırken olayla ilgili resmi tahkikat başlatıldı.\n\nSizce kış aylarında çevre yollarındaki gizli buzlanmaya karşı alınan önlemler ve tuzlama çalışmaları yeterli mi?\n\n📰 Kaynak: Olay Medya, Sabah, Mersin Haber\n\n#gaziantep #sahinbey #cebeler #sondakika #trafikkazasi #gaziantephaber #cevreyolu #asayis",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "18512815735101777",
-      "published_at": "2026-12-17T09:33:21.379817+00:00",
-      "created_at": "2026-12-17T09:31:22.267649+00:00"
-    },
-    "eef62757-1a96-4cda-9f8a-076f1c0c6b77": {
-      "id": "eef62757-1a96-4cda-9f8a-076f1c0c6b77",
-      "cluster_id": "f096d550-9cf6-4898-b842-9941c063e085",
-      "category": "ASAYIS",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "3b43c8d8-2732-42ee-ab39-fee286d8acb2",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "ŞAHİNBEY / DUMLUPINAR",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "ADLİYE / FLAŞ GELİŞME",
-          "headline_white": "CEBRAİL ŞAHİN CİNAYETİNDE",
-          "headline_accent": "İSTİNAF BOZDU, DAVA SİL BAŞTAN!",
-          "subheadline": "Şahinbey Dumlupınar'da 2021 yılında 4 çocuk babası Cebrail Şahin'in öldürüldüğü dava, üst mahkemenin suç vasfını 'kasten öldürmeye teşebbüs' olarak görmesiyle 1. Ağır Ceza Mahkemesi'nde yeniden görülmeye başlandı.",
-          "background_image": "state/media/backgrounds/bg_f096d550-9cf6-4898-b842-9941c063e085.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "gavel",
-              "highlight_title": "Karar Bozuldu",
-              "body_text": "İstinaf mahkemesi yaralama mahkumiyetini bozup 'öldürmeye teşebbüs' dedi."
-            },
-            {
-              "icon": "pin",
-              "highlight_title": "Dumlupınar Mah.",
-              "body_text": "2021'de 28 yaşındaki 4 çocuk babası 2 kurşunla hayattan koparılmıştı."
-            },
-            {
-              "icon": "user",
-              "highlight_title": "Tutukluluğa Devam",
-              "body_text": "Sanık Halil İbrahim K.'nin tahliye talebi reddedildi, duruşma ertelendi."
-            }
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_f096d550-9cf6-4898-b842-9941c063e085.jpg",
-        "title": "Gaziantep’te 5 Yıl Önceki Cebrail Şahin Cinayeti Sil Baştan",
-        "category": "ASAYIS",
-        "district": "Şahinbey",
-        "neighborhood": "Dumlupınar",
-        "urgency_score": 8,
-        "explore_score": 66.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_f096d550.jpg"
-        ],
-        "source_urls": [
-          "https://www.olaymedya.com/asayis/17425548/gaziantepte-5-yil-onceki-cebrail-sahin-cinayeti-sil-bastan"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_f096d550.jpg",
-      "caption": "Gaziantep'in Şahinbey ilçesi Dumlupınar Mahallesi'nde 2021 yılında meydana gelen ve 28 yaşındaki 4 çocuk babası Cebrail Şahin'in 2 kurşunla vurularak öldürüldüğü, Gökhan B.'nin ise yaralandığı cinayet davasında yargılama süreci sil baştan başladı.\n\nGaziantep Bölge Adliye Mahkemesi 20. Ceza Dairesi, sanık Halil İbrahim K. hakkında daha önce Gökhan B.'ye yönelik verilen 'kasten yaralama' kararını bozdu. Üst mahkeme, eylemin 'kasten öldürmeye teşebbüs' kapsamında değerlendirilmesi gerektiğine hükmederek dosyayı Gaziantep 1. Ağır Ceza Mahkemesi'ne iade etti.\n\nYeniden yapılan duruşmada savunma yapan tutuklu sanık Halil İbrahim K., kimseyi öldürme kastı olmadığını ileri sürerek tahliyesini ve beraatini istedi. Duruşmada dinlenen mağdur Gökhan B. ise olayın kazayla gerçekleştiğini, Cebrail'in sanığa küfürlü mesaj attığını gördüğünü ve sanıktan şikayetçi olmadığını beyan etti. Mahkeme heyeti, Halil İbrahim K.'nin tutukluluk halinin devamına, daha önce beraat eden suça sürüklenen çocuk A.K. hakkında zorla getirme emri çıkarılmasına karar vererek duruşmayı erteledi.\n\nSizce üst mahkemenin suç vasfını 'öldürmeye teşebbüs' olarak değiştirmesi davada nasıl bir sonuç doğurur?\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #sahinbey #dumlupinar #sondakika #gaziantephaber #asayis #adliye #mahkeme",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-17T12:32:29.595580+00:00"
-    },
-    "88836d6e-826a-4885-ac8e-7e15a8805f15": {
-      "id": "88836d6e-826a-4885-ac8e-7e15a8805f15",
-      "cluster_id": "364ffbc2-6456-4d58-a535-513235be0162",
-      "category": "BELEDIYE",
-      "template_type": "VIRAL_CAROUSEL",
-      "template_payload": {
-        "media_kind": "REEL",
-        "quiz_topic": "sahinbey",
-        "video_path": "state/media/sahinbey_quiz_sahinbey_20261217_1532.mp4",
-        "cover_image_path": "state/media/sahinbey_quiz_sahinbey_20261217_1532_cover.jpg",
-        "duration_seconds": 43.8,
-        "question_count": 10,
-        "title": "🎬 ŞAHİNBEY SORU-CEVAP — Şahinbey'i ne kadar tanıyorsun?",
-        "category": "BELEDIYE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 60.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_quiz_sahinbey_20261217_1532_cover.jpg"
-        ],
-        "source_urls": []
-      },
-      "rendered_image_path": "state/media/sahinbey_quiz_sahinbey_20261217_1532_cover.jpg",
-      "caption": "Şahinbey soru-cevap:\n10 soruda Şahinbey.\n\nSen kaçını bildin? Skorunu yoruma yaz, arkadaşını etiketle! 👇\n📲 Daha fazlası için @sahinbeysondakika hesabını takip et!\n\n#şahinbey #gaziantep #şahinbeysorucevap #karataş #şahinbeysondakika #gaziantephaber #bilgiyarışması #sorucevap #keşfet",
-      "approval_status": "REJECTED",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-17T12:33:38.266584+00:00"
-    },
     "4d6f3204-2cce-428c-850a-c94d2491eb81": {
       "id": "4d6f3204-2cce-428c-850a-c94d2491eb81",
       "cluster_id": "faad0e50-b72f-4959-ad52-20ea0c0fd5b7",
@@ -6710,9 +6549,131 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-31T09:31:52.474928+00:00"
+    },
+    "18e68ee3-6184-4762-8746-49da85b39375": {
+      "id": "18e68ee3-6184-4762-8746-49da85b39375",
+      "cluster_id": "6003eb29-b036-4600-8a43-a78e22eb34cf",
+      "category": "VEFAT_TAZIYE",
+      "template_type": "MEMORIAL_CARD",
+      "template_payload": {
+        "theme": "NOIR_MEMORIAL",
+        "trace_id": "f7610ab4-cc08-4462-a63c-12a2890270de",
+        "card_payload": {
+          "template_type": "MEMORIAL_CARD",
+          "theme": "NOIR_MEMORIAL",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / SON DAKİKA",
+          "logo_path": "assets/logo.jpg",
+          "header_badge": "BAŞIMIZ SAĞ OLSUN",
+          "person_name": "DERYA BAKBAK'IN",
+          "person_subtitle": "ACI GÜNÜ",
+          "portrait_image": null,
+          "message_body": "AK Parti Gaziantep Milletvekili Derya Bakbak'ın babası Ahmet Aslansoy, tedavi gördüğü hastanede vefat etti. Merhum cuma günü memleketi Gaziantep'te defnedilecek.",
+          "funeral_info": "AK Parti Gaziantep Milletvekili Derya Bakbak'ın babası ve Şehitkamil Belediye Başkan Yardımcısı Hakan Aslansoy'un amcası Ahmet Aslansoy yaşamını yitirdi."
+        },
+        "title": "AK Parti Gaziantep Milletvekili Derya Bakbak'ın Acı Günü: Babası Ahmet Aslansoy Hayatını Kaybetti",
+        "category": "VEFAT_TAZIYE",
+        "district": "Gaziantep",
+        "neighborhood": null,
+        "urgency_score": 6,
+        "explore_score": 42.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_6003eb29.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/yasam/17425932/ak-parti-gaziantep-milletvekili-derya-bakbakin-aci-gunu-babasi-ahmet-aslansoy"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_6003eb29.jpg",
+      "caption": "AK Parti Gaziantep Milletvekili Derya Bakbak'ın babası, Şehitkamil Belediye Başkan Yardımcısı Hakan Aslansoy'un amcası Ahmet Aslansoy yaşamını yitirdi.\n\nBir süredir devam eden sağlık sorunları sebebiyle İstanbul'da bir hastanede tedavi gören Ahmet Aslansoy, hekimlerin tüm müdahalelerine rağmen kurtarılamadı. Merhumun cenazesi, 1 Ocak 2027 Cuma günü memleketi Gaziantep'te kılınacak cenaze namazının ardından aile kabristanında toprağa verilecek.\n\nMerhuma Allah'tan rahmet, kederli ailesine ve yakınlarına sabır dileriz.\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #deryabakbak #hakanaslansoy #taziye #gaziantephaber #sahinbey #sehitkamil #ahmetaslansoy",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-31T12:31:40.251703+00:00"
+    },
+    "64ee1d4c-073f-4c1e-a784-3dc28560bc6d": {
+      "id": "64ee1d4c-073f-4c1e-a784-3dc28560bc6d",
+      "cluster_id": "cf550ad0-4e0c-446f-bf3d-731820fca907",
+      "category": "BELEDIYE",
+      "template_type": "VIRAL_CAROUSEL",
+      "template_payload": {
+        "media_kind": "REEL",
+        "quiz_topic": "yemek",
+        "voice_engine": "gemini-aoede",
+        "video_path": "state/media/sahinbey_quiz_yemek_20261231_1531.mp4",
+        "cover_image_path": "state/media/sahinbey_quiz_yemek_20261231_1531_cover.jpg",
+        "duration_seconds": 78.34774999999998,
+        "question_count": 10,
+        "quiz_questions": [
+          {
+            "question": "Antep lahmacununu diğerlerinden ayıran vazgeçilmez sebze nedir?",
+            "answer": "Sarımsak"
+          },
+          {
+            "question": "Gaziantep'te yabani kekiğe ve çayına ne ad verilir?",
+            "answer": "Zahter"
+          },
+          {
+            "question": "Gaziantep mutfağında semizotuna verilen yöresel isim nedir?",
+            "answer": "Pirpirim"
+          },
+          {
+            "question": "Koyunun sırtından çıkan en yumuşak ve sinirsiz kebap eti nedir?",
+            "answer": "Küşleme"
+          },
+          {
+            "question": "Ceviz ve biber salçasıyla yapılan meşhur kahvaltılık meze nedir?",
+            "answer": "Muhammara"
+          },
+          {
+            "question": "Gaziantep sokaklarında ibrikle satılan meşhur kök şerbeti nedir?",
+            "answer": "Meyan şerbeti"
+          },
+          {
+            "question": "Gaziantep fıstığına yöre halkı tarafından verilen lakap nedir?",
+            "answer": "Yeşil altın"
+          },
+          {
+            "question": "Alaca çorbaya lezzet katan meşhur kokulu baharat nedir?",
+            "answer": "Tarhun"
+          },
+          {
+            "question": "Gaziantep'te haspir veya safranla sarartılan geleneksel tatlı?",
+            "answer": "Zerde"
+          },
+          {
+            "question": "İlkbaharda toprak altından çıkan özel bir mantarla yapılan kebap?",
+            "answer": "Keme kebabı"
+          }
+        ],
+        "title": "🎬 GAZİANTEP MUTFAĞI — Antep mutfağını ne kadar biliyorsun?",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 60.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_quiz_yemek_20261231_1531_cover.jpg"
+        ],
+        "source_urls": []
+      },
+      "rendered_image_path": "state/media/sahinbey_quiz_yemek_20261231_1531_cover.jpg",
+      "caption": "Gaziantep mutfağı soru-cevap:\n10 soruda Antep lezzetleri.\n\nSen kaçını bildin? Skorunu yoruma yaz, arkadaşını etiketle! 👇\n📲 Daha fazlası için @sahinbeysondakika hesabını takip et!\n\n#gaziantepmutfağı #gaziantepyemekleri #gaziantep #şahinbey #şahinbeysondakika #gaziantephaber #bilgiyarışması #sorucevap #keşfet",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-31T12:33:38.195245+00:00"
     }
   },
   "seen_articles": {
+    "54f31f7fff8c0a6678c54f4167b88506": "2026-12-31T12:31:41.937919+00:00",
+    "8873af0e9f96930348b67d2f45c22a54": "2026-12-31T12:31:41.937919+00:00",
+    "87a77b2f677f491e46ceb00c72650a3b": "2026-12-31T12:31:41.937919+00:00",
     "ef1b6fecd213dcbdebaa98cb04204241": "2026-12-31T09:31:54.985958+00:00",
     "84654fb1f9fbd4c4bce971d71a7e9395": "2026-12-31T09:31:54.985958+00:00",
     "69a7c22ca305147474bcc31af6785a10": "2026-12-31T09:31:54.985958+00:00",
@@ -7309,10 +7270,7 @@
     "17ed43ef960e2f507f1f2c8ad7b9269d": "2026-12-08T15:35:12.979083+00:00",
     "8618315f0af671035a29c31e49b44f9a": "2026-12-08T15:35:12.979083+00:00",
     "d9ea6c5046a3fab4bdf6ea9420365bbc": "2026-12-08T15:35:12.979083+00:00",
-    "738ca9dacd7b5c6c7ec70771e4c04271": "2026-12-08T12:33:59.711275+00:00",
-    "9b0478822ee13c246f732cd7a6a96fca": "2026-12-08T12:33:59.711275+00:00",
-    "74ea69c38fdec0ed46efc6d3ebfeed03": "2026-12-08T12:33:59.711275+00:00",
-    "47b411d8c8db6822c348f767d1ee50c9": "2026-12-08T12:33:59.711275+00:00"
+    "738ca9dacd7b5c6c7ec70771e4c04271": "2026-12-08T12:33:59.711275+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
@@ -7367,11 +7325,13 @@
     "pharmacy:20261229": "68f1c0b6-8c01-4be2-8d7c-98a3aaa15696",
     "morning_brief:20261230": "e7bcaae9-43ac-4821-b2c7-b0b53d70054a",
     "pharmacy:20261230": "6a9af958-5374-41ac-984a-3c9780d536f4",
-    "morning_brief:20261231": "ee9f6278-57f2-4aa3-8124-75d9a575adfa"
+    "morning_brief:20261231": "ee9f6278-57f2-4aa3-8124-75d9a575adfa",
+    "quiz_reel:20261231": "64ee1d4c-073f-4c1e-a784-3dc28560bc6d"
   },
   "pending_edits": {},
   "quiz_history": {
     "topics": [
+      "yemek",
       "sive",
       "sahinbey",
       "spor",
@@ -7382,6 +7342,16 @@
       "sahinbey"
     ],
     "answers": [
+      "Sarımsak",
+      "Zahter",
+      "Pirpirim",
+      "Küşleme",
+      "Muhammara",
+      "Meyan şerbeti",
+      "Yeşil altın",
+      "Tarhun",
+      "Zerde",
+      "Keme kebabı",
       "Sahre",
       "Balcan",
       "Bastık",
