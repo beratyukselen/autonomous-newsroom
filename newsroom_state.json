@@ -1,77 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "89f5372c-93bf-4b3b-ad28-8711bb019acd": {
-      "id": "89f5372c-93bf-4b3b-ad28-8711bb019acd",
-      "cluster_id": "7034f287-bcc4-4343-ad96-33e885cb62f8",
-      "category": "HAVA",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "title": "17 ARALIK 2026 PERŞEMBE — GÜNAYDIN ŞAHİNBEY",
-        "is_story_only": true,
-        "utility_kind": "MORNING_BRIEF",
-        "rendered_paths": [
-          "state/media/sahinbey_morning_20261217.jpg"
-        ],
-        "story_image_path": "state/media/sahinbey_morning_20261217.jpg",
-        "story_media_id": "17942614914125370",
-        "category": "HAVA"
-      },
-      "rendered_image_path": "state/media/sahinbey_morning_20261217.jpg",
-      "caption": "GÜNAYDIN ŞAHİNBEY — 17 ARALIK 2026 PERŞEMBE",
-      "approval_status": "AUTO_APPROVED",
-      "instagram_media_id": "17942614914125370",
-      "published_at": "2026-12-17T05:01:51.233041+00:00",
-      "created_at": "2026-12-17T05:01:51.233122+00:00"
-    },
-    "54618756-1041-4e2e-9cdf-45c8bacb9a42": {
-      "id": "54618756-1041-4e2e-9cdf-45c8bacb9a42",
-      "cluster_id": "f43674b2-475a-4cbb-b9a2-4132f75bcac8",
-      "category": "BELEDIYE",
-      "template_type": "VIRAL_CAROUSEL",
-      "template_payload": {
-        "theme": "EMERALD_GOOD",
-        "trace_id": "011e3aba-7bb4-4827-886e-add7e5dffecf",
-        "card_payload": {
-          "template_type": "VIRAL_CAROUSEL",
-          "theme": "EMERALD_GOOD",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "cover_image": "https://www.sahinbey.bel.tr/upload/tr/resim/haberyonetimi/16122026165438_1095_582_id_11087.jpg",
-          "hook_headline": "ÖĞRENCİLERE MÜJDE ÜCRETSİZ YKS VE LGS KURSLARI",
-          "hook_subheadline": "ŞAHİNBEY'DE EĞİTİM",
-          "detail_lead": "Belediye, üniversite ve lise sınavlarına hazırlanan gençler için ücretsiz YKS ve LGS destek kurslarının açıldığını duyurdu.",
-          "detail_paragraphs": [
-            "Şahinbey'de öğrencilerin eğitim hayatına katkı sunmak amacıyla yeni bir destek adımı atıldı. Belediye bünyesinde Yükseköğretim Kurumları Sınavı (YKS) ve Liselere Geçiş Sistemi (LGS) hazırlığındaki gençlere yönelik ücretsiz kurslar başlatıldı.",
-            "Sınav maratonundaki gençlerin ders açıklarını kapatması ve sınavlara eksiksiz hazırlanması hedeflenirken, kursların başvuru şartları, kayıt takvimi ve eğitim verilecek merkezlerin detaylarının önümüzdeki günlerde paylaşılması bekleniyor."
-          ]
-        },
-        "background_image": "https://www.sahinbey.bel.tr/upload/tr/resim/haberyonetimi/16122026165438_1095_582_id_11087.jpg",
-        "title": "Belediyemizden Öğrencilere Ücretsiz YKS Ve LGS Kursları",
-        "category": "BELEDIYE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 6,
-        "explore_score": 50.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_f43674b2_01.jpg",
-          "state/media/sahinbey_f43674b2_02.jpg"
-        ],
-        "source_urls": [
-          "https://www.sahinbey.bel.tr/haber/1/11087/belediyemizden-ogrencilere-ucretsiz-yks-ve-lgs-kurslari.aspx"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_f43674b2_01.jpg",
-      "caption": "Sınav maratonuna hazırlanan öğrencilere belediyeden ücretsiz kurs desteği duyuruldu. Yükseköğretim Kurumları Sınavı (YKS) ve Liselere Geçiş Sistemi (LGS) hazırlığındaki öğrenciler için belediye bünyesinde ücretsiz takviye kursları açıldı.\n\nEğitim masraflarının arttığı dönemde gençlere ve ailelerine nefes aldırmayı amaçlayan proje kapsamında kursların başvuru şartları, derslik lokasyonları ve kayıt tarihlerine ilişkin ayrıntıların resmi kanallar üzerinden duyurulması bekleniyor.\n\nSizce belediyelerin açtığı ücretsiz sınav hazırlık kursları öğrencilerin başarısında ne kadar etkili oluyor? Yorumlarda görüşlerinizi paylaşın.\n\n📰 Kaynak: Şahinbey Belediyesi\n\n#sahinbey #gaziantep #yks #lgs #ucretsizkurs #egitim #sahinbeybelediyesi #gaziantephaber",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-17T05:31:20.327185+00:00"
-    },
     "0fa4858b-0115-4983-995f-5032c938ded6": {
       "id": "0fa4858b-0115-4983-995f-5032c938ded6",
       "cluster_id": "525aaec6-7f88-45f9-bd18-e3142e7936d5",
@@ -6657,9 +6586,72 @@
       "instagram_media_id": "18128589899517526",
       "published_at": "2026-12-31T05:01:47.982291+00:00",
       "created_at": "2026-12-31T05:01:47.982382+00:00"
+    },
+    "aba20a99-e281-4c37-888e-56ce20433306": {
+      "id": "aba20a99-e281-4c37-888e-56ce20433306",
+      "cluster_id": "8c41c267-f7ee-46ad-99ed-e9392e0e92d5",
+      "category": "ASAYIS",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "4b644fa2-3c49-4635-aa54-8bbd47ff179b",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "ŞAHİNBEY / OCAKLAR",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "ŞAHİNBEY / OCAKLAR",
+          "headline_white": "ŞANLIDERE CADDESİ'NDE",
+          "headline_accent": "TRAFO YANGINI",
+          "subheadline": "Ocaklar Mahallesi'nde aşırı yüklenme nedeniyle alev alan elektrik trafosu, itfaiye ekiplerinin zamanında müdahalesiyle büyümeden söndürüldü.",
+          "background_image": "state/media/backgrounds/bg_8c41c267-f7ee-46ad-99ed-e9392e0e92d5.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "Olay Yeri",
+              "body_text": "Ocaklar Mahallesi Şanlıdere Caddesi"
+            },
+            {
+              "icon": "flame",
+              "highlight_title": "Yangın Sebebi",
+              "body_text": "Aşırı yüklenme kaynaklı kıvılcım"
+            },
+            {
+              "icon": "check",
+              "highlight_title": "Son Durum",
+              "body_text": "Hızla söndürüldü, yaralanan olmadı"
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_8c41c267-f7ee-46ad-99ed-e9392e0e92d5.jpg",
+        "title": "Gaziantep’te trafo yangını korkuttu! - Gaziantep Postası",
+        "category": "ASAYIS",
+        "district": "Şahinbey",
+        "neighborhood": "Ocaklar",
+        "urgency_score": 8,
+        "explore_score": 66.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_8c41c267.jpg"
+        ],
+        "source_urls": [
+          "https://www.gazianteppostasi.com/asayis/gaziantep-te-trafo-yangini-korkuttu-1798670258"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_8c41c267.jpg",
+      "caption": "Şahinbey ilçesi Ocaklar Mahallesi Şanlıdere Caddesi üzerinde bulunan bir elektrik trafosunda, aşırı yüklenmeden kaynaklandığı değerlendirilen yangın meydana geldi. Trafodan yükselen duman ve alevleri gören çevredeki vatandaşlar durumu vakit kaybetmeden itfaiye ekiplerine bildirdi.\n\nİhbar üzerine olay yerine hızla intikal eden itfaiye ekipleri, alevlere müdahale ederek yangını çevreye sıçramadan kontrol altına aldı. Ekiplerin soğutma çalışması ve teknik kontrollerinin ardından bölgede durum normale döndü. Olayda herhangi bir can kaybı ya da yaralanma meydana gelmedi.\n\nSizin mahallenizde de sık sık elektrik kesintisi veya benzeri arızalar yaşanıyor mu?\n\n📰 Kaynak: Gaziantep Postası\n\n#sahinbey #gaziantep #ocaklarmahallesi #gaziantephaber #sanliderecaddesi #sondakika #itfaiye #asayis",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-31T05:31:51.373213+00:00"
     }
   },
   "seen_articles": {
+    "b460a160dd2e367b35f07e90932f516f": "2026-12-31T05:31:53.415451+00:00",
     "fd2d3d4f15a2c320a25cdff153491462": "2026-12-31T00:16:34.466437+00:00",
     "92a512a02ea0699e84d697239f6d7109": "2026-12-31T00:16:34.466437+00:00",
     "b4ab5ba3c3ce0e6cda111874780882cb": "2026-12-31T00:16:34.466437+00:00",
@@ -7258,8 +7250,7 @@
     "9a0a9e7e338c91492352d5e20742f183": "2026-12-08T12:33:59.711275+00:00",
     "04ce4df47f7e1d5ffa1deaf99dfd630f": "2026-12-08T12:33:59.711275+00:00",
     "c6738a612db928b7e85f97930d85aa2e": "2026-12-08T12:33:59.711275+00:00",
-    "89c80fd4e40fecc7b8a11c91807ce675": "2026-12-08T12:33:59.711275+00:00",
-    "9a10f5aef9f104d084dfa0c3e6c4d1eb": "2026-12-08T09:33:34.139711+00:00"
+    "89c80fd4e40fecc7b8a11c91807ce675": "2026-12-08T12:33:59.711275+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
