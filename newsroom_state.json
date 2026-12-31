@@ -6548,9 +6548,75 @@
       "instagram_media_id": "18176731156478407",
       "published_at": "2026-12-31T15:33:37.470354+00:00",
       "created_at": "2026-12-31T15:32:11.850174+00:00"
+    },
+    "21e98d8c-faab-4bc3-aad0-5136b76bae37": {
+      "id": "21e98d8c-faab-4bc3-aad0-5136b76bae37",
+      "cluster_id": "a6cede15-454e-4541-81e0-468e702ba991",
+      "category": "BELEDIYE",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "892b0e0c-6c9f-4035-a065-e49f4c6a80b0",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞEHİTKAMİL",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "ŞEHİTKAMİL",
+          "headline_white": "MARKETLERDE RAF VE KASAYA",
+          "headline_accent": "SIKI FİYAT DENETİMİ",
+          "subheadline": "Zabıta ve Ticaret İl Müdürlüğü ekipleri yılbaşı öncesi ilçe genelinde denetime çıktı; raf ve kasa fiyatı tutmayan işletmelere işlem yapıldı.",
+          "background_image": "https://cdn.olaymedya.com/news/150580.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "İlçe Geneli",
+              "body_text": "Market ve satış noktalarında ortak saha denetimi"
+            },
+            {
+              "icon": "check",
+              "highlight_title": "Raf-Kasa Uyumu",
+              "body_text": "Etiket güncelliği ve fiyat farkları tek tek incelendi"
+            },
+            {
+              "icon": "gavel",
+              "highlight_title": "Yasal İşlem",
+              "body_text": "Mevzuata uymayan işletmelere idari tutanak tutuldu"
+            }
+          ]
+        },
+        "background_image": "https://cdn.olaymedya.com/news/150580.jpg",
+        "title": "Şehitkamil’de Dev Denetim",
+        "category": "BELEDIYE",
+        "district": "Şehitkamil",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 52.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_a6cede15.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/gundem/17425940/sehitkamilde-dev-denetim"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_a6cede15.jpg",
+      "caption": "Yılbaşı öncesi Şehitkamil genelindeki market ve satış noktalarında kapsamlı fiyat denetimi başlatıldı. Şehitkamil Belediyesi Zabıta Müdürlüğü ile Ticaret İl Müdürlüğü ekipleri ortak hareket ederek raflardaki ürünlerin etiketleri ile kasa fiyatlarını tek tek karşılaştırdı.\n\nYapılan kontrollerde etiket bilgilerinin mevzuata uygunluğu, eksik fiyat tabelaları ve tüketicinin aleyhine oluşan raf-kasa uyuşmazlıkları titizlikle incelendi. Kurallara uymayan, haksız fiyat uygulayan veya etiket eksikliği tespit edilen işletmeler hakkında resmi tutanak düzenlenerek idari yaptırım süreçleri devreye sokuldu.\n\nBelediye yetkilileri, vatandaşların alışveriş sırasında mağduriyet yaşamaması ve tüketici haklarının korunması amacıyla denetimlerin ilçe genelinde aralıksız sürdürüleceğini açıkladı.\n\nSiz market alışverişlerinizde raf ile kasa arasında fiyat farkına denk geliyor musunuz?\n\n📰 Kaynak: Olay Medya\n\n#Gaziantep #Şehitkamil #GaziantepHaber #Zabıta #TüketiciHakları #Denetim #MarketDenetimi #ŞehitkamilBelediyesi",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-31T17:32:23.050061+00:00"
     }
   },
   "seen_articles": {
+    "5af2b96ab7299e366d157c8d4f0d7c6d": "2026-12-31T17:32:25.270476+00:00",
+    "1dafa79b6c524fe61c7b4df7a1c52f7d": "2026-12-31T17:32:25.270476+00:00",
+    "f4db5b68607c331aa0f206809eb46b30": "2026-12-31T17:32:25.270476+00:00",
+    "8a6af421b07666bb8fe05bc9f5670e30": "2026-12-31T17:32:25.270476+00:00",
     "a59d7ef0cb0e6d77b68971a5de7028f8": "2026-12-31T15:32:14.314914+00:00",
     "556aaed12af9f9f4e94443e5f8e3ed76": "2026-12-31T15:32:14.314914+00:00",
     "926cf7b713888312f2481ac4b3ea7845": "2026-12-31T15:32:14.314914+00:00",
@@ -7146,11 +7212,7 @@
     "612343318d0ea110d7fc78259232ff0d": "2026-12-09T18:21:39.625701+00:00",
     "c413aa52e85a4576cd7da480b10041e7": "2026-12-09T18:21:39.625701+00:00",
     "f9e651914871935963aee63bb9feb436": "2026-12-09T18:21:39.625701+00:00",
-    "f5070ee877e997d271e8fdba71a7b0b8": "2026-12-09T17:57:41.352922+00:00",
-    "c6d803d0be14f99175b5dac61790c282": "2026-12-09T17:57:41.352922+00:00",
-    "c4cae51a26d43cf95877ea954b90eb07": "2026-12-09T17:57:41.352922+00:00",
-    "9b50763e4dedd95fea85a7e55335418e": "2026-12-08T15:35:12.979083+00:00",
-    "fb7fdcd10f67bd8205c3e8fbacba54c8": "2026-12-08T15:35:12.979083+00:00"
+    "f5070ee877e997d271e8fdba71a7b0b8": "2026-12-09T17:57:41.352922+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
