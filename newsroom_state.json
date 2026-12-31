@@ -6648,9 +6648,77 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-31T05:31:51.373213+00:00"
+    },
+    "b0fd1b19-3e7c-439f-9c0d-c1cc6f19c272": {
+      "id": "b0fd1b19-3e7c-439f-9c0d-c1cc6f19c272",
+      "cluster_id": "15797c88-7e0a-4693-8d65-e54abfcbf5bc",
+      "category": "BELEDIYE",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "EMERALD_GOOD",
+        "trace_id": "d3f1b4a8-e6bb-4351-86a0-d1ef61edb957",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "EMERALD_GOOD",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / SON DAKİKA",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "GAZİANTEP SAĞLIK",
+          "headline_white": "GAZİANTEP SAĞLIKTA REKOR KIRDI:",
+          "headline_accent": "36 MİLYON BAŞVURU, 393 BİN OPERASYON",
+          "subheadline": "İl genelinde uzman hekim sayısı yüzde 33 artarken, kamu hastanelerinde 393 bin ameliyat yapıldı ve branşların yüzde 60'ında aynı gün randevu sağlandı.",
+          "background_image": "https://cdn.olaymedya.com/news/150567.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "hospital",
+              "highlight_title": "36 MİLYON BAŞVURU",
+              "body_text": "Kamu hastanelerinde 393 bin cerrahi müdahale yapıldı."
+            },
+            {
+              "icon": "clock",
+              "highlight_title": "AYNI GÜN RANDEVU",
+              "body_text": "68 branşın yüzde 60'ında randevular 1 günde verildi."
+            },
+            {
+              "icon": "check",
+              "highlight_title": "YENİ HİZMETLER",
+              "body_text": "Oğuzeli ve Nurdağı'na diyaliz, 38 bin anne adayına ebe takibi."
+            }
+          ]
+        },
+        "background_image": "https://cdn.olaymedya.com/news/150567.jpg",
+        "title": "Gaziantep Sağlık Alanında 2026’ya Damga Vurdu: 36 Milyon Başvuru, 393 Bin Ameliyat",
+        "category": "BELEDIYE",
+        "district": "Gaziantep",
+        "neighborhood": null,
+        "urgency_score": 6,
+        "explore_score": 42.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_15797c88.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/saglik/17425927/gaziantep-saglik-alaninda-2026ya-damga-vurdu-36-milyon-basvuru-393-bin-ameliyat"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_15797c88.jpg",
+      "caption": "Gaziantep İl Sağlık Müdürlüğü koordinesinde yürütülen çalışmalarda 2026 yılı boyunca il genelindeki tüm sağlık kuruluşlarına toplam 36 milyon başvuru gerçekleştirildi. Kamu hastanelerinde yaklaşık 393 bin cerrahi müdahale başarıyla tamamlanırken, hekim kadrosunda da önemli bir artış yaşandı. İl genelinde uzman hekim sayısı yüzde 33 oranında yükselirken, aile hekimi birimi başına düşen nüfus 3 bin 100 seviyesinden 2 bin 600'e kadar indirildi.\n\nToplam 68 ayrı branşta poliklinik hizmeti verilen kentte, randevuların karşılanma hızı dikkat çekti. 35 ana branşta randevuların yüzde 98'i zamanında sağlanırken, mevcut branşların yüzde 60'ında vatandaşlara aynı gün muayene imkânı sunuldu. Gaziantep Şehir Hastanesi'nde Kapalı Çocuk Psikiyatri ile Uyku Bozuklukları Tanı ve Tedavi Merkezleri devreye alınırken; hastanede 15 böbrek nakli, 24 kornea nakli ve 536 açık kalp (bypass) operasyonu gerçekleştirildi. Dr. Ersin Arslan Eğitim ve Araştırma Hastanesi'nde kemoterapi ve kadın doğum klinikleri, 25 Aralık Devlet Hastanesi'nde ise Toplum Ruh Sağlığı Merkezi hizmete girdi.\n\nİlçelerdeki sağlık yatırımları kapsamında Oğuzeli ve Nurdağı Devlet Hastaneleri bünyesinde diyaliz üniteleri kurularak kronik böbrek hastalarının kent merkezine sevk zorunluluğu sonlandırıldı. Kent genelinde kaydedilen 44 bin doğuma yönelik 'Her Gebeye Bir Ebe Projesi' ile 38 bin gebe takibe alınırken, kentteki tüm kamu hastaneleri ile 7 özel sağlık kuruluşu 'Bebek Dostu Hastane' unvanına kavuştu.\n\nGaziantep'teki kamu hastanelerinde aldığınız sağlık hizmetinden ve randevu sürelerinden memnun musunuz?\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #gaziantepsağlık #şehithastanesi #gaziantephaber #sağlıkbakanlığı #oğuzeli #nurdağı #sahinbey",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-31T09:31:52.474928+00:00"
     }
   },
   "seen_articles": {
+    "ef1b6fecd213dcbdebaa98cb04204241": "2026-12-31T09:31:54.985958+00:00",
+    "84654fb1f9fbd4c4bce971d71a7e9395": "2026-12-31T09:31:54.985958+00:00",
+    "69a7c22ca305147474bcc31af6785a10": "2026-12-31T09:31:54.985958+00:00",
+    "85fbd6488d790a0b9e9c99693197bd69": "2026-12-31T09:31:54.985958+00:00",
+    "7f5dc409c6ef785d8029f6c7cc5cc5b2": "2026-12-31T09:31:54.985958+00:00",
+    "1c3fe1f26c7ac61d45f43ab534153990": "2026-12-31T09:31:54.985958+00:00",
     "b460a160dd2e367b35f07e90932f516f": "2026-12-31T05:31:53.415451+00:00",
     "fd2d3d4f15a2c320a25cdff153491462": "2026-12-31T00:16:34.466437+00:00",
     "92a512a02ea0699e84d697239f6d7109": "2026-12-31T00:16:34.466437+00:00",
@@ -7244,13 +7312,7 @@
     "738ca9dacd7b5c6c7ec70771e4c04271": "2026-12-08T12:33:59.711275+00:00",
     "9b0478822ee13c246f732cd7a6a96fca": "2026-12-08T12:33:59.711275+00:00",
     "74ea69c38fdec0ed46efc6d3ebfeed03": "2026-12-08T12:33:59.711275+00:00",
-    "47b411d8c8db6822c348f767d1ee50c9": "2026-12-08T12:33:59.711275+00:00",
-    "4414eaf7e3dc9d7c3e24f871000735f5": "2026-12-08T12:33:59.711275+00:00",
-    "5d9f6b20c08cc33e52fa0c750e7965a9": "2026-12-08T12:33:59.711275+00:00",
-    "9a0a9e7e338c91492352d5e20742f183": "2026-12-08T12:33:59.711275+00:00",
-    "04ce4df47f7e1d5ffa1deaf99dfd630f": "2026-12-08T12:33:59.711275+00:00",
-    "c6738a612db928b7e85f97930d85aa2e": "2026-12-08T12:33:59.711275+00:00",
-    "89c80fd4e40fecc7b8a11c91807ce675": "2026-12-08T12:33:59.711275+00:00"
+    "47b411d8c8db6822c348f767d1ee50c9": "2026-12-08T12:33:59.711275+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
