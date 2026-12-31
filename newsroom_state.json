@@ -1,68 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "fee45e38-bf7e-41bd-a691-cf9ab814af1d": {
-      "id": "fee45e38-bf7e-41bd-a691-cf9ab814af1d",
-      "cluster_id": "ef4915f6-ffce-4821-ba84-bf4c7ca38846",
-      "category": "ASAYIS",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "594aa190-60f7-4374-bba1-2146b9cb6785",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / SON DAKİKA",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "MALATYA'DA 4.7 DEPREM",
-          "headline_accent": "GAZİANTEP'TE HİSSEDİLDİ",
-          "subheadline": "Malatya Pütürge merkezli 4.7 büyüklüğündeki deprem Gaziantep ve çevre illerde hissedildi; ilk belirlemelere göre herhangi bir olumsuz durum yaşanmadı.",
-          "background_image": "https://cdn.olaymedya.com/news/150130.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "pin",
-              "highlight_title": "Merkez Üssü",
-              "body_text": "Malatya Pütürge, 9.7 km derinlik"
-            },
-            {
-              "icon": "clock",
-              "highlight_title": "Saat & Şiddet",
-              "body_text": "13.45'te 4.7 büyüklüğünde sarsıntı"
-            },
-            {
-              "icon": "check",
-              "highlight_title": "Durum Raporu",
-              "body_text": "Herhangi bir hasar veya can kaybı yok"
-            }
-          ]
-        },
-        "background_image": "https://cdn.olaymedya.com/news/150130.jpg",
-        "title": "Deprem Gaziantep’te de hissedildi",
-        "category": "ASAYIS",
-        "district": "Gaziantep",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 52.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_ef4915f6.jpg"
-        ],
-        "source_urls": [
-          "https://www.olaymedya.com/yasam/17425524/deprem-gaziantepte-de-hissedildi-1"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_ef4915f6.jpg",
-      "caption": "Malatya'nın Pütürge ilçesinde saat 13.45 sıralarında yerin 9,7 kilometre derinliğinde 4.7 büyüklüğünde bir deprem meydana geldi.\n\nSarsıntı çevre illerle birlikte Gaziantep'te de belirgin şekilde hissedildi. Kısa süreli endişe ve paniğe yol açan sarsıntı sonrası saha taraması yapan yetkililer, ilk belirlemelere göre kent genelinde herhangi bir can ya da mal kaybı ve olumsuzluk kaydedilmediğini açıkladı.\n\nSiz depremi bulunduğunuz bölgede hissettiniz mi?\n\n📰 Kaynak: Olay Medya\n\n#Gaziantep #Deprem #Malatya #Pütürge #SonDakika #GaziantepHaber #SondakikaGaziantep #Afad",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-16T17:31:41.952416+00:00"
-    },
     "89f5372c-93bf-4b3b-ad28-8711bb019acd": {
       "id": "89f5372c-93bf-4b3b-ad28-8711bb019acd",
       "cluster_id": "7034f287-bcc4-4343-ad96-33e885cb62f8",
@@ -6650,9 +6588,61 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-30T17:31:35.203568+00:00"
+    },
+    "b6ccbba2-7d95-4a1f-b4fe-b5b240e80a4a": {
+      "id": "b6ccbba2-7d95-4a1f-b4fe-b5b240e80a4a",
+      "cluster_id": "ac6e262a-37b9-436b-8f2f-1cd3fcddde57",
+      "category": "BELEDIYE",
+      "template_type": "QUOTE_VOICE",
+      "template_payload": {
+        "theme": "OCEAN_CIVIC",
+        "trace_id": "1a1d4c51-a18b-42a1-9c9a-ddca113fb65b",
+        "card_payload": {
+          "template_type": "QUOTE_VOICE",
+          "theme": "OCEAN_CIVIC",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞEHİTKAMİL",
+          "logo_path": "assets/logo.jpg",
+          "badge_label": "ŞEHİTKAMİL BELEDİYESİ",
+          "quote_text": "İyi günde herkes her şeye sahip çıkar, ben kötü günde sahip çıkıyorum.",
+          "speaker_name": "Umut Yılmaz",
+          "speaker_role": "Şehitkamil Belediye Başkanı",
+          "background_image": "https://cdn.olaymedya.com/news/150558.jpg",
+          "portrait_image": null,
+          "call_to_action": "Mahallenizdeki sorunları DM üzerinden bize iletebilirsiniz."
+        },
+        "background_image": "https://cdn.olaymedya.com/news/150558.jpg",
+        "title": "Yılmaz: \"İyi günde herkes sahip çıkar, ben kötü günde sahip çıkıyorum\"",
+        "category": "BELEDIYE",
+        "district": "Şehitkamil",
+        "neighborhood": null,
+        "urgency_score": 5,
+        "explore_score": 37.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_ac6e262a.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/haber/17425918/yilmaz-iyi-gunde-herkes-sahip-cikar-ben-kotu-gunde-sahip-cikiyorum"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_ac6e262a.jpg",
+      "caption": "Şehitkamil Belediye Başkanı Umut Yılmaz, Ankara programının ardından kentte Büyük Pınar Keklik Sevenler Derneği'ni ziyaret ederek üyelerin talep ve beklentilerini dinledi. Buluşmada keklik yetiştiriciliği ve kuşçuluk kültürü üzerine sohbet edilirken, Yılmaz belediyecilik anlayışına dair önemli açıklamalarda bulundu.\n\nGaziantep Futbol Kulübü'ne verdiği destek nedeniyle hedef olan eleştirilere doğrudan yanıt veren Umut Yılmaz, kulübün şehrin vazgeçilmez bir marka değeri olduğunu vurguladı. Yılmaz, 'İyi günde herkes her şeye sahip çıkar, ben kötü günde sahip çıkıyorum' diyerek kulübün arkasında durmayı sürdüreceğini ifade etti.\n\nİlçede hayata geçirdikleri sosyal projelere de değinen Başkan Yılmaz; Et ve Tavuk Tanzim Satış Noktaları, Şekabel Baklava, dar gelirli aileler için ücretsiz düğün salonları ve Gölbox kafelerle vatandaşların bütçesini korumaya öncelik verdiklerini hatırlattı. Dernek üyeleri ise ziyaretten duydukları memnuniyeti dile getirerek teşekkür etti.\n\nSizce Gaziantep FK'ya yerel yönetimlerin bu süreçte destek vermesi doğru bir adım mı?\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #sehitkamil #umutyilmaz #gaziantepfk #sehitkamilbelediyesi #sondakika #gaziantephaber",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-31T00:16:32.445670+00:00"
     }
   },
   "seen_articles": {
+    "fd2d3d4f15a2c320a25cdff153491462": "2026-12-31T00:16:34.466437+00:00",
+    "92a512a02ea0699e84d697239f6d7109": "2026-12-31T00:16:34.466437+00:00",
+    "b4ab5ba3c3ce0e6cda111874780882cb": "2026-12-31T00:16:34.466437+00:00",
+    "df7ba8109934a4c0c891ef4bc130ae21": "2026-12-31T00:16:34.466437+00:00",
+    "e66aad188ea6029e414d5e5dc357a45a": "2026-12-31T00:16:34.466437+00:00",
+    "cca58b02bb22e4dcc3fff3a8d85dd115": "2026-12-31T00:16:34.466437+00:00",
     "b57115c9253a643af6eca25a5f7df9a5": "2026-12-30T17:31:37.417605+00:00",
     "a637f52d6d95718c57f7d0f4e4d75473": "2026-12-30T15:32:05.473684+00:00",
     "1ae55a9c53d520ef4a40353394975773": "2026-12-30T15:32:05.473684+00:00",
@@ -7246,13 +7236,7 @@
     "04ce4df47f7e1d5ffa1deaf99dfd630f": "2026-12-08T12:33:59.711275+00:00",
     "c6738a612db928b7e85f97930d85aa2e": "2026-12-08T12:33:59.711275+00:00",
     "89c80fd4e40fecc7b8a11c91807ce675": "2026-12-08T12:33:59.711275+00:00",
-    "9a10f5aef9f104d084dfa0c3e6c4d1eb": "2026-12-08T09:33:34.139711+00:00",
-    "7396c5da8f30528b2a027225020b477f": "2026-12-08T09:33:34.139711+00:00",
-    "6cfde743b9495858e76153c3efe2ffc6": "2026-12-08T09:31:23.065371+00:00",
-    "70142f9aa8d1b2df8cd2c726eb579187": "2026-12-08T09:31:23.065371+00:00",
-    "9055a6a961060abccd77e62206b67068": "2026-12-08T09:31:23.065371+00:00",
-    "8370fcccb823e3b5e853f2da8279ef34": "2026-12-08T09:31:23.065371+00:00",
-    "863676748e634f7807b58323ebb57646": "2026-12-08T09:31:23.065371+00:00"
+    "9a10f5aef9f104d084dfa0c3e6c4d1eb": "2026-12-08T09:33:34.139711+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
