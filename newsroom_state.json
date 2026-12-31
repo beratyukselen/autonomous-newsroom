@@ -1,81 +1,6 @@
 {
   "version": 1,
   "posts": {
-    "4d6f3204-2cce-428c-850a-c94d2491eb81": {
-      "id": "4d6f3204-2cce-428c-850a-c94d2491eb81",
-      "cluster_id": "faad0e50-b72f-4959-ad52-20ea0c0fd5b7",
-      "category": "BELEDIYE",
-      "template_type": "VIRAL_CAROUSEL",
-      "template_payload": {
-        "media_kind": "REEL",
-        "quiz_topic": "sive",
-        "voice_engine": "gemini-aoede",
-        "video_path": "state/media/sahinbey_quiz_sive_20261217_1644.mp4",
-        "cover_image_path": "state/media/sahinbey_quiz_sive_20261217_1644_cover.jpg",
-        "duration_seconds": 76.26654166666665,
-        "question_count": 10,
-        "quiz_questions": [
-          {
-            "question": "Antep'te \"yıkanmak\" veya \"banyo yapmak\" eylemine ne denir?",
-            "answer": "Çimmek"
-          },
-          {
-            "question": "Antep ağzında kırık cam parçasına ne ad verilir?",
-            "answer": "Cıncık"
-          },
-          {
-            "question": "Antep'te geleneksel küçük tahta tabureye ne ad verilir?",
-            "answer": "Kürsü"
-          },
-          {
-            "question": "Antep mutfağında taze sarımsaklı meşhur mücvere ne denir?",
-            "answer": "Öcce"
-          },
-          {
-            "question": "Antep ağzında \"geçen yıl\" anlamında hangi kelime kullanılır?",
-            "answer": "Bıldır"
-          },
-          {
-            "question": "Antep ağzında sebze fidesine veya fidanına ne ad verilir?",
-            "answer": "Çitil"
-          },
-          {
-            "question": "Antep'te giysi, çamaşır ve kumaş parçalarına ne denir?",
-            "answer": "Pırtı"
-          },
-          {
-            "question": "Antep fırınlarında pişen yuvarlak tırnaklı ekmeğe ne denir?",
-            "answer": "Kübban"
-          },
-          {
-            "question": "Gaziantep şivesinde 'çabuk, acele' anlamına gelen yöresel sözcük?",
-            "answer": "Tez"
-          },
-          {
-            "question": "Antep ağzında 'çok küçük, küçücük' anlamında kullanılan sözcük?",
-            "answer": "Bıcık"
-          }
-        ],
-        "title": "🎬 GAZİANTEP ŞİVESİ — Antep şivesini ne kadar biliyorsun?",
-        "category": "BELEDIYE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 60.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_quiz_sive_20261217_1644_cover.jpg"
-        ],
-        "source_urls": []
-      },
-      "rendered_image_path": "state/media/sahinbey_quiz_sive_20261217_1644_cover.jpg",
-      "caption": "Gaziantep şivesi soru-cevap:\n10 soruda Antep ağzı.\n\nSen kaçını bildin? Skorunu yoruma yaz, arkadaşını etiketle! 👇\n📲 Daha fazlası için @sahinbeysondakika hesabını takip et!\n\n#gaziantepşivesi #antepağzı #gaziantep #şahinbey #şahinbeysondakika #gaziantephaber #bilgiyarışması #sorucevap #keşfet",
-      "approval_status": "REJECTED",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-17T13:45:52.790095+00:00"
-    },
     "6f310447-f737-4113-bc56-768e62f8437f": {
       "id": "6f310447-f737-4113-bc56-768e62f8437f",
       "cluster_id": "2b464d40-47a9-4885-851d-6667c25c683e",
@@ -153,142 +78,6 @@
       "instagram_media_id": "18104701577391431",
       "published_at": "2026-12-20T14:03:27.391510+00:00",
       "created_at": "2026-12-17T14:01:13.490643+00:00"
-    },
-    "056714ce-a306-4db2-92fc-c121aea9227b": {
-      "id": "056714ce-a306-4db2-92fc-c121aea9227b",
-      "cluster_id": "12c7f941-5abb-4bf7-ba33-0334f71f3c1c",
-      "category": "ECZANE",
-      "template_type": "PHARMACY_DUTY",
-      "template_payload": {
-        "card_payload": {
-          "template_type": "PHARMACY_DUTY",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "city_badge": "GAZİANTEP",
-          "district_title": "ŞAHİNBEY",
-          "slogan": "Sağlığınız Her Zaman Önceliğimiz",
-          "duty_start_label": "17 ARALIK 2026 PERŞEMBE AKŞAMINDAN",
-          "duty_end_label": "18 ARALIK 2026 CUMA SABAHINA KADAR",
-          "background_image": null,
-          "pharmacies": [
-            {
-              "name": "NECCAR ECZANESİ",
-              "address": "Eyüpoğlu Mahallesi Değirmen Sokak No:5/B (Ersin Arslan Devlet Hst. civarı)",
-              "phone": "0 (342) 221-20-02"
-            },
-            {
-              "name": "ARPAT ECZANESI",
-              "address": "75.YIL MAH.140 NOLU CAD.52 NOLU SOK.NO:9/A (YEŞİLEVLER CAMİİ KARŞISI)",
-              "phone": "0 (342) 336-80-38"
-            },
-            {
-              "name": "ÇİMEN ECZANESİ",
-              "address": "Bozoklar Mah. 177 No.lu Cad.No:24/B (Perilikaya Sağlık Karşısı)",
-              "phone": "0 (342) 225-40-92"
-            },
-            {
-              "name": "DENİZ ECZANESİ",
-              "address": "Üniversite Bul. No:229/A (Şahinbey Polis Karakolu Yanı)",
-              "phone": "0 (342) 336-09-90"
-            },
-            {
-              "name": "KUZUCU ECZANESİ",
-              "address": "AKKENT MAH 134016 CAD NO:1BC (Millet Camii Civarı, Ercan Oyuncak Arkası)",
-              "phone": "0 (533) 978-77-77"
-            },
-            {
-              "name": "MELEK ECZANESI",
-              "address": "Karataş mahallesi. 404 nolu cadde. Işıl sitesi. L blok. Kavaklık rotary sağlık ocağı karşısı.",
-              "phone": "0 (342) 999-19-20"
-            },
-            {
-              "name": "SELİM KASAPBAŞI ECZANESİ",
-              "address": "15 TEMMUZ MAH PROF.DR.NECMETTİN SÖKÜCÜ CAD NO:6/M ( (GAÜN TIP FAKÜLTESİ POLİKLİNİK KARŞISI)",
-              "phone": "0 (505) 136-88-89"
-            },
-            {
-              "name": "FERYAL ECZANESİ",
-              "address": "Ertuğrulgazi mah. Su yolu cad. No:177/A (Alpet petrol 100 mt. İlerisi)",
-              "phone": "0 (532) 680-88-27"
-            }
-          ]
-        },
-        "title": "17 ARALIK 2026 PERŞEMBE AKŞAMINDAN — Şahinbey Nöbetçi Eczaneler",
-        "category": "ECZANE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 60.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_pharmacy_20261217_1731.jpg"
-        ],
-        "source_urls": [
-          "https://www.gaziantepeo.org.tr/nobetci-eczaneler"
-        ],
-        "story_media_id": "18060158804610492",
-        "story_published_at": "2026-12-17T14:32:06.248494+00:00",
-        "story_image_path": "state/media/sahinbey_pharmacy_20261217_1731_story.jpg"
-      },
-      "rendered_image_path": "state/media/sahinbey_pharmacy_20261217_1731.jpg",
-      "caption": "💊 17 ARALIK 2026 PERŞEMBE AKŞAMINDAN — Gaziantep Şahinbey Nöbetçi Eczaneleri\n\nŞahinbey ilçemizde bugün nöbetçi olan 8 eczanenin güncel adres ve telefon bilgileri görselde yer almaktadır. 🏥\n\nAcil şifalar dileriz. İhtiyacı olabilecek sevdiklerinizle paylaşmayı ve kaydetmeyi unutmayın! 👇\n\n📰 Kaynak: Gaziantep Eczacı Odası\n\n#şahinbey #gaziantep #nöbetçieczane #şahinbeynöbetçieczane #sahinbeysondakika",
-      "approval_status": "AUTO_APPROVED",
-      "instagram_media_id": "17963626722321693",
-      "published_at": "2026-12-17T14:31:50.653137+00:00",
-      "created_at": "2026-12-17T14:31:38.110821+00:00"
-    },
-    "99d1c61b-938e-4d86-bd8c-4de86b2d0045": {
-      "id": "99d1c61b-938e-4d86-bd8c-4de86b2d0045",
-      "cluster_id": "7b83326a-5013-41f6-b846-29c545a77029",
-      "category": "BELEDIYE",
-      "template_type": "VIRAL_CAROUSEL",
-      "template_payload": {
-        "theme": "EMERALD_GOOD",
-        "trace_id": "5febc190-92f0-451f-9912-3452900168de",
-        "card_payload": {
-          "template_type": "VIRAL_CAROUSEL",
-          "theme": "EMERALD_GOOD",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "ŞAHİNBEY / AKKENT",
-          "logo_path": "assets/logo.jpg",
-          "cover_image": "state/media/backgrounds/bg_7b83326a-5013-41f6-b846-29c545a77029.jpg",
-          "hook_headline": "POLİS VE ASKER ADAYLARINA ÜCRETSİZ SINAV PARKURU!",
-          "hook_subheadline": "GENÇLERE DEV DESTEK",
-          "detail_lead": "Şahinbey Belediyesi, Akkent Spor Köyü'nde POMEM, MSÜ ve jandarma sınavlarına hazırlanan gençlere ücretsiz fiziki yeterlilik kursu veriyor. Projeden 4 bin 575 genç yararlandı.",
-          "detail_paragraphs": [
-            "Şahinbey Belediyesi, geleceğini askerlik, polislik ve spor alanında kurmak isteyen adaylar için Akkent Spor Köyü'nde ücretsiz fiziki yeterlilik kurslarını aralıksız sürdürüyor.",
-            "POMEM, PMYO, MSÜ, Jandarma, Özel Harekât, subaylık, astsubaylık, BESYO, spor liseleri ve hakemlik sınavları için oluşturulan zorlu parkurlarda gençlere profesyonel kondisyon eğitimi veriliyor.",
-            "Şahinbey Belediye Başkanı Mehmet Tahmazoğlu, 2017 yılında başlatılan projeyle bugüne dek 4 bin 575 gencin bu imkândan yararlandığını belirterek gençlere desteklerinin süreceğini kaydetti."
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_7b83326a-5013-41f6-b846-29c545a77029.jpg",
-        "title": "Şahinbey Belediyesi’nden gençlere ücretsiz fiziki yeterlilik kursu İhlas Haber Ajansı - İhlas Haber Ajansı",
-        "category": "BELEDIYE",
-        "district": "Şahinbey",
-        "neighborhood": "Akkent",
-        "urgency_score": 6,
-        "explore_score": 56.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_7b83326a_01.jpg",
-          "state/media/sahinbey_7b83326a_02.jpg"
-        ],
-        "source_urls": [
-          "https://www.iha.com.tr/gaziantep-haberleri/sahinbey-belediyesinden-genclere-ucretsiz-fiziki-yeterlilik-kursu-532725864"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_7b83326a_01.jpg",
-      "caption": "Şahinbey Belediyesi, üniforma ve spor kariyeri hayali kuran gençler için Akkent Spor Köyü'nde düzenlediği ücretsiz fiziki yeterlilik hazırlık kurslarını sürdürüyor. Profesyonel antrenörler eşliğinde kurulan nizami parkurlarda; POMEM, PMYO, MSÜ, Jandarma, Özel Harekât, subaylık, astsubaylık, BESYO, spor liseleri ve hakemlik sınavlarına hazırlık yapılıyor.\n\nŞahinbey Belediye Başkanı Mehmet Tahmazoğlu, 2017 yılında hayata geçirilen proje kapsamında bugüne kadar toplam 4 bin 575 gencin bu imkândan tamamen ücretsiz faydalandığını bildirdi. Tahmazoğlu, gençlerin hayallerindeki mesleklere ulaşabilmesi ve sınav parkurlarını başarıyla geçebilmesi için belediye olarak her türlü desteği vermeye devam edeceklerini vurguladı.\n\nSiz veya çevrenizden bu sınavlara hazırlanan var mı? Akkent Spor Köyü'ndeki ücretsiz parkur desteği hakkında ne düşünüyorsunuz?\n\n📰 Kaynak: İHA\n\n#sahinbey #gaziantep #pomem #msu #akkentsporkoyu #mehmettahmazoglu #fizikiyeterlilik #sahinbeybelediyesi",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-17T15:32:03.005972+00:00"
     },
     "262bc0b6-e9ea-44a7-b550-e82ebf613954": {
       "id": "262bc0b6-e9ea-44a7-b550-e82ebf613954",
@@ -6694,9 +6483,76 @@
       "instagram_media_id": "18105664793541375",
       "published_at": "2026-12-31T14:31:53.172723+00:00",
       "created_at": "2026-12-31T14:31:53.172803+00:00"
+    },
+    "934b17b9-e711-48cf-8b0c-51e9cc624b7c": {
+      "id": "934b17b9-e711-48cf-8b0c-51e9cc624b7c",
+      "cluster_id": "286e870b-8f3c-40c4-bd38-4de96003ce9a",
+      "category": "TRAFIK",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "b80ff4c3-8e42-4ac5-a680-27f351c27b25",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / SON DAKİKA",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "DİREKSİYON SINAVI VERİLERİ",
+          "headline_white": "DİREKSİYON SINAVINDA",
+          "headline_accent": "GAZİANTEP SINIFTA KALDI",
+          "subheadline": "Türkiye geneli direksiyon sınavı başarı oranları açıklandı; Gaziantep yüzde 63 başarı oranıyla listenin en alt sıralarında yer aldı.",
+          "background_image": "state/media/backgrounds/bg_286e870b-8f3c-40c4-bd38-4de96003ce9a.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "trophy",
+              "highlight_title": "Zirvedeki İller",
+              "body_text": "Siirt ve Tunceli yüzde 91 başarı oranıyla Türkiye genelinde ilk sırada yer aldı."
+            },
+            {
+              "icon": "road",
+              "highlight_title": "Gaziantep Tablosu",
+              "body_text": "Gaziantep yüzde 63 başarı oranıyla sınavı geçme yüzdesi en düşük iller arasına girdi."
+            },
+            {
+              "icon": "info",
+              "highlight_title": "En Düşük Şehirler",
+              "body_text": "Antalya yüzde 56 ile sonuncu olurken, Bingöl ve Yalova yüzde 57'de kaldı."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_286e870b-8f3c-40c4-bd38-4de96003ce9a.jpg",
+        "title": "Gaziantep’e Direksiyon Sınavı Şoku! Türkiye’nin En Kötüsü",
+        "category": "TRAFIK",
+        "district": "Gaziantep",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 52.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_286e870b.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/haber/17425943/gaziantepe-direksiyon-sinavi-soku-turkiyenin-en-kotusu"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_286e870b.jpg",
+      "caption": "Türkiye genelinde illere göre direksiyon uygulama sınavı başarı oranları paylaşıldı. Açıklanan verilere göre adayların ehliyet sınavındaki başarı oranlarında şehirler arasında geniş farklar ortaya çıktı.\n\nVerilere göre sınavda en yüksek başarıyı yakalayan iller yüzde 91 ile Siirt ve Tunceli oldu. Başarı oranının en düşük seyrettiği şehir yüzde 56 ile Antalya olarak kayıtlara geçerken; Bingöl ve Yalova yüzde 57'de kaldı. Gaziantep ise yüzde 63'lük başarı oranıyla Türkiye genelinde sınavı geçme ortalaması en düşük illerden biri oldu.\n\nSizce Gaziantep'te direksiyon sınavlarının zorluğu mu yoksa sürücü eğitimleri mi bu sonuca yol açıyor? Direksiyon sınavını ilk seferde geçebildiniz mi?\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #direksiyonsinavi #ehliyet #surucukursu #gaziantephaber #trafik #sondakika",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-31T15:32:11.850174+00:00"
     }
   },
   "seen_articles": {
+    "a59d7ef0cb0e6d77b68971a5de7028f8": "2026-12-31T15:32:14.314914+00:00",
+    "556aaed12af9f9f4e94443e5f8e3ed76": "2026-12-31T15:32:14.314914+00:00",
+    "926cf7b713888312f2481ac4b3ea7845": "2026-12-31T15:32:14.314914+00:00",
+    "dd9613446f9507ca141b7d79c6c0581b": "2026-12-31T15:32:14.314914+00:00",
+    "9ff7236c2a4307b4039a6846b539a079": "2026-12-31T15:32:14.314914+00:00",
     "54f31f7fff8c0a6678c54f4167b88506": "2026-12-31T12:31:41.937919+00:00",
     "8873af0e9f96930348b67d2f45c22a54": "2026-12-31T12:31:41.937919+00:00",
     "87a77b2f677f491e46ceb00c72650a3b": "2026-12-31T12:31:41.937919+00:00",
@@ -7291,12 +7147,7 @@
     "c6d803d0be14f99175b5dac61790c282": "2026-12-09T17:57:41.352922+00:00",
     "c4cae51a26d43cf95877ea954b90eb07": "2026-12-09T17:57:41.352922+00:00",
     "9b50763e4dedd95fea85a7e55335418e": "2026-12-08T15:35:12.979083+00:00",
-    "fb7fdcd10f67bd8205c3e8fbacba54c8": "2026-12-08T15:35:12.979083+00:00",
-    "87266f156e486fb8772f7e5239935e4c": "2026-12-08T15:35:12.979083+00:00",
-    "17ed43ef960e2f507f1f2c8ad7b9269d": "2026-12-08T15:35:12.979083+00:00",
-    "8618315f0af671035a29c31e49b44f9a": "2026-12-08T15:35:12.979083+00:00",
-    "d9ea6c5046a3fab4bdf6ea9420365bbc": "2026-12-08T15:35:12.979083+00:00",
-    "738ca9dacd7b5c6c7ec70771e4c04271": "2026-12-08T12:33:59.711275+00:00"
+    "fb7fdcd10f67bd8205c3e8fbacba54c8": "2026-12-08T15:35:12.979083+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
