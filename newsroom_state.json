@@ -6610,9 +6610,74 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2026-12-31T17:32:23.050061+00:00"
+    },
+    "3c50fef3-977a-42b8-97bd-d57da060bd84": {
+      "id": "3c50fef3-977a-42b8-97bd-d57da060bd84",
+      "cluster_id": "90ddf3a7-5823-44c3-91e9-70843692bd9d",
+      "category": "EKONOMI",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "EMERALD_GOOD",
+        "trace_id": "767505e2-52ac-4645-a9e5-89da7cb63de7",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "EMERALD_GOOD",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / SON DAKİKA",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "YILBAŞI ÖZEL ÇEKİLİŞİ",
+          "headline_white": "BÜYÜK İKRAMİYE 1 MİLYAR TL",
+          "headline_accent": "ŞANSLI NUMARALAR BELLİ OLUYOR",
+          "subheadline": "Milli Piyango Yılbaşı Özel Çekilişi'nde rekor ikramiye heyecanı yaşanırken, Gaziantep'te gözler bilet sorgulama ekranlarına çevrildi.",
+          "background_image": "state/media/backgrounds/bg_90ddf3a7-5823-44c3-91e9-70843692bd9d.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "trophy",
+              "highlight_title": "1 Milyar TL",
+              "body_text": "Cumhuriyet tarihinin en yüksek yılbaşı büyük ikramiyesi sahibini arıyor."
+            },
+            {
+              "icon": "calendar",
+              "highlight_title": "31 Aralık Gecesi",
+              "body_text": "Kademeli çekilişlerle amorti ve teselli dahil tüm kazananlar açıklanıyor."
+            },
+            {
+              "icon": "info",
+              "highlight_title": "Gözler Ekranda",
+              "body_text": "Vatandaşlar bilet sonuçlarını resmi sorgulama sistemi üzerinden kontrol ediyor."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_90ddf3a7-5823-44c3-91e9-70843692bd9d.jpg",
+        "title": "Gaziantep'te Bu Gece Kim Milyarder Olan Var mı?",
+        "category": "EKONOMI",
+        "district": "Gaziantep",
+        "neighborhood": null,
+        "urgency_score": 7,
+        "explore_score": 47.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_90ddf3a7.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/ekonomi/17425953/gaziantepte-bu-gece-kim-milyarder-olan-var-mi"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_90ddf3a7.jpg",
+      "caption": "Milli Piyango'nun geleneksel yılbaşı özel çekilişinde bu yıl belirlenen 1 milyar TL'lik rekor büyük ikramiye heyecanı Gaziantep'te de yakından takip ediliyor. 31 Aralık 2026 gecesi gerçekleştirilen çekilişle beraber farklı ikramiye kategorilerindeki kazanan numaralar noter huzurunda duyurulmaya başlandı.\n\nYeni yıla zenginleşerek girme umudu taşıyan vatandaşlar, biletlerine isabet eden tutarları öğrenmek amacıyla Milli Piyango'nun resmi sonuç sorgulama platformlarına akın etti. Gaziantep sokaklarında ve bayilerinde gözler özellikle 1 milyar liralık talihli kuponun hangi şehirlere dağıldığına çevrilmiş durumda.\n\nSiz bu yılbaşında bilet aldınız mı, şansınız kime güldü?\n\n📰 Kaynak: Olay Medya\n\n#Gaziantep #MilliPiyango #YılbaşıÇekilişi #Büyükİkramiye #GaziantepHaber #Şahinbey #Şehitkamil #SondakikaGaziantep",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2026-12-31T23:58:36.670925+00:00"
     }
   },
   "seen_articles": {
+    "4d9dfadbda0a4def8ae58386b360215b": "2026-12-31T23:58:38.525213+00:00",
+    "c8c9dfa92d4a51d164afc6262a8d33db": "2026-12-31T23:58:38.525213+00:00",
+    "5b7eaa5411d4c2dfe978bf3406b07cd1": "2026-12-31T23:58:38.525213+00:00",
     "5af2b96ab7299e366d157c8d4f0d7c6d": "2026-12-31T17:32:25.270476+00:00",
     "1dafa79b6c524fe61c7b4df7a1c52f7d": "2026-12-31T17:32:25.270476+00:00",
     "f4db5b68607c331aa0f206809eb46b30": "2026-12-31T17:32:25.270476+00:00",
@@ -7209,10 +7274,7 @@
     "b7d85d7f31a8a2d0b956d7cd94151eb1": "2026-12-09T18:30:55.575221+00:00",
     "7598f83851e6acb5bebb16debb5aa656": "2026-12-09T18:30:55.575221+00:00",
     "46abf12e0cea742ab184b826ac4a0fcc": "2026-12-09T18:21:39.625701+00:00",
-    "612343318d0ea110d7fc78259232ff0d": "2026-12-09T18:21:39.625701+00:00",
-    "c413aa52e85a4576cd7da480b10041e7": "2026-12-09T18:21:39.625701+00:00",
-    "f9e651914871935963aee63bb9feb436": "2026-12-09T18:21:39.625701+00:00",
-    "f5070ee877e997d271e8fdba71a7b0b8": "2026-12-09T17:57:41.352922+00:00"
+    "612343318d0ea110d7fc78259232ff0d": "2026-12-09T18:21:39.625701+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
