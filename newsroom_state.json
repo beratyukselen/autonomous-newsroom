@@ -6671,9 +6671,73 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2027-01-01T05:32:12.966281+00:00"
+    },
+    "89a120f0-639a-4206-b771-3eb07da16f72": {
+      "id": "89a120f0-639a-4206-b771-3eb07da16f72",
+      "cluster_id": "a5f898f9-3462-4c82-8c76-45b837ac74fb",
+      "category": "BELEDIYE",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "OCEAN_CIVIC",
+        "trace_id": "8611f46f-a033-41ab-a7e8-23f2049f7aa0",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "OCEAN_CIVIC",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "EMEKLİLERE DESTEK REHBERİ",
+          "headline_white": "GAZİANTEP'TE EMEKLİ YARDIMLARI",
+          "headline_accent": "BAŞVURU YOLLARI VE ŞARTLARI",
+          "subheadline": "Büyükşehir, Şahinbey ve Şehitkamil belediyelerinin sağladığı nakdi destekler, Emekli Kart ve evde bakım hizmetlerine başvuru kanalları netleşti.",
+          "background_image": "https://cdn.olaymedya.com/news/150609.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "phone",
+              "highlight_title": "Büyükşehir & Şehitkamil",
+              "body_text": "ALO 153 ve 0342 323 27 27 üzerinden başvuru bilgisi veriliyor."
+            },
+            {
+              "icon": "check",
+              "highlight_title": "Şahinbey Belediyesi",
+              "body_text": "Talepler 'Biz Şahinbey' mobil uygulaması ve resmi siteden alınıyor."
+            },
+            {
+              "icon": "info",
+              "highlight_title": "Gerekli Belgeler",
+              "body_text": "Kimlik, ikametgâh ve gelir durumu sonrası sosyal inceleme yapılıyor."
+            }
+          ]
+        },
+        "background_image": "https://cdn.olaymedya.com/news/150609.jpg",
+        "title": "Gaziantep'te emekliler belediye yardımlarına nasıl başvuracak?",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 7,
+        "explore_score": 55.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_a5f898f9.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/ekonomi/17425965/gaziantepte-emekliler-belediye-yardimlarina-nasil-basvuracak"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_a5f898f9.jpg",
+      "caption": "Gaziantep'te ikamet eden emekliler için büyükşehir ve ilçe belediyelerinin sağladığı sosyal yardımların başvuru kanalları açıklandı.\n\nGaziantep Büyükşehir Belediyesi, ALO 153 iletişim hattı üzerinden Emekliler Lokali imkanları ve çeşitli avantajlar sağlayan 'Emekli Kart' başvuru süreçlerini koordine ediyor. Şahinbey Belediyesi, nakdi yardım ve sosyal destek müracaatlarını belediyenin resmi web portalı ile 'Biz Şahinbey' mobil uygulaması üzerinden dönemsel olarak kabul ediyor. Şehitkamil Belediyesi ise 'Emekli Mutluluk Fonu' ile evde bakım sağlayan 'Vefa Hizmeti' projeleri için 0342 323 27 27 numaralı danışma hattı üzerinden vatandaşları yönlendiriyor.\n\nDesteklerden faydalanmak isteyen emeklilerden T.C. kimlik kartı, yerleşim yeri (ikametgâh) belgesi, emeklilik durum belgesi ve hane halkı gelir durumunu gösteren evraklar talep ediliyor. Başvuruların ardından belediye ekiplerince gerçekleştirilen hane içi sosyal inceleme neticesinde ihtiyaç sahibi olduğu tespit edilen vatandaşlara nakdi yardımların yanı sıra evde temizlik, kişisel bakım ve temel sağlık destekleri veriliyor.\n\nSiz veya çevrenizdeki emekliler bu belediye desteklerinden faydalanıyor mu, başvuru süreçleri hakkında ne düşünüyorsunuz?\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #sahinbey #sehitkamil #gaziantephaber #emeklidestegi #bizsahinbey #belediyeyardimlari #gaziantepbuyuksehir",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2027-01-01T09:31:32.095114+00:00"
     }
   },
   "seen_articles": {
+    "64312a735912221f918bd0d0488e063d": "2027-01-01T09:31:34.139068+00:00",
+    "d410d8bf6d4c81754aa9024c88dbb013": "2027-01-01T09:31:34.139068+00:00",
     "994909c1cb4fc38343bfa4bff8815d8c": "2027-01-01T05:32:15.841579+00:00",
     "2674525becbe6a51c06e9f1bbc160f41": "2027-01-01T05:32:15.841579+00:00",
     "faede28323801261b085db647f77b043": "2027-01-01T05:32:15.841579+00:00",
@@ -7271,9 +7335,7 @@
     "ed30ab414b0225e110af3445dba3b96f": "2026-12-10T09:31:54.131531+00:00",
     "b9f6393667031521770c5950bb3dc471": "2026-12-10T09:31:54.131531+00:00",
     "e8181f85a3ce570a9ee59c59c884b8d7": "2026-12-10T09:31:54.131531+00:00",
-    "0fbe1e637358bceb0c098bf94531d85e": "2026-12-10T05:31:30.385691+00:00",
-    "2c5dfea0d0cda92911525d62ffb18a00": "2026-12-10T05:31:30.385691+00:00",
-    "b7d85d7f31a8a2d0b956d7cd94151eb1": "2026-12-09T18:30:55.575221+00:00"
+    "0fbe1e637358bceb0c098bf94531d85e": "2026-12-10T05:31:30.385691+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
