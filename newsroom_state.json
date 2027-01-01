@@ -79,92 +79,6 @@
       "published_at": "2026-12-20T14:03:27.391510+00:00",
       "created_at": "2026-12-17T14:01:13.490643+00:00"
     },
-    "262bc0b6-e9ea-44a7-b550-e82ebf613954": {
-      "id": "262bc0b6-e9ea-44a7-b550-e82ebf613954",
-      "cluster_id": "b632564d-376d-4495-8675-730b729092d2",
-      "category": "HAVA",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "title": "18 ARALIK 2026 CUMA — GÜNAYDIN ŞAHİNBEY",
-        "is_story_only": true,
-        "utility_kind": "MORNING_BRIEF",
-        "rendered_paths": [
-          "state/media/sahinbey_morning_20261218.jpg"
-        ],
-        "story_image_path": "state/media/sahinbey_morning_20261218.jpg",
-        "story_media_id": "18118020428063738",
-        "category": "HAVA"
-      },
-      "rendered_image_path": "state/media/sahinbey_morning_20261218.jpg",
-      "caption": "GÜNAYDIN ŞAHİNBEY — 18 ARALIK 2026 CUMA",
-      "approval_status": "AUTO_APPROVED",
-      "instagram_media_id": "18118020428063738",
-      "published_at": "2026-12-18T05:01:37.739213+00:00",
-      "created_at": "2026-12-18T05:01:37.739287+00:00"
-    },
-    "a6ad3699-315a-4e51-a00d-b9df27ff181a": {
-      "id": "a6ad3699-315a-4e51-a00d-b9df27ff181a",
-      "cluster_id": "c6e82c29-3f62-4922-ac8a-b0ea1bb6c56f",
-      "category": "SPOR",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "9e06943c-9cf2-4200-bc60-97cc1104ba6d",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "Gaziantep FK'da Ayrılık:",
-          "headline_accent": "Memik Yılmaz Görevi Bıraktı",
-          "subheadline": "Kırmızı-siyahlı kulüpte Memik Yılmaz görevinden ayrıldı. Olağanüstü kongreye kadar geçici başkanlığa Mustafa Kara getirildi.",
-          "background_image": "state/media/backgrounds/bg_c6e82c29-3f62-4922-ac8a-b0ea1bb6c56f.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "user",
-              "highlight_title": "İstifa Etti",
-              "body_text": "Başkan Memik Yılmaz görevini bıraktı."
-            },
-            {
-              "icon": "trophy",
-              "highlight_title": "Geçici Başkan",
-              "body_text": "Yönetici Mustafa Kara kulübün başına geçti."
-            },
-            {
-              "icon": "calendar",
-              "highlight_title": "Kongre Takvimi",
-              "body_text": "Olağanüstü genel kurul kararı alınacak."
-            }
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_c6e82c29-3f62-4922-ac8a-b0ea1bb6c56f.jpg",
-        "title": "SON DAKİKA Gaziantep FK'da Memik Yılmaz'la ilgili flaş gelişme - Gaziantep Postası",
-        "category": "SPOR",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 7,
-        "explore_score": 67.0,
-        "source_count": 2,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_c6e82c29.jpg"
-        ],
-        "source_urls": [
-          "https://www.gazianteppostasi.com/spor/son-daki-ka-gaziantep-fk-da-memik-yilmaz-la-ilgili-flas-gelisme",
-          "https://www.olaymedya.com/spor/17425558/gaziantep-fkye-gecici-baskan"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_c6e82c29.jpg",
-      "caption": "Gaziantep FK'da flaş gelişme yaşandı. Kulüpte gerçekleştirilen toplantının ardından Kulüp Başkanı Memik Yılmaz'ın görevini bıraktığı bildirildi. Ayrılık kararının ardından kırmızı-siyahlı kulübün olağanüstü genel kurula kadar geçici bir yönetimle idare edilmesi konusunda görüş birliğine varıldı.\n\nKulüpte iki dönemdir aktif görev yapan, saha kenarı görevliliğinden yönetim kuruluna geçen Mustafa Kara geçici başkanlık koltuğuna oturdu. Kara'nın kısa süre içinde yönetim kurulunu toplayarak yeni kulüp başkanının seçileceği genel kurul takvimini başlatmak üzere resmi karar alması bekleniyor.\n\nSizce Gaziantep FK'nın yeni başkanı kim olmalı? Kulübün gidişatını nasıl değerlendiriyorsunuz?\n\n📰 Kaynak: Gaziantep Postası, Olay Medya\n\n#GaziantepFK #MemikYılmaz #MustafaKara #Gaziantep #GaziantepHaber #Şahinbey #SüperLig",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-18T05:31:49.205426+00:00"
-    },
     "33a1803b-676b-4ff7-a0a9-8d3fe828b712": {
       "id": "33a1803b-676b-4ff7-a0a9-8d3fe828b712",
       "cluster_id": "c336ceae-e95f-48fd-a152-f2153cce2277",
@@ -6695,9 +6609,74 @@
       "instagram_media_id": "18119829181844192",
       "published_at": "2027-01-01T05:01:41.099961+00:00",
       "created_at": "2027-01-01T05:01:41.100074+00:00"
+    },
+    "12f3c7d3-1cd5-4498-927b-8759f7cf2eec": {
+      "id": "12f3c7d3-1cd5-4498-927b-8759f7cf2eec",
+      "cluster_id": "11d1df16-fd5f-4564-b6fd-c29e457ef5ae",
+      "category": "SPOR",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "d5a7ac98-53f5-46a2-955c-74158c952288",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "TRANSFER GELİŞMESİ",
+          "headline_white": "VOLKAN DEMİREL DEVREYE GİRDİ",
+          "headline_accent": "ÇİFTE TRANSFER HAMLESİ",
+          "subheadline": "Gaziantep FK, Fenerbahçe forması giyen genç yetenekler Yiğit Efe Demir ve Bartuğ Elmaz'ı kadrosuna katmak için resmi adımları atıyor.",
+          "background_image": "state/media/backgrounds/bg_11d1df16-fd5f-4564-b6fd-c29e457ef5ae.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "user",
+              "highlight_title": "Hedefteki İsimler",
+              "body_text": "Fenerbahçe'den savunma oyuncusu Yiğit Efe Demir ve orta saha Bartuğ Elmaz listede."
+            },
+            {
+              "icon": "phone",
+              "highlight_title": "Bizzat Görüştü",
+              "body_text": "Teknik direktör Volkan Demirel her iki genç futbolcuyla doğrudan temas kurdu."
+            },
+            {
+              "icon": "check",
+              "highlight_title": "Oyuncular Sıcak",
+              "body_text": "Düzenli süre almak isteyen futbolcuların Gaziantep FK teklifine olumlu baktığı kaydedildi."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_11d1df16-fd5f-4564-b6fd-c29e457ef5ae.jpg",
+        "title": "Gaziantep FK'da Volkan Demirel'den Fenerbahçe Kararı",
+        "category": "SPOR",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 6,
+        "explore_score": 50.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_11d1df16.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/spor/17425954/gaziantep-fkda-volkan-demirelden-fenerbahce-karari"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_11d1df16.jpg",
+      "caption": "Gaziantep FK, transfer döneminde kadrosunu güçlendirmek için Fenerbahçe forması giyen genç oyuncular Yiğit Efe Demir ve Bartuğ Elmaz için düğmeye bastı.\n\nKırmızı-siyahlılarda teknik direktör Volkan Demirel, her iki futbolcuyla bizzat görüşerek projelerini ve takım içindeki rollerini aktardı. Daha fazla forma şansı bulmak isteyen genç yıldız adaylarının Gaziantep temsilcisinde oynamaya sıcak baktığı öğrenildi.\n\nKulüp yönetiminin, teknik heyetin kadroda mutlaka görmek istediği iki yetenekle ilgili görüşmeleri önümüzdeki günlerde resmi sözleşmeyle noktalaması bekleniyor.\n\nSizce Bartuğ Elmaz ve Yiğit Efe Demir, Gaziantep FK formasıyla takıma beklenen katkıyı sağlar mı?\n\n📰 Kaynak: Olay Medya\n\n#gaziantepfk #volkandemirel #gaziantepspor #transferhaberleri #fenerbahce #sahinbey #gaziantep #superlig",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2027-01-01T05:32:12.966281+00:00"
     }
   },
   "seen_articles": {
+    "994909c1cb4fc38343bfa4bff8815d8c": "2027-01-01T05:32:15.841579+00:00",
+    "2674525becbe6a51c06e9f1bbc160f41": "2027-01-01T05:32:15.841579+00:00",
+    "faede28323801261b085db647f77b043": "2027-01-01T05:32:15.841579+00:00",
     "4d9dfadbda0a4def8ae58386b360215b": "2026-12-31T23:58:38.525213+00:00",
     "c8c9dfa92d4a51d164afc6262a8d33db": "2026-12-31T23:58:38.525213+00:00",
     "5b7eaa5411d4c2dfe978bf3406b07cd1": "2026-12-31T23:58:38.525213+00:00",
@@ -7294,10 +7273,7 @@
     "e8181f85a3ce570a9ee59c59c884b8d7": "2026-12-10T09:31:54.131531+00:00",
     "0fbe1e637358bceb0c098bf94531d85e": "2026-12-10T05:31:30.385691+00:00",
     "2c5dfea0d0cda92911525d62ffb18a00": "2026-12-10T05:31:30.385691+00:00",
-    "b7d85d7f31a8a2d0b956d7cd94151eb1": "2026-12-09T18:30:55.575221+00:00",
-    "7598f83851e6acb5bebb16debb5aa656": "2026-12-09T18:30:55.575221+00:00",
-    "46abf12e0cea742ab184b826ac4a0fcc": "2026-12-09T18:21:39.625701+00:00",
-    "612343318d0ea110d7fc78259232ff0d": "2026-12-09T18:21:39.625701+00:00"
+    "b7d85d7f31a8a2d0b956d7cd94151eb1": "2026-12-09T18:30:55.575221+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
