@@ -79,78 +79,6 @@
       "published_at": "2026-12-20T14:03:27.391510+00:00",
       "created_at": "2026-12-17T14:01:13.490643+00:00"
     },
-    "2da31660-3fd3-451a-bca2-d75ab778e827": {
-      "id": "2da31660-3fd3-451a-bca2-d75ab778e827",
-      "cluster_id": "d40d8aba-929d-444d-84e9-251ad599e2f7",
-      "category": "TRAFIK",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "OCEAN_CIVIC",
-        "trace_id": "809df774-6229-48ad-91e8-0bb5aed130f6",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "OCEAN_CIVIC",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "ÖZDEMİRBEY CADDESİ",
-          "headline_white": "YAYAYA ÇARPAN ARAÇ",
-          "headline_accent": "TAKLA ATTI: 3 YARALI",
-          "subheadline": "Özdemirbey Caddesi'nde kontrolden çıkan otomobil, karşıya geçmeye çalışan yayaya çarptıktan sonra takla attı; 1'i ağır 3 kişi yaralandı.",
-          "background_image": "state/media/backgrounds/bg_2e0de894_v1.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "road",
-              "highlight_title": "Özdemirbey Caddesi",
-              "body_text": "27 APA 276 plakalı araç kontrolden çıkarak yayaya çarptı ve kaldırıma vurup takla attı."
-            },
-            {
-              "icon": "hospital",
-              "highlight_title": "3 Yaralı Var",
-              "body_text": "Ağır yaralanan yaya ve araçtaki 2 kişi olay yerindeki ilk müdahalenin ardından hastaneye kaldırıldı."
-            },
-            {
-              "icon": "info",
-              "highlight_title": "Durumu Kritik",
-              "body_text": "Aracın çarptığı yayanın hayati tehlikesinin devam ettiği öğrenildi, inceleme sürüyor."
-            }
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_2e0de894_v1.jpg",
-        "title": "Gaziantep Şahinbey'de Yayaya Çarpan Araç Takla Attı, 3 Yaralı - Mersin Haber",
-        "category": "TRAFIK",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 9,
-        "explore_score": 89.0,
-        "source_count": 6,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_2e0de894_v1.jpg"
-        ],
-        "source_urls": [
-          "https://www.mersinhaber.com/haber-gaziantep-sahinbeyde-yayaya-carpan-arac-takla-atti-3-yarali/877752",
-          "https://www.haberler.com/3-sayfa/gaziantep-sahinbey-de-yayaya-carpan-otomobil-takla-20539218-haberi/",
-          "https://www.olaymedya.com/asayis/17425591/gaziantepte-yayaya-carpan-otomobil-takla-atti-1i-agir-3-yarali",
-          "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVDJHZWJSV2luRnZwZXZycG5vLXZESTlCbnBjR0VuR1VFLUprMktoYUxHU1BKeG80azRFbkhfRG9Jb0VIa1JOTWpiMUtqTDNBTll3UTJNYjQwTV96X01jMWJwdHp3ZkUzcS1NWjJQM0gzT3pnUms4Z3l6bldFblhVVEMxNFY5QzNYQ01SRFJLbG1tYjJTNW1BM1h2cHY0R3ktUkHSAZwBQVVfeXFMTV8yRlI4WjA2R05mZHpMUDZnaHZ1YzEzUUpGYTEzWV8xWWo1M0dGOVlHamdfX1FVTGdQSXF2U1V3aEV6ZzRBNzh4dnVZTmN5WUl0ZDQtTUVnUGVkYndmM1lzTklIcEJPai0tbzN5Vy15aGdfRnZaYm9XeFdNREhHNmJ3MDY0Vzc1MHZvQ0RUalhQNmVYRzEzQUdYMlNx?oc=5",
-          "https://www.sondakika.com/3-sayfa/haber-gaziantep-te-otomobil-yayaya-carptiktan-sonra-20539219/",
-          "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMFF3b3M2WVZMM2dHRDJGOExoQkFpSjFNMm1iRWo1QlhKNFRjVDJPZzg0UzNha09kaGoxRmNUdy1iOG9NLW5DYWFicVVVN2kzRlhrNENJRkZ5b29EVmpibkp3SWtzajk3a0c3ZzdCREhKcldJaUY4NFFJcmJfQVdtcHF3ejFlck9QcllyN0E1cl9ueHNXeXZPME5jRdIBlgFBVV95cUxNNU9SZXpFX0dfMTJDazh6bVRaQkRNR3V2NlVmOTdCMWlTX2NYSC1fQzVXV0VoQURWcDRTZXBnQmpnTS1oWU1FQkJrbmtpY3BqUF9DTFJFTDhJMk52azRodmhoZmNwOUxtVFpscGVOZHJiN3plaUpYakFfT2FVYThDMzlOSWthU1ZBb1N2NnZnWEJWZGJHTGc?oc=5"
-        ],
-        "regen_attempt": 1,
-        "parent_post_id": "2e0de894-6e91-41df-841a-3822ca8248f7",
-        "story_media_id": "18109560827561539",
-        "story_published_at": "2026-12-18T16:38:00.891979+00:00",
-        "story_image_path": "state/media/sahinbey_2e0de894_v1_story.jpg"
-      },
-      "rendered_image_path": "state/media/sahinbey_2e0de894_v1.jpg",
-      "caption": "Gaziantep'in Şahinbey ilçesine bağlı Özdemirbey Caddesi üzerinde yürekleri ağza getiren feci bir trafik kazası meydana geldi.\n\nSürücüsünün kimliği henüz belirlenemeyen 27 APA 276 plakalı otomobil, caddede kontrolden çıkarak önce yolun karşısına geçmeye çalışan yayaya çarptı. Çarpmanın şiddetiyle savrulan araç kaldırıma vurarak takla attı. Kazada araçtakiler ve çarptığı yaya dahil toplam 3 kişi yaralandı. Çarpmanın etkisiyle ağır yaralanan talihsiz yayanın durumunun ciddiyetini koruduğu bildirildi.\n\nİhbar üzerine olay yerine polis ve sağlık ekipleri sevk edildi. Sağlık ekipleri ilk müdahalenin ardından yaralıları acil olarak hastaneye kaldırırken, polis caddede güvenlik önlemleri alarak kazayla ilgili tahkikat başlattı.\n\nÖzdemirbey Caddesi'ndeki hız ve yaya güvenliği konusunda sizce ne gibi önlemler alınmalı?\n\n📰 Kaynak: Mersin Haber, Haberler.com, Olay Medya\n\n#gaziantep #sahinbey #sondakika #trafikkazası #ozdemirbeycaddesi #asayis #haber #gaziantephaber",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "18132634684875360",
-      "published_at": "2026-12-18T16:37:47.355178+00:00",
-      "created_at": "2026-12-18T15:33:12.609075+00:00"
-    },
     "7a093002-4512-4180-8c45-4d88e80cd446": {
       "id": "7a093002-4512-4180-8c45-4d88e80cd446",
       "cluster_id": "73d5ac3c-68dc-4b64-971d-6ecd6c44fad7",
@@ -6586,9 +6514,61 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2027-01-01T15:31:46.407714+00:00"
+    },
+    "878ed0b3-2b6f-4057-9e3d-421438f76ca3": {
+      "id": "878ed0b3-2b6f-4057-9e3d-421438f76ca3",
+      "cluster_id": "58d838df-6eb3-485c-921f-9e3ba32a8174",
+      "category": "BELEDIYE",
+      "template_type": "VIRAL_CAROUSEL",
+      "template_payload": {
+        "theme": "EMERALD_GOOD",
+        "trace_id": "781f5fc5-bff7-4d90-ac0f-647f7ce242c8",
+        "card_payload": {
+          "template_type": "VIRAL_CAROUSEL",
+          "theme": "EMERALD_GOOD",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "cover_image": "state/media/backgrounds/bg_58d838df-6eb3-485c-921f-9e3ba32a8174.jpg",
+          "hook_headline": "HER AYIN 27'Sİ ŞEHİRDE BAYRAM HAVASI",
+          "hook_subheadline": "GAZİANTEP'TE YENİ DÖNEM",
+          "detail_lead": "'2027 Gaziantep Yılı' hazırlıkları kapsamında her ayın 27'sinde müzeler ve parklar ücretsiz olacak, gastronomi noktalarında yüzde 27 indirim uygulanacak.",
+          "detail_paragraphs": [
+            "Gaziantep Büyükşehir Belediyesi, kentin plaka kodundan esinlenerek ilan edilen '2027 Gaziantep Yılı' vizyonu doğrultusunda kapsamlı bir ayrıcalık takvimini devreye aldı. Amaç hem kent aidiyetini tazelemek hem de vatandaşların kültürel ve sosyal alanlardan daha fazla faydalanmasını sağlamak.",
+            "Alınan karar doğrultusunda her ayın 27. günü Büyükşehir Belediyesi bünyesindeki tüm müzeler, Doğal Yaşam Parkı ve Gaziantep İlk Işık Parkı kapılarını tüm ziyaretçilere tamamen ücretsiz açacak.",
+            "Kentin lezzet durağı olan Mutfak Sanatları Merkezi'nde (MSM) ise her ayın 27'sinde vatandaşlara özel yüzde 27 indirim uygulanacak ve gün boyunca çeşitli noktalarda sürpriz hediyeler dağıtılacak."
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_58d838df-6eb3-485c-921f-9e3ba32a8174.jpg",
+        "title": "Her ayın 27'sinde Gaziantep ayrıcalığı yer alacak",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 7,
+        "explore_score": 55.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_58d838df_01.jpg",
+          "state/media/sahinbey_58d838df_02.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/gundem/17425974/her-ayin-27sinde-gaziantep-ayricaligi-yer-alacak"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_58d838df_01.jpg",
+      "caption": "Gaziantep'te '2027 Gaziantep Yılı' vizyonu kapsamında kent genelinde her ayın 27'si özel ayrıcalıklar gününe dönüştürüldü. Proje doğrultusunda hem kent içi turizmi canlandırmak hem de vatandaşların sosyal imkanlara erişimini kolaylaştırmak hedefleniyor.\n\nUygulama kapsamında her ayın 27'sinde Gaziantep Büyükşehir Belediyesi'ne bağlı tüm müzeler, Doğal Yaşam Parkı ve Gaziantep İlk Işık Parkı vatandaşlara kapılarını tamamen ücretsiz açacak. Ayrıca şehrin tescilli lezzetlerinin sunulduğu Mutfak Sanatları Merkezi'nde (MSM) tüm vatandaşlara yüzde 27 oranında indirim uygulanacak ve gün boyunca çeşitli etkinliklerle sürpriz hediyeler verilecek.\n\nProje için hazırlanan özel logoda ise 27 plaka kodunun yanı sıra Gaziantep Kalesi, Çingene Kızı mozaiği, Gaziray, Antep fıstığı, bakır motifi, kutnu kumaşı ve Antep işi motifleri bir araya getirildi.\n\nHer ayın 27'sinde sunulacak bu ayrıcalıklar hakkında ne düşünüyorsunuz? Ayın 27'sinde ilk nereyi ziyaret etmeyi planlıyorsunuz?\n\n📰 Kaynak: Olay Medya\n\n#Gaziantep #Şahinbey #Gaziantep2027 #GaziantepBüyükşehir #MutfakSanatlarıMerkezi #GaziantepMüzeleri #DoğalYaşamParkı #GaziantepHaber",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2027-01-01T17:31:39.640937+00:00"
     }
   },
   "seen_articles": {
+    "361b081bb6d87c1ff8e32ab8bf0e0410": "2027-01-01T17:31:42.958840+00:00",
+    "6f8c1577b3aebe173e5feb5c47d53f77": "2027-01-01T17:31:42.958840+00:00",
+    "f1de0f2e9990136887e04cf1290e4420": "2027-01-01T17:31:42.958840+00:00",
     "f01a7373c4c8b437e67f6a7fee693618": "2027-01-01T15:31:48.725100+00:00",
     "705ef877206f5f9efeb67dfdbd26f189": "2027-01-01T15:31:48.725100+00:00",
     "cc4178dd008c3eb7d6424e2c31703cb7": "2027-01-01T15:31:48.725100+00:00",
@@ -7185,10 +7165,7 @@
     "9fb9a67b8cafa00d8d0da81f043addd1": "2026-12-10T14:19:24.784610+00:00",
     "76862f4f74e70c1aec40b7e280b19a6f": "2026-12-10T14:19:24.784610+00:00",
     "42834af1e99ab4c6c4517925654c26e6": "2026-12-10T14:19:24.784610+00:00",
-    "ae741433664421bbe4947f367e7c3945": "2026-12-10T14:19:24.784610+00:00",
-    "650c9a5a5681c2319c14ca7adf9dda59": "2026-12-10T14:19:24.784610+00:00",
-    "af49291438e3f3ec950eae605d37dacc": "2026-12-10T12:31:08.437231+00:00",
-    "11e1de914cb69c2cf0eeb7e48f7407e4": "2026-12-10T12:31:08.437231+00:00"
+    "ae741433664421bbe4947f367e7c3945": "2026-12-10T14:19:24.784610+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
