@@ -79,225 +79,6 @@
       "published_at": "2026-12-20T14:03:27.391510+00:00",
       "created_at": "2026-12-17T14:01:13.490643+00:00"
     },
-    "14479c2d-82a0-4241-a241-f758e35fbeef": {
-      "id": "14479c2d-82a0-4241-a241-f758e35fbeef",
-      "cluster_id": "ba0e2cc1-a8c9-4a68-af2c-0693f1879bd4",
-      "category": "BELEDIYE",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "EMERALD_GOOD",
-        "trace_id": "468e173b-dd32-4830-8479-0291eb413090",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "EMERALD_GOOD",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "ŞEHİTKAMİL / YUKARI ARIL",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "ŞEHİTKAMİL",
-          "headline_white": "DEPREMDE HASAR GÖREN TARİHİ CAMİ",
-          "headline_accent": "YENİDEN İBADETE AÇILDI",
-          "subheadline": "6 Şubat depremlerinde zarar gören Yukarı Arıl Mahallesi'ndeki tarihi Arıl Camisi, aslına uygun restorasyonun ardından dualarla kapılarını açtı.",
-          "background_image": "https://foto.sondakika.com/crop/1210x0/haber/2026/12/18/gaziantep-te-depremlerden-etkilenen-tarihi-ar-3-20538567_sd.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "pin",
-              "highlight_title": "Yukarı Arıl",
-              "body_text": "Şehitkamil ilçesindeki tarihi Arıl Camisi depremde hasar görmüştü."
-            },
-            {
-              "icon": "check",
-              "highlight_title": "Aslına Uygun",
-              "body_text": "Kesme taş ve kemerli mimari dokusu korunarak restore edildi."
-            },
-            {
-              "icon": "user",
-              "highlight_title": "Protokol Oradaydı",
-              "body_text": "Vali Akkoyun ve Başkan Yılmaz'ın katıldığı törenle hizmete girdi."
-            }
-          ]
-        },
-        "background_image": "https://foto.sondakika.com/crop/1210x0/haber/2026/12/18/gaziantep-te-depremlerden-etkilenen-tarihi-ar-3-20538567_sd.jpg",
-        "title": "Gaziantep'te depremlerden etkilenen tarihi Arıl Camisi yeniden ibadete açıldı - Son Dakika",
-        "category": "BELEDIYE",
-        "district": "Şehitkamil",
-        "neighborhood": "Yukarı Arıl",
-        "urgency_score": 5,
-        "explore_score": 43.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_ba0e2cc1.jpg"
-        ],
-        "source_urls": [
-          "https://www.sondakika.com/guncel/haber-gaziantep-te-depremlerden-etkilenen-tarihi-aril-20538568/"
-        ],
-        "story_media_id": "18124583695988330",
-        "story_published_at": "2026-12-18T13:55:30.492783+00:00",
-        "story_image_path": "state/media/sahinbey_ba0e2cc1_story.jpg"
-      },
-      "rendered_image_path": "state/media/sahinbey_ba0e2cc1.jpg",
-      "caption": "Kahramanmaraş merkezli 6 Şubat depremlerinde hasar alan Şehitkamil ilçesi Yukarı Arıl Mahallesi'ndeki tarihi Arıl Camisi, kapsamlı restorasyon sürecinin ardından yeniden cemaatine kavuştu.\n\nŞehitkamil Belediyesi tarafından yürütülen çalışmalarda caminin özgün kesme taş ve kemerli mimari yapısı titizlikle korundu. Düzenlenen açılış törenine Gaziantep Valisi Tuncay Akkoyun, Şehitkamil Belediye Başkanı Umut Yılmaz, Vali Yardımcıları İlker Eker ve Abdullah Şen ile MHP Gaziantep İl Başkanı Mehmet Sait Kılıç katıldı.\n\nİl Müftüsü Mustafa Soykök'ün yaptığı duanın ve kesilen kurdelenin ardından ibadete açılan tarihi mabet hakkında ne düşünüyorsunuz?\n\n📰 Kaynak: SonDakika.com\n\n#gaziantep #sehitkamil #yukariaril #arilcamisi #restorasyon #sondakika #tuncayakkoyun #umutyilmaz",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "18186195394440081",
-      "published_at": "2026-12-18T13:55:16.448548+00:00",
-      "created_at": "2026-12-18T12:31:54.094077+00:00"
-    },
-    "be38b830-edf0-4758-b495-830d0d8fc4ac": {
-      "id": "be38b830-edf0-4758-b495-830d0d8fc4ac",
-      "cluster_id": "5dc5b95f-4b4d-46bc-b2ab-42d75a26235e",
-      "category": "ECZANE",
-      "template_type": "PHARMACY_DUTY",
-      "template_payload": {
-        "card_payload": {
-          "template_type": "PHARMACY_DUTY",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "city_badge": "GAZİANTEP",
-          "district_title": "ŞAHİNBEY",
-          "slogan": "Sağlığınız Her Zaman Önceliğimiz",
-          "duty_start_label": "18 ARALIK 2026 CUMA AKŞAMINDAN",
-          "duty_end_label": "19 ARALIK 2026 CUMARTESİ SABAHINA KADAR",
-          "background_image": null,
-          "pharmacies": [
-            {
-              "name": "DEMET ECZANESI",
-              "address": "Eski Garajlar Büyük Veliç Oteli Yukarısı (Sağlık Ocağı Karş.)",
-              "phone": "0 (342) 251-74-12"
-            },
-            {
-              "name": "BAŞAK ECZANESİ",
-              "address": "ÇAGDAS MAH. 20 NOLU CAD. NO:36/A 60.YIL SAĞLIK OCAĞI KARŞISI",
-              "phone": "0 (342) 336-19-41"
-            },
-            {
-              "name": "PERILIKAYA ELDEMIR ECZANESI",
-              "address": "Bozoklar Mah. (Perilikaya Sağlık Ocağı Karşısı)",
-              "phone": "0 (342) 225-33-51"
-            },
-            {
-              "name": "KEVSER ECZANESI",
-              "address": "Binevler Mh. 14 Cd. N:29/A (Binevler Sağlık Ocağı Karşısı)",
-              "phone": "0 (342) 336-33-31"
-            },
-            {
-              "name": "RUKİYEM ECZANESİ",
-              "address": "IBNI- Sina mahallesi 190011 nolu cadde no 5AE (şehir hastanesi poliklinikler karşısı)",
-              "phone": "0 (530) 700-14-98"
-            },
-            {
-              "name": "ÇAY ECZANESİ",
-              "address": "ŞAHİNTEPE MAH. 133380 NOLU SOKAK ŞİRECİ PLAZA NO:2B/A (OSKA-MEDİANTEP TIP MERKEZİ KARŞISI)",
-              "phone": "0 (342) 909-93-06"
-            },
-            {
-              "name": "AYYILDIZ ECZANESİ",
-              "address": "DENİZ MAHALLESİ 83039 NOLU SOKAK NO:36/A (YENİ İŞKUR ÇAPRAZI, DENİZ SEMT PAZARI CİVARI M.Ali Özkara Asm karşısı) / ŞAHİNBEY''",
-              "phone": "0 (554) 225-38-49"
-            },
-            {
-              "name": "ESRA ALICI ECZANESİ",
-              "address": "Şahintepe Mahallesi 133335 Nolu Sokak No:12B (Şahintepe teleferik parkı sonu, Sevinç göymen ortaokulu yanı, sefaköy konutları üst tarafı)",
-              "phone": "0 (506) 882-27-27"
-            }
-          ]
-        },
-        "title": "18 ARALIK 2026 CUMA AKŞAMINDAN — Şahinbey Nöbetçi Eczaneler",
-        "category": "ECZANE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 60.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_pharmacy_20261218_1731.jpg"
-        ],
-        "source_urls": [
-          "https://www.gaziantepeo.org.tr/nobetci-eczaneler"
-        ],
-        "story_media_id": "18363066394169375",
-        "story_published_at": "2026-12-18T14:31:46.284101+00:00",
-        "story_image_path": "state/media/sahinbey_pharmacy_20261218_1731_story.jpg"
-      },
-      "rendered_image_path": "state/media/sahinbey_pharmacy_20261218_1731.jpg",
-      "caption": "💊 18 ARALIK 2026 CUMA AKŞAMINDAN — Gaziantep Şahinbey Nöbetçi Eczaneleri\n\nŞahinbey ilçemizde bugün nöbetçi olan 8 eczanenin güncel adres ve telefon bilgileri görselde yer almaktadır. 🏥\n\nAcil şifalar dileriz. İhtiyacı olabilecek sevdiklerinizle paylaşmayı ve kaydetmeyi unutmayın! 👇\n\n📰 Kaynak: Gaziantep Eczacı Odası\n\n#şahinbey #gaziantep #nöbetçieczane #şahinbeynöbetçieczane #sahinbeysondakika",
-      "approval_status": "AUTO_APPROVED",
-      "instagram_media_id": "18020205851985757",
-      "published_at": "2026-12-18T14:31:33.243676+00:00",
-      "created_at": "2026-12-18T14:31:25.156012+00:00"
-    },
-    "2e0de894-6e91-41df-841a-3822ca8248f7": {
-      "id": "2e0de894-6e91-41df-841a-3822ca8248f7",
-      "cluster_id": "d40d8aba-929d-444d-84e9-251ad599e2f7",
-      "category": "TRAFIK",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "809df774-6229-48ad-91e8-0bb5aed130f6",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "Özdemirbey Caddesi'nde Feci Kaza:",
-          "headline_accent": "YAYAYA ÇARPIP TAKLA ATTI",
-          "subheadline": "Şahinbey'de kontrolden çıkan otomobil, karşıya geçen yayaya çarptıktan sonra takla attı. 1'i ağır 3 kişi yaralandı.",
-          "background_image": "https://www.mersinhaber.com/cropp/1200x675/Depo/haber/877752/org/877752.webp",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "pin",
-              "highlight_title": "OLAY YERİ",
-              "body_text": "Şahinbey Özdemirbey Caddesi"
-            },
-            {
-              "icon": "road",
-              "highlight_title": "ARAÇ PLAKASI",
-              "body_text": "27 APA 276 plakalı otomobil"
-            },
-            {
-              "icon": "hospital",
-              "highlight_title": "YARALI DURUMU",
-              "body_text": "1'i ağır toplam 3 yaralı"
-            }
-          ]
-        },
-        "background_image": "https://www.mersinhaber.com/cropp/1200x675/Depo/haber/877752/org/877752.webp",
-        "title": "Gaziantep Şahinbey'de Yayaya Çarpan Araç Takla Attı, 3 Yaralı - Mersin Haber",
-        "category": "TRAFIK",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 9,
-        "explore_score": 89.0,
-        "source_count": 6,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_d40d8aba.jpg"
-        ],
-        "source_urls": [
-          "https://www.mersinhaber.com/haber-gaziantep-sahinbeyde-yayaya-carpan-arac-takla-atti-3-yarali/877752",
-          "https://www.haberler.com/3-sayfa/gaziantep-sahinbey-de-yayaya-carpan-otomobil-takla-20539218-haberi/",
-          "https://www.olaymedya.com/asayis/17425591/gaziantepte-yayaya-carpan-otomobil-takla-atti-1i-agir-3-yarali",
-          "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVDJHZWJSV2luRnZwZXZycG5vLXZESTlCbnBjR0VuR1VFLUprMktoYUxHU1BKeG80azRFbkhfRG9Jb0VIa1JOTWpiMUtqTDNBTll3UTJNYjQwTV96X01jMWJwdHp3ZkUzcS1NWjJQM0gzT3pnUms4Z3l6bldFblhVVEMxNFY5QzNYQ01SRFJLbG1tYjJTNW1BM1h2cHY0R3ktUkHSAZwBQVVfeXFMTV8yRlI4WjA2R05mZHpMUDZnaHZ1YzEzUUpGYTEzWV8xWWo1M0dGOVlHamdfX1FVTGdQSXF2U1V3aEV6ZzRBNzh4dnVZTmN5WUl0ZDQtTUVnUGVkYndmM1lzTklIcEJPai0tbzN5Vy15aGdfRnZaYm9XeFdNREhHNmJ3MDY0Vzc1MHZvQ0RUalhQNmVYRzEzQUdYMlNx?oc=5",
-          "https://www.sondakika.com/3-sayfa/haber-gaziantep-te-otomobil-yayaya-carptiktan-sonra-20539219/",
-          "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMFF3b3M2WVZMM2dHRDJGOExoQkFpSjFNMm1iRWo1QlhKNFRjVDJPZzg0UzNha09kaGoxRmNUdy1iOG9NLW5DYWFicVVVN2kzRlhrNENJRkZ5b29EVmpibkp3SWtzajk3a0c3ZzdCREhKcldJaUY4NFFJcmJfQVdtcHF3ejFlck9QcllyN0E1cl9ueHNXeXZPME5jRdIBlgFBVV95cUxNNU9SZXpFX0dfMTJDazh6bVRaQkRNR3V2NlVmOTdCMWlTX2NYSC1fQzVXV0VoQURWcDRTZXBnQmpnTS1oWU1FQkJrbmtpY3BqUF9DTFJFTDhJMk52azRodmhoZmNwOUxtVFpscGVOZHJiN3plaUpYakFfT2FVYThDMzlOSWthU1ZBb1N2NnZnWEJWZGJHTGc?oc=5"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_d40d8aba.jpg",
-      "caption": "Gaziantep'in Şahinbey ilçesine bağlı Özdemirbey Caddesi üzerinde yürekleri ağza getiren feci bir trafik kazası meydana geldi.\n\nSürücüsünün kimliği henüz belirlenemeyen 27 APA 276 plakalı otomobil, caddede kontrolden çıkarak önce yolun karşısına geçmeye çalışan yayaya çarptı. Çarpmanın şiddetiyle savrulan araç kaldırıma vurarak takla attı. Kazada araçtakiler ve çarptığı yaya dahil toplam 3 kişi yaralandı. Çarpmanın etkisiyle ağır yaralanan talihsiz yayanın durumunun ciddiyetini koruduğu bildirildi.\n\nİhbar üzerine olay yerine polis ve sağlık ekipleri sevk edildi. Sağlık ekipleri ilk müdahalenin ardından yaralıları acil olarak hastaneye kaldırırken, polis caddede güvenlik önlemleri alarak kazayla ilgili tahkikat başlattı.\n\nÖzdemirbey Caddesi'ndeki hız ve yaya güvenliği konusunda sizce ne gibi önlemler alınmalı?\n\n📰 Kaynak: Mersin Haber, Haberler.com, Olay Medya\n\n#gaziantep #sahinbey #sondakika #trafikkazası #ozdemirbeycaddesi #asayis #haber #gaziantephaber",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-18T15:31:45.972835+00:00"
-    },
     "2da31660-3fd3-451a-bca2-d75ab778e827": {
       "id": "2da31660-3fd3-451a-bca2-d75ab778e827",
       "cluster_id": "d40d8aba-929d-444d-84e9-251ad599e2f7",
@@ -6743,9 +6524,75 @@
       "instagram_media_id": "18034198187879104",
       "published_at": "2027-01-01T14:31:55.585608+00:00",
       "created_at": "2027-01-01T14:31:55.585706+00:00"
+    },
+    "5e65e6eb-e9cc-43ff-a01f-7d9deab6984f": {
+      "id": "5e65e6eb-e9cc-43ff-a01f-7d9deab6984f",
+      "cluster_id": "4be2aed5-9769-4ec0-a4e8-e9109371603a",
+      "category": "TRAFIK",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "1680cdd5-77f4-4e24-9dcb-cb9dd759df5f",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "ŞAHİNBEY / MAVİKENT",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "ŞAHİNBEY'DE KAZA",
+          "headline_white": "ÇEVREYOLUNDA OTOMOBİL",
+          "headline_accent": "UÇURUMA YUVARLANDI",
+          "subheadline": "Mavikent çıkışında bariyerleri aşarak metrelerce savrulan aracın 20 yaşındaki sürücüsü yaralı kurtarıldı.",
+          "background_image": "state/media/backgrounds/bg_4be2aed5-9769-4ec0-a4e8-e9109371603a.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "pin",
+              "highlight_title": "Olay Yeri",
+              "body_text": "Mavikent Çıkışı Çevreyolu"
+            },
+            {
+              "icon": "hospital",
+              "highlight_title": "Yaralı Sürücü",
+              "body_text": "Şehir Hastanesine Kaldırıldı"
+            },
+            {
+              "icon": "road",
+              "highlight_title": "Araç Tahliyesi",
+              "body_text": "Vinç Yardımıyla Çıkarıldı"
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_4be2aed5-9769-4ec0-a4e8-e9109371603a.jpg",
+        "title": "Gaziantep Çevreyolunda Otomobil Uçuruma Yuvarlandı",
+        "category": "TRAFIK",
+        "district": "Şahinbey",
+        "neighborhood": "Mavikent",
+        "urgency_score": 8,
+        "explore_score": 66.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_4be2aed5.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/asayis/17425968/gaziantep-cevreyolunda-otomobil-ucuruma-yuvarlandi"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_4be2aed5.jpg",
+      "caption": "Gaziantep'in Şahinbey ilçesinde, Gaziantep Çevreyolu Mavikent çıkışında seyir halindeki bir otomobil kontrolden çıkarak uçuruma yuvarlandı.\n\n20 yaşındaki sürücü M.Y. idaresindeki 27 ADL 324 plakalı araç, direksiyon kontrolünün kaybedilmesiyle yol kenarındaki demir bariyerleri aşıp şarampole düştü. İhbarla birlikte bölgeye acil sağlık ve trafik ekipleri yönlendirildi.\n\nİlk müdahalesi kaza mahallinde yapılan genç sürücü ambulansla Gaziantep Şehir Hastanesine kaldırılarak tedavi altına alındı. Uçuruma savrulan otomobil ise ekiplerin yoğun çalışmasıyla vinç kullanılarak yukarı çekildi.\n\nSizce çevre yollarındaki bariyer sistemleri yeterince güvenli mi?\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #şahinbey #mavikent #gazianteptrafik #sondakikagaziantep #trafikkazası #gaziantepçevreyolu #gaziantephaber",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2027-01-01T15:31:46.407714+00:00"
     }
   },
   "seen_articles": {
+    "f01a7373c4c8b437e67f6a7fee693618": "2027-01-01T15:31:48.725100+00:00",
+    "705ef877206f5f9efeb67dfdbd26f189": "2027-01-01T15:31:48.725100+00:00",
+    "cc4178dd008c3eb7d6424e2c31703cb7": "2027-01-01T15:31:48.725100+00:00",
+    "44ea1de503c55fbae81d7763a403d8cc": "2027-01-01T15:31:48.725100+00:00",
     "3dcf1b25dc10438c7910a292e6e9c775": "2027-01-01T12:31:33.082441+00:00",
     "f3a32c28d52d584726e8b159c7f1331f": "2027-01-01T12:31:33.082441+00:00",
     "f3da5d5576b14fea0aa2f6e7af0d1129": "2027-01-01T12:31:33.082441+00:00",
@@ -7341,11 +7188,7 @@
     "ae741433664421bbe4947f367e7c3945": "2026-12-10T14:19:24.784610+00:00",
     "650c9a5a5681c2319c14ca7adf9dda59": "2026-12-10T14:19:24.784610+00:00",
     "af49291438e3f3ec950eae605d37dacc": "2026-12-10T12:31:08.437231+00:00",
-    "11e1de914cb69c2cf0eeb7e48f7407e4": "2026-12-10T12:31:08.437231+00:00",
-    "417c6fa674342a6058f803c2b2274f62": "2026-12-10T12:31:08.437231+00:00",
-    "8e7334909bed9bfb75f622edd122c37f": "2026-12-10T12:31:08.437231+00:00",
-    "00a7e8af1ac1f7f5deb8a4e7ede2e167": "2026-12-10T12:31:08.437231+00:00",
-    "fed1c3964e8773c61e5da30cde8e8410": "2026-12-10T09:31:54.131531+00:00"
+    "11e1de914cb69c2cf0eeb7e48f7407e4": "2026-12-10T12:31:08.437231+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
