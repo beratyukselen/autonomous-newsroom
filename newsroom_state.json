@@ -79,71 +79,6 @@
       "published_at": "2026-12-20T14:03:27.391510+00:00",
       "created_at": "2026-12-17T14:01:13.490643+00:00"
     },
-    "33a1803b-676b-4ff7-a0a9-8d3fe828b712": {
-      "id": "33a1803b-676b-4ff7-a0a9-8d3fe828b712",
-      "cluster_id": "c336ceae-e95f-48fd-a152-f2153cce2277",
-      "category": "ASAYIS",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "370dfc14-cbdb-489f-8bd8-c6b9d850942f",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "ŞAHİNBEY / CENGİZ TOPEL",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "ŞAHİNBEY'DE KORKUTAN EV YANGINI",
-          "headline_accent": "10 KİŞİ HASTANELİK OLDU",
-          "subheadline": "Cengiz Topel Mahallesi'nde bir evde çıkan yangında duman altında kalan 10 kişi, itfaiye ve UMKE ekiplerinin müdahalesiyle kurtarılarak hastanelere kaldırıldı.",
-          "background_image": "https://cdn.olaymedya.com/news/150197.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "pin",
-              "highlight_title": "Olay Yeri",
-              "body_text": "Cengiz Topel Mahallesi 3 No'lu Sokak'taki müstakil ev."
-            },
-            {
-              "icon": "flame",
-              "highlight_title": "Müdahale",
-              "body_text": "İtfaiye ve UMKE ekipleri alevleri kontrol altına aldı."
-            },
-            {
-              "icon": "hospital",
-              "highlight_title": "10 Kişi Zehirlendi",
-              "body_text": "Yoğun dumandan etkilenenler hastaneye sevk edildi."
-            }
-          ]
-        },
-        "background_image": "https://cdn.olaymedya.com/news/150197.jpg",
-        "title": "Gaziantep’te Ev Yangını: 10 Kişi Dumandan Zehirlendi",
-        "category": "ASAYIS",
-        "district": "Şahinbey",
-        "neighborhood": "Cengiz Topel",
-        "urgency_score": 9,
-        "explore_score": 71.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_c336ceae.jpg"
-        ],
-        "source_urls": [
-          "https://www.olaymedya.com/gaziantephaberler-gaziantep/17425584/gaziantepte-ev-yangini-10-kisi-dumandan-zehirlendi"
-        ],
-        "story_media_id": "18167780737500445",
-        "story_published_at": "2026-12-18T09:47:10.115466+00:00",
-        "story_image_path": "state/media/sahinbey_c336ceae_story.jpg"
-      },
-      "rendered_image_path": "state/media/sahinbey_c336ceae.jpg",
-      "caption": "Gaziantep'in Şahinbey ilçesine bağlı Cengiz Topel Mahallesi 3 No'lu Sokak'ta bulunan bir evde henüz belirlenemeyen bir nedenle yangın çıktı. Evden yükselen alev ve dumanları gören mahalle sakinlerinin 112 Acil Çağrı Merkezi'ne yaptığı ihbar üzerine olay yerine itfaiye, UMKE ve 112 Acil Sağlık ekipleri sevk edildi.\n\nİtfaiye ekiplerinin hızlı ve yoğun müdahalesi sonucu yangın diğer binalara sıçramadan kontrol altına alınarak söndürüldü. Yangın esnasında ev içerisinde biriken yoğun dumana maruz kalan 10 kişi, sağlık ekiplerinin ilk müdahalesinin ardından karbonmonoksit zehirlenmesi şüphesiyle kentteki çeşitli hastanelere sevk edildi.\n\nHastanede tedavi altına alınan vatandaşların sağlık durumları takip edilirken, itfaiye ve polis ekipleri yangının kesin çıkış nedenini belirlemek üzere geniş çaplı inceleme başlattı.\n\nDumandan etkilenen vatandaşlarımıza geçmiş olsun dileklerinizi paylaşabilirsiniz.\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #sahinbey #cengiztopel #sondakika #yangin #itfaiye #gaziantephaber #asayis",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "18003455202051084",
-      "published_at": "2026-12-18T09:46:56.414603+00:00",
-      "created_at": "2026-12-18T09:31:33.321135+00:00"
-    },
     "14479c2d-82a0-4241-a241-f758e35fbeef": {
       "id": "14479c2d-82a0-4241-a241-f758e35fbeef",
       "cluster_id": "ba0e2cc1-a8c9-4a68-af2c-0693f1879bd4",
@@ -6733,9 +6668,62 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2027-01-01T09:31:32.095114+00:00"
+    },
+    "15de86b6-e3ef-4574-bfc8-ff0425bc0c67": {
+      "id": "15de86b6-e3ef-4574-bfc8-ff0425bc0c67",
+      "cluster_id": "51d3b77e-a37f-46cb-bafb-344f781332ab",
+      "category": "BELEDIYE",
+      "template_type": "VIRAL_CAROUSEL",
+      "template_payload": {
+        "theme": "EMERALD_GOOD",
+        "trace_id": "3ea84dc9-3a70-4d8c-bbc4-e3f87ecb99e6",
+        "card_payload": {
+          "template_type": "VIRAL_CAROUSEL",
+          "theme": "EMERALD_GOOD",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "cover_image": "https://cdn.olaymedya.com/news/150610.jpg",
+          "hook_headline": "KADINLAR HEM TASARLIYOR HEM EVİNE GELİR SAĞLIYOR",
+          "hook_subheadline": "ŞAHİNBEY'DE KADIN EMEĞİ",
+          "detail_lead": "Özgecan Hanımlar Kültür Merkezi'nde açılan moda tasarım kursunda 50 kadın, iki aylık modüllerle dikiş ve kalıp eğitimi alarak sipariş dikimleriyle aile bütçesine destek oluyor.",
+          "detail_paragraphs": [
+            "Şahinbey Belediyesi bünyesindeki Özgecan Hanımlar Yüzme Havuzu, Spor ve Kültür Merkezi'nde hayata geçirilen moda tasarım kursu, kadınların hem meslek edinmesini hem de üretim yaparak gelir sağlamasını destekliyor.",
+            "Sosyal tesis eğitmeni Yeter Aymeşe, kursun sabah ve öğleden sonra olmak üzere iki grupta toplam 50 kursiyerle yürütüldüğünü, ikişer aylık modüllerle kadın ve çocuk giyimi alanlarında kalıp ve dikim tekniklerinin öğretildiğini açıkladı.",
+            "Kursiyerlerden 42 yaşındaki Günay Çalışıcı çevresinden siparişler alarak gelir elde ettiğini belirtirken, 15 yıllık çocuk gelişimi öğretmenliğine ara verip kursa katılan Havva Nahırcıoğlu da çocuk kıyafetleri dikerek ev ekonomisine katkı sunduğunu ifade etti."
+          ]
+        },
+        "background_image": "https://cdn.olaymedya.com/news/150610.jpg",
+        "title": "Bu kursta kadınlar hem tasarlıyor hem kazanıyor",
+        "category": "BELEDIYE",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 5,
+        "explore_score": 45.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_51d3b77e_01.jpg",
+          "state/media/sahinbey_51d3b77e_02.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/haber/17425966/bu-kursta-kadinlar-hem-tasarliyor-hem-kazaniyor"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_51d3b77e_01.jpg",
+      "caption": "Şahinbey Belediyesi bünyesinde faaliyet gösteren Özgecan Hanımlar Yüzme Havuzu, Spor ve Kültür Merkezi'nde açılan moda tasarım kursu, kadınların meslek öğrenerek aile bütçelerine doğrudan katkı sunmalarına kapı aralıyor. Eğitmen Yeter Aymeşe koordinesinde yürütülen eğitimlerde sabah ve öğle olmak üzere iki ayrı grupta toplam 50 kursiyer eğitim alıyor.\n\nİkişer aylık modüller halinde düzenlenen eğitim programında kadın ve çocuk giyimine yönelik profesyonel kalıp çıkarma, kesim ve dikiş teknikleri öğretiliyor. Kursiyerlerden 42 yaşındaki Günay Çalışıcı, merkezde edindiği becerilerle komşularından sipariş almaya başladığını ve kazanç elde ettiğini belirtti. 15 yıllık çocuk gelişimi öğretmenliği mesleğine ara verdikten sonra kursa yazılan Havva Nahırcıoğlu ise özellikle çocuk kıyafetleri dikerek ev ekonomisine destek sağladığını aktardı.\n\nBelediyelerin kadınlara yönelik sunduğu bu tarz mesleki üretim ve istihdam kursları hakkında siz ne düşünüyorsunuz?\n\n📰 Kaynak: Olay Medya\n\n#Gaziantep #Şahinbey #ŞahinbeyBelediyesi #ModaTasarım #KadınEmeği #MeslekKursu #GaziantepHaber",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2027-01-01T12:31:30.920234+00:00"
     }
   },
   "seen_articles": {
+    "3dcf1b25dc10438c7910a292e6e9c775": "2027-01-01T12:31:33.082441+00:00",
+    "f3a32c28d52d584726e8b159c7f1331f": "2027-01-01T12:31:33.082441+00:00",
+    "f3da5d5576b14fea0aa2f6e7af0d1129": "2027-01-01T12:31:33.082441+00:00",
+    "f4da8be1b688b9b703858785b2ae880a": "2027-01-01T12:31:33.082441+00:00",
     "64312a735912221f918bd0d0488e063d": "2027-01-01T09:31:34.139068+00:00",
     "d410d8bf6d4c81754aa9024c88dbb013": "2027-01-01T09:31:34.139068+00:00",
     "994909c1cb4fc38343bfa4bff8815d8c": "2027-01-01T05:32:15.841579+00:00",
@@ -7331,11 +7319,7 @@
     "417c6fa674342a6058f803c2b2274f62": "2026-12-10T12:31:08.437231+00:00",
     "8e7334909bed9bfb75f622edd122c37f": "2026-12-10T12:31:08.437231+00:00",
     "00a7e8af1ac1f7f5deb8a4e7ede2e167": "2026-12-10T12:31:08.437231+00:00",
-    "fed1c3964e8773c61e5da30cde8e8410": "2026-12-10T09:31:54.131531+00:00",
-    "ed30ab414b0225e110af3445dba3b96f": "2026-12-10T09:31:54.131531+00:00",
-    "b9f6393667031521770c5950bb3dc471": "2026-12-10T09:31:54.131531+00:00",
-    "e8181f85a3ce570a9ee59c59c884b8d7": "2026-12-10T09:31:54.131531+00:00",
-    "0fbe1e637358bceb0c098bf94531d85e": "2026-12-10T05:31:30.385691+00:00"
+    "fed1c3964e8773c61e5da30cde8e8410": "2026-12-10T09:31:54.131531+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
