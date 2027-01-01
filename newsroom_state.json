@@ -6717,6 +6717,32 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2027-01-01T12:31:30.920234+00:00"
+    },
+    "afb21151-b221-49a8-ae6a-e7973d5dfae8": {
+      "id": "afb21151-b221-49a8-ae6a-e7973d5dfae8",
+      "cluster_id": "c97d260c-d112-4de1-a3fb-9b2ed8918b69",
+      "category": "ECZANE",
+      "template_type": "PHARMACY_DUTY",
+      "template_payload": {
+        "title": "1 OCAK 2027 CUMA AKŞAMINDAN — Şahinbey Nöbetçi Eczaneler",
+        "is_story_only": true,
+        "utility_kind": "PHARMACY_STORY",
+        "rendered_paths": [
+          "state/media/sahinbey_pharmacy_20270101_1731_story_1.jpg"
+        ],
+        "story_image_path": "state/media/sahinbey_pharmacy_20270101_1731_story_1.jpg",
+        "story_media_id": "18034198187879104",
+        "story_media_ids": [
+          "18034198187879104"
+        ],
+        "category": "ECZANE"
+      },
+      "rendered_image_path": "state/media/sahinbey_pharmacy_20270101_1731_story_1.jpg",
+      "caption": "💊 1 OCAK 2027 CUMA AKŞAMINDAN — Gaziantep Şahinbey Nöbetçi Eczaneleri\n\nŞahinbey ilçemizde bugün nöbetçi olan 7 eczanenin güncel adres ve telefon bilgileri görselde yer almaktadır. 🏥\n\nAcil şifalar dileriz. İhtiyacı olabilecek sevdiklerinizle paylaşmayı ve kaydetmeyi unutmayın! 👇\n\n📰 Kaynak: Gaziantep Eczacı Odası\n\n#şahinbey #gaziantep #nöbetçieczane #şahinbeynöbetçieczane #sahinbeysondakika",
+      "approval_status": "AUTO_APPROVED",
+      "instagram_media_id": "18034198187879104",
+      "published_at": "2027-01-01T14:31:55.585608+00:00",
+      "created_at": "2027-01-01T14:31:55.585706+00:00"
     }
   },
   "seen_articles": {
@@ -7377,7 +7403,8 @@
     "morning_brief:20261231": "ee9f6278-57f2-4aa3-8124-75d9a575adfa",
     "quiz_reel:20261231": "64ee1d4c-073f-4c1e-a784-3dc28560bc6d",
     "pharmacy:20261231": "5e85e752-aa4b-4759-bf17-e91c8970c87b",
-    "morning_brief:20270101": "e95cb1d8-6122-436c-886a-c0671d4a032d"
+    "morning_brief:20270101": "e95cb1d8-6122-436c-886a-c0671d4a032d",
+    "pharmacy:20270101": "afb21151-b221-49a8-ae6a-e7973d5dfae8"
   },
   "pending_edits": {},
   "quiz_history": {
