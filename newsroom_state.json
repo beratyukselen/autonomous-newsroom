@@ -79,72 +79,6 @@
       "published_at": "2026-12-20T14:03:27.391510+00:00",
       "created_at": "2026-12-17T14:01:13.490643+00:00"
     },
-    "7a093002-4512-4180-8c45-4d88e80cd446": {
-      "id": "7a093002-4512-4180-8c45-4d88e80cd446",
-      "cluster_id": "73d5ac3c-68dc-4b64-971d-6ecd6c44fad7",
-      "category": "ASAYIS",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "e2605a45-ae4b-4abb-aa10-c17997dfc116",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "ŞEHİTKAMİL / SANAYİ MAHALLESİ",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "ŞEHİTKAMİL'DE KANLI DEHŞET:",
-          "headline_accent": "EVDE 2 KİŞİ ÖLÜ BULUNDU",
-          "subheadline": "Sanayi Mahallesi 18. Cadde'deki adreste kendilerinden haber alınamayan Rıdvan Sayan ve Yasemin Serengil, itfaiyenin açtığı evde silahla vurulmuş halde ölü bulundu.",
-          "background_image": "state/media/backgrounds/bg_73d5ac3c-68dc-4b64-971d-6ecd6c44fad7.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "pin",
-              "highlight_title": "18. Cadde",
-              "body_text": "Sanayi Mahallesi'ndeki eve ekipler kapıyı açarak girdi."
-            },
-            {
-              "icon": "user",
-              "highlight_title": "2 Can Kaybı",
-              "body_text": "Rıdvan Sayan (36) ve Yasemin Serengil (30) hayatını kaybetti."
-            },
-            {
-              "icon": "gavel",
-              "highlight_title": "Korkunç Şüphe",
-              "body_text": "Cinayet ve ardından intihar ihtimali araştırılıyor."
-            }
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_73d5ac3c-68dc-4b64-971d-6ecd6c44fad7.jpg",
-        "title": "Gaziantep’te 2 kişi evlerinde silahla vurulmuş halde ölü bulundu",
-        "category": "ASAYIS",
-        "district": "Şehitkamil",
-        "neighborhood": "Sanayi Mahallesi",
-        "urgency_score": 9,
-        "explore_score": 75.0,
-        "source_count": 2,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_73d5ac3c.jpg"
-        ],
-        "source_urls": [
-          "https://www.olaymedya.com/gaziantephaberler-gaziantep/17425592/gaziantepte-2-kisi-evlerinde-silahla-vurulmus-halde-olu",
-          "https://www.olaymedya.com/asayis/17425589/gaziantepte-is-yerinde-kan-donduran-olay-bir-kadin-ve-bir-erkek-olu-bulundu"
-        ],
-        "story_media_id": "18083238488433593",
-        "story_published_at": "2026-12-18T17:34:06.435584+00:00",
-        "story_image_path": "state/media/sahinbey_73d5ac3c_story.jpg"
-      },
-      "rendered_image_path": "state/media/sahinbey_73d5ac3c.jpg",
-      "caption": "Gaziantep'in Şehitkamil ilçesi Sanayi Mahallesi 18. Cadde'de bulunan bir ikamette dehşete düşüren bir olay yaşandı. Birlikte yaşadıkları öğrenilen 36 yaşındaki Rıdvan Sayan ve 30 yaşındaki Yasemin Serengil'den haber alamayan yakınları durumu 112 Acil Çağrı Merkezi'ne bildirdi.\n\nİhbar üzerine bölgeye çok sayıda polis, sağlık ve itfaiye ekibi sevk edildi. Çilingir ve itfaiye marifetiyle kapının açılmasının ardından eve giren görevliler, iki kişinin ateşli silahla vurulmuş hareketsiz bedenleriyle karşılaştı. Sağlık ekiplerinin yaptığı kontrolde hem Rıdvan Sayan'ın hem de Yasemin Serengil'in olay yerinde hayatını kaybettiği belirlendi.\n\nOlay yeri inceleme ekipleri ve cumhuriyet savcısının detaylı çalışmalarının ardından cenazeler otopsi için Gaziantep Adli Tıp Kurumu morguna gönderildi. Emniyet güçlerinin başlattığı geniş çaplı soruşturmada, ilk bulgulara göre Rıdvan Sayan'ın Yasemin Serengil'i vurduktan sonra aynı silahla kendi yaşamına son verdiği değerlendiriliyor.\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #şehitkamil #gaziantephaber #sondakika #asayiş #sanayimahallesi #olayyeri",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "18130061549512038",
-      "published_at": "2026-12-18T17:33:52.448905+00:00",
-      "created_at": "2026-12-18T17:32:23.898326+00:00"
-    },
     "1ccfcf84-25b5-4861-85bf-4b76c4d9ac74": {
       "id": "1ccfcf84-25b5-4861-85bf-4b76c4d9ac74",
       "cluster_id": "52fe34e4-9c87-433b-8a0d-05470497b755",
@@ -6563,9 +6497,79 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2027-01-01T17:31:39.640937+00:00"
+    },
+    "36128f41-bc9c-45f0-95d5-a6845e2b257f": {
+      "id": "36128f41-bc9c-45f0-95d5-a6845e2b257f",
+      "cluster_id": "e5278c5e-b04e-4e43-b172-cf9599078064",
+      "category": "ELEKTRIK",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "AMBER_UTILITY",
+        "trace_id": "95f3b757-4e42-462c-b2e9-3578e6c8b670",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "AMBER_UTILITY",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "PLANLI KESİNTİ",
+          "headline_white": "GAZİANTEP'TE 4 İLÇEDE",
+          "headline_accent": "GENİŞ ÇAPLI ELEKTRİK KESİNTİSİ",
+          "subheadline": "Toroslar EDAŞ, 2-3 Ocak 2027 tarihlerinde Şahinbey, Şehitkamil, Oğuzeli ve Yavuzeli'nde bakım ve yenileme nedeniyle gün boyu sürecek kesintiler yapılacağını bildirdi.",
+          "background_image": "state/media/backgrounds/bg_e5278c5e-b04e-4e43-b172-cf9599078064.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "calendar",
+              "highlight_title": "2-3 OCAK HAFTASONU",
+              "body_text": "Cumartesi ve Pazar günleri şebeke iyileştirme çalışmaları yapılacak."
+            },
+            {
+              "icon": "pin",
+              "highlight_title": "4 İLÇE ETKİLENİYOR",
+              "body_text": "Şahinbey, Şehitkamil, Oğuzeli ve Yavuzeli genelinde kesinti var."
+            },
+            {
+              "icon": "clock",
+              "highlight_title": "09.00 - 18.45 ARASI",
+              "body_text": "Çalışmalar belirlenen cadde ve köylerde kademeli olarak sürecek."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_e5278c5e-b04e-4e43-b172-cf9599078064.jpg",
+        "title": "Gaziantep’te 4 İlçeye Elektrik Kesintisi Uyarısı! 2 Ocak 2027 - Gaziantep Postası",
+        "category": "ELEKTRIK",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 9,
+        "explore_score": 77.0,
+        "source_count": 2,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_e5278c5e.jpg"
+        ],
+        "source_urls": [
+          "https://www.gazianteppostasi.com/gundem/gaziantep-te-4-i-lceye-elektrik-kesintisi-uyarisi-2-ocak-2027",
+          "https://dokuzeylul.com/gaziantepte-3-ocak-elektrik-kesintisi-sahinbey-ve-sehitkamilde-saatler"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_e5278c5e.jpg",
+      "caption": "Toroslar EDAŞ, şebeke iyileştirme ve planlı bakım çalışmaları kapsamında 2 Ocak Cumartesi ve 3 Ocak Pazar günleri Gaziantep'in 4 ilçesinde gün boyu sürecek elektrik kesintileri uygulanacağını duyurdu.\n\n2 Ocak Cumartesi günü Şahinbey, Şehitkamil, Oğuzeli ve Yavuzeli ilçelerinde; Dr. Asım Güzelbey, Adnan Menderes, Cengiz Dağcı ve Reşat Nuri Güntekin caddeleri, Halep Bulvarı, Kilis Yolu, Körkün ve Havaalanı Yolu ile Güveçli, Kabacaağaç, Taşlı, Çiftlik, Tınazdere, Doğanpınar, Dokuzyol, Yeşilyurt, Şenyurt ve Kekliktepe kırsal bölgelerinde enerji verilemeyecek. 3 Ocak Pazar günü ise Şahinbey ilçesinde 09.00-13.00, 09.00-17.00 ve 09.30-17.30 saat aralıklarında Perilikaya çevresi, Abdulkadir Konukoğlu, Demokrasi ve İbrahim Tevfik Kutlar caddeleri; Şehitkamil ilçesinde ise 09.00 ile 18.45 saatleri arasında Anafartalar Caddesi ve bağlantılı 60000 serisi sokaklar kesintiden etkilenecek.\n\nYetkililer, vatandaşların elektrikli ev aletleri ve günlük planlamaları konusunda tedbirli olmalarını istedi. Yaşadığınız mahallede kesinti duyurusu yapıldı mı?\n\n📰 Kaynak: Gaziantep Postası, Toroslar EDAŞ\n\n#gaziantep #sahinbey #sehitkamil #oguzeli #yavuzeli #elektrikkesintisi #toroslaredas #gaziantephaber",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2027-01-02T00:26:01.913140+00:00"
     }
   },
   "seen_articles": {
+    "1d5feef123a96f6e2460b3c1a620197b": "2027-01-02T00:26:03.864287+00:00",
+    "24cba3560c79f5b1724bd1985f423675": "2027-01-02T00:26:03.864287+00:00",
+    "36777813d6cf33cd5b7e01192c715375": "2027-01-02T00:26:03.864287+00:00",
+    "5f9b1d8fd26fdf6e4878fbdb8349f480": "2027-01-02T00:26:03.864287+00:00",
+    "ae384f9738d390eff92173a85054d4ba": "2027-01-02T00:26:03.864287+00:00",
+    "53a956f3fb486c48b2d0a1469453e777": "2027-01-02T00:26:03.864287+00:00",
+    "49241b0228414dddf5ddc728b393c6a7": "2027-01-02T00:26:03.864287+00:00",
     "361b081bb6d87c1ff8e32ab8bf0e0410": "2027-01-01T17:31:42.958840+00:00",
     "6f8c1577b3aebe173e5feb5c47d53f77": "2027-01-01T17:31:42.958840+00:00",
     "f1de0f2e9990136887e04cf1290e4420": "2027-01-01T17:31:42.958840+00:00",
@@ -7158,14 +7162,7 @@
     "6742ed618b60635b63dbc4e64b0ba5a1": "2026-12-10T15:31:43.604532+00:00",
     "954512172b1a537b590cf8156b211840": "2026-12-10T15:13:34.397723+00:00",
     "40e629b4875f9f07593fe827363ad6a0": "2026-12-10T15:13:34.397723+00:00",
-    "ae0e43a87031f1890f34cb882bf21926": "2026-12-10T15:13:34.397723+00:00",
-    "64776773aa89933ce9faf37fa3462485": "2026-12-10T15:13:34.397723+00:00",
-    "c96fe472bc3756504f3ed3f0f376f2aa": "2026-12-10T15:13:34.397723+00:00",
-    "b7587aea82fc37ee0b542927afb38be8": "2026-12-10T15:13:34.397723+00:00",
-    "9fb9a67b8cafa00d8d0da81f043addd1": "2026-12-10T14:19:24.784610+00:00",
-    "76862f4f74e70c1aec40b7e280b19a6f": "2026-12-10T14:19:24.784610+00:00",
-    "42834af1e99ab4c6c4517925654c26e6": "2026-12-10T14:19:24.784610+00:00",
-    "ae741433664421bbe4947f367e7c3945": "2026-12-10T14:19:24.784610+00:00"
+    "ae0e43a87031f1890f34cb882bf21926": "2026-12-10T15:13:34.397723+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
