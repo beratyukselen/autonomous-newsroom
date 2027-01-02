@@ -79,94 +79,6 @@
       "published_at": "2026-12-20T14:03:27.391510+00:00",
       "created_at": "2026-12-17T14:01:13.490643+00:00"
     },
-    "1ccfcf84-25b5-4861-85bf-4b76c4d9ac74": {
-      "id": "1ccfcf84-25b5-4861-85bf-4b76c4d9ac74",
-      "cluster_id": "52fe34e4-9c87-433b-8a0d-05470497b755",
-      "category": "HAVA",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "title": "19 ARALIK 2026 CUMARTESİ — GÜNAYDIN ŞAHİNBEY",
-        "is_story_only": true,
-        "utility_kind": "MORNING_BRIEF",
-        "rendered_paths": [
-          "state/media/sahinbey_morning_20261219.jpg"
-        ],
-        "story_image_path": "state/media/sahinbey_morning_20261219.jpg",
-        "story_media_id": "18106523231532985",
-        "category": "HAVA"
-      },
-      "rendered_image_path": "state/media/sahinbey_morning_20261219.jpg",
-      "caption": "GÜNAYDIN ŞAHİNBEY — 19 ARALIK 2026 CUMARTESİ",
-      "approval_status": "AUTO_APPROVED",
-      "instagram_media_id": "18106523231532985",
-      "published_at": "2026-12-19T05:01:46.864543+00:00",
-      "created_at": "2026-12-19T05:01:46.864634+00:00"
-    },
-    "611bb213-4b92-4d8d-ba07-2793a7d79f28": {
-      "id": "611bb213-4b92-4d8d-ba07-2793a7d79f28",
-      "cluster_id": "58692864-1429-4d1e-a9ee-1eff07892a7d",
-      "category": "ELEKTRIK",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "AMBER_UTILITY",
-        "trace_id": "6e7b816b-30e6-4628-99d3-b8c696888cb2",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "AMBER_UTILITY",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "ŞAHİNBEY / İSTİKLAL",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "ELEKTRİK KESİNTİSİ",
-          "headline_white": "ŞAHİNBEY VE 5 İLÇEDE",
-          "headline_accent": "GENİŞ ÇAPLI KESİNTİ",
-          "subheadline": "İstiklal Mahallesi'ndeki arıza sonrası Toroslar EDAŞ 19 Aralık Cumartesi günü için kentin kritik noktalarında bakım çalışması duyurdu.",
-          "background_image": "state/media/backgrounds/bg_58692864-1429-4d1e-a9ee-1eff07892a7d.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "bolt",
-              "highlight_title": "İstiklal'de Arıza",
-              "body_text": "76086 no'lu sokakta plansız kesinti meydana geldi."
-            },
-            {
-              "icon": "calendar",
-              "highlight_title": "6 İlçede Çalışma",
-              "body_text": "19 Aralık Cumartesi günü kapsamlı bakım yapılacak."
-            },
-            {
-              "icon": "road",
-              "highlight_title": "Kritik Arterler",
-              "body_text": "Gazi Muhtar Paşa ve Lefkoşe caddeleri etkilenecek."
-            }
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_58692864-1429-4d1e-a9ee-1eff07892a7d.jpg",
-        "title": "18 Aralık Cuma - 2026 Şahinbey-Gaziantep Elektrik Kesintisi Hakkında - Güncel Kesintiler",
-        "category": "ELEKTRIK",
-        "district": "Şahinbey",
-        "neighborhood": "İstiklal",
-        "urgency_score": 8,
-        "explore_score": 90.0,
-        "source_count": 4,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_58692864.jpg"
-        ],
-        "source_urls": [
-          "https://guncelkesintiler.com/gaziantep/sahinbey/elektrik/18-12-2026-cuma-gaziantep-sahinbey-elektrik-kesinti-haberi/",
-          "https://www.gazianteppostasi.com/gundem/gaziantep-te-6-i-lceye-elektrik-kesintisi-uyarisi-19-aralik-2026",
-          "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZUkzeEVMbzJvUWN0OTRnaWNrdXd2NzROUVRtTVp0LVVsNHdiekd2RHFtanoxanAwdFA1VWpPbUJJWnZ6YXdRSXZhVjNLNXFYTFU0T0JsYkdJcDNaZExzQ1c3OVNzcGxNUVktUGNmbFdsWFYwZkhCYWY2WENtYmowbFM3ZEFTQk5YWGliU0Rkb3NOZzltYms0LUtaZGdYUWhQQ1BQa1huRkU2NzRPaHY2LTFaYnhxRUprTWJZYW9UR3F0RWFnTkF2UWZDdlNmWE1TekVSQ29LbWlPVng0MjdyOWhn?oc=5",
-          "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLTRwZnhWREk1d2Y4eFlleFM4QlAtQmNSMXRMM1ZXajB0T08tYk9xQ3lwSU5wUHUwVUliUXFNZmxINmpxdElQZUUzQUw5bTlOSHg0b0RlZTlLYl85S2FoMkJERm44ekUtS2NZcEVzbnRQUTkxLTZrZlJ5QXV2OFpXcnpKUzV1bE96cnNxbzdETmV5dmd5UWpPb1hGcE5lSzZlalA1RGRjeVpBLUI3bEZSOTh4NA?oc=5"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_58692864.jpg",
-      "caption": "Toroslar Elektrik Dağıtım A.Ş. (EDAŞ) verilerine göre, Şahinbey ilçesi İstiklal Mahallesi 76086 no'lu sokakta 18 Aralık 2026 Cuma günü saat 13:24'te şebeke arızası nedeniyle plansız elektrik kesintisi meydana geldi.\n\nArıza müdahaleleri sürerken, 19 Aralık 2026 Cumartesi günü Gaziantep genelinde çok daha geniş kapsamlı bir kesinti programı uygulanacağı bildirildi. Şahinbey, Şehitkamil, Nizip, Oğuzeli, İslahiye ve Yavuzeli ilçelerinde yürütülecek şebeke iyileştirme çalışmaları kapsamında sabahtan akşama kadar enerji verilemeyecek.\n\nPlanlı kesintilerden Abdulkadir Ateş, Ali İhsan Göğüş, Vehbi Dinçerler, Kürşat Tüzmen, Abdulkadir Aksu, İbrahimli Yolu, Gazi Muhtar Paşa, Ali Fuat Cebesoy, Lefkoşe ve Şehit İbrahim Karaoğlanoğlu caddeleri ile çok sayıda sokak etkilenecek. Yetkililer vatandaşların elektronik cihazlar ve planlamaları konusunda tedbirli olmalarını istedi.\n\nSizin mahallenizde kesinti yaşanıyor mu?\n\n📰 Kaynak: Toroslar EDAŞ, Gaziantep Postası, Milli Gazete\n\n#gaziantep #sahinbey #sehitkamil #elektrikkesintisi #toroslaredas #sondakikagaziantep #istiklalmahallesi #gaziantephaber",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-19T05:31:59.327384+00:00"
-    },
     "2543c711-05d6-4784-982d-d7fb951a112a": {
       "id": "2543c711-05d6-4784-982d-d7fb951a112a",
       "cluster_id": "f17d3919-e7f8-43e0-a095-16ed01afc904",
@@ -6583,9 +6495,77 @@
       "instagram_media_id": "18042939308889478",
       "published_at": "2027-01-02T05:01:43.601185+00:00",
       "created_at": "2027-01-02T05:01:43.601265+00:00"
+    },
+    "cac54cb5-b516-44f4-99f6-5b1a65cff11c": {
+      "id": "cac54cb5-b516-44f4-99f6-5b1a65cff11c",
+      "cluster_id": "d8992fe7-6e84-46a0-8524-257c0b35f0ae",
+      "category": "ASAYIS",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "44f0189c-dd78-4631-b965-926f1ac4dc11",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ARABAN",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "SON DAKİKA",
+          "headline_white": "GAZİANTEPLİ İŞ İNSANI",
+          "headline_accent": "TAHLİYE EDİLDİ",
+          "subheadline": "Sermaye piyasası soruşturması kapsamında tutuklanan Arabanlı holding patronu İnan Altınbaş serbest bırakıldı, kardeşi cezaevinde kaldı.",
+          "background_image": "state/media/backgrounds/bg_d8992fe7-6e84-46a0-8524-257c0b35f0ae.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "gavel",
+              "highlight_title": "TAHLİYE KARARI",
+              "body_text": "İki ayı aşkın süredir cezaevinde bulunan İnan Altınbaş serbest kaldı."
+            },
+            {
+              "icon": "user",
+              "highlight_title": "KARDEŞİ İÇERİDE",
+              "body_text": "Holding Başkan Vekili Nusret Altınbaş'ın tutukluluğu sürüyor."
+            },
+            {
+              "icon": "pin",
+              "highlight_title": "ARABAN DOĞUMLU",
+              "body_text": "1965 doğumlu iş insanı fon soruşturması kapsamında yargılanıyor."
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_d8992fe7-6e84-46a0-8524-257c0b35f0ae.jpg",
+        "title": "SON DAKİKA | Gaziantepli Holding Patronu Tahliye Oldu!",
+        "category": "ASAYIS",
+        "district": "Araban",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 52.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_d8992fe7.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/gundem/17425975/son-dakika-gaziantepli-holding-patronu-tahliye-oldu"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_d8992fe7.jpg",
+      "caption": "İstanbul Cumhuriyet Başsavcılığı tarafından yürütülen fon ve sermaye piyasası soruşturmasında flaş bir gelişme yaşandı. 24 Ekim tarihinde tutuklanarak cezaevine gönderilen aslen Gaziantep Araban doğumlu Altınbaş Holding Yönetim Kurulu Başkanı İnan (İmam) Altınbaş, iki ayı aşkın tutukluluk sürecinin ardından mahkeme kararıyla tahliye edildi.\n\nKamuoyunda İmam Altınbaş olarak da tanınan ve holdingin yanı sıra Altınbaş Mücevherat, Birikim Varlık Yönetim ile Ak Faktoring gibi şirketlerin başında yer alan iş insanı serbest kalırken, dosyada dikkat çeken bir diğer karar kardeşi için verildi. Soruşturma kapsamında 26 Ekim tarihinde tutuklanan holding başkan vekili Nusret Altınbaş hakkında ise tahliye talebi reddedilerek tutukluluk halinin devamına hükmedildi.\n\nİş dünyasını sarsan soruşturmadaki bu tahliye kararını siz nasıl değerlendiriyorsunuz?\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #araban #altinbas #altinbasholding #sondakika #gaziantephaber #adliye #sahinbey",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2027-01-02T05:32:18.018948+00:00"
     }
   },
   "seen_articles": {
+    "e623c2dab127a62e5f81cf9204512eed": "2027-01-02T05:32:20.482117+00:00",
+    "97c6ca628816648325eadd9fb0628f9c": "2027-01-02T05:32:20.482117+00:00",
+    "8ee1e5bf1d9b97fff6def030c13391a7": "2027-01-02T05:32:20.482117+00:00",
+    "61517b024033147edbf0331c7f935664": "2027-01-02T05:32:20.482117+00:00",
+    "210ad01118222f245e9be15a1b2c89b2": "2027-01-02T05:32:20.482117+00:00",
+    "4500ffa5ce3942a891bbcc137e8f1b09": "2027-01-02T05:32:20.482117+00:00",
     "1d5feef123a96f6e2460b3c1a620197b": "2027-01-02T00:26:03.864287+00:00",
     "24cba3560c79f5b1724bd1985f423675": "2027-01-02T00:26:03.864287+00:00",
     "36777813d6cf33cd5b7e01192c715375": "2027-01-02T00:26:03.864287+00:00",
@@ -7179,13 +7159,7 @@
     "adbba26de81b08d1aaef1d7327f6a420": "2026-12-10T17:32:00.856212+00:00",
     "e96ac6f3b71baf62bce82c03414d3ede": "2026-12-10T17:32:00.856212+00:00",
     "84f1f8ad5b5cf3bcf6a290f7e4e5647f": "2026-12-10T17:32:00.856212+00:00",
-    "98576770cd925230f324bd5efdc22c09": "2026-12-10T17:32:00.856212+00:00",
-    "dc587e82c0c20b1456e2fd56143fa700": "2026-12-10T17:32:00.856212+00:00",
-    "cef6950bf6e94fc50455ea1a704a4963": "2026-12-10T15:31:43.604532+00:00",
-    "6742ed618b60635b63dbc4e64b0ba5a1": "2026-12-10T15:31:43.604532+00:00",
-    "954512172b1a537b590cf8156b211840": "2026-12-10T15:13:34.397723+00:00",
-    "40e629b4875f9f07593fe827363ad6a0": "2026-12-10T15:13:34.397723+00:00",
-    "ae0e43a87031f1890f34cb882bf21926": "2026-12-10T15:13:34.397723+00:00"
+    "98576770cd925230f324bd5efdc22c09": "2026-12-10T17:32:00.856212+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
