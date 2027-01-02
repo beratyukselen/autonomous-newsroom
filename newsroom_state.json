@@ -79,220 +79,6 @@
       "published_at": "2026-12-20T14:03:27.391510+00:00",
       "created_at": "2026-12-17T14:01:13.490643+00:00"
     },
-    "ba550aa7-50d7-429a-b86d-3b7e47f124ff": {
-      "id": "ba550aa7-50d7-429a-b86d-3b7e47f124ff",
-      "cluster_id": "23532555-b010-4214-986f-c50dd850f143",
-      "category": "ASAYIS",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "99fd47c3-1e4e-40cf-8894-b6d2d9879dab",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "ŞEHİTKAMİL / SANAYİ MAHALLESİ",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "ŞEHİTKAMİL'DE DEHŞET",
-          "headline_white": "SANAYİ MAHALLESİ'NDE",
-          "headline_accent": "KADIN CİNAYETİ VE İNTİHAR",
-          "subheadline": "İş yerinin üst katında tartıştığı Şaziye Yasemin Serengil'i av tüfeğiyle katleden Rıdvan Sayan, ardından aynı silahla yaşamına son verdi.",
-          "background_image": "https://image.hurimg.com/i/hurriyet/90/0x0/6b257124052c311acfb5f0fb.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "pin",
-              "highlight_title": "Sanayi Mahallesi",
-              "body_text": "Olay iş yerinin üst katındaki odada gerçekleşti."
-            },
-            {
-              "icon": "bell",
-              "highlight_title": "Av Tüfeğiyle Vurdu",
-              "body_text": "Serengil'i vuran Sayan aynı silahla intihar etti."
-            },
-            {
-              "icon": "gavel",
-              "highlight_title": "Geniş Tahkikat",
-              "body_text": "Cenazeler Adli Tıp Kurumu morguna kaldırıldı."
-            }
-          ]
-        },
-        "background_image": "https://image.hurimg.com/i/hurriyet/90/0x0/6b257124052c311acfb5f0fb.jpg",
-        "title": "Gaziantep’te kadın cinayeti: Tartıştığı erkek tarafından öldürüldü - Cumhuriyet",
-        "category": "ASAYIS",
-        "district": "Şehitkamil",
-        "neighborhood": "Sanayi Mahallesi",
-        "urgency_score": 9,
-        "explore_score": 63.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_23532555.jpg"
-        ],
-        "source_urls": [
-          "https://www.hurriyet.com.tr/gundem/gaziantepte-dehset-anlari-tartistigi-kadini-av-tufegi-ile-oldurup-intihar-etti-43419229"
-        ],
-        "story_media_id": "18132811585896710",
-        "story_published_at": "2026-12-19T12:41:36.650241+00:00",
-        "story_image_path": "state/media/sahinbey_23532555_story.jpg"
-      },
-      "rendered_image_path": "state/media/sahinbey_23532555.jpg",
-      "caption": "Gaziantep'in Şehitkamil ilçesine bağlı Sanayi Mahallesi'nde akşam saatlerinde kan donduran bir olay meydana geldi. Bir iş yerinin üst katında bir araya gelen Rıdvan Sayan ile Şaziye Yasemin Serengil arasında henüz bilinmeyen bir nedenle tartışma çıktı.\n\nTartışmanın büyümesi üzerine Rıdvan Sayan, odada bulunan av tüfeğini alarak Serengil'e peş peşe ateş açtı. Vücuduna isabet eden saçmalarla ağır yaralanan Şaziye Yasemin Serengil olay yerinde hayatını kaybetti. Genç kadının öldüğünü gören Sayan, aynı tüfeği kendisine doğrultup ateşleyerek intihar etti.\n\nSilah seslerini duyan çevredekilerin ihbarı üzerine adrese çok sayıda polis ve sağlık ekibi sevk edildi. Olay yerine gelen ekipler her iki şahsın da hayatını kaybettiğini belirledi. Cenazeler, cumhuriyet savcısı ve olay yeri inceleme ekiplerinin çalışmalarının ardından otopsi yapılmak üzere Gaziantep Adli Tıp Kurumu morguna kaldırıldı. Emniyet güçlerinin başlattığı geniş çaplı soruşturma sürüyor.\n\nYaşanan bu trajik olay hakkında ne düşünüyorsunuz?\n\n📰 Kaynak: Hürriyet\n\n#gaziantep #şehitkamil #sanayimahallesi #sondakika #asayiş #kadıncinayeti #gaziantephaber",
-      "approval_status": "APPROVED",
-      "instagram_media_id": "17871165843679968",
-      "published_at": "2026-12-19T12:41:22.102415+00:00",
-      "created_at": "2026-12-19T12:31:41.830748+00:00"
-    },
-    "4fc43612-a1f0-4c2c-89ca-5eba56df64f8": {
-      "id": "4fc43612-a1f0-4c2c-89ca-5eba56df64f8",
-      "cluster_id": "40450210-1062-4cfb-b81b-9fb541d0777e",
-      "category": "ECZANE",
-      "template_type": "PHARMACY_DUTY",
-      "template_payload": {
-        "card_payload": {
-          "template_type": "PHARMACY_DUTY",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "city_badge": "GAZİANTEP",
-          "district_title": "ŞAHİNBEY",
-          "slogan": "Sağlığınız Her Zaman Önceliğimiz",
-          "duty_start_label": "19 ARALIK 2026 CUMARTESİ AKŞAMINDAN",
-          "duty_end_label": "20 ARALIK 2026 PAZAR SABAHINA KADAR",
-          "background_image": null,
-          "pharmacies": [
-            {
-              "name": "BAHAR ECZANESI",
-              "address": "INÖNÜ CAD. NO:158/A (TAM-MED HASTANESİ YANI)",
-              "phone": "0 (342) 252-23-89"
-            },
-            {
-              "name": "BEGÜL ECZANESİ",
-              "address": "İstiklal Mahallesi 76001 Nolu Sok. (Kafadar Sağlık Ocağı Karşısı , Pazar Pazarının Yanı Taziye Evi Karşısı)",
-              "phone": "0 (342) 336-50-90"
-            },
-            {
-              "name": "ÖZŞANLI ECZANESİ",
-              "address": "Ocaklar mahallesi 97166 nolu sokak No:10/A (KAZIM KARABEKİR İLKOKULU YANI/CEMİLE ABDULLAH KİRAZ ASM KARŞISI)",
-              "phone": "0 (531) 599-76-23"
-            },
-            {
-              "name": "ERÇELEBİ ECZANESİ",
-              "address": "Binevler Mahallesi Üniversite Bulvarı No:162/A (Akademi Hastanesi Yanı)",
-              "phone": "0 (342) 338-00-10"
-            },
-            {
-              "name": "KÖROĞLU ECZANESİ",
-              "address": "MAVİKENT MAH. 135032 SOK. No:14/A (Mavikent Plaza Düğün Salonu Altı)",
-              "phone": "0 (505) 321-14-41"
-            },
-            {
-              "name": "ÖRNEK ECZANESİ",
-              "address": "Güneykent Mahallesi 102282 Nolu Sokak No:2 F/D (Beşyüzevler Sağlık Ocağı Çaprazı Defa Life Hastanesi Civarı)",
-              "phone": "0 (342) 220-57-36"
-            },
-            {
-              "name": "ADIBELLI ECZANESI",
-              "address": "Deniz mah. 83039 sk. No:26/A (Deniz semt pazarı civarı , yeni İşkur binası karşısı - M. Ali Özkara ASM) / ŞAHİNBEY",
-              "phone": "0 (342) 360-77-22"
-            },
-            {
-              "name": "YASEMİN ECZANESİ",
-              "address": "Şahintepe Mah.133370 nolu sokak no:1 AA (bim market yanı mehmet akif inan orta okul arkası)",
-              "phone": "0 (342) 325-06-81"
-            }
-          ]
-        },
-        "title": "19 ARALIK 2026 CUMARTESİ AKŞAMINDAN — Şahinbey Nöbetçi Eczaneler",
-        "category": "ECZANE",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 8,
-        "explore_score": 60.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_pharmacy_20261219_1731.jpg"
-        ],
-        "source_urls": [
-          "https://www.gaziantepeo.org.tr/nobetci-eczaneler"
-        ],
-        "story_media_id": "18442384666181167",
-        "story_published_at": "2026-12-19T14:31:52.779814+00:00",
-        "story_image_path": "state/media/sahinbey_pharmacy_20261219_1731_story.jpg"
-      },
-      "rendered_image_path": "state/media/sahinbey_pharmacy_20261219_1731.jpg",
-      "caption": "💊 19 ARALIK 2026 CUMARTESİ AKŞAMINDAN — Gaziantep Şahinbey Nöbetçi Eczaneleri\n\nŞahinbey ilçemizde bugün nöbetçi olan 8 eczanenin güncel adres ve telefon bilgileri görselde yer almaktadır. 🏥\n\nAcil şifalar dileriz. İhtiyacı olabilecek sevdiklerinizle paylaşmayı ve kaydetmeyi unutmayın! 👇\n\n📰 Kaynak: Gaziantep Eczacı Odası\n\n#şahinbey #gaziantep #nöbetçieczane #şahinbeynöbetçieczane #sahinbeysondakika",
-      "approval_status": "AUTO_APPROVED",
-      "instagram_media_id": "18463601620130218",
-      "published_at": "2026-12-19T14:31:38.494070+00:00",
-      "created_at": "2026-12-19T14:31:28.969969+00:00"
-    },
-    "39aee949-a183-42ca-a630-cd90da77f578": {
-      "id": "39aee949-a183-42ca-a630-cd90da77f578",
-      "cluster_id": "9ce00df8-0fc1-4083-b8e9-23ed5e15e2f0",
-      "category": "ASAYIS",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "fbff7858-523c-4160-bf39-99cac0139a23",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / SON DAKİKA",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SON DAKİKA",
-          "headline_white": "GAZİANTEP'TE DEV OPERASYON:",
-          "headline_accent": "3 MİLYARLIK BAHİSE 29 TUTUKLAMA",
-          "subheadline": "MASAK raporuyla 6 ayda 3 milyar TL'lik para trafiği saptandı. Gaziantep merkezli baskınlarda gözaltına alınan 44 şüpheliden 29'u cezaevine gönderildi.",
-          "background_image": "https://cdn.olaymedya.com/news/150227.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "info",
-              "highlight_title": "3 Milyar TL Trafik",
-              "body_text": "6 ayda şüpheli hesaplarından 3 milyar 32 milyon 837 bin TL geçtiği MASAK raporuyla belgelendi."
-            },
-            {
-              "icon": "gavel",
-              "highlight_title": "29 Kişi Tutuklandı",
-              "body_text": "Adliyeye sevk edilen 44 şüpheliden 29'u tutuklandı, 14'üne adli kontrol verildi, 1 kişi serbest kaldı."
-            },
-            {
-              "icon": "user",
-              "highlight_title": "7 Firari Aranıyor",
-              "body_text": "Yasa dışı bahis paralarının nakline aracılık eden firari 7 şüpheli için yakalama emri çıkarıldı."
-            }
-          ]
-        },
-        "background_image": "https://cdn.olaymedya.com/news/150227.jpg",
-        "title": "Gaziantep'te Dev Operasyon! 29 Tutuklama",
-        "category": "ASAYIS",
-        "district": "Gaziantep",
-        "neighborhood": null,
-        "urgency_score": 9,
-        "explore_score": 57.0,
-        "source_count": 1,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_9ce00df8.jpg"
-        ],
-        "source_urls": [
-          "https://www.olaymedya.com/asayis/17425610/gaziantepte-dev-operasyon-29-tutuklama"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_9ce00df8.jpg",
-      "caption": "Gaziantep merkezli devasa yasa dışı bahis şebekesine yönelik operasyonda 29 kişi tutuklanarak cezaevine gönderildi.\n\nGaziantep Cumhuriyet Başsavcılığı koordinesinde yürütülen soruşturmada, Mali Suçları Araştırma Kurulu (MASAK) tarafından yapılan banka dökümü incelemelerinde çarpıcı rakamlar ortaya çıktı. 1 Aralık 2025 ile 11 Mayıs 2026 tarihleri arasındaki sadece 6 aylık dönemde, şüphelilerin banka hesaplarında toplam 3 milyar 32 milyon 837 bin 666 TL 48 kuruşluk para hareketi tespit edildi. Yasa dışı bahis gelirlerinin dolaşımına ve nakline aracılık ettiği belirlenen 51 şüpheliye yönelik 15 Aralık 2026 tarihinde Gaziantep merkezli eş zamanlı operasyon gerçekleştirildi.\n\nEmniyetteki sorgularının ardından 18 Aralık 2026'da adliyeye mevcutlu olarak sevk edilen 44 şüpheliden 29'u çıkarıldıkları Sulh Ceza Hakimliğince tutuklanarak cezaevine gönderildi. Mahkeme 14 şüpheli hakkında adli kontrol kararı verirken, 1 şüpheli savcılık ifadesinin ardından serbest bırakıldı. Firari durumda olan 7 zanlı hakkında ise yakalama emri çıkarıldı.\n\nGençleri ve aileleri hedef alan yasa dışı bahis ağlarına karşı yürütülen bu geniş çaplı operasyonlar hakkında ne düşünüyorsunuz?\n\n📰 Kaynak: Olay Medya\n\n#gaziantep #sondakika #operasyon #asayis #masak #tutuklama #gaziantephaber #sahinbey",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-19T15:31:24.155242+00:00"
-    },
     "72287146-7bad-4156-a8da-c2aac4f8a046": {
       "id": "72287146-7bad-4156-a8da-c2aac4f8a046",
       "cluster_id": "1ac907e1-995b-44dd-a84a-04912ff98006",
@@ -6647,9 +6433,77 @@
       "instagram_media_id": "18189158827386814",
       "published_at": "2027-01-02T14:32:01.999077+00:00",
       "created_at": "2027-01-02T14:32:01.999154+00:00"
+    },
+    "fa9492e7-5d4b-4d70-a14f-a3f44d2c3d0d": {
+      "id": "fa9492e7-5d4b-4d70-a14f-a3f44d2c3d0d",
+      "cluster_id": "08da7644-27e9-4e9e-95d5-7933016fc91c",
+      "category": "ASAYIS",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "a485262d-794e-472e-ace8-2aa6b50ba8f4",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / SON DAKİKA",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "GAZİANTEP EMNİYETİ AÇIKLADI",
+          "headline_white": "ARALIK AYI OPERASYONLARINDA",
+          "headline_accent": "398 ŞÜPHELİYE İŞLEM YAPILDI",
+          "subheadline": "KOM ekiplerinin bir ay süren denetimlerinde yüz binlerce kaçak ürün, sahte para ve çok sayıda yasa dışı materyal ele geçirildi.",
+          "background_image": "state/media/backgrounds/bg_08da7644-27e9-4e9e-95d5-7933016fc91c.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "user",
+              "highlight_title": "398 Şüpheli",
+              "body_text": "Aralık ayı boyunca haklarında adli işlem başlatıldı"
+            },
+            {
+              "icon": "info",
+              "highlight_title": "Büyük Miktar",
+              "body_text": "708 bin makaron ve 36 bin sahte para ele geçirildi"
+            },
+            {
+              "icon": "gavel",
+              "highlight_title": "Sıkı Takip",
+              "body_text": "Cumhuriyet Başsavcılığı koordinesinde yürütüldü"
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_08da7644-27e9-4e9e-95d5-7933016fc91c.jpg",
+        "title": "Gaziantep'te Aralık'ta kaçakçılık operasyonlarında 398 şüpheliye işlem yapıldı - Son Dakika",
+        "category": "ASAYIS",
+        "district": "Gaziantep",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 64.0,
+        "source_count": 2,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_08da7644.jpg"
+        ],
+        "source_urls": [
+          "https://www.sondakika.com/3-sayfa/haber-gaziantep-te-aralik-ta-kacakcilik-operasyonlarinda-20585676/",
+          "https://www.olaymedya.com/asayis/17425991/gaziantepte-kacakcilik-operasyonlarinda-398-supheliye-yasal-islem"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_08da7644.jpg",
+      "caption": "Gaziantep İl Emniyet Müdürlüğü Kaçakçılık ve Organize Suçlarla Mücadele (KOM) Şube Müdürlüğü, Cumhuriyet Başsavcılığı koordinesinde Aralık ayı boyunca kent genelinde yürüttüğü kapsamlı operasyonların bilançosunu açıkladı. Bir ay süren planlı denetimler ve baskınlar neticesinde toplam 398 şüpheli hakkında adli işlem tesis edildi.\n\nEkiplerin gerçekleştirdiği aramalarda 708 bin 600 adet makaron, 36 bin 646 adet sahte para, 12 bin 235 paket kaçak tütün mamulü, 4 bin 805 adet muhtelif kaçak emtia, 2 bin 847 litre kaçak/sahte sıvı ve bin 515 adet kaçak ilaç ele geçirildi. Ayrıca 81 adet ruhsatsız ateşli teçhizat ile 24 adet tarihi eser sikke de adli makamlarca koruma altına alındı.\n\nKent genelinde haksız kazanca ve kaçakçılığa yönelik yürütülen bu denetimler hakkında siz ne düşünüyorsunuz?\n\n📰 Kaynak: SonDakika.com, Olay Medya\n\n#Gaziantep #GaziantepEmniyet #Asayiş #KOM #GaziantepHaber #SonDakika #Şahinbey #Şehitkamil",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2027-01-02T15:31:47.762629+00:00"
     }
   },
   "seen_articles": {
+    "c72b10216b72895480870f3211441e3b": "2027-01-02T15:31:50.026934+00:00",
+    "2e5d5737002bca0e9d46744f1d0a5749": "2027-01-02T15:31:50.026934+00:00",
+    "0010908675e6a15902b99d88041ac016": "2027-01-02T15:31:50.026934+00:00",
+    "872f60c857b3ca1d4e58f6afa2ccd809": "2027-01-02T15:31:50.026934+00:00",
+    "63fc7c2370e50e8bce24d589a5f71159": "2027-01-02T15:31:50.026934+00:00",
     "86310680168e706e4d097a3fd2f02697": "2027-01-02T12:31:41.767040+00:00",
     "cbc1cc792553c9fd577f54fb6155f828": "2027-01-02T12:31:41.767040+00:00",
     "01ed5d55e4b9f78a4656ba8a91c7525f": "2027-01-02T12:31:41.767040+00:00",
@@ -7244,12 +7098,7 @@
     "6b267d14b8e00ce93271abce2fb6b4d3": "2026-12-11T12:31:48.381585+00:00",
     "221ae85cd8fd906f17dc193e36e73db1": "2026-12-11T12:31:48.381585+00:00",
     "ba1aaeaac1136daebd3a10e7d9786b5b": "2026-12-11T09:31:50.607150+00:00",
-    "d66c18fd4ef499872dcffc5753d46b11": "2026-12-11T09:31:50.607150+00:00",
-    "2d27aab56184348d2cad0c3af1fb9d1c": "2026-12-11T09:31:50.607150+00:00",
-    "5410f5ec0cb41edf7e617c6c76c3cc8f": "2026-12-11T05:31:33.021253+00:00",
-    "6105521c292009f582d8c1c3f9649e7e": "2026-12-11T05:31:33.021253+00:00",
-    "42a7a338e4c18f40229389afba516a19": "2026-12-11T05:31:33.021253+00:00",
-    "c1a5ca0d50f61379cd417ac93e64f067": "2026-12-11T05:31:33.021253+00:00"
+    "d66c18fd4ef499872dcffc5753d46b11": "2026-12-11T09:31:50.607150+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
