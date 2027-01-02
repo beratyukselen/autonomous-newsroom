@@ -6496,9 +6496,75 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2027-01-02T15:31:47.762629+00:00"
+    },
+    "93f4f045-66c1-4aeb-af28-f48ae0a191aa": {
+      "id": "93f4f045-66c1-4aeb-af28-f48ae0a191aa",
+      "cluster_id": "2437cdec-ee58-4c60-8c42-22e294edfa7c",
+      "category": "EKONOMI",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "17b74813-37ca-41c1-a673-99d9f0f0596c",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "ŞEHİTKAMİL / BAŞPINAR OSB",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "BAŞPINAR'DA SICAK GELİŞME",
+          "headline_white": "BAŞPINAR 2. OSB'DE GERGİN BEKLEYİŞ",
+          "headline_accent": "150 İŞÇİ HAKKINI ARIYOR",
+          "subheadline": "Üstün Halı Tekstil'de iflas gerekçesiyle kapıya konulan yaklaşık 150 çalışan, ödenmeyen maaş ve tazminatları için tesis önünde eylem başlattı.",
+          "background_image": "https://cdn.olaymedya.com/news/150638.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "user",
+              "highlight_title": "150 İşçi Mağdur",
+              "body_text": "Maaş ve tazminatlarını alamayan işçiler fabrika önünde toplandı."
+            },
+            {
+              "icon": "info",
+              "highlight_title": "Şüpheli Devir İddiası",
+              "body_text": "Tesisin işletmede sigortalı işçi Ünal Aydın'a devredildiği öne sürüldü."
+            },
+            {
+              "icon": "pin",
+              "highlight_title": "Başpınar 2. OSB",
+              "body_text": "Elektriği kesilen tesis önünde dondurucu havada bekleyiş sürüyor."
+            }
+          ]
+        },
+        "background_image": "https://cdn.olaymedya.com/news/150638.jpg",
+        "title": "Gaziantep’te Üstün Halı işçileri isyan etti! Fabrika önünde eylem",
+        "category": "EKONOMI",
+        "district": "Şehitkamil",
+        "neighborhood": "Başpınar OSB",
+        "urgency_score": 8,
+        "explore_score": 58.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_2437cdec.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/ekonomi/17425992/gaziantepte-ustun-hali-iscileri-isyan-etti-fabrika-onunde-eylem"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_2437cdec.jpg",
+      "caption": "Gaziantep 2. Organize Sanayi Bölgesi'nde faaliyet gösteren Üstün Halı Tekstil fabrikasında çalışan yaklaşık 150 işçi, ödenmeyen maaş ve kıdem tazminatları nedeniyle tesis önünde toplanarak eylem başlattı.\n\nİşçilerin aktardığı bilgilere göre, fabrika yönetimi 28 Aralık tarihinde düzenlenen toplantıda şirketin iflas ettiğini duyurarak faaliyetleri durdurdu. 8 yıldır tesiste emek verdiğini söyleyen Aziz Bilnaz, yapılan araştırmalarda fabrikanın işletmede sigortalı işçi olarak görünen Ünal Aydın isimli kişiye devredildiğini tespit ettiklerini öne sürdü. Bilnaz, fabrikanın kapanmaması adına sundukları bir ay ücretsiz çalışma teklifinin dahi yönetim tarafından geri çevrildiğini ifade etti.\n\nBir diğer çalışan Durdu Çetin ise yaklaşık bir aydır banka maaşlarını, Kasım ayından bu yana da elden ödenen ücretlerini alamadan kapı önüne konulduklarını dile getirdi. Elektrikleri kesilen fabrika binası önünde dondurucu soğuğa rağmen bekleyişlerini sürdüren çalışanlar, hakları eksiksiz teslim edilene kadar Başpınar'dan ayrılmayacaklarını vurguladı.\n\nOrganize sanayide yaşanan bu gelişmeler hakkında ne düşünüyorsunuz?\n\n📰 Kaynak: Olay Medya\n\n#Gaziantep #Şehitkamil #BaşpınarOSB #GaziantepHaber #ÜstünHalı #Sanayi #GaziantepSondakika #Haber",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2027-01-02T17:31:38.857395+00:00"
     }
   },
   "seen_articles": {
+    "b3f3396a6998cb8c3d55402303291313": "2027-01-02T17:31:41.287126+00:00",
+    "7b3833ee597fba0b89819f8025733659": "2027-01-02T17:31:41.287126+00:00",
+    "f8fe7631bcc9892eff2311279403af0f": "2027-01-02T17:31:41.287126+00:00",
+    "efb4a87723ae4ce58427bde361b5cd06": "2027-01-02T17:31:41.287126+00:00",
     "c72b10216b72895480870f3211441e3b": "2027-01-02T15:31:50.026934+00:00",
     "2e5d5737002bca0e9d46744f1d0a5749": "2027-01-02T15:31:50.026934+00:00",
     "0010908675e6a15902b99d88041ac016": "2027-01-02T15:31:50.026934+00:00",
@@ -7094,11 +7160,7 @@
     "e9c51157008ff7705d6307bd54910480": "2026-12-11T15:31:56.686291+00:00",
     "0ac0f24c16415179ad6dfdcfe2fb3ca1": "2026-12-11T12:31:48.381585+00:00",
     "150db3d1c1d96399b33ee6d621bd55ed": "2026-12-11T12:31:48.381585+00:00",
-    "c270721683ee56734c8767cf5978e8e9": "2026-12-11T12:31:48.381585+00:00",
-    "6b267d14b8e00ce93271abce2fb6b4d3": "2026-12-11T12:31:48.381585+00:00",
-    "221ae85cd8fd906f17dc193e36e73db1": "2026-12-11T12:31:48.381585+00:00",
-    "ba1aaeaac1136daebd3a10e7d9786b5b": "2026-12-11T09:31:50.607150+00:00",
-    "d66c18fd4ef499872dcffc5753d46b11": "2026-12-11T09:31:50.607150+00:00"
+    "c270721683ee56734c8767cf5978e8e9": "2026-12-11T12:31:48.381585+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
