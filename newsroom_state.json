@@ -6556,9 +6556,78 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2027-01-02T09:32:08.136536+00:00"
+    },
+    "6469ba01-07c9-45f6-bf3f-e1ed72b1a1f5": {
+      "id": "6469ba01-07c9-45f6-bf3f-e1ed72b1a1f5",
+      "cluster_id": "01bb7ab4-566b-4428-9d6c-614034b39604",
+      "category": "SPOR",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "CRIMSON_ALERT",
+        "trace_id": "05e1a356-3541-4c26-8f72-e836e430cb66",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "CRIMSON_ALERT",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "TRANSFER GELİŞMESİ",
+          "headline_white": "GAZİANTEP FK KALEYE",
+          "headline_accent": "GENÇ MİLLİ ELDİVENİ İSTİYOR",
+          "subheadline": "Kırmızı-siyahlılar, Trabzonspor’un 20 yaşındaki kalecisi Onuralp Çevikkan’ı kadrosuna katmak için harekete geçti. Transferde Eyüpspor da devrede.",
+          "background_image": "state/media/backgrounds/bg_01bb7ab4-566b-4428-9d6c-614034b39604.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "user",
+              "highlight_title": "HEDEFTEKİ İSİM",
+              "body_text": "Trabzonspor'un 20 yaşındaki kalecisi Onuralp Çevikkan"
+            },
+            {
+              "icon": "star",
+              "highlight_title": "MİLLİ ELDİVEN",
+              "body_text": "U21 Milli Takımı'nda oynuyor, düzenli süre arıyor"
+            },
+            {
+              "icon": "trophy",
+              "highlight_title": "TRANSFER YARIŞI",
+              "body_text": "Gaziantep FK ile birlikte Eyüpspor da oyuncuyu istiyor"
+            }
+          ]
+        },
+        "background_image": "state/media/backgrounds/bg_01bb7ab4-566b-4428-9d6c-614034b39604.jpg",
+        "title": "Gaziantep FK transferde rotayı Trabzonspor'a çevirdi",
+        "category": "SPOR",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 6,
+        "explore_score": 50.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_01bb7ab4.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/spor/17425988/gaziantep-fk-transferde-rotayi-trabzonspora-cevirdi"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_01bb7ab4.jpg",
+      "caption": "Gaziantep FK, kale rotasyonunu genç ve yetenekli bir isimle güçlendirmek için rotasını Karadeniz'e çevirdi. Kırmızı-siyahlı yönetim, Trabzonspor kadrosunda yer alan 20 yaşındaki genç file bekçisi Onuralp Çevikkan'ı transfer listesine ekledi.\n\nTrabzonspor'da forma şansı bulmakta güçlük çeken ve gelişimini sürdürmek adına düzenli oynayabileceği bir takıma gitmek isteyen genç kalecinin ayrılığa olumlu baktığı öğrenildi. U21 Milli Takımı'nda da forma giyen başarılı eldivenle Gaziantep FK'nın yanı sıra Süper Lig ekiplerinden Eyüpspor da yakından ilgileniyor.\n\nSizce genç kaleci Onuralp Çevikkan, Gaziantep FK için doğru bir transfer hamlesi olur mu?\n\n📰 Kaynak: Olay Medya\n\n#gaziantepfk #trabzonspor #onuralpcevikkan #transfer #superlig #gaziantep #eyupspor #futbol",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2027-01-02T12:31:39.711023+00:00"
     }
   },
   "seen_articles": {
+    "86310680168e706e4d097a3fd2f02697": "2027-01-02T12:31:41.767040+00:00",
+    "cbc1cc792553c9fd577f54fb6155f828": "2027-01-02T12:31:41.767040+00:00",
+    "01ed5d55e4b9f78a4656ba8a91c7525f": "2027-01-02T12:31:41.767040+00:00",
+    "0f349f2cfed63684ffdbfa3662aa8bef": "2027-01-02T12:31:41.767040+00:00",
+    "d452528f5f777a535b12e7dad2a2788a": "2027-01-02T12:31:41.767040+00:00",
+    "ec3111d33bd9c1977982f53a2fbd442a": "2027-01-02T12:31:41.767040+00:00",
+    "f09a7f097429125358f2cc6daa5bab30": "2027-01-02T12:31:41.767040+00:00",
     "a68faeb7d8d9bf44f20037888d248e3e": "2027-01-02T09:32:10.527784+00:00",
     "09fbe65b9c9254e0e277be81c2fe8a4f": "2027-01-02T09:32:10.527784+00:00",
     "4a9312f391a839ebcadbd4c71c215b63": "2027-01-02T09:32:10.527784+00:00",
@@ -7151,14 +7220,7 @@
     "5410f5ec0cb41edf7e617c6c76c3cc8f": "2026-12-11T05:31:33.021253+00:00",
     "6105521c292009f582d8c1c3f9649e7e": "2026-12-11T05:31:33.021253+00:00",
     "42a7a338e4c18f40229389afba516a19": "2026-12-11T05:31:33.021253+00:00",
-    "c1a5ca0d50f61379cd417ac93e64f067": "2026-12-11T05:31:33.021253+00:00",
-    "ebf36a8cb97610ebdc0ba800ef6ff851": "2026-12-11T05:31:33.021253+00:00",
-    "59805c02dc031bd7d2a574f3d6ef7fe6": "2026-12-10T17:32:00.856212+00:00",
-    "15f8ab2ba9211be4d08287a371362058": "2026-12-10T17:32:00.856212+00:00",
-    "eda695be0f8d4ecc9aa6d7b451f615cc": "2026-12-10T17:32:00.856212+00:00",
-    "8e7f16460e18e3fb6f3e8ec653b7d37d": "2026-12-10T17:32:00.856212+00:00",
-    "b533d0e2b21f7dd34b6f9758c00a08a1": "2026-12-10T17:32:00.856212+00:00",
-    "731a0c28086a56c205f49e3905032eb5": "2026-12-10T17:32:00.856212+00:00"
+    "c1a5ca0d50f61379cd417ac93e64f067": "2026-12-11T05:31:33.021253+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
