@@ -79,69 +79,6 @@
       "published_at": "2026-12-20T14:03:27.391510+00:00",
       "created_at": "2026-12-17T14:01:13.490643+00:00"
     },
-    "2543c711-05d6-4784-982d-d7fb951a112a": {
-      "id": "2543c711-05d6-4784-982d-d7fb951a112a",
-      "cluster_id": "f17d3919-e7f8-43e0-a095-16ed01afc904",
-      "category": "SPOR",
-      "template_type": "BREAKING_NEWS",
-      "template_payload": {
-        "theme": "CRIMSON_ALERT",
-        "trace_id": "af921222-5b1b-4388-b410-4c0de04659d6",
-        "card_payload": {
-          "template_type": "BREAKING_NEWS",
-          "theme": "CRIMSON_ALERT",
-          "brand_name": "ŞAHİNBEY SON DAKİKA",
-          "instagram_handle": "@sahinbeysondakika",
-          "location_badge": "GAZİANTEP / ŞAHİNBEY",
-          "logo_path": "assets/logo.jpg",
-          "kicker": "SÜPER LİG",
-          "headline_white": "GAZİANTEP FK",
-          "headline_accent": "SAMSUN'DA ÇIKIŞ ARIYOR",
-          "subheadline": "Trendyol Süper Lig'in 16. haftasında Gaziantep FK, 20 Aralık Pazar günü saat 16.00'da deplasmanda Samsunspor ile karşı karşıya gelecek.",
-          "background_image": "state/media/backgrounds/bg_f17d3919-e7f8-43e0-a095-16ed01afc904.jpg",
-          "inset": null,
-          "summary_items": [
-            {
-              "icon": "calendar",
-              "highlight_title": "Maç Günü & Saat",
-              "body_text": "20 Aralık Pazar 16.00 / Samsun Yeni 19 Mayıs Stadı"
-            },
-            {
-              "icon": "pin",
-              "highlight_title": "Hakem Kadrosu",
-              "body_text": "Çağdaş Altay düdük çalacak, yardımcısı Mazlum ve İlitangil"
-            },
-            {
-              "icon": "trophy",
-              "highlight_title": "Puan Durumu",
-              "body_text": "Gaziantep FK 8 puanla 17., Samsunspor 13 puanla 16. sırada"
-            }
-          ]
-        },
-        "background_image": "state/media/backgrounds/bg_f17d3919-e7f8-43e0-a095-16ed01afc904.jpg",
-        "title": "Gaziantep FK yarın Samsunspor'a konuk olacak - Habertürk",
-        "category": "SPOR",
-        "district": "Şahinbey",
-        "neighborhood": null,
-        "urgency_score": 6,
-        "explore_score": 62.0,
-        "source_count": 2,
-        "has_real_media": true,
-        "rendered_paths": [
-          "state/media/sahinbey_f17d3919.jpg"
-        ],
-        "source_urls": [
-          "https://yerel-haberler.haberturk.com/gaziantep-haberleri/gaziantep-fk-yarin-samsunspora-konuk-olacak-119556334",
-          "https://www.samsungazetesi.com/samsunsporda-hedef-3-puan-ates-hattindan-cikmak-istiyor"
-        ]
-      },
-      "rendered_image_path": "state/media/sahinbey_f17d3919.jpg",
-      "caption": "Trendyol Süper Lig'in 16. haftasında Gaziantep FK, 20 Aralık Pazar günü saat 16.00'da Samsun Yeni 19 Mayıs Stadyumu'nda Samsunspor'a konuk oluyor. Karşılaşmada hakem Çağdaş Altay düdük çalacak; Altay'ın yardımcılıklarını Mehmet Salih Mazlum ve Kerem İlitangil, dördüncü hakemliğini ise Adnan Deniz Kayatepe yapacak.\n\nLigde geride kalan 15 haftada 8 puan toplayarak 17. sırada bulunan Gaziantep FK, teknik direktör Volkan Demirel yönetiminde çıktığı 4 maçı da kaybederek son 10 haftalık mağlubiyet serisine girdi. Kırmızı-siyahlı ekip bu zorlu randevuda puan hasretine nokta koymak istiyor. İki ekibin Süper Lig'deki önceki 6 mücadelesinde Samsunspor 2, Gaziantep FK 1 galibiyet almış, 3 maç ise beraberlikle sonuçlanmıştı.\n\n15 haftada topladığı 13 puanla 16. basamakta yer alan Nenad Bjelica yönetimindeki Samsunspor'da ise sakatlığı süren Celil Yüksel ile kırmızı kart cezalısı Joe Mendes kadroda yer alamayacak.\n\nSizce Gaziantep FK bu zorlu deplasmandan puanla dönebilir mi? Skor tahmininiz nedir?\n\n📰 Kaynak: Habertürk, Samsun Gazetesi\n\n#gaziantepfk #samsunspor #süperlig #trendyolsüperlig #gaziantep #volkandemirel #sahinbey #futbol",
-      "approval_status": "PENDING",
-      "instagram_media_id": null,
-      "published_at": null,
-      "created_at": "2026-12-19T09:31:51.341740+00:00"
-    },
     "ba550aa7-50d7-429a-b86d-3b7e47f124ff": {
       "id": "ba550aa7-50d7-429a-b86d-3b7e47f124ff",
       "cluster_id": "23532555-b010-4214-986f-c50dd850f143",
@@ -6557,9 +6494,76 @@
       "instagram_media_id": null,
       "published_at": null,
       "created_at": "2027-01-02T05:32:18.018948+00:00"
+    },
+    "39012807-f102-485e-8de4-338c3fe2641c": {
+      "id": "39012807-f102-485e-8de4-338c3fe2641c",
+      "cluster_id": "22a2c0e5-aac4-4af1-b8b3-e0b34e94739a",
+      "category": "EKONOMI",
+      "template_type": "BREAKING_NEWS",
+      "template_payload": {
+        "theme": "AMBER_UTILITY",
+        "trace_id": "38c2653c-12a3-4c80-9529-fb7140b94ac1",
+        "card_payload": {
+          "template_type": "BREAKING_NEWS",
+          "theme": "AMBER_UTILITY",
+          "brand_name": "ŞAHİNBEY SON DAKİKA",
+          "instagram_handle": "@sahinbeysondakika",
+          "location_badge": "GAZİANTEP / ŞAHİNBEY",
+          "logo_path": "assets/logo.jpg",
+          "kicker": "EKONOMİ DUYURUSU",
+          "headline_white": "MARKETLERDE YENİ TARİFE:",
+          "headline_accent": "POŞET FİYATINA ZAM GELDİ",
+          "subheadline": "Gaziantep genelindeki tüm market ve bakkallarda geçerli olmak üzere plastik poşet ücreti 1 TL'den 1 TL 30 kuruşa yükseltildi.",
+          "background_image": "https://cdn.olaymedya.com/news/150627.jpg",
+          "inset": null,
+          "summary_items": [
+            {
+              "icon": "info",
+              "highlight_title": "YENİ TARİFE",
+              "body_text": "Plastik poşet adedi 1 TL 30 kuruş oldu"
+            },
+            {
+              "icon": "pin",
+              "highlight_title": "TÜM NOKTALARDA",
+              "body_text": "Market, bakkal ve perakendede devrede"
+            },
+            {
+              "icon": "check",
+              "highlight_title": "ALTERNATİF ÇÖZÜM",
+              "body_text": "Bez çanta ve file kullanımı öne çıkıyor"
+            }
+          ]
+        },
+        "background_image": "https://cdn.olaymedya.com/news/150627.jpg",
+        "title": "Gaziantep’te Markete Giden Herkesi İlgilendiriyor! Zam Geldi",
+        "category": "EKONOMI",
+        "district": "Şahinbey",
+        "neighborhood": null,
+        "urgency_score": 8,
+        "explore_score": 60.0,
+        "source_count": 1,
+        "has_real_media": true,
+        "rendered_paths": [
+          "state/media/sahinbey_22a2c0e5.jpg"
+        ],
+        "source_urls": [
+          "https://www.olaymedya.com/gundem/17425983/gaziantepte-markete-giden-herkesi-ilgilendiriyor-zam-geldi"
+        ]
+      },
+      "rendered_image_path": "state/media/sahinbey_22a2c0e5.jpg",
+      "caption": "Gaziantep genelindeki market, süpermarket ve bakkallarda satılan plastik alışveriş poşetlerinin adet fiyatına zam yapıldı. Yürürlüğe giren yeni tarife doğrultusunda, daha önce kasada 1 TL olarak tahsil edilen plastik poşetlerin adet ücreti 30 kuruşluk artışla 1 TL 30 kuruşa çıkarıldı.\n\nŞahinbey başta olmak üzere kent genelindeki tüm perakende satış noktalarında kasalara yansıtılan yeni düzenleme, çok sayıda poşet kullanan vatandaşların alışveriş fişlerine doğrudan ek maliyet getiriyor. Tüketici harcamalarını düşürmek ve çevre kirliliğini azaltmak adına alışverişlerde bez çanta, file ve çok kullanımlık torbaların tercih edilmesi öneriliyor.\n\nSiz alışverişe giderken yanınızda bez çanta taşıyor musunuz, yoksa poşet satın almaya devam ediyor musunuz?\n\n📰 Kaynak: Olay Medya\n\n#Gaziantep #Şahinbey #Ekonomi #Market #Alışveriş #ZamHaberleri #GaziantepHaber",
+      "approval_status": "PENDING",
+      "instagram_media_id": null,
+      "published_at": null,
+      "created_at": "2027-01-02T09:32:08.136536+00:00"
     }
   },
   "seen_articles": {
+    "a68faeb7d8d9bf44f20037888d248e3e": "2027-01-02T09:32:10.527784+00:00",
+    "09fbe65b9c9254e0e277be81c2fe8a4f": "2027-01-02T09:32:10.527784+00:00",
+    "4a9312f391a839ebcadbd4c71c215b63": "2027-01-02T09:32:10.527784+00:00",
+    "f5d538ab8b8f1f8c54fa4360b0d98256": "2027-01-02T09:32:10.527784+00:00",
+    "302588b50c12b19076de1c1d465e1e36": "2027-01-02T09:32:10.527784+00:00",
     "e623c2dab127a62e5f81cf9204512eed": "2027-01-02T05:32:20.482117+00:00",
     "97c6ca628816648325eadd9fb0628f9c": "2027-01-02T05:32:20.482117+00:00",
     "8ee1e5bf1d9b97fff6def030c13391a7": "2027-01-02T05:32:20.482117+00:00",
@@ -7154,12 +7158,7 @@
     "eda695be0f8d4ecc9aa6d7b451f615cc": "2026-12-10T17:32:00.856212+00:00",
     "8e7f16460e18e3fb6f3e8ec653b7d37d": "2026-12-10T17:32:00.856212+00:00",
     "b533d0e2b21f7dd34b6f9758c00a08a1": "2026-12-10T17:32:00.856212+00:00",
-    "731a0c28086a56c205f49e3905032eb5": "2026-12-10T17:32:00.856212+00:00",
-    "5cdf96ac60b594d689f234e3972aa3ce": "2026-12-10T17:32:00.856212+00:00",
-    "adbba26de81b08d1aaef1d7327f6a420": "2026-12-10T17:32:00.856212+00:00",
-    "e96ac6f3b71baf62bce82c03414d3ede": "2026-12-10T17:32:00.856212+00:00",
-    "84f1f8ad5b5cf3bcf6a290f7e4e5647f": "2026-12-10T17:32:00.856212+00:00",
-    "98576770cd925230f324bd5efdc22c09": "2026-12-10T17:32:00.856212+00:00"
+    "731a0c28086a56c205f49e3905032eb5": "2026-12-10T17:32:00.856212+00:00"
   },
   "daily_markers": {
     "pharmacy:20261201": "fc33caa4-4b9e-45b8-b9a2-855413e8bd3c",
